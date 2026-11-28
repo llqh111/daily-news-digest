@@ -1,6 +1,79 @@
 # 活跃事件总览
 
-> 最近 30 天仍有新进展的新闻主线。更新于 2026-11-28 07:34。
+> 最近 30 天仍有新进展的新闻主线。更新于 2026-11-29 07:33。
+
+## OpenAI countersues Apple over trade secrets as AI race heats up
+- 状态：更新中；首见 2026-11-28；最近更新 2026-11-29
+- 最新事实：In a federal lawsuit filed in July, Apple sued the artificial intelligence (AI) company and two of its employees who previously worked for Apple, claiming it had engaged in a "pattern of theft" of proprietary information.
+- 事件 ID：`evt_20261128_bf57a8b0abb4`
+
+## ‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade
+- 状态：更新中；首见 2026-11-29；最近更新 2026-11-29
+- 最新事实：The local elections were fought mainly on bread-and-butter issues such as housing costs and wealth distribution rather than cross-Strait relations.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261129_9510736be07a`
+
+## Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang
+- 状态：更新中；首见 2026-11-29；最近更新 2026-11-29
+- 最新事实：Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang Alice Huang famously also had an affair with Nvidia CEO Jensen Huang and previously worked at a customer of the company, Megaspeed.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261129_28a5923164d9`
+
+## Ukraine reports at least 9 killed, Russia shoots down over 1200 drones
+- 状态：更新中；首见 2026-11-29；最近更新 2026-11-29
+- 最新事实：Seven people were killed and seven others wounded in a Russian attack on an enterprise in Nizhyn, in Ukraine’s northern Chernihiv region, the State Emergency Service reported on Saturday.
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261129_b78d82f9ceb2`
+
+## Myanmar air strike on wedding venue kills 20, including children: witnesses
+- 状态：更新中；首见 2026-11-29；最近更新 2026-11-29
+- 最新事实：Around 20 people were killed when a Myanmar military air strike hit a wedding venue in a conflict area on Saturday, witnesses said, the second mass casualty incident in the country in three days.
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261129_504f6c62d8ae`
+
+## Anthropic denies that Claude is ‘trained to sabotage work’
+- 状态：更新中；首见 2026-11-29；最近更新 2026-11-29
+- 最新事实：Over the long weekend, Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261129_3e469fd95f8e`
+
+## Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%
+- 状态：更新中；首见 2026-11-29；最近更新 2026-11-29
+- 最新事实：World Liberty's so-called governance token, WLFI, last traded at about $0.016, down more than 50% from $0.037 a day earlier, according to data from CoinMarketCap.
+- 事件 ID：`evt_20261129_b9c15e0204bc`
+
+## Netanyahu offers to rotate Israel PM role with Eisenkot, let rival go first
+- 状态：更新中；首见 2026-11-29；最近更新 2026-11-29
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261129_baa72f141263`
+
+## Two staff killed in Israeli strike on Gaza medical clinic, MSF says
+- 状态：更新中；首见 2026-11-29；最近更新 2026-11-29
+- 最新事实：In a statement, the Israel Defense Forces (IDF) said the two people were Hamas operatives "acting as security guards at a clinic operated by MSF".
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261129_6c853160b277`
+
+## GIGABYTE’s Control Center Development Team Was Fired After AI Analysis Revealed The Software Was Causing Frame-Pacing Issues On NVIDIA GPUs
+- 状态：更新中；首见 2026-11-29；最近更新 2026-11-29
+- 最新事实：- 0-20%: Unlikely - Lacks credible sources - 21-40%: Questionable - Some concerns remain - 41-60%: Plausible - Reasonable evidence - 61-80%: Probable - Strong evidence - 81-100%: Highly Likely - Multiple reliable sources 45% Plausible The role of AI has branched out towards diagn
+- 事件 ID：`evt_20261129_2ec5cd3d520e`
+
+## Silent Hill 3 Gets Free Fan-Made Definitive Edition With Ray Tracing, NVIDIA DLSS, AMD FSR, Frame Generation, And More
+- 状态：更新中；首见 2026-11-29；最近更新 2026-11-29
+- 最新事实：Just days after we covered a new native PC port of the original Silent Hill featuring ray tracing and other modern rendering technologies, another entry in Konami's legendary survival horror franchise is receiving an ambitious community-driven overhaul.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261129_11643430594c`
+
+## Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value
+- 状态：更新中；首见 2026-11-29；最近更新 2026-11-29
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261129_da916943e969`
+
+## Iran rial hits record low near 3 million per dollar as inflation, sanctions bite
+- 状态：更新中；首见 2026-11-29；最近更新 2026-11-29
+- 最新事实：Iran rial hits record low near 3 million per dollar as inflation, sanctions bite&nbsp;&nbsp;Reuters
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261129_6744a51700a2`
 
 ## US military says it disabled merchant ship trying to breach Iran blockade
 - 状态：更新中；首见 2026-11-28；最近更新 2026-11-28
@@ -21,12 +94,6 @@
 - 状态：更新中；首见 2026-11-28；最近更新 2026-11-28
 - 最新事实：Chinese stocks rebounded sharply on Friday after a rare intraday state media readout cheered investors as top policymakers pledged to expand the role of state-backed funds in supporting the market.
 - 事件 ID：`evt_20261128_eb0c121b1f2e`
-
-## OpenAI countersues Apple over trade secrets as AI race heats up
-- 状态：更新中；首见 2026-11-28；最近更新 2026-11-28
-- 最新事实：OpenAI has sued Apple, accusing the Big Tech giant of stealing its trade secrets and blocking its access to hardware suppliers after Apple sued OpenAI for allegedly poaching its employees to gain access to its technology.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261128_bf57a8b0abb4`
 
 ## Putin unveils new Russian nuclear-powered submarine with hypersonic weapons
 - 状态：更新中；首见 2026-11-28；最近更新 2026-11-28
@@ -2024,79 +2091,4 @@
 - 最新事实：ServiceNow shares sank 27% on Thursday and recorded their worst day on record after the enterprise software company's third-quarter results underwhelmed, reigniting artificial intelligence disruption concerns.
 - 仍待观察：缺少明确时间
 - 事件 ID：`evt_20261030_3a4875ba555b`
-
-## affaan-m/ECC
-- 状态：更新中；首见 2026-09-20；最近更新 2026-10-29
-- 最新事实：Language: English | العربية | Português (Brasil) | 简体中文 | 繁體中文 | 日本語 | 한국어 | Türkçe | Русский | Tiếng Việt | ไทย | Deutsch | Español | Українська | Polski | বাংলা Warning Official sources only.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20260920_418ecde63902`
-
-## Flávio Bolsonaro flees Brazil after presidential election loss, reports say
-- 状态：更新中；首见 2026-10-28；最近更新 2026-10-29
-- 最新事实："I did not flee Brazil; I left for the sake of Brazil," he said in his first statement since his departure.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261028_76c15c8de26e`
-
-## Fed holds fire on interest rates despite intensifying inflation
-- 状态：更新中；首见 2026-10-29；最近更新 2026-10-29
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261029_907d6c906718`
-
-## High-speed train crash kills at least 68 people in Spain
-- 状态：更新中；首见 2026-10-29；最近更新 2026-10-29
-- 最新事实：High-speed train crash kills at least 68 people in Spain - Published A high-speed train crash has killed at least 68 people and injured dozens more in central Spain.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261029_7ad4f0bd1557`
-
-## The October inflection point for vibe game development
-- 状态：更新中；首见 2026-10-29；最近更新 2026-10-29
-- 最新事实：The October inflection point for vibe game development 28th October 2026 I’ve written before about how November 2025 was an inflection point for coding agents—the point where Opus 4.5 and GPT-5.1 crossed a tipping point that meant their respective coding agents became reliable da
-- 事件 ID：`evt_20261029_8568dd32b786`
-
-## Google launches Gemini 4 Carbon with a ‘significant leap’ in cybersecurity
-- 状态：更新中；首见 2026-10-29；最近更新 2026-10-29
-- 最新事实：Google has released its latest frontier model, Gemini 4 Carbon, offering “significant gains” in coding, agentic tasks, and cybersecurity.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261029_aea6736bedd8`
-
-## Fed meeting recap: Warsh says central bank will host fewer rate-setting meetings in future years
-- 状态：更新中；首见 2026-10-29；最近更新 2026-10-29
-- 最新事实：This is CNBC's live blog covering the Federal Reserve interest rate decision and Chairman Kevin Warsh's news conference.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261029_0b37791328cc`
-
-## Google shares tumble 10% after $51bn AI outlay deepens cash burn
-- 状态：更新中；首见 2026-10-29；最近更新 2026-10-29
-- 最新事实：Search giant admits its ‘AI mode’ has hurt traditional search as sales and profits undershoot expectations
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261029_f4950322c086`
-
-## Google parent's revenue jumps 25% as homegrown AI chips take on Nvidia
-- 状态：更新中；首见 2026-10-29；最近更新 2026-10-29
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261029_d2d99ccfb30c`
-
-## nightly-labs/openbot
-- 状态：更新中；首见 2026-10-29；最近更新 2026-10-29
-- 最新事实：OpenBot is a local-first desktop workspace for persistent AI teammates.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261029_6621fd864563`
-
-## Netanyahu's bloc leading Israel election but short of majority, partial results show
-- 状态：更新中；首见 2026-10-29；最近更新 2026-10-29
-- 最新事实：With 85% of ballots counted, Netanyahu's Likud party and its far-right and ultra-Orthodox Jewish allies were on track to win 53 seats in the 120-seat Knesset.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261029_fa08fc5ed06d`
-
-## Mizuho's US track record pays off with role in Anthropic IPO
-- 状态：更新中；首见 2026-10-29；最近更新 2026-10-29
-- 最新事实：The Japanese bank group came to investment banking later than its domestic peers.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261029_ae0d3d26fd22`
-
-## EU backs away from offer to Canada to start ‘associate member’ talks
-- 状态：更新中；首见 2026-10-29；最近更新 2026-10-29
-- 最新事实：The EU has backed away from its offer to Canada to start talks on becoming an “associate member” after disagreements between members states just as an EU-Canada summit was set to begin in Montreal.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261029_97174b2351db`
 
