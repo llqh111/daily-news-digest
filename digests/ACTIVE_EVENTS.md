@@ -1,6 +1,77 @@
 # 活跃事件总览
 
-> 最近 30 天仍有新进展的新闻主线。更新于 2026-11-29 07:33。
+> 最近 30 天仍有新进展的新闻主线。更新于 2026-11-30 07:34。
+
+## Four federal cases trace $974M in Nvidia chips and servers to China
+- 状态：更新中；首见 2026-11-30；最近更新 2026-11-30
+- 最新事实：Prosecutors have charged eleven people under those counts since November 2025, naming roughly $974 million in diverted chips and servers.
+- 事件 ID：`evt_20261130_485edabb8f2a`
+
+## Democrats to question Jensen Huang on what information he gave Alice Huang
+- 状态：更新中；首见 2026-11-30；最近更新 2026-11-30
+- 最新事实：US lawmakers will demand that Nvidia CEO Jensen Huang tell them what he told Alice Huang during their alleged affair amid concerns China gained access to the best US chips.
+- 事件 ID：`evt_20261130_8c3b76461121`
+
+## Metro 2039 – Everything We Know About 4A’s Long-Awaited Fully Ray-Traced Shooter, From Its Release Date and Pricing to the Story Rewritten Due to the War
+- 状态：更新中；首见 2026-11-30；最近更新 2026-11-30
+- 最新事实：There actually was a new installment, the spin-off prequel Metro Awakening (made by Vertigo Games), but it was released only for Virtual Reality platforms (PlayStation VR2, Meta Quest 2 and 3, Steam VR and Viveport) in November 2024.
+- 事件 ID：`evt_20261130_b4c3b67da7ba`
+
+## Claude Code Takes Up To 62% More Steps When Told Its Code Will Train Another AI Model, Fueling Research “Sabotage” Controversy
+- 状态：更新中；首见 2026-11-30；最近更新 2026-11-30
+- 最新事实：Anthropic's Claude has recently found itself at the center of a heated controversy, with several developers accusing the AI of deliberately undermining machine learning research.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261130_c3a633ab1a8c`
+
+## Nvidia’s governance back in spotlight as Huang heads to Washington
+- 状态：更新中；首见 2026-11-30；最近更新 2026-11-30
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261130_1d0fe74d2c57`
+
+## ‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US
+- 状态：更新中；首见 2026-11-30；最近更新 2026-11-30
+- 最新事实：‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.
+- 事件 ID：`evt_20261130_c465f32efac7`
+
+## Houthis say they targeted Saudi gas facilities and port of Jeddah
+- 状态：更新中；首见 2026-11-30；最近更新 2026-11-30
+- 最新事实：There has been no Saudi confirmation of the attacks and it is unclear if there was any damage, but Saudi-led forces said they had attacked Houthi sites at the Yemeni port of Ras Isa and intercepted three cruise missiles.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261130_fe8c2fc104a3`
+
+## Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges
+- 状态：更新中；首见 2026-11-30；最近更新 2026-11-30
+- 最新事实：Rodrigo Duterte will on Monday become the first Asian leader to go on trial at the international criminal court (ICC), with the former president of the Philippines facing charges of crimes against humanity for his “war on drugs” that killed thousands.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261130_bee3becbfee8`
+
+## John Mearsheimer, Jeffrey Sachs and Zheng Yongnian on the Xi-Trump-Putin meeting
+- 状态：更新中；首见 2026-11-30；最近更新 2026-11-30
+- 最新事实：Welcome to Open Dialogue, a series from the South China Morning Post where we bring together leading voices to discuss the stories and subjects occupying international headlines.
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261130_aec56134b1e4`
+
+## UK’s biggest-spending government department confirms it was hit by a cyberattack
+- 状态：更新中；首见 2026-11-30；最近更新 2026-11-30
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261130_d1834ef9094a`
+
+## MIT cryptography workshop had a panel on "Understanding the Anthropic results"
+- 状态：更新中；首见 2026-11-30；最近更新 2026-11-30
+- 最新事实：1 parent 3c054e8 commit fc671dd Copy full SHA for fc671dd 1 file changed index.html @@ -282,7 +282,7 @@ <h4>Morning session <span>10:00–12:30</span></h4> 282 282 <li class="slot "><time>10:30–11:00</time><div class="what"><strong>Quantum Algorithms for Lattices</strong><span clas
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261130_7a80a8dce49a`
+
+## FirstFT: Far right poised to join Spanish government as Sánchez faces defeat
+- 状态：更新中；首见 2026-11-30；最近更新 2026-11-30
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261130_00ec64ea33de`
+
+## What Jensen Huang says next week is pivotal for the AI trade. Here's what's ahead
+- 状态：更新中；首见 2026-11-30；最近更新 2026-11-30
+- 最新事实：Jensen Huang is heading to Washington, and what the Nvidia CEO says to Congress in the week ahead could influence its policy response toward artificial intelligence, with long-running ramifications for the market.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261130_a0c93641ffc2`
 
 ## OpenAI countersues Apple over trade secrets as AI race heats up
 - 状态：更新中；首见 2026-11-28；最近更新 2026-11-29
@@ -2024,71 +2095,4 @@
 - 最新事实：The AI assistant your company can actually own.
 - 仍待观察：缺少明确时间
 - 事件 ID：`evt_20261031_7155f1ae17ec`
-
-## Ukraine's Zelenskiy: We have intelligence of new Russian ballistic missile strikes
-- 状态：更新中；首见 2026-10-30；最近更新 2026-10-30
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261030_a8d78d293cc8`
-
-## Nvidia GeForce RTX 5080 prices hit $2,000, costing more than the RTX 5090 did at launch and with limited stock available
-- 状态：更新中；首见 2026-10-30；最近更新 2026-10-30
-- 最新事实：Nvidia GeForce RTX 5080 prices hit $2,000, costing more than the RTX 5090 did at launch and with limited stock available — original $999 MSRP long forgotten, with prices now 2-3x higher Nvidia RTX 50-series GPU prices just haven't stopped going up The Nvidia GeForce RTX 5080, Nvi
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261030_4683bb23d60a`
-
-## A Defense Contractor Gave Their Personal AI Agent Access to a Secure Pentagon System
-- 状态：更新中；首见 2026-10-30；最近更新 2026-10-30
-- 最新事实：Earlier this year, sources tell WIRED, a contractor caused a security incident at the Department of Defense by connecting a secure centralized system used by multiple intelligence agencies to their personal account for Claude Code, Anthropic’s AI coding agent.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261030_6496dc3bf4b5`
-
-## Binance 'potential security issue' sees $2.54 billion frozen by the likes of Circle, Tether
-- 状态：更新中；首见 2026-10-30；最近更新 2026-10-30
-- 最新事实：Several crypto firms, including Circle Internet Group and Tether, on Thursday froze $2.54 billion of funds tied to a potential hack on cryptocurrency exchange Binance.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261030_bb4171d74c79`
-
-## European Central Bank (ECB) head Christine Lagarde to step down in February, before her term ends
-- 状态：更新中；首见 2026-10-30；最近更新 2026-10-30
-- 最新事实：ECB head Christine Lagarde to step down in February October 29, 2026 Christine Lagarde, who has headed the European Central Bank for seven years, has announced that she is stepping down prematurely from the position.
-- 事件 ID：`evt_20261030_3d258fccd428`
-
-## Palestinians face growing bans from Al-Aqsa as Israel tightens control
-- 状态：更新中；首见 2026-10-30；最近更新 2026-10-30
-- 最新事实：And with his latest exclusion order extending the ban until April 2027, the Palestinian preacher – the head of the Higher Islamic Council in Jerusalem – is among those facing Israeli restrictions at the site – the third holiest in Islam and a Palestinian national symbol.
-- 事件 ID：`evt_20261030_b02c88fc1b51`
-
-## Russian drone attack on Ukrainian train station kills at least 14, officials say
-- 状态：更新中；首见 2026-10-30；最近更新 2026-10-30
-- 最新事实：Russian drone attack on Ukrainian train station kills at least 14, officials say - Published At least 14 people have been killed after a Russian jet-powered drone hit a crowded platform at the main railway station in the central Ukrainian city of Dnipro, local officials have said
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261030_ebc00fe0ecde`
-
-## Building a multiplayer game world with autonomous Fable-class models
-- 状态：更新中；首见 2026-10-30；最近更新 2026-10-30
-- 最新事实：29th October 2026 - Link Blog How I Built the Most AI-Pilled Company in the World.
-- 事件 ID：`evt_20261030_4d2fe8590f81`
-
-## Intel stock plunges 21% as chipmaker blames PC slowdown for weak guidance
-- 状态：更新中；首见 2026-10-30；最近更新 2026-10-30
-- 最新事实：Intel shares plummeted more than 20% in extended trading on Thursday after the chipmaker issued a weak fourth-quarter forecast, citing continued softness in the global PC market.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261030_c134f4e416ce`
-
-## Amazon sinks as AI spending eclipses fastest cloud growth in five years
-- 状态：更新中；首见 2026-10-30；最近更新 2026-10-30
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261030_5f16a473938c`
-
-## EU chief lays out vision for new Canada partnership at Montreal summit
-- 状态：更新中；首见 2026-10-30；最近更新 2026-10-30
-- 最新事实：EU chief lays out vision for new Canada partnership at Montreal summit - Published European Commission President Ursula von der Leyen has laid out her vision for what an "associate membership" status for Canada to the EU would look like as officials gather in Montreal to discuss 
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261030_6f572626532c`
-
-## ServiceNow shares plunge 27% to worst day ever after earnings revive AI disruption fears
-- 状态：更新中；首见 2026-10-30；最近更新 2026-10-30
-- 最新事实：ServiceNow shares sank 27% on Thursday and recorded their worst day on record after the enterprise software company's third-quarter results underwhelmed, reigniting artificial intelligence disruption concerns.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261030_3a4875ba555b`
 

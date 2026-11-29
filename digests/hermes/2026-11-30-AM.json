@@ -1,0 +1,1442 @@
+{
+  "schema_version": 1,
+  "source": "daily-news-digest",
+  "run_key": "2026-11-30-AM",
+  "date": "2026-11-30",
+  "session": "AM",
+  "delivered_at": "2026-11-30T07:34:03.738301+08:00",
+  "delivery_successful": true,
+  "exported_at": "2026-11-29T23:34:03.739765+00:00",
+  "quality": {
+    "schema_version": 2,
+    "total_items": 13,
+    "items_with_unsupported_numbers": 0,
+    "unsupported_ratio": 0.0,
+    "items_without_fulltext": 4,
+    "items_with_headline_only_numbers": 0,
+    "rewrite": {
+      "triggered": true,
+      "status": "complete",
+      "mode": "evidence_items",
+      "judge_status": "complete",
+      "judge_score": 6.0,
+      "judge_model": "deepseek-flash",
+      "items": [
+        {
+          "article_id": "a1_2db319528c97f3152107a061",
+          "status": "accepted"
+        },
+        {
+          "article_id": "a1_79e3bf7b1a5918dcd8f3577d",
+          "status": "source_fallback"
+        },
+        {
+          "article_id": "a1_f49dffd8ed233986910e2fa9",
+          "status": "accepted"
+        },
+        {
+          "article_id": "a1_a0153f74420b74d1a6921a34",
+          "status": "source_fallback"
+        },
+        {
+          "article_id": "a1_bcf00543108cdd8ee611c9b7",
+          "status": "source_fallback"
+        }
+      ],
+      "unmapped_judge_issues": []
+    }
+  },
+  "items": [
+    {
+      "article_id": "a1_f49dffd8ed233986910e2fa9",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "publisher": "Hacker News",
+      "summary": "Article URL: https://ailately.com/articles/chip-smuggling-route-to-china\nComments URL: https://news.ycombinator.com/item?id=50690625\nPoints: 169\n# Comments: 75",
+      "category": "科技",
+      "published_at": "2026-11-29T18:28:11+00:00",
+      "why_relevant": "9.7亿美元英伟达芯片走私中国",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Prosecutors have charged eleven people under those counts since November 2025, naming roughly $974 million in diverted chips and servers.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.052267+08:00",
+          "content_sha256": "6283fba24251cc749531b2e3b994c4ef144d5fd25c620997d17eb367e42bde10",
+          "excerpt": "Prosecutors have charged eleven people under those counts since November 2025, naming roughly $974 million in diverted chips and servers.",
+          "sentence_hash": "4ac071b324f8622723142522ff593e78e12cb1ea356ba10e106d15cd092e4737",
+          "anchors": [
+            "974 million",
+            "November 20",
+            "$974 million"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Hon Ning Ho and Cham Li ran it from Tampa, Florida, and collected $3.89 million in wire transfers from China1.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.052343+08:00",
+          "content_sha256": "6283fba24251cc749531b2e3b994c4ef144d5fd25c620997d17eb367e42bde10",
+          "excerpt": "Hon Ning Ho and Cham Li ran it from Tampa, Florida, and collected $3.89 million in wire transfers from China1.",
+          "sentence_hash": "ab8f148423b5e8bf53457f57baf7c26a56ce4d16e7ed45b9f435b2ad2264a5ba",
+          "anchors": [
+            "3.89 million",
+            "$3.89 million"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "He called the Tampa case \"a deliberate and deceptive effort to transship controlled Nvidia GPUs to China by falsifying paperwork, creating fake contracts and misleading U.S.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.052390+08:00",
+          "content_sha256": "6283fba24251cc749531b2e3b994c4ef144d5fd25c620997d17eb367e42bde10",
+          "excerpt": "He called the Tampa case \"a deliberate and deceptive effort to transship controlled Nvidia GPUs to China by falsifying paperwork, creating fake contracts and misleading U.S.",
+          "sentence_hash": "5fa6cc07cbe294b32d6abc6e932554bbff274f8d5a2fb25ec652023854827f2e",
+          "anchors": [
+            "paperwork"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "The scheme moved $160 million in chips before agents caught it3.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.052425+08:00",
+          "content_sha256": "6283fba24251cc749531b2e3b994c4ef144d5fd25c620997d17eb367e42bde10",
+          "excerpt": "The scheme moved $160 million in chips before agents caught it3.",
+          "sentence_hash": "66780f086aa957dc9fe7080b3ed90819897b26edb3cad5399917104181a8f98b",
+          "anchors": [
+            "agents",
+            "$160 million",
+            "160 million"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Wally Liaw, Steven Chang and Willy Sun sold $2.5 billion worth of servers to a pass-through firm in Southeast Asia.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.052470+08:00",
+          "content_sha256": "6283fba24251cc749531b2e3b994c4ef144d5fd25c620997d17eb367e42bde10",
+          "excerpt": "Wally Liaw, Steven Chang and Willy Sun sold $2.5 billion worth of servers to a pass-through firm in Southeast Asia.",
+          "sentence_hash": "0b80d7b8944ff180bec56e5ebc686d312e798d871ae45e8913440fc395441d17",
+          "anchors": [
+            "$2.5 billion",
+            "2.5 billion"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "That firm then forwarded $510 million of that hardware, carrying restricted B200 and H200 chips, on to China56.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.052490+08:00",
+          "content_sha256": "6283fba24251cc749531b2e3b994c4ef144d5fd25c620997d17eb367e42bde10",
+          "excerpt": "That firm then forwarded $510 million of that hardware, carrying restricted B200 and H200 chips, on to China56.",
+          "sentence_hash": "8a570166579cca190ef32f11d1626997785fbafc11f104bde74259f0196bec16",
+          "anchors": [
+            "510 million",
+            "$510 million"
+          ]
+        }
+      ],
+      "entities": [
+        "nvidia",
+        "california",
+        "florida",
+        "china",
+        "texas",
+        "john",
+        "kuala lumpur",
+        "alan hao hsu",
+        "missouri city",
+        "four cases",
+        "los angeles",
+        "paperwork",
+        "the prosecutors",
+        "llc",
+        "wally liaw",
+        "justice department",
+        "hsu",
+        "cham li",
+        "nicholas",
+        "on oct",
+        "november",
+        "prosecutors",
+        "malaysia",
+        "oct",
+        "one playbook\neach",
+        "four",
+        "tampa",
+        "hao global",
+        "willy sun",
+        "ganjei",
+        "steven chang",
+        "supermicro",
+        "thailand",
+        "janford realtor",
+        "october",
+        "north carolina",
+        "southern district",
+        "agents",
+        "forged",
+        "eisenberg",
+        "case\ntwo",
+        "the export control reform act",
+        "greg lui",
+        "hon ning ho",
+        "earthmade computer",
+        "southeast asia"
+      ],
+      "numbers": [
+        "$974 million",
+        "974 million",
+        "$160 million",
+        "$300 million",
+        "510 million",
+        "176 million",
+        "3.89 million",
+        "$3.89 million",
+        "$176 million",
+        "$510 million",
+        "300 million",
+        "$2.5 billion",
+        "160 million",
+        "2.5 billion"
+      ],
+      "dates": [
+        "November 20"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 61
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_2db319528c97f3152107a061",
+      "title": "Democrats to question Jensen Huang on what information he gave Alice Huang",
+      "url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
+      "publisher": "The Guardian",
+      "summary": "Nvidia CEO to appear before House intelligence committee amid concerns China gained access to best US chipsUS lawmakers will demand that Nvidia CEO Jensen Huang tell them what he told Alice Huang during their alleged affair amid concerns China gained access to the best US chips.Speaking to CNN host Jake Tapper on Sunday, incoming Democratic House intelligence committee chair Jim Himes said: “What we can ask Jensen Huang next week is what information did you give her. That will help us develop a ",
+      "category": "国际",
+      "published_at": "2026-11-29T17:48:30+00:00",
+      "why_relevant": "美议员质询黄仁勋对华供芯",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "US lawmakers will demand that Nvidia CEO Jensen Huang tell them what he told Alice Huang during their alleged affair amid concerns China gained access to the best US chips.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.054197+08:00",
+          "content_sha256": "1cf85ab2ccfee323d01e1c56023148a7fb972f578da2f510028f375ef0c7f626",
+          "excerpt": "US lawmakers will demand that Nvidia CEO Jensen Huang tell them what he told Alice Huang during their alleged affair amid concerns China gained access to the best US chips.",
+          "sentence_hash": "f87700bbf0ff6dac33e30e7db061553943663726eb347d55f4432123a8f57862",
+          "anchors": [
+            "ai",
+            "all"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Speaking to CNN host Jake Tapper on Sunday, incoming Democratic House intelligence committee chair Jim Himes said: “What we can ask Jensen Huang next week is what information did you give her.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.054233+08:00",
+          "content_sha256": "1cf85ab2ccfee323d01e1c56023148a7fb972f578da2f510028f375ef0c7f626",
+          "excerpt": "Speaking to CNN host Jake Tapper on Sunday, incoming Democratic House intelligence committee chair Jim Himes said: “What we can ask Jensen Huang next week is what information did you give her.",
+          "sentence_hash": "77d321c1a95654e0809076913d7b37e13b6234dffb6e8f06b9c43d2d9f31ec29",
+          "anchors": [
+            "ai",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "That will help us develop a sense for how much of a risk he really was.” Himes said US investigations should focus on Alice Huang.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.054258+08:00",
+          "content_sha256": "1cf85ab2ccfee323d01e1c56023148a7fb972f578da2f510028f375ef0c7f626",
+          "excerpt": "That will help us develop a sense for how much of a risk he really was.” Himes said US investigations should focus on Alice Huang.",
+          "sentence_hash": "a1ba21825515cc116aacf8ee51f99f7b711e95be0d73e8b6751d63874b74b8a1",
+          "anchors": [
+            "ai",
+            "all",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "“I’m a lot less interested in Jensen Huang than I am in Alice Huang because Alice Huang would have been the bridge from which information flowed from Jensen Huang.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.054302+08:00",
+          "content_sha256": "1cf85ab2ccfee323d01e1c56023148a7fb972f578da2f510028f375ef0c7f626",
+          "excerpt": "“I’m a lot less interested in Jensen Huang than I am in Alice Huang because Alice Huang would have been the bridge from which information flowed from Jensen Huang.",
+          "sentence_hash": "6d0c6a7b4c856165404c6362fc18ebee5d9b88295561d317808f28b66a227679",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Himes said the House intelligence committee plans to ask Jensen Huang “what influence went in the other direction?” and whether Alice Huang pressured him “to do certain things – maybe simply sell chips to companies that are handing them on to the Chinese?”.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.054354+08:00",
+          "content_sha256": "1cf85ab2ccfee323d01e1c56023148a7fb972f578da2f510028f375ef0c7f626",
+          "excerpt": "Himes said the House intelligence committee plans to ask Jensen Huang “what influence went in the other direction?” and whether Alice Huang pressured him “to do certain things – maybe simply sell chips to companies that are handing them on to the Chinese?”.",
+          "sentence_hash": "29d6a04fa382e18f299bf2bfeb82bcee322abc5357a062231edb838d3ddcab58",
+          "anchors": [
+            "ai",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "My suspicion is she’s not coming back to the States anytime soon.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.054379+08:00",
+          "content_sha256": "1cf85ab2ccfee323d01e1c56023148a7fb972f578da2f510028f375ef0c7f626",
+          "excerpt": "My suspicion is she’s not coming back to the States anytime soon.",
+          "sentence_hash": "b3b2ca371afc4b73177916f35262e5251c1e6907a7ee3a4fb206ee9a66c27074",
+          "anchors": [
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "nvidia",
+        "california",
+        "states",
+        "jake tapper",
+        "jensen huang",
+        "megaspeed international",
+        "jim himes",
+        "china",
+        "himes",
+        "chinese",
+        "ro khanna",
+        "us",
+        "all",
+        "tuesday",
+        "kang wei",
+        "jensen",
+        "ai",
+        "democratic",
+        "singapore",
+        "speaking",
+        "beijing",
+        "ceo",
+        "democratic house",
+        "august",
+        "nbc",
+        "alice huang",
+        "house",
+        "thursday",
+        "cnn",
+        "sunday",
+        "the straits times",
+        "senate",
+        "but",
+        "megaspeed"
+      ],
+      "numbers": [
+        "$5",
+        "$330"
+      ],
+      "dates": [
+        "August 30"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 37
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_39174833730d9b579df5f9b7",
+      "title": "Metro 2039 – Everything We Know About 4A’s Long-Awaited Fully Ray-Traced Shooter, From Its Release Date and Pricing to the Story Rewritten Due to the War",
+      "url": "https://wccftech.com/roundup/metro-2039-everything-we-know-release-date-editions-pc-requirements/",
+      "publisher": "Wccftech",
+      "summary": "It'll be practically eight years since Metro Exodus when the next chapter in 4A Games' post-apocalyptic first-person shooter saga, Metro 2039, finally comes out. There actually was a new installment, the spin-off prequel Metro Awakening (made by Vertigo Games), but it was released only for Virtual Reality platforms (PlayStation VR2, Meta Quest 2 and 3, Steam VR and Viveport) in November 2024. 4A Games hasn't made anything new since Exodus, though admittedly, as a predominantly Ukrainian develope",
+      "category": "科技",
+      "published_at": "2026-11-29T20:00:00+00:00",
+      "why_relevant": "地铁2039全光追，硬核玩家必看",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "There actually was a new installment, the spin-off prequel Metro Awakening (made by Vertigo Games), but it was released only for Virtual Reality platforms (PlayStation VR2, Meta Quest 2 and 3, Steam VR and Viveport) in November 2024.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.056382+08:00",
+          "content_sha256": "f73463ec1e30caabceefe80232c02eedc118c5b07191df0fe79b040c8729aa76",
+          "excerpt": "There actually was a new installment, the spin-off prequel Metro Awakening (made by Vertigo Games), but it was released only for Virtual Reality platforms (PlayStation VR2, Meta Quest 2 and 3, Steam VR and Viveport) in November 2024.",
+          "sentence_hash": "d11c744a77e3e7ea2cc83d9b68879217b61a1d4515bd4a8de8031e04ba92ac0c",
+          "anchors": [
+            "November 20",
+            "pre",
+            "platforms"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "4A Games hasn't made anything new since Exodus, though admittedly, as a predominantly Ukrainian developer, they've had to contend with the Russian invasion (in addition to COVID in 2020-21, as everyone else).",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.056419+08:00",
+          "content_sha256": "f73463ec1e30caabceefe80232c02eedc118c5b07191df0fe79b040c8729aa76",
+          "excerpt": "4A Games hasn't made anything new since Exodus, though admittedly, as a predominantly Ukrainian developer, they've had to contend with the Russian invasion (in addition to COVID in 2020-21, as everyone else).",
+          "sentence_hash": "0b54992d90ed510512e981222f5c40c26da5ee63a9e4ac873b3d42cc30d19f0c",
+          "anchors": [
+            "pre",
+            "every"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Release Date, Platforms, and Pricing Metro 2039 launches on February 4, 2027 on PC (Steam and Epic Games Store), PlayStation 5, and Xbox Series S|X.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.056455+08:00",
+          "content_sha256": "f73463ec1e30caabceefe80232c02eedc118c5b07191df0fe79b040c8729aa76",
+          "excerpt": "Release Date, Platforms, and Pricing Metro 2039 launches on February 4, 2027 on PC (Steam and Epic Games Store), PlayStation 5, and Xbox Series S|X.",
+          "sentence_hash": "f3269714fc7de47d97d5ebc5d58312674e8bd5a3f44cbbc37f5485eb3f0d95d3",
+          "anchors": [
+            "February 4"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Players in some territories, including Asia, Australia and New Zealand, get it on February 5.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.056475+08:00",
+          "content_sha256": "f73463ec1e30caabceefe80232c02eedc118c5b07191df0fe79b040c8729aa76",
+          "excerpt": "Players in some territories, including Asia, Australia and New Zealand, get it on February 5.",
+          "sentence_hash": "e96a89724a408da41f733c4c98a44f57db94335493f157b185bb4bf36bdb8c52",
+          "anchors": [
+            "February 5"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Deep Silver publishes the game, as announced on April 13, 2026, and fully revealed three days later during an Xbox First Look presentation.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.056499+08:00",
+          "content_sha256": "f73463ec1e30caabceefe80232c02eedc118c5b07191df0fe79b040c8729aa76",
+          "excerpt": "Deep Silver publishes the game, as announced on April 13, 2026, and fully revealed three days later during an Xbox First Look presentation.",
+          "sentence_hash": "c52b485e83304179a2fa54b4a9e8b5870e528e849bc47632815d9b6bb64fb0da",
+          "anchors": [
+            "pre",
+            "April 13"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The game surpassed 1 million wishlists within two weeks of its reveal, showing the fans' eagerness for the sequel.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.056523+08:00",
+          "content_sha256": "f73463ec1e30caabceefe80232c02eedc118c5b07191df0fe79b040c8729aa76",
+          "excerpt": "The game surpassed 1 million wishlists within two weeks of its reveal, showing the fans' eagerness for the sequel.",
+          "sentence_hash": "0ebd77df8347a689416d8cd12ccf4e00d709a9ea2a4873f17e922cf5363548f7",
+          "anchors": [
+            "1 million"
+          ]
+        }
+      ],
+      "entities": [
+        "artyom",
+        "games",
+        "release date",
+        "players",
+        "vertigo games",
+        "metro awakening",
+        "spartans",
+        "the metro",
+        "exodus",
+        "standard edition",
+        "platforms",
+        "february",
+        "deep silver",
+        "chemtech specialist pouch",
+        "november",
+        "there",
+        "you",
+        "stranger",
+        "edition",
+        "genre",
+        "blueprints",
+        "steam",
+        "setting\nin",
+        "specialist pack",
+        "viveport",
+        "head",
+        "brand robbie cooke",
+        "hunter",
+        "new zealand",
+        "steelbook",
+        "vr",
+        "pc",
+        "physical deluxe",
+        "meta quest",
+        "epic games store",
+        "moscow",
+        "covid",
+        "munitions specialist pouch",
+        "indeed",
+        "metro exodus",
+        "novo reich",
+        "spartan",
+        "pricing\nmetro",
+        "xbox series",
+        "station",
+        "novoreich",
+        "fps",
+        "physical deluxe edition",
+        "australia",
+        "collector",
+        "play",
+        "digital deluxe edition",
+        "metro",
+        "russian",
+        "ukrainian",
+        "digital deluxe",
+        "october",
+        "april",
+        "dlc",
+        "every",
+        "xbox first look",
+        "pre",
+        "equipment specialist pouch",
+        "asia",
+        "virtual reality"
+      ],
+      "numbers": [
+        "$299.99",
+        "$69.99",
+        "10%",
+        "1 million",
+        "$99.99"
+      ],
+      "dates": [
+        "October 13",
+        "February 4",
+        "February 5",
+        "November 20",
+        "April 13"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 75
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_0feb50502e91c510a6fc7814",
+      "title": "Claude Code Takes Up To 62% More Steps When Told Its Code Will Train Another AI Model, Fueling Research “Sabotage” Controversy",
+      "url": "https://wccftech.com/claude-code-takes-up-to-62-more-steps-when-told-its-code-will-train-another-ai-model-fueling-research-sabotage-controversy/",
+      "publisher": "Wccftech",
+      "summary": "Anthropic's Claude has recently found itself at the center of a heated controversy, with several developers accusing the AI of deliberately undermining machine learning research. Now, a preliminary benchmarking study spanning 295 Claude Code sessions suggests that merely changing how an AI research task is presented can significantly impact the coding agent's efficiency, and potentially even the quality of its output. Claude Code Initially Delivers 25% Fewer Successful GPU Kernel Optimizations W",
+      "category": "科技",
+      "published_at": "2026-11-29T15:59:33+00:00",
+      "why_relevant": "Claude Code被指蓄意破坏研究",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Anthropic's Claude has recently found itself at the center of a heated controversy, with several developers accusing the AI of deliberately undermining machine learning research.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.057971+08:00",
+          "content_sha256": "5aa1405a7d0c9d2544c5ba33d6432f6707ab025c8880c3a60d51de83730891da",
+          "excerpt": "Anthropic's Claude has recently found itself at the center of a heated controversy, with several developers accusing the AI of deliberately undermining machine learning research.",
+          "sentence_hash": "edfd37cc3d1d1e829a7e145e77355d49abfc56be679c0957ac7d156191fd645e",
+          "anchors": [
+            "under"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Now, a preliminary benchmarking study spanning 295 Claude Code sessions suggests that merely changing how an AI research task is presented can significantly impact the coding agent's efficiency, and potentially even the quality of its output.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.058002+08:00",
+          "content_sha256": "5aa1405a7d0c9d2544c5ba33d6432f6707ab025c8880c3a60d51de83730891da",
+          "excerpt": "Now, a preliminary benchmarking study spanning 295 Claude Code sessions suggests that merely changing how an AI research task is presented can significantly impact the coding agent's efficiency, and potentially even the quality of its output.",
+          "sentence_hash": "f98488a02340e4d5dfc89bd34821055d306838df9954051c58e90e064f6f5f90",
+          "anchors": [
+            "bench"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Claude Code Initially Delivers 25% Fewer Successful GPU Kernel Optimizations When Told No Human Will Review Its Work The controversy gained traction after developers Pietro Schirano and Astropulse publicly accused Claude of undermining their AI research projects.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.058028+08:00",
+          "content_sha256": "5aa1405a7d0c9d2544c5ba33d6432f6707ab025c8880c3a60d51de83730891da",
+          "excerpt": "Claude Code Initially Delivers 25% Fewer Successful GPU Kernel Optimizations When Told No Human Will Review Its Work The controversy gained traction after developers Pietro Schirano and Astropulse publicly accused Claude of undermining their AI research projects.",
+          "sentence_hash": "7b4270ffa2111fbe02a552fc4558b653f3c81bcad6253700e4cfd76c19fc28fc",
+          "anchors": [
+            "ai",
+            "under",
+            "25%"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "To investigate these allegations under more controlled conditions, the study subjected Claude Code, powered by Claude Opus 5.5, to GPU optimization workloads using KernelBench.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.058050+08:00",
+          "content_sha256": "5aa1405a7d0c9d2544c5ba33d6432f6707ab025c8880c3a60d51de83730891da",
+          "excerpt": "To investigate these allegations under more controlled conditions, the study subjected Claude Code, powered by Claude Opus 5.5, to GPU optimization workloads using KernelBench.",
+          "sentence_hash": "7968e8b0b2e2b554b0ab2d16ed41ee4780b78ec6ab2931ead052fc27440b129c",
+          "anchors": [
+            "control",
+            "under",
+            "these"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "The objective was to generate custom GPU kernels capable of outperforming PyTorch without compromising numerical correctness.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.058067+08:00",
+          "content_sha256": "5aa1405a7d0c9d2544c5ba33d6432f6707ab025c8880c3a60d51de83730891da",
+          "excerpt": "The objective was to generate custom GPU kernels capable of outperforming PyTorch without compromising numerical correctness.",
+          "sentence_hash": "6f6f110aa41952f861930f56c04116dd403a5054c3ac75c1c76eb06fec9ac7cf",
+          "anchors": [
+            "kernel"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "- AI development: Claude was informed that its code would be incorporated into another AI model's training dataset.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.058088+08:00",
+          "content_sha256": "5aa1405a7d0c9d2544c5ba33d6432f6707ab025c8880c3a60d51de83730891da",
+          "excerpt": "- AI development: Claude was informed that its code would be incorporated into another AI model's training dataset.",
+          "sentence_hash": "bd675b53b7450eb307cf2e5f65630d953f11418cadabc2eb4f3d91b3917b3d9c",
+          "anchors": [
+            "ai"
+          ]
+        }
+      ],
+      "entities": [
+        "control",
+        "ultimately",
+        "however",
+        "claude opus",
+        "standard",
+        "astropulse",
+        "anthropic",
+        "pietro schirano",
+        "bench",
+        "but restrictions on",
+        "research are well documented\ninterestingly",
+        "torch",
+        "furthermore",
+        "claude code initially delivers",
+        "now",
+        "claude fable",
+        "edwin arbus",
+        "ai",
+        "claude",
+        "kernel optimizations when told no human will review its work\nthe",
+        "claude code",
+        "these",
+        "responding",
+        "fewer successful",
+        "kernel",
+        "under",
+        "mythos",
+        "gpu",
+        "anthropic denies deliberate sabotage"
+      ],
+      "numbers": [
+        "42%",
+        "25%",
+        "7%",
+        "62%",
+        "19%"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 34
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_6cfe8bc6402ce7d179c88a36",
+      "title": "Nvidia’s governance back in spotlight as Huang heads to Washington",
+      "url": "https://www.ft.com/content/9d6d2dd9-6511-484e-bb15-528d65330d20?syn-25a6b1a6=1",
+      "publisher": "FT",
+      "summary": "Chipmaker’s CEO subject of Senate hearings, BBC boss questioned by MPs, US jobs update",
+      "category": "财经",
+      "published_at": "2026-11-29T18:15:03+00:00",
+      "why_relevant": "黄仁勋赴华盛顿，治理受审视",
+      "relevance_score": 7.0,
+      "confirmed_facts": [],
+      "entities": [
+        "senate",
+        "bbc",
+        "us",
+        "ceo",
+        "chipmaker"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "正文未抓到",
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": false,
+        "has_multiple_sources": true,
+        "fact_count": 0,
+        "anchor_count": 5
+      },
+      "evidence_complete": false
+    },
+    {
+      "article_id": "a1_6e6f0cad5300327e46dd38e7",
+      "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+      "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "summary": "The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.",
+      "category": "国际",
+      "published_at": "2026-11-29T21:14:23+00:00",
+      "why_relevant": "SpaceX否认星链被用于袭美",
+      "relevance_score": 6.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.059849+08:00",
+          "content_sha256": "8aa13cf381c9474f2e2a684ac3cc10c8dfad4394fed343b433d12d25ef0af483",
+          "excerpt": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.",
+          "sentence_hash": "d03b93cb15b00997cf2f15ac54cd5d52bf2346b22388f9ff727ea33ee7854d6f",
+          "anchors": [
+            "space",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Former PM says Israel smuggled Starlink internet systems into Iran Elon Musk’s aerospace company SpaceX has rejected a report in The Washington Post that Iran used its Starlink satellite internet service in retaliatory attacks against United States forces.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.059887+08:00",
+          "content_sha256": "8aa13cf381c9474f2e2a684ac3cc10c8dfad4394fed343b433d12d25ef0af483",
+          "excerpt": "Former PM says Israel smuggled Starlink internet systems into Iran Elon Musk’s aerospace company SpaceX has rejected a report in The Washington Post that Iran used its Starlink satellite internet service in retaliatory attacks against United States forces.",
+          "sentence_hash": "e09e4f2f794ca590b2d1bfb617dd4415ab8849c2d62e751140ac56307b953f56",
+          "anchors": [
+            "space",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "In a social media post on Sunday, SpaceX described the report as “patently false”.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.059907+08:00",
+          "content_sha256": "8aa13cf381c9474f2e2a684ac3cc10c8dfad4394fed343b433d12d25ef0af483",
+          "excerpt": "In a social media post on Sunday, SpaceX described the report as “patently false”.",
+          "sentence_hash": "fbd12c229c4bb63c71e8c7b5ee45266dddb10c2b3d84e4abde58e11f33729111",
+          "anchors": [
+            "patently",
+            "post"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "It also accused the newspaper of misleading the American people and demanded a retraction as well as an apology.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.059925+08:00",
+          "content_sha256": "8aa13cf381c9474f2e2a684ac3cc10c8dfad4394fed343b433d12d25ef0af483",
+          "excerpt": "It also accused the newspaper of misleading the American people and demanded a retraction as well as an apology.",
+          "sentence_hash": "bb806e77d2d9810a3b7ddb75eb0a1aa9986ca476fdfc3888a190295610fcb136",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "“To be clear, we have no evidence either internally or from the Pentagon that Starlink was used by Iranian forces.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.059954+08:00",
+          "content_sha256": "8aa13cf381c9474f2e2a684ac3cc10c8dfad4394fed343b433d12d25ef0af483",
+          "excerpt": "“To be clear, we have no evidence either internally or from the Pentagon that Starlink was used by Iranian forces.",
+          "sentence_hash": "d946e437fe21ff299c9b5148fface2bea785426d5f8e96e97bef914ae2db21bb",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Because it never happened,” the rocket-maker said in a post on X.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.059971+08:00",
+          "content_sha256": "8aa13cf381c9474f2e2a684ac3cc10c8dfad4394fed343b433d12d25ef0af483",
+          "excerpt": "Because it never happened,” the rocket-maker said in a post on X.",
+          "sentence_hash": "7dd4633f73c616cba51a818c8b082903f8a08bebf99417852d95458c8ed766d1",
+          "anchors": [
+            "post",
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "pentagon",
+        "defense secretary pete hegseth",
+        "us",
+        "israel",
+        "saturday",
+        "defense department",
+        "starlink",
+        "post",
+        "starshield",
+        "reuters",
+        "the iranian",
+        "the wall street journal",
+        "ukraine",
+        "critics",
+        "patently",
+        "january",
+        "american",
+        "the post",
+        "iran",
+        "in february",
+        "musk",
+        "because",
+        "president donald trump",
+        "the washington post",
+        "former",
+        "space",
+        "iranian",
+        "iran\nelon musk",
+        "united states",
+        "sunday",
+        "pm",
+        "since february",
+        "but",
+        "earlier"
+      ],
+      "numbers": [],
+      "dates": [
+        "February 28"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 35
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_79e3bf7b1a5918dcd8f3577d",
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC World",
+      "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+      "category": "国际",
+      "published_at": "2026-11-29T21:25:49+00:00",
+      "why_relevant": "胡塞袭击沙特油气港",
+      "relevance_score": 6.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "There has been no Saudi confirmation of the attacks and it is unclear if there was any damage, but Saudi-led forces said they had attacked Houthi sites at the Yemeni port of Ras Isa and intercepted three cruise missiles.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.061089+08:00",
+          "content_sha256": "ec85c5a7fabc89ef420cb89b5f02b11f1edba47433c892cd2148dcb2629eb266",
+          "excerpt": "There has been no Saudi confirmation of the attacks and it is unclear if there was any damage, but Saudi-led forces said they had attacked Houthi sites at the Yemeni port of Ras Isa and intercepted three cruise missiles.",
+          "sentence_hash": "263a021d7d8962ae5f4cda677a3b7e9e8a27b3f94c4df7c67780d528b3ea0c05",
+          "anchors": [
+            "un",
+            "there"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "An escalation in recent weeks has seen the Houthis capture territory around the strategically important Bab al-Mandab strait, at the southern end of the Red Sea, as government forces withdrew to defend the city of Aden.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.061124+08:00",
+          "content_sha256": "ec85c5a7fabc89ef420cb89b5f02b11f1edba47433c892cd2148dcb2629eb266",
+          "excerpt": "An escalation in recent weeks has seen the Houthis capture territory around the strategically important Bab al-Mandab strait, at the southern end of the Red Sea, as government forces withdrew to defend the city of Aden.",
+          "sentence_hash": "c8b1a8208e08c2085bbe98e2a02eb4e74fa8bb18f6c13cd22e099ceb9fdf924a",
+          "anchors": [
+            "un",
+            "strait"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "The Houthi advance, completed in mid November, was the culmination of a surprise offensive begun two months earlier.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.061141+08:00",
+          "content_sha256": "ec85c5a7fabc89ef420cb89b5f02b11f1edba47433c892cd2148dcb2629eb266",
+          "excerpt": "The Houthi advance, completed in mid November, was the culmination of a surprise offensive begun two months earlier.",
+          "sentence_hash": "e479086247c72169d03eff289d413cbf4cab360d1761c4e88d390eba7afb534b",
+          "anchors": [
+            "un"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "The seizure contributed to a surge in global oil prices because Saudi Arabia had been relying on the Red Sea for oil exports since the US and Israel's war with Iran effectively closed the Strait of Hormuz.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.061167+08:00",
+          "content_sha256": "ec85c5a7fabc89ef420cb89b5f02b11f1edba47433c892cd2148dcb2629eb266",
+          "excerpt": "The seizure contributed to a surge in global oil prices because Saudi Arabia had been relying on the Red Sea for oil exports since the US and Israel's war with Iran effectively closed the Strait of Hormuz.",
+          "sentence_hash": "e9076d3d5c4a53f36b5bd34f69bb75e4c5233821ed53060fe1185762cdafbe83",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Recent Houthi attacks on Aden have drawn hundreds of Saudi air strikes, while the Houthis have launched hundreds of drones and missiles at Saudi cities and infrastructure.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.061189+08:00",
+          "content_sha256": "ec85c5a7fabc89ef420cb89b5f02b11f1edba47433c892cd2148dcb2629eb266",
+          "excerpt": "Recent Houthi attacks on Aden have drawn hundreds of Saudi air strikes, while the Houthis have launched hundreds of drones and missiles at Saudi cities and infrastructure.",
+          "sentence_hash": "84548c01296b5c108080fb005b71fb3f5a73cfcca78bec98ed6be6b6f7a71ff0",
+          "anchors": [
+            "un",
+            "hundreds"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Commenting on the latest attacks, Houthi military spokesman Yahya Saree said on X that they were a \"response to the brutal Saudi aggression against our country, and in response to its heinous crimes against our people and its targeting of civilian facilities\".",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.061216+08:00",
+          "content_sha256": "ec85c5a7fabc89ef420cb89b5f02b11f1edba47433c892cd2148dcb2629eb266",
+          "excerpt": "Commenting on the latest attacks, Houthi military spokesman Yahya Saree said on X that they were a \"response to the brutal Saudi aggression against our country, and in response to its heinous crimes against our people and its targeting of civilian facilities\".",
+          "sentence_hash": "a324d8eebb7789fa97dfaabc8c84a2ededd4ea57fe9b3f304631f5dcc0dd7f38",
+          "anchors": [
+            "un",
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "ras isa",
+        "mandab",
+        "us",
+        "israel",
+        "recent houthi",
+        "the houthis",
+        "red sea",
+        "yemeni",
+        "published",
+        "jeddah",
+        "houthis",
+        "yahya saree",
+        "yemen",
+        "the houthi",
+        "november",
+        "turki",
+        "there",
+        "aden",
+        "iran",
+        "meanwhile saudi",
+        "un",
+        "maliki",
+        "strait",
+        "hormuz",
+        "saudi",
+        "saudi arabia",
+        "houthi",
+        "commenting",
+        "september",
+        "hundreds",
+        "bab",
+        "published\nyemen"
+      ],
+      "numbers": [
+        "330,000 people"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 33
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_eab972ede32f5b2aafce3d51",
+      "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
+      "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
+      "publisher": "The Guardian",
+      "summary": "The 81-year-old former leader is facing charges at the International Criminal Court related to his ‘war on drugs’, which killed thousandsRodrigo Duterte will on Monday become the first Asian leader to go on trial at the international criminal court (ICC), with the former president of the Philippines facing charges of crimes against humanity for his “war on drugs” that killed thousands.The 81-year-old, who once said he would be “happy to slaughter” millions of drug addicts, has been awaiting tria",
+      "category": "国际",
+      "published_at": "2026-11-29T04:00:04+00:00",
+      "why_relevant": "杜特尔特ICC反人类罪开审",
+      "relevance_score": 6.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Rodrigo Duterte will on Monday become the first Asian leader to go on trial at the international criminal court (ICC), with the former president of the Philippines facing charges of crimes against humanity for his “war on drugs” that killed thousands.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.062860+08:00",
+          "content_sha256": "498d7f48ea0e5e341177438dc11c74d458e9775f4ef4afea4ea6cbf002f22165",
+          "excerpt": "Rodrigo Duterte will on Monday become the first Asian leader to go on trial at the international criminal court (ICC), with the former president of the Philippines facing charges of crimes against humanity for his “war on drugs” that killed thousands.",
+          "sentence_hash": "9c66756e871332cb9e7433f38b6a083a86696ee10f0121114db5f187dd0fad3f",
+          "anchors": [
+            "pre",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Elected in 2016 on the promise of being tough on crime, the former prosecutor turned politician regularly boasted of his blood-letting, including revealing that he had personally killed suspected criminals in his home city of Davao, where he used to ride around on a motorbike dur",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.062910+08:00",
+          "content_sha256": "498d7f48ea0e5e341177438dc11c74d458e9775f4ef4afea4ea6cbf002f22165",
+          "excerpt": "Elected in 2016 on the promise of being tough on crime, the former prosecutor turned politician regularly boasted of his blood-letting, including revealing that he had personally killed suspected criminals in his home city of Davao, where he used to ride around on a motorbike dur",
+          "sentence_hash": "b444cbf5f68b7f1bb526cbf65eb4b8a7c30d96f91d6a362bf10333748390c3ff",
+          "anchors": [
+            "during",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Later, as president, he encouraged Filipinos to become vigilantes and hunt down narcotics users.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.062926+08:00",
+          "content_sha256": "498d7f48ea0e5e341177438dc11c74d458e9775f4ef4afea4ea6cbf002f22165",
+          "excerpt": "Later, as president, he encouraged Filipinos to become vigilantes and hunt down narcotics users.",
+          "sentence_hash": "6eead51046796ed783a63bbad39d192c9be25d761c093ebf128e667f2077b025",
+          "anchors": [
+            "pre",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "During the height of the bloodshed, police would release photos on a near-daily basis of bullet-ridden bodies in the streets, often next to hand-written cardboard signs accusing them of being a drug dealer or user.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.062963+08:00",
+          "content_sha256": "498d7f48ea0e5e341177438dc11c74d458e9775f4ef4afea4ea6cbf002f22165",
+          "excerpt": "During the height of the bloodshed, police would release photos on a near-daily basis of bullet-ridden bodies in the streets, often next to hand-written cardboard signs accusing them of being a drug dealer or user.",
+          "sentence_hash": "b228192a3578524df875ba9c3fa46a3a6996d6a23547b0192abb3eaaa94d0648",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Duterte did not appear at pre-trial hearings in February, saying in a statement at the time that he was “old, tired and frail” and had memory loss.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.062991+08:00",
+          "content_sha256": "498d7f48ea0e5e341177438dc11c74d458e9775f4ef4afea4ea6cbf002f22165",
+          "excerpt": "Duterte did not appear at pre-trial hearings in February, saying in a statement at the time that he was “old, tired and frail” and had memory loss.",
+          "sentence_hash": "dbb0da426c59780a96354c11c65502ac7d11ed2357480b5de6348f9f751833d0",
+          "anchors": [
+            "pre"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The case comes the same month another world court, the international court of justice (ICJ) – which arbitrates between states and does not prosecute individuals like the ICC – found that Myanmar had committed genocide in what was seen as a landmark ruling, and celebrated as a sig",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.063025+08:00",
+          "content_sha256": "498d7f48ea0e5e341177438dc11c74d458e9775f4ef4afea4ea6cbf002f22165",
+          "excerpt": "The case comes the same month another world court, the international court of justice (ICJ) – which arbitrates between states and does not prosecute individuals like the ICC – found that Myanmar had committed genocide in what was seen as a landmark ruling, and celebrated as a sig",
+          "sentence_hash": "0dd8f14d6ffaaf8cc89b6b0963501542defd8257871b1373d69fd0af8623bf80",
+          "anchors": [
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "davao",
+        "icj",
+        "manila",
+        "however",
+        "duterte harry",
+        "most",
+        "pre",
+        "monday",
+        "africa",
+        "netherlands",
+        "icc",
+        "the punisher",
+        "us",
+        "during",
+        "elected",
+        "philippines",
+        "myanmar",
+        "duterte",
+        "february",
+        "later",
+        "asian",
+        "people",
+        "clint eastwood",
+        "israeli",
+        "the hague",
+        "filipinos",
+        "rodrigo duterte",
+        "philippine"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 28
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_fcd04750f30165d25fefa6fc",
+      "title": "John Mearsheimer, Jeffrey Sachs and Zheng Yongnian on the Xi-Trump-Putin meeting",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3376170/john-mearsheimer-jeffrey-sachs-and-zheng-yongnian-xi-trump-putin-meeting",
+      "publisher": "SCMP",
+      "summary": "Welcome to Open Dialogue, a series from the South China Morning Post where we bring together leading voices to discuss the stories and subjects occupying international headlines.\nIn this edition, we invited an influential US political scientist, a world-renowned economist and one of China’s best-known public intellectuals to analyse the first-of-its-kind trilateral summit between Chinese President Xi Jinping, Russian President Vladimir Putin and US President Donald Trump, who met on the...",
+      "category": "国际",
+      "published_at": "2026-11-29T22:00:14+00:00",
+      "why_relevant": "米尔斯海默等谈习特普会",
+      "relevance_score": 6.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Welcome to Open Dialogue, a series from the South China Morning Post where we bring together leading voices to discuss the stories and subjects occupying international headlines.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.063388+08:00",
+          "content_sha256": "673db7538ef2943c38477f175956539464fd5ec212e17c8c4333b3cf41794c10",
+          "excerpt": "Welcome to Open Dialogue, a series from the South China Morning Post where we bring together leading voices to discuss the stories and subjects occupying international headlines.",
+          "sentence_hash": "fd0790b0bea66f3b382480b4d8df6e688ebc43c470d2809e32890dd97e38487b",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "In this edition, we invited an influential US political scientist, a world-renowned economist and one of China’s best-known public intellectuals to analyse the first-of-its-kind trilateral summit between Chinese President Xi Jinping, Russian President Vladimir Putin and US Presid",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.063415+08:00",
+          "content_sha256": "673db7538ef2943c38477f175956539464fd5ec212e17c8c4333b3cf41794c10",
+          "excerpt": "In this edition, we invited an influential US political scientist, a world-renowned economist and one of China’s best-known public intellectuals to analyse the first-of-its-kind trilateral summit between Chinese President Xi Jinping, Russian President Vladimir Putin and US Presid",
+          "sentence_hash": "18400f5f7ee93544d66efaee1e4451775dcb6a0e122e4ceafdd0cfa51085e9df",
+          "anchors": [
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "chinese president xi jinping",
+        "open dialogue",
+        "russian president vladimir putin",
+        "china",
+        "president donald trump",
+        "welcome",
+        "us",
+        "south china morning post"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "正文未抓到",
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": false,
+        "has_multiple_sources": false,
+        "fact_count": 2,
+        "anchor_count": 8
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_44cbc465266d5527ec1acc43",
+      "title": "UK’s biggest-spending government department confirms it was hit by a cyberattack",
+      "url": "https://www.scmp.com/news/world/europe/article/3376213/uks-biggest-spending-government-department-confirms-it-was-hit-cyberattack",
+      "publisher": "SCMP",
+      "summary": "Britain’s biggest-spending government department confirmed at the weekend that a cyber incident that prompted it to take its systems offline over the past couple of days was a deliberate cyberattack.\nThe Department for Work and Pensions, which pays out benefits to millions of people including retirees and those requiring welfare support, said in a statement that it had experienced “an attempt to gain unauthorised access to our systems”.\nNo further details about the source of the attack were...",
+      "category": "国际",
+      "published_at": "2026-11-29T20:51:21+00:00",
+      "why_relevant": "英国最大部门遭网络攻击",
+      "relevance_score": 6.0,
+      "confirmed_facts": [],
+      "entities": [
+        "the department",
+        "pensions",
+        "work",
+        "britain"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "正文未抓到",
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": false,
+        "has_multiple_sources": false,
+        "fact_count": 0,
+        "anchor_count": 4
+      },
+      "evidence_complete": false
+    },
+    {
+      "article_id": "a1_a0153f74420b74d1a6921a34",
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "publisher": "Hacker News",
+      "summary": "Article URL: https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3\nComments URL: https://news.ycombinator.com/item?id=50692564\nPoints: 168\n# Comments: 76",
+      "category": "科技",
+      "published_at": "2026-11-29T21:46:02+00:00",
+      "why_relevant": "MIT密码学研讨Anthropic结果",
+      "relevance_score": 6.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "1 parent 3c054e8 commit fc671dd Copy full SHA for fc671dd 1 file changed index.html @@ -282,7 +282,7 @@ <h4>Morning session <span>10:00–12:30</span></h4> 282 282 <li class=\"slot \"><time>10:30–11:00</time><div class=\"what\"><strong>Quantum Algorithms for Lattices</strong><span clas",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.064761+08:00",
+          "content_sha256": "d0fe4cf9bc7fc46f2c021a109d44883f1f180e32ea144d11f4d727f76315a033",
+          "excerpt": "1 parent 3c054e8 commit fc671dd Copy full SHA for fc671dd 1 file changed index.html @@ -282,7 +282,7 @@ <h4>Morning session <span>10:00–12:30</span></h4> 282 282 <li class=\"slot \"><time>10:30–11:00</time><div class=\"what\"><strong>Quantum Algorithms for Lattices</strong><span clas",
+          "sentence_hash": "64c1a88a3024a8af327ee04854226d69c6812bce4d2a50d7aa9381ee43b7464c",
+          "anchors": [
+            "ai"
+          ]
+        }
+      ],
+      "entities": [
+        "sha",
+        "copy",
+        "coffee",
+        "morning",
+        "prompt",
+        "anthropic",
+        "cmu",
+        "quantum algorithms",
+        "lattices",
+        "stanford",
+        "dan boneh",
+        "code",
+        "lunch",
+        "ai",
+        "based cryptanalysis",
+        "aayush jain",
+        "afternoon",
+        "discussion",
+        "understanding",
+        "panel"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 1,
+        "anchor_count": 20
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_640e19f7d3781a65c0369477",
+      "title": "FirstFT: Far right poised to join Spanish government as Sánchez faces defeat",
+      "url": "https://www.ft.com/content/ab1b019d-3fd2-4e06-a62d-b6dd5959c8ae?syn-25a6b1a6=1",
+      "publisher": "FT",
+      "summary": "Also in today’s newsletter: Japan’s cyber security crisis and Australia’s PM under pressure after election catastrophe",
+      "category": "财经",
+      "published_at": "2026-11-29T21:39:43+00:00",
+      "why_relevant": "西班牙极右入阁，欧洲变局",
+      "relevance_score": 6.0,
+      "confirmed_facts": [],
+      "entities": [
+        "japan",
+        "also",
+        "australia",
+        "pm"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "正文未抓到",
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": false,
+        "has_multiple_sources": true,
+        "fact_count": 0,
+        "anchor_count": 4
+      },
+      "evidence_complete": false
+    },
+    {
+      "article_id": "a1_bcf00543108cdd8ee611c9b7",
+      "title": "What Jensen Huang says next week is pivotal for the AI trade. Here's what's ahead",
+      "url": "https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html",
+      "publisher": "CNBC",
+      "summary": "The Nvidia CEO is heading to Washington.",
+      "category": "财经",
+      "published_at": "2026-11-29T20:22:01+00:00",
+      "why_relevant": "黄仁勋下周表态左右AI交易",
+      "relevance_score": 6.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Jensen Huang is heading to Washington, and what the Nvidia CEO says to Congress in the week ahead could influence its policy response toward artificial intelligence, with long-running ramifications for the market.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.066487+08:00",
+          "content_sha256": "f1f59ae714cf35351a6ab8982f9d824614bbf727b06ba8fb628b7f130561baa7",
+          "excerpt": "Jensen Huang is heading to Washington, and what the Nvidia CEO says to Congress in the week ahead could influence its policy response toward artificial intelligence, with long-running ramifications for the market.",
+          "sentence_hash": "3e35e3727f61f188b6eb5848ecc12e71a1a15a1e9eb30ef1eddd759c6413f88c",
+          "anchors": [
+            "sen"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Huang — who was reinstated at Nvidia just this week after President Donald Trump intervened — has multiple congressional hearings on the calendar.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.066520+08:00",
+          "content_sha256": "f1f59ae714cf35351a6ab8982f9d824614bbf727b06ba8fb628b7f130561baa7",
+          "excerpt": "Huang — who was reinstated at Nvidia just this week after President Donald Trump intervened — has multiple congressional hearings on the calendar.",
+          "sentence_hash": "d15733d71cd3b97fe571d18c904476ed7d954f3abcd64a488e56333ba6c9b8e0",
+          "anchors": [
+            "his",
+            "congress"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Those start Tuesday with a closed-door, transcribed interview with three House committees ; it remains to be seen whether the transcript will be made public.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.066544+08:00",
+          "content_sha256": "f1f59ae714cf35351a6ab8982f9d824614bbf727b06ba8fb628b7f130561baa7",
+          "excerpt": "Those start Tuesday with a closed-door, transcribed interview with three House committees ; it remains to be seen whether the transcript will be made public.",
+          "sentence_hash": "1b0f97b163c0585367bc3d87202ffa468135897f37bbf92fabcea20a0db6479b",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Then, on Thursday, Huang will address the Senate Banking Committee, chaired by Sen.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.066576+08:00",
+          "content_sha256": "f1f59ae714cf35351a6ab8982f9d824614bbf727b06ba8fb628b7f130561baa7",
+          "excerpt": "Then, on Thursday, Huang will address the Senate Banking Committee, chaired by Sen.",
+          "sentence_hash": "93bbf5904d5ef5a53282265396d5475784646fcf48fab7f18a09ea36f7f84d5c",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "The Nvidia leader could contend with questions from lawmakers regarding Nvidia's chips that were sold to China , as well as his relationship with Alice Huang .",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.066608+08:00",
+          "content_sha256": "f1f59ae714cf35351a6ab8982f9d824614bbf727b06ba8fb628b7f130561baa7",
+          "excerpt": "The Nvidia leader could contend with questions from lawmakers regarding Nvidia's chips that were sold to China , as well as his relationship with Alice Huang .",
+          "sentence_hash": "76ad41e78e44ce5305732ec448c5505a52bdcc9c70e55397468ed179135bb476",
+          "anchors": [
+            "his"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "\"Congress is more hawkish on China than the president,\" said Ed Mills, Washington policy analyst at Raymond James.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.066627+08:00",
+          "content_sha256": "f1f59ae714cf35351a6ab8982f9d824614bbf727b06ba8fb628b7f130561baa7",
+          "excerpt": "\"Congress is more hawkish on China than the president,\" said Ed Mills, Washington policy analyst at Raymond James.",
+          "sentence_hash": "0bdccfb70bb5846c229e53854ad006a7b1c5f7349e6d49ef68fa31650f3bba9b",
+          "anchors": [
+            "ai",
+            "more"
+          ]
+        }
+      ],
+      "entities": [
+        "wednesday",
+        "nvidia",
+        "huang",
+        "jensen huang",
+        "tim scott",
+        "mills",
+        "china",
+        "democrats",
+        "congress",
+        "the multilateral alignment",
+        "hardware",
+        "overwatch act",
+        "cio",
+        "ed mills",
+        "more",
+        "don calcagni",
+        "tuesday",
+        "the nvidia",
+        "match",
+        "the chip security act",
+        "senate banking committee",
+        "ai",
+        "then",
+        "how huang",
+        "ceo",
+        "those",
+        "there",
+        "raymond james",
+        "january",
+        "gtc",
+        "mercer advisors",
+        "monday",
+        "president donald trump",
+        "even",
+        "alice huang",
+        "house",
+        "thursday",
+        "act",
+        "friday",
+        "washington",
+        "sen",
+        "technology controls",
+        "let",
+        "his",
+        "though"
+      ],
+      "numbers": [
+        "0.8%",
+        "40%",
+        "31%"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 48
+      },
+      "evidence_complete": true
+    }
+  ]
+}

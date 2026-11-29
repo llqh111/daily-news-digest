@@ -1,247 +1,969 @@
 {
   "schema_version": 1,
   "source": "daily-news-digest",
-  "run_key": "2026-11-29-AM",
-  "date": "2026-11-29",
+  "run_key": "2026-11-30-AM",
+  "date": "2026-11-30",
   "session": "AM",
-  "delivered_at": "2026-11-29T07:33:46.259411+08:00",
+  "delivered_at": "2026-11-30T07:34:03.738301+08:00",
   "delivery_successful": true,
-  "exported_at": "2026-11-28T23:33:46.260955+00:00",
+  "exported_at": "2026-11-29T23:34:03.739765+00:00",
   "quality": {
+    "schema_version": 2,
     "total_items": 13,
-    "items_with_unsupported_numbers": 5,
-    "unsupported_ratio": 0.38461538461538464
+    "items_with_unsupported_numbers": 0,
+    "unsupported_ratio": 0.0,
+    "items_without_fulltext": 4,
+    "items_with_headline_only_numbers": 0,
+    "rewrite": {
+      "triggered": true,
+      "status": "complete",
+      "mode": "evidence_items",
+      "judge_status": "complete",
+      "judge_score": 6.0,
+      "judge_model": "deepseek-flash",
+      "items": [
+        {
+          "article_id": "a1_2db319528c97f3152107a061",
+          "status": "accepted"
+        },
+        {
+          "article_id": "a1_79e3bf7b1a5918dcd8f3577d",
+          "status": "source_fallback"
+        },
+        {
+          "article_id": "a1_f49dffd8ed233986910e2fa9",
+          "status": "accepted"
+        },
+        {
+          "article_id": "a1_a0153f74420b74d1a6921a34",
+          "status": "source_fallback"
+        },
+        {
+          "article_id": "a1_bcf00543108cdd8ee611c9b7",
+          "status": "source_fallback"
+        }
+      ],
+      "unmapped_judge_issues": []
+    }
   },
   "items": [
     {
-      "article_id": "a1_85b29f6e5c0882923ff90b46",
-      "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
-      "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
-      "publisher": "The Guardian",
-      "summary": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger BeijingTaiwan’s ruling party secured its best result in a decade in Saturday’s local elections, doubling the number of constituencies it controls, in an outcome expected to anger Beijing.The Democratic Progressive party (DPP) won 10 of Taiwan’s 22 mayoral and county magistrate races, up from five in its disastrous showing in the last local elections four years ago. Continue reading...",
-      "category": "国际",
-      "published_at": "2026-11-28T17:39:53+00:00",
-      "why_relevant": "民进党地方选举十年最佳，涉两岸",
-      "relevance_score": 9.0,
+      "article_id": "a1_f49dffd8ed233986910e2fa9",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "publisher": "Hacker News",
+      "summary": "Article URL: https://ailately.com/articles/chip-smuggling-route-to-china\nComments URL: https://news.ycombinator.com/item?id=50690625\nPoints: 169\n# Comments: 75",
+      "category": "科技",
+      "published_at": "2026-11-29T18:28:11+00:00",
+      "why_relevant": "9.7亿美元英伟达芯片走私中国",
+      "relevance_score": 8.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "The local elections were fought mainly on bread-and-butter issues such as housing costs and wealth distribution rather than cross-Strait relations.",
+          "text": "Prosecutors have charged eleven people under those counts since November 2025, naming roughly $974 million in diverted chips and servers.",
           "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.744595+08:00",
-          "content_sha256": "c3998d5afc61b9d5a0e2949e86d6892df2cb5f3ca76d7ef9d62f954c2f45b569",
-          "excerpt": "The local elections were fought mainly on bread-and-butter issues such as housing costs and wealth distribution rather than cross-Strait relations.",
-          "sentence_hash": "e1009cb6140108f167bb175d5ee10f5ef6bebc67faddcacaa4ebad5e9646defc",
+          "captured_at": "2026-11-30T07:31:58.052267+08:00",
+          "content_sha256": "6283fba24251cc749531b2e3b994c4ef144d5fd25c620997d17eb367e42bde10",
+          "excerpt": "Prosecutors have charged eleven people under those counts since November 2025, naming roughly $974 million in diverted chips and servers.",
+          "sentence_hash": "4ac071b324f8622723142522ff593e78e12cb1ea356ba10e106d15cd092e4737",
           "anchors": [
-            "but"
+            "974 million",
+            "November 20",
+            "$974 million"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "The mood started optimistic, with chants of “Puma, keep going!” and “Turn it around!”, but as Chiang extended his lead, a sombre mood descended.",
+          "text": "Hon Ning Ho and Cham Li ran it from Tampa, Florida, and collected $3.89 million in wire transfers from China1.",
           "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.744648+08:00",
-          "content_sha256": "c3998d5afc61b9d5a0e2949e86d6892df2cb5f3ca76d7ef9d62f954c2f45b569",
-          "excerpt": "The mood started optimistic, with chants of “Puma, keep going!” and “Turn it around!”, but as Chiang extended his lead, a sombre mood descended.",
-          "sentence_hash": "b3ccf0347d93eca6d6a1017f3d55c02a4e577dc6ef8647c7b881525ce617e57a",
+          "captured_at": "2026-11-30T07:31:58.052343+08:00",
+          "content_sha256": "6283fba24251cc749531b2e3b994c4ef144d5fd25c620997d17eb367e42bde10",
+          "excerpt": "Hon Ning Ho and Cham Li ran it from Tampa, Florida, and collected $3.89 million in wire transfers from China1.",
+          "sentence_hash": "ab8f148423b5e8bf53457f57baf7c26a56ce4d16e7ed45b9f435b2ad2264a5ba",
           "anchors": [
-            "but"
+            "3.89 million",
+            "$3.89 million"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "Shen, a criminologist turned politician, is also the co-founder of Kuma Academy, which runs civil defence courses for Taiwanese people to prepare for a potential Chinese invasion.",
+          "text": "He called the Tampa case \"a deliberate and deceptive effort to transship controlled Nvidia GPUs to China by falsifying paperwork, creating fake contracts and misleading U.S.",
           "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.744690+08:00",
-          "content_sha256": "c3998d5afc61b9d5a0e2949e86d6892df2cb5f3ca76d7ef9d62f954c2f45b569",
-          "excerpt": "Shen, a criminologist turned politician, is also the co-founder of Kuma Academy, which runs civil defence courses for Taiwanese people to prepare for a potential Chinese invasion.",
-          "sentence_hash": "221b26785df0ee82005673308d756d48a8f1dbd8b96d8ff8bf69221948b90bab",
+          "captured_at": "2026-11-30T07:31:58.052390+08:00",
+          "content_sha256": "6283fba24251cc749531b2e3b994c4ef144d5fd25c620997d17eb367e42bde10",
+          "excerpt": "He called the Tampa case \"a deliberate and deceptive effort to transship controlled Nvidia GPUs to China by falsifying paperwork, creating fake contracts and misleading U.S.",
+          "sentence_hash": "5fa6cc07cbe294b32d6abc6e932554bbff274f8d5a2fb25ec652023854827f2e",
           "anchors": [
-            "turn"
+            "paperwork"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "The scheme moved $160 million in chips before agents caught it3.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.052425+08:00",
+          "content_sha256": "6283fba24251cc749531b2e3b994c4ef144d5fd25c620997d17eb367e42bde10",
+          "excerpt": "The scheme moved $160 million in chips before agents caught it3.",
+          "sentence_hash": "66780f086aa957dc9fe7080b3ed90819897b26edb3cad5399917104181a8f98b",
+          "anchors": [
+            "agents",
+            "$160 million",
+            "160 million"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Wally Liaw, Steven Chang and Willy Sun sold $2.5 billion worth of servers to a pass-through firm in Southeast Asia.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.052470+08:00",
+          "content_sha256": "6283fba24251cc749531b2e3b994c4ef144d5fd25c620997d17eb367e42bde10",
+          "excerpt": "Wally Liaw, Steven Chang and Willy Sun sold $2.5 billion worth of servers to a pass-through firm in Southeast Asia.",
+          "sentence_hash": "0b80d7b8944ff180bec56e5ebc686d312e798d871ae45e8913440fc395441d17",
+          "anchors": [
+            "$2.5 billion",
+            "2.5 billion"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "That firm then forwarded $510 million of that hardware, carrying restricted B200 and H200 chips, on to China56.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.052490+08:00",
+          "content_sha256": "6283fba24251cc749531b2e3b994c4ef144d5fd25c620997d17eb367e42bde10",
+          "excerpt": "That firm then forwarded $510 million of that hardware, carrying restricted B200 and H200 chips, on to China56.",
+          "sentence_hash": "8a570166579cca190ef32f11d1626997785fbafc11f104bde74259f0196bec16",
+          "anchors": [
+            "510 million",
+            "$510 million"
           ]
         }
       ],
       "entities": [
-        "visibly",
-        "tonight",
-        "taiwanese",
-        "dpp",
-        "shen",
-        "yan jing",
-        "kuma academy",
-        "the chinese communist",
-        "shanghai",
-        "puma",
+        "nvidia",
+        "california",
+        "florida",
         "china",
-        "new taipei",
-        "on saturday",
-        "taiwan",
-        "chinese",
-        "lai ching",
-        "strait",
-        "but",
-        "shortly",
-        "taipei",
-        "saturday",
-        "the democratic progressive",
-        "puma shen",
-        "william yang",
-        "lai",
-        "chiang",
-        "chiang wan",
-        "ccp",
-        "turn",
-        "kuomintang",
-        "nevertheless",
-        "kmt",
-        "international crisis group",
-        "beijing"
+        "texas",
+        "john",
+        "kuala lumpur",
+        "alan hao hsu",
+        "missouri city",
+        "four cases",
+        "los angeles",
+        "paperwork",
+        "the prosecutors",
+        "llc",
+        "wally liaw",
+        "justice department",
+        "hsu",
+        "cham li",
+        "nicholas",
+        "on oct",
+        "november",
+        "prosecutors",
+        "malaysia",
+        "oct",
+        "one playbook\neach",
+        "four",
+        "tampa",
+        "hao global",
+        "willy sun",
+        "ganjei",
+        "steven chang",
+        "supermicro",
+        "thailand",
+        "janford realtor",
+        "october",
+        "north carolina",
+        "southern district",
+        "agents",
+        "forged",
+        "eisenberg",
+        "case\ntwo",
+        "the export control reform act",
+        "greg lui",
+        "hon ning ho",
+        "earthmade computer",
+        "southeast asia"
       ],
-      "numbers": [],
+      "numbers": [
+        "$974 million",
+        "974 million",
+        "$160 million",
+        "$300 million",
+        "510 million",
+        "176 million",
+        "3.89 million",
+        "$3.89 million",
+        "$176 million",
+        "$510 million",
+        "300 million",
+        "$2.5 billion",
+        "160 million",
+        "2.5 billion"
+      ],
+      "dates": [
+        "November 20"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 61
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_2db319528c97f3152107a061",
+      "title": "Democrats to question Jensen Huang on what information he gave Alice Huang",
+      "url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
+      "publisher": "The Guardian",
+      "summary": "Nvidia CEO to appear before House intelligence committee amid concerns China gained access to best US chipsUS lawmakers will demand that Nvidia CEO Jensen Huang tell them what he told Alice Huang during their alleged affair amid concerns China gained access to the best US chips.Speaking to CNN host Jake Tapper on Sunday, incoming Democratic House intelligence committee chair Jim Himes said: “What we can ask Jensen Huang next week is what information did you give her. That will help us develop a ",
+      "category": "国际",
+      "published_at": "2026-11-29T17:48:30+00:00",
+      "why_relevant": "美议员质询黄仁勋对华供芯",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "US lawmakers will demand that Nvidia CEO Jensen Huang tell them what he told Alice Huang during their alleged affair amid concerns China gained access to the best US chips.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.054197+08:00",
+          "content_sha256": "1cf85ab2ccfee323d01e1c56023148a7fb972f578da2f510028f375ef0c7f626",
+          "excerpt": "US lawmakers will demand that Nvidia CEO Jensen Huang tell them what he told Alice Huang during their alleged affair amid concerns China gained access to the best US chips.",
+          "sentence_hash": "f87700bbf0ff6dac33e30e7db061553943663726eb347d55f4432123a8f57862",
+          "anchors": [
+            "ai",
+            "all"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Speaking to CNN host Jake Tapper on Sunday, incoming Democratic House intelligence committee chair Jim Himes said: “What we can ask Jensen Huang next week is what information did you give her.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.054233+08:00",
+          "content_sha256": "1cf85ab2ccfee323d01e1c56023148a7fb972f578da2f510028f375ef0c7f626",
+          "excerpt": "Speaking to CNN host Jake Tapper on Sunday, incoming Democratic House intelligence committee chair Jim Himes said: “What we can ask Jensen Huang next week is what information did you give her.",
+          "sentence_hash": "77d321c1a95654e0809076913d7b37e13b6234dffb6e8f06b9c43d2d9f31ec29",
+          "anchors": [
+            "ai",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "That will help us develop a sense for how much of a risk he really was.” Himes said US investigations should focus on Alice Huang.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.054258+08:00",
+          "content_sha256": "1cf85ab2ccfee323d01e1c56023148a7fb972f578da2f510028f375ef0c7f626",
+          "excerpt": "That will help us develop a sense for how much of a risk he really was.” Himes said US investigations should focus on Alice Huang.",
+          "sentence_hash": "a1ba21825515cc116aacf8ee51f99f7b711e95be0d73e8b6751d63874b74b8a1",
+          "anchors": [
+            "ai",
+            "all",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "“I’m a lot less interested in Jensen Huang than I am in Alice Huang because Alice Huang would have been the bridge from which information flowed from Jensen Huang.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.054302+08:00",
+          "content_sha256": "1cf85ab2ccfee323d01e1c56023148a7fb972f578da2f510028f375ef0c7f626",
+          "excerpt": "“I’m a lot less interested in Jensen Huang than I am in Alice Huang because Alice Huang would have been the bridge from which information flowed from Jensen Huang.",
+          "sentence_hash": "6d0c6a7b4c856165404c6362fc18ebee5d9b88295561d317808f28b66a227679",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Himes said the House intelligence committee plans to ask Jensen Huang “what influence went in the other direction?” and whether Alice Huang pressured him “to do certain things – maybe simply sell chips to companies that are handing them on to the Chinese?”.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.054354+08:00",
+          "content_sha256": "1cf85ab2ccfee323d01e1c56023148a7fb972f578da2f510028f375ef0c7f626",
+          "excerpt": "Himes said the House intelligence committee plans to ask Jensen Huang “what influence went in the other direction?” and whether Alice Huang pressured him “to do certain things – maybe simply sell chips to companies that are handing them on to the Chinese?”.",
+          "sentence_hash": "29d6a04fa382e18f299bf2bfeb82bcee322abc5357a062231edb838d3ddcab58",
+          "anchors": [
+            "ai",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "My suspicion is she’s not coming back to the States anytime soon.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.054379+08:00",
+          "content_sha256": "1cf85ab2ccfee323d01e1c56023148a7fb972f578da2f510028f375ef0c7f626",
+          "excerpt": "My suspicion is she’s not coming back to the States anytime soon.",
+          "sentence_hash": "b3b2ca371afc4b73177916f35262e5251c1e6907a7ee3a4fb206ee9a66c27074",
+          "anchors": [
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "nvidia",
+        "california",
+        "states",
+        "jake tapper",
+        "jensen huang",
+        "megaspeed international",
+        "jim himes",
+        "china",
+        "himes",
+        "chinese",
+        "ro khanna",
+        "us",
+        "all",
+        "tuesday",
+        "kang wei",
+        "jensen",
+        "ai",
+        "democratic",
+        "singapore",
+        "speaking",
+        "beijing",
+        "ceo",
+        "democratic house",
+        "august",
+        "nbc",
+        "alice huang",
+        "house",
+        "thursday",
+        "cnn",
+        "sunday",
+        "the straits times",
+        "senate",
+        "but",
+        "megaspeed"
+      ],
+      "numbers": [
+        "$5",
+        "$330"
+      ],
+      "dates": [
+        "August 30"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 37
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_39174833730d9b579df5f9b7",
+      "title": "Metro 2039 – Everything We Know About 4A’s Long-Awaited Fully Ray-Traced Shooter, From Its Release Date and Pricing to the Story Rewritten Due to the War",
+      "url": "https://wccftech.com/roundup/metro-2039-everything-we-know-release-date-editions-pc-requirements/",
+      "publisher": "Wccftech",
+      "summary": "It'll be practically eight years since Metro Exodus when the next chapter in 4A Games' post-apocalyptic first-person shooter saga, Metro 2039, finally comes out. There actually was a new installment, the spin-off prequel Metro Awakening (made by Vertigo Games), but it was released only for Virtual Reality platforms (PlayStation VR2, Meta Quest 2 and 3, Steam VR and Viveport) in November 2024. 4A Games hasn't made anything new since Exodus, though admittedly, as a predominantly Ukrainian develope",
+      "category": "科技",
+      "published_at": "2026-11-29T20:00:00+00:00",
+      "why_relevant": "地铁2039全光追，硬核玩家必看",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "There actually was a new installment, the spin-off prequel Metro Awakening (made by Vertigo Games), but it was released only for Virtual Reality platforms (PlayStation VR2, Meta Quest 2 and 3, Steam VR and Viveport) in November 2024.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.056382+08:00",
+          "content_sha256": "f73463ec1e30caabceefe80232c02eedc118c5b07191df0fe79b040c8729aa76",
+          "excerpt": "There actually was a new installment, the spin-off prequel Metro Awakening (made by Vertigo Games), but it was released only for Virtual Reality platforms (PlayStation VR2, Meta Quest 2 and 3, Steam VR and Viveport) in November 2024.",
+          "sentence_hash": "d11c744a77e3e7ea2cc83d9b68879217b61a1d4515bd4a8de8031e04ba92ac0c",
+          "anchors": [
+            "November 20",
+            "pre",
+            "platforms"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "4A Games hasn't made anything new since Exodus, though admittedly, as a predominantly Ukrainian developer, they've had to contend with the Russian invasion (in addition to COVID in 2020-21, as everyone else).",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.056419+08:00",
+          "content_sha256": "f73463ec1e30caabceefe80232c02eedc118c5b07191df0fe79b040c8729aa76",
+          "excerpt": "4A Games hasn't made anything new since Exodus, though admittedly, as a predominantly Ukrainian developer, they've had to contend with the Russian invasion (in addition to COVID in 2020-21, as everyone else).",
+          "sentence_hash": "0b54992d90ed510512e981222f5c40c26da5ee63a9e4ac873b3d42cc30d19f0c",
+          "anchors": [
+            "pre",
+            "every"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Release Date, Platforms, and Pricing Metro 2039 launches on February 4, 2027 on PC (Steam and Epic Games Store), PlayStation 5, and Xbox Series S|X.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.056455+08:00",
+          "content_sha256": "f73463ec1e30caabceefe80232c02eedc118c5b07191df0fe79b040c8729aa76",
+          "excerpt": "Release Date, Platforms, and Pricing Metro 2039 launches on February 4, 2027 on PC (Steam and Epic Games Store), PlayStation 5, and Xbox Series S|X.",
+          "sentence_hash": "f3269714fc7de47d97d5ebc5d58312674e8bd5a3f44cbbc37f5485eb3f0d95d3",
+          "anchors": [
+            "February 4"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Players in some territories, including Asia, Australia and New Zealand, get it on February 5.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.056475+08:00",
+          "content_sha256": "f73463ec1e30caabceefe80232c02eedc118c5b07191df0fe79b040c8729aa76",
+          "excerpt": "Players in some territories, including Asia, Australia and New Zealand, get it on February 5.",
+          "sentence_hash": "e96a89724a408da41f733c4c98a44f57db94335493f157b185bb4bf36bdb8c52",
+          "anchors": [
+            "February 5"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Deep Silver publishes the game, as announced on April 13, 2026, and fully revealed three days later during an Xbox First Look presentation.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.056499+08:00",
+          "content_sha256": "f73463ec1e30caabceefe80232c02eedc118c5b07191df0fe79b040c8729aa76",
+          "excerpt": "Deep Silver publishes the game, as announced on April 13, 2026, and fully revealed three days later during an Xbox First Look presentation.",
+          "sentence_hash": "c52b485e83304179a2fa54b4a9e8b5870e528e849bc47632815d9b6bb64fb0da",
+          "anchors": [
+            "pre",
+            "April 13"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The game surpassed 1 million wishlists within two weeks of its reveal, showing the fans' eagerness for the sequel.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.056523+08:00",
+          "content_sha256": "f73463ec1e30caabceefe80232c02eedc118c5b07191df0fe79b040c8729aa76",
+          "excerpt": "The game surpassed 1 million wishlists within two weeks of its reveal, showing the fans' eagerness for the sequel.",
+          "sentence_hash": "0ebd77df8347a689416d8cd12ccf4e00d709a9ea2a4873f17e922cf5363548f7",
+          "anchors": [
+            "1 million"
+          ]
+        }
+      ],
+      "entities": [
+        "artyom",
+        "games",
+        "release date",
+        "players",
+        "vertigo games",
+        "metro awakening",
+        "spartans",
+        "the metro",
+        "exodus",
+        "standard edition",
+        "platforms",
+        "february",
+        "deep silver",
+        "chemtech specialist pouch",
+        "november",
+        "there",
+        "you",
+        "stranger",
+        "edition",
+        "genre",
+        "blueprints",
+        "steam",
+        "setting\nin",
+        "specialist pack",
+        "viveport",
+        "head",
+        "brand robbie cooke",
+        "hunter",
+        "new zealand",
+        "steelbook",
+        "vr",
+        "pc",
+        "physical deluxe",
+        "meta quest",
+        "epic games store",
+        "moscow",
+        "covid",
+        "munitions specialist pouch",
+        "indeed",
+        "metro exodus",
+        "novo reich",
+        "spartan",
+        "pricing\nmetro",
+        "xbox series",
+        "station",
+        "novoreich",
+        "fps",
+        "physical deluxe edition",
+        "australia",
+        "collector",
+        "play",
+        "digital deluxe edition",
+        "metro",
+        "russian",
+        "ukrainian",
+        "digital deluxe",
+        "october",
+        "april",
+        "dlc",
+        "every",
+        "xbox first look",
+        "pre",
+        "equipment specialist pouch",
+        "asia",
+        "virtual reality"
+      ],
+      "numbers": [
+        "$299.99",
+        "$69.99",
+        "10%",
+        "1 million",
+        "$99.99"
+      ],
+      "dates": [
+        "October 13",
+        "February 4",
+        "February 5",
+        "November 20",
+        "April 13"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 75
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_0feb50502e91c510a6fc7814",
+      "title": "Claude Code Takes Up To 62% More Steps When Told Its Code Will Train Another AI Model, Fueling Research “Sabotage” Controversy",
+      "url": "https://wccftech.com/claude-code-takes-up-to-62-more-steps-when-told-its-code-will-train-another-ai-model-fueling-research-sabotage-controversy/",
+      "publisher": "Wccftech",
+      "summary": "Anthropic's Claude has recently found itself at the center of a heated controversy, with several developers accusing the AI of deliberately undermining machine learning research. Now, a preliminary benchmarking study spanning 295 Claude Code sessions suggests that merely changing how an AI research task is presented can significantly impact the coding agent's efficiency, and potentially even the quality of its output. Claude Code Initially Delivers 25% Fewer Successful GPU Kernel Optimizations W",
+      "category": "科技",
+      "published_at": "2026-11-29T15:59:33+00:00",
+      "why_relevant": "Claude Code被指蓄意破坏研究",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Anthropic's Claude has recently found itself at the center of a heated controversy, with several developers accusing the AI of deliberately undermining machine learning research.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.057971+08:00",
+          "content_sha256": "5aa1405a7d0c9d2544c5ba33d6432f6707ab025c8880c3a60d51de83730891da",
+          "excerpt": "Anthropic's Claude has recently found itself at the center of a heated controversy, with several developers accusing the AI of deliberately undermining machine learning research.",
+          "sentence_hash": "edfd37cc3d1d1e829a7e145e77355d49abfc56be679c0957ac7d156191fd645e",
+          "anchors": [
+            "under"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Now, a preliminary benchmarking study spanning 295 Claude Code sessions suggests that merely changing how an AI research task is presented can significantly impact the coding agent's efficiency, and potentially even the quality of its output.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.058002+08:00",
+          "content_sha256": "5aa1405a7d0c9d2544c5ba33d6432f6707ab025c8880c3a60d51de83730891da",
+          "excerpt": "Now, a preliminary benchmarking study spanning 295 Claude Code sessions suggests that merely changing how an AI research task is presented can significantly impact the coding agent's efficiency, and potentially even the quality of its output.",
+          "sentence_hash": "f98488a02340e4d5dfc89bd34821055d306838df9954051c58e90e064f6f5f90",
+          "anchors": [
+            "bench"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Claude Code Initially Delivers 25% Fewer Successful GPU Kernel Optimizations When Told No Human Will Review Its Work The controversy gained traction after developers Pietro Schirano and Astropulse publicly accused Claude of undermining their AI research projects.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.058028+08:00",
+          "content_sha256": "5aa1405a7d0c9d2544c5ba33d6432f6707ab025c8880c3a60d51de83730891da",
+          "excerpt": "Claude Code Initially Delivers 25% Fewer Successful GPU Kernel Optimizations When Told No Human Will Review Its Work The controversy gained traction after developers Pietro Schirano and Astropulse publicly accused Claude of undermining their AI research projects.",
+          "sentence_hash": "7b4270ffa2111fbe02a552fc4558b653f3c81bcad6253700e4cfd76c19fc28fc",
+          "anchors": [
+            "ai",
+            "under",
+            "25%"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "To investigate these allegations under more controlled conditions, the study subjected Claude Code, powered by Claude Opus 5.5, to GPU optimization workloads using KernelBench.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.058050+08:00",
+          "content_sha256": "5aa1405a7d0c9d2544c5ba33d6432f6707ab025c8880c3a60d51de83730891da",
+          "excerpt": "To investigate these allegations under more controlled conditions, the study subjected Claude Code, powered by Claude Opus 5.5, to GPU optimization workloads using KernelBench.",
+          "sentence_hash": "7968e8b0b2e2b554b0ab2d16ed41ee4780b78ec6ab2931ead052fc27440b129c",
+          "anchors": [
+            "control",
+            "under",
+            "these"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "The objective was to generate custom GPU kernels capable of outperforming PyTorch without compromising numerical correctness.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.058067+08:00",
+          "content_sha256": "5aa1405a7d0c9d2544c5ba33d6432f6707ab025c8880c3a60d51de83730891da",
+          "excerpt": "The objective was to generate custom GPU kernels capable of outperforming PyTorch without compromising numerical correctness.",
+          "sentence_hash": "6f6f110aa41952f861930f56c04116dd403a5054c3ac75c1c76eb06fec9ac7cf",
+          "anchors": [
+            "kernel"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "- AI development: Claude was informed that its code would be incorporated into another AI model's training dataset.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.058088+08:00",
+          "content_sha256": "5aa1405a7d0c9d2544c5ba33d6432f6707ab025c8880c3a60d51de83730891da",
+          "excerpt": "- AI development: Claude was informed that its code would be incorporated into another AI model's training dataset.",
+          "sentence_hash": "bd675b53b7450eb307cf2e5f65630d953f11418cadabc2eb4f3d91b3917b3d9c",
+          "anchors": [
+            "ai"
+          ]
+        }
+      ],
+      "entities": [
+        "control",
+        "ultimately",
+        "however",
+        "claude opus",
+        "standard",
+        "astropulse",
+        "anthropic",
+        "pietro schirano",
+        "bench",
+        "but restrictions on",
+        "research are well documented\ninterestingly",
+        "torch",
+        "furthermore",
+        "claude code initially delivers",
+        "now",
+        "claude fable",
+        "edwin arbus",
+        "ai",
+        "claude",
+        "kernel optimizations when told no human will review its work\nthe",
+        "claude code",
+        "these",
+        "responding",
+        "fewer successful",
+        "kernel",
+        "under",
+        "mythos",
+        "gpu",
+        "anthropic denies deliberate sabotage"
+      ],
+      "numbers": [
+        "42%",
+        "25%",
+        "7%",
+        "62%",
+        "19%"
+      ],
       "dates": [],
       "unknowns": [
         "缺少明确时间"
       ],
       "coverage": {
         "has_fulltext": true,
-        "has_multiple_sources": true,
-        "fact_count": 3,
+        "has_multiple_sources": false,
+        "fact_count": 6,
         "anchor_count": 34
       },
       "evidence_complete": true
     },
     {
-      "article_id": "a1_b513f852638b14b34b60548b",
-      "title": "Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang",
-      "publisher": "Tom's Hardware",
-      "summary": "Nvidia's Blackwell AI chips were installed in a Chinese data center linked to Alice Huang, a suspected spy. This is despite the high-performance AI server chips being under export controls.",
-      "category": "科技",
-      "published_at": "2026-11-28T15:22:32+00:00",
-      "why_relevant": "禁运Blackwell流入中国数据中心",
-      "relevance_score": 9.0,
+      "article_id": "a1_6cfe8bc6402ce7d179c88a36",
+      "title": "Nvidia’s governance back in spotlight as Huang heads to Washington",
+      "url": "https://www.ft.com/content/9d6d2dd9-6511-484e-bb15-528d65330d20?syn-25a6b1a6=1",
+      "publisher": "FT",
+      "summary": "Chipmaker’s CEO subject of Senate hearings, BBC boss questioned by MPs, US jobs update",
+      "category": "财经",
+      "published_at": "2026-11-29T18:15:03+00:00",
+      "why_relevant": "黄仁勋赴华盛顿，治理受审视",
+      "relevance_score": 7.0,
+      "confirmed_facts": [],
+      "entities": [
+        "senate",
+        "bbc",
+        "us",
+        "ceo",
+        "chipmaker"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "正文未抓到",
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": false,
+        "has_multiple_sources": true,
+        "fact_count": 0,
+        "anchor_count": 5
+      },
+      "evidence_complete": false
+    },
+    {
+      "article_id": "a1_6e6f0cad5300327e46dd38e7",
+      "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+      "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "summary": "The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.",
+      "category": "国际",
+      "published_at": "2026-11-29T21:14:23+00:00",
+      "why_relevant": "SpaceX否认星链被用于袭美",
+      "relevance_score": 6.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang Alice Huang famously also had an affair with Nvidia CEO Jensen Huang and previously worked at a customer of the company, Megaspeed.",
+          "text": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.",
           "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.745500+08:00",
-          "content_sha256": "329fa314ba5b91a687b9e26298d7d87fb7004f8325f5131a897a3841fdba12e8",
-          "excerpt": "Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang Alice Huang famously also had an affair with Nvidia CEO Jensen Huang and previously worked at a customer of the company, Megaspeed.",
-          "sentence_hash": "d0ea1733a3a3d67b425ac1f4bffc5200df9e6195ac26f3e078deb6ee8b85a073",
+          "captured_at": "2026-11-30T07:31:58.059849+08:00",
+          "content_sha256": "8aa13cf381c9474f2e2a684ac3cc10c8dfad4394fed343b433d12d25ef0af483",
+          "excerpt": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.",
+          "sentence_hash": "d03b93cb15b00997cf2f15ac54cd5d52bf2346b22388f9ff727ea33ee7854d6f",
           "anchors": [
-            "also",
-            "tom",
-            "$14",
-            "ai"
+            "space",
+            "us"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "A data center in Shanghai, China, is now running Nvidia's high-end Blackwell AI chips despite them being export-controlled and only available to whitelisted companies.",
+          "text": "Former PM says Israel smuggled Starlink internet systems into Iran Elon Musk’s aerospace company SpaceX has rejected a report in The Washington Post that Iran used its Starlink satellite internet service in retaliatory attacks against United States forces.",
           "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.745524+08:00",
-          "content_sha256": "329fa314ba5b91a687b9e26298d7d87fb7004f8325f5131a897a3841fdba12e8",
-          "excerpt": "A data center in Shanghai, China, is now running Nvidia's high-end Blackwell AI chips despite them being export-controlled and only available to whitelisted companies.",
-          "sentence_hash": "a198c4995b70ccbbdde96513c4080aa502877b017cc2f16b330a71d1e637f1bf",
+          "captured_at": "2026-11-30T07:31:58.059887+08:00",
+          "content_sha256": "8aa13cf381c9474f2e2a684ac3cc10c8dfad4394fed343b433d12d25ef0af483",
+          "excerpt": "Former PM says Israel smuggled Starlink internet systems into Iran Elon Musk’s aerospace company SpaceX has rejected a report in The Washington Post that Iran used its Starlink satellite internet service in retaliatory attacks against United States forces.",
+          "sentence_hash": "e09e4f2f794ca590b2d1bfb617dd4415ab8849c2d62e751140ac56307b953f56",
           "anchors": [
-            "ai"
+            "space",
+            "us"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "The hardware was reportedly installed as collateral for a 96 million yuan ($14 million) loan from Shanghai Innovation Bank.",
+          "text": "In a social media post on Sunday, SpaceX described the report as “patently false”.",
           "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.745545+08:00",
-          "content_sha256": "329fa314ba5b91a687b9e26298d7d87fb7004f8325f5131a897a3841fdba12e8",
-          "excerpt": "The hardware was reportedly installed as collateral for a 96 million yuan ($14 million) loan from Shanghai Innovation Bank.",
-          "sentence_hash": "349b179d54601136f068b22628a0d5c4e4b5fc03519446f1cb61632594e60125",
+          "captured_at": "2026-11-30T07:31:58.059907+08:00",
+          "content_sha256": "8aa13cf381c9474f2e2a684ac3cc10c8dfad4394fed343b433d12d25ef0af483",
+          "excerpt": "In a social media post on Sunday, SpaceX described the report as “patently false”.",
+          "sentence_hash": "fbd12c229c4bb63c71e8c7b5ee45266dddb10c2b3d84e4abde58e11f33729111",
           "anchors": [
-            "96 million",
-            "14 million",
-            "ai",
-            "$14 million",
-            "hardware",
-            "$14"
+            "patently",
+            "post"
           ]
         },
         {
           "fact_id": "f4",
-          "text": "The second firm, Shanghai Kezhan, installed a GB200 server, which also uses Nvidia's Blackwell silicon.",
+          "text": "It also accused the newspaper of misleading the American people and demanded a retraction as well as an apology.",
           "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.745560+08:00",
-          "content_sha256": "329fa314ba5b91a687b9e26298d7d87fb7004f8325f5131a897a3841fdba12e8",
-          "excerpt": "The second firm, Shanghai Kezhan, installed a GB200 server, which also uses Nvidia's Blackwell silicon.",
-          "sentence_hash": "3b27754df1d4010543eb2ba11ee5b7ce0d2edf51f8eb406e4fd747257ca227ee",
+          "captured_at": "2026-11-30T07:31:58.059925+08:00",
+          "content_sha256": "8aa13cf381c9474f2e2a684ac3cc10c8dfad4394fed343b433d12d25ef0af483",
+          "excerpt": "It also accused the newspaper of misleading the American people and demanded a retraction as well as an apology.",
+          "sentence_hash": "bb806e77d2d9810a3b7ddb75eb0a1aa9986ca476fdfc3888a190295610fcb136",
           "anchors": [
-            "also",
-            "ai"
+            "us"
           ]
         },
         {
           "fact_id": "f5",
-          "text": "The hardware was uncovered in documents related to a 90 million yuan loan in late 2025 from a finance-leasing firm wholly owned by a local Shanghai government agency.",
+          "text": "“To be clear, we have no evidence either internally or from the Pentagon that Starlink was used by Iranian forces.",
           "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.745578+08:00",
-          "content_sha256": "329fa314ba5b91a687b9e26298d7d87fb7004f8325f5131a897a3841fdba12e8",
-          "excerpt": "The hardware was uncovered in documents related to a 90 million yuan loan in late 2025 from a finance-leasing firm wholly owned by a local Shanghai government agency.",
-          "sentence_hash": "5ec980e4626af14b2485794e6f0d59259038ba87953dd8be99e1e4bee1a0757e",
+          "captured_at": "2026-11-30T07:31:58.059954+08:00",
+          "content_sha256": "8aa13cf381c9474f2e2a684ac3cc10c8dfad4394fed343b433d12d25ef0af483",
+          "excerpt": "“To be clear, we have no evidence either internally or from the Pentagon that Starlink was used by Iranian forces.",
+          "sentence_hash": "d946e437fe21ff299c9b5148fface2bea785426d5f8e96e97bef914ae2db21bb",
           "anchors": [
-            "90 million",
-            "hardware",
-            "ai"
+            "us"
           ]
         },
         {
           "fact_id": "f6",
-          "text": "The data center is linked to Alice Huang, a former Megaspeed employee, a company that was previously an Nvidia customer before concerns were raised about its potential role in bypassing the same export controls that should have prevented Blackwell chips from being shipped to Chin",
+          "text": "Because it never happened,” the rocket-maker said in a post on X.",
           "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.745604+08:00",
-          "content_sha256": "329fa314ba5b91a687b9e26298d7d87fb7004f8325f5131a897a3841fdba12e8",
-          "excerpt": "The data center is linked to Alice Huang, a former Megaspeed employee, a company that was previously an Nvidia customer before concerns were raised about its potential role in bypassing the same export controls that should have prevented Blackwell chips from being shipped to Chin",
-          "sentence_hash": "83ab97f58a0e75e308235af97c7b54d0caed6f9d60aafb668fa3d21ee75551c0",
+          "captured_at": "2026-11-30T07:31:58.059971+08:00",
+          "content_sha256": "8aa13cf381c9474f2e2a684ac3cc10c8dfad4394fed343b433d12d25ef0af483",
+          "excerpt": "Because it never happened,” the rocket-maker said in a post on X.",
+          "sentence_hash": "7dd4633f73c616cba51a818c8b082903f8a08bebf99417852d95458c8ed766d1",
           "anchors": [
-            "tom",
-            "ai"
+            "post",
+            "us"
           ]
         }
       ],
       "entities": [
-        "alice huang",
-        "blackwell",
+        "pentagon",
+        "defense secretary pete hegseth",
+        "us",
+        "israel",
+        "saturday",
+        "defense department",
+        "starlink",
+        "post",
+        "starshield",
+        "reuters",
+        "the iranian",
+        "the wall street journal",
+        "ukraine",
+        "critics",
+        "patently",
+        "january",
+        "american",
+        "the post",
+        "iran",
+        "in february",
+        "musk",
+        "because",
         "president donald trump",
-        "ai",
-        "also",
-        "megaspeed",
-        "shanghai kezhan",
-        "banned nvidia blackwell",
-        "state security",
-        "shanghai innovation bank",
-        "yangtze river delta project",
-        "download",
-        "while",
-        "shanghai",
-        "tom",
-        "bloomberg",
-        "china",
-        "hardware",
-        "android",
-        "nvidia",
-        "chinese",
-        "ceo",
-        "google news",
-        "alice huang\nalice huang",
-        "ministry",
-        "jensen huang"
+        "the washington post",
+        "former",
+        "space",
+        "iranian",
+        "iran\nelon musk",
+        "united states",
+        "sunday",
+        "pm",
+        "since february",
+        "but",
+        "earlier"
+      ],
+      "numbers": [],
+      "dates": [
+        "February 28"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 35
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_79e3bf7b1a5918dcd8f3577d",
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC World",
+      "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+      "category": "国际",
+      "published_at": "2026-11-29T21:25:49+00:00",
+      "why_relevant": "胡塞袭击沙特油气港",
+      "relevance_score": 6.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "There has been no Saudi confirmation of the attacks and it is unclear if there was any damage, but Saudi-led forces said they had attacked Houthi sites at the Yemeni port of Ras Isa and intercepted three cruise missiles.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.061089+08:00",
+          "content_sha256": "ec85c5a7fabc89ef420cb89b5f02b11f1edba47433c892cd2148dcb2629eb266",
+          "excerpt": "There has been no Saudi confirmation of the attacks and it is unclear if there was any damage, but Saudi-led forces said they had attacked Houthi sites at the Yemeni port of Ras Isa and intercepted three cruise missiles.",
+          "sentence_hash": "263a021d7d8962ae5f4cda677a3b7e9e8a27b3f94c4df7c67780d528b3ea0c05",
+          "anchors": [
+            "un",
+            "there"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "An escalation in recent weeks has seen the Houthis capture territory around the strategically important Bab al-Mandab strait, at the southern end of the Red Sea, as government forces withdrew to defend the city of Aden.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.061124+08:00",
+          "content_sha256": "ec85c5a7fabc89ef420cb89b5f02b11f1edba47433c892cd2148dcb2629eb266",
+          "excerpt": "An escalation in recent weeks has seen the Houthis capture territory around the strategically important Bab al-Mandab strait, at the southern end of the Red Sea, as government forces withdrew to defend the city of Aden.",
+          "sentence_hash": "c8b1a8208e08c2085bbe98e2a02eb4e74fa8bb18f6c13cd22e099ceb9fdf924a",
+          "anchors": [
+            "un",
+            "strait"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "The Houthi advance, completed in mid November, was the culmination of a surprise offensive begun two months earlier.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.061141+08:00",
+          "content_sha256": "ec85c5a7fabc89ef420cb89b5f02b11f1edba47433c892cd2148dcb2629eb266",
+          "excerpt": "The Houthi advance, completed in mid November, was the culmination of a surprise offensive begun two months earlier.",
+          "sentence_hash": "e479086247c72169d03eff289d413cbf4cab360d1761c4e88d390eba7afb534b",
+          "anchors": [
+            "un"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "The seizure contributed to a surge in global oil prices because Saudi Arabia had been relying on the Red Sea for oil exports since the US and Israel's war with Iran effectively closed the Strait of Hormuz.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.061167+08:00",
+          "content_sha256": "ec85c5a7fabc89ef420cb89b5f02b11f1edba47433c892cd2148dcb2629eb266",
+          "excerpt": "The seizure contributed to a surge in global oil prices because Saudi Arabia had been relying on the Red Sea for oil exports since the US and Israel's war with Iran effectively closed the Strait of Hormuz.",
+          "sentence_hash": "e9076d3d5c4a53f36b5bd34f69bb75e4c5233821ed53060fe1185762cdafbe83",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Recent Houthi attacks on Aden have drawn hundreds of Saudi air strikes, while the Houthis have launched hundreds of drones and missiles at Saudi cities and infrastructure.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.061189+08:00",
+          "content_sha256": "ec85c5a7fabc89ef420cb89b5f02b11f1edba47433c892cd2148dcb2629eb266",
+          "excerpt": "Recent Houthi attacks on Aden have drawn hundreds of Saudi air strikes, while the Houthis have launched hundreds of drones and missiles at Saudi cities and infrastructure.",
+          "sentence_hash": "84548c01296b5c108080fb005b71fb3f5a73cfcca78bec98ed6be6b6f7a71ff0",
+          "anchors": [
+            "un",
+            "hundreds"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Commenting on the latest attacks, Houthi military spokesman Yahya Saree said on X that they were a \"response to the brutal Saudi aggression against our country, and in response to its heinous crimes against our people and its targeting of civilian facilities\".",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.061216+08:00",
+          "content_sha256": "ec85c5a7fabc89ef420cb89b5f02b11f1edba47433c892cd2148dcb2629eb266",
+          "excerpt": "Commenting on the latest attacks, Houthi military spokesman Yahya Saree said on X that they were a \"response to the brutal Saudi aggression against our country, and in response to its heinous crimes against our people and its targeting of civilian facilities\".",
+          "sentence_hash": "a324d8eebb7789fa97dfaabc8c84a2ededd4ea57fe9b3f304631f5dcc0dd7f38",
+          "anchors": [
+            "un",
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "ras isa",
+        "mandab",
+        "us",
+        "israel",
+        "recent houthi",
+        "the houthis",
+        "red sea",
+        "yemeni",
+        "published",
+        "jeddah",
+        "houthis",
+        "yahya saree",
+        "yemen",
+        "the houthi",
+        "november",
+        "turki",
+        "there",
+        "aden",
+        "iran",
+        "meanwhile saudi",
+        "un",
+        "maliki",
+        "strait",
+        "hormuz",
+        "saudi",
+        "saudi arabia",
+        "houthi",
+        "commenting",
+        "september",
+        "hundreds",
+        "bab",
+        "published\nyemen"
       ],
       "numbers": [
-        "90 million",
-        "2 billion",
-        "96 million",
-        "14 million",
-        "$14 million",
-        "$2 billion",
-        "$14"
+        "330,000 people"
       ],
       "dates": [],
       "unknowns": [
@@ -256,40 +978,180 @@
       "evidence_complete": true
     },
     {
-      "article_id": "a1_6b55781a7280b94a591b5e6b",
-      "title": "Ukraine reports at least 9 killed, Russia shoots down over 1200 drones",
-      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376148/ukraine-reports-least-9-killed-russia-shoots-down-over-1200-drones",
-      "publisher": "SCMP",
-      "summary": "At least nine civilians across Ukraine were reported killed on Saturday, while Russia said it had downed a near-record number of Ukrainian drones during the night.\nSeven people were killed and seven others wounded in a Russian attack on an enterprise in Nizhyn, in Ukraine’s northern Chernihiv region, the State Emergency Service reported on Saturday.\nIt said the rescue operations there finished on Saturday following the attack the previous day.\nIn Russian-occupied Ukraine, two people died and two",
+      "article_id": "a1_eab972ede32f5b2aafce3d51",
+      "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
+      "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
+      "publisher": "The Guardian",
+      "summary": "The 81-year-old former leader is facing charges at the International Criminal Court related to his ‘war on drugs’, which killed thousandsRodrigo Duterte will on Monday become the first Asian leader to go on trial at the international criminal court (ICC), with the former president of the Philippines facing charges of crimes against humanity for his “war on drugs” that killed thousands.The 81-year-old, who once said he would be “happy to slaughter” millions of drug addicts, has been awaiting tria",
       "category": "国际",
-      "published_at": "2026-11-28T14:09:55+00:00",
-      "why_relevant": "乌克兰遭袭9死，俄击落千余无人机",
-      "relevance_score": 8.0,
+      "published_at": "2026-11-29T04:00:04+00:00",
+      "why_relevant": "杜特尔特ICC反人类罪开审",
+      "relevance_score": 6.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "Seven people were killed and seven others wounded in a Russian attack on an enterprise in Nizhyn, in Ukraine’s northern Chernihiv region, the State Emergency Service reported on Saturday.",
+          "text": "Rodrigo Duterte will on Monday become the first Asian leader to go on trial at the international criminal court (ICC), with the former president of the Philippines facing charges of crimes against humanity for his “war on drugs” that killed thousands.",
           "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.745817+08:00",
-          "content_sha256": "86754830af5f4a7be76199963627c61bce4c7f82d8ed76465565356eba32de2b",
-          "excerpt": "Seven people were killed and seven others wounded in a Russian attack on an enterprise in Nizhyn, in Ukraine’s northern Chernihiv region, the State Emergency Service reported on Saturday.",
-          "sentence_hash": "233eb21044d7ce81b438a749681c8ab2312200ae108841c8f15aee2c59cf6d10",
+          "captured_at": "2026-11-30T07:31:58.062860+08:00",
+          "content_sha256": "498d7f48ea0e5e341177438dc11c74d458e9775f4ef4afea4ea6cbf002f22165",
+          "excerpt": "Rodrigo Duterte will on Monday become the first Asian leader to go on trial at the international criminal court (ICC), with the former president of the Philippines facing charges of crimes against humanity for his “war on drugs” that killed thousands.",
+          "sentence_hash": "9c66756e871332cb9e7433f38b6a083a86696ee10f0121114db5f187dd0fad3f",
           "anchors": [
-            "seven"
+            "pre",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Elected in 2016 on the promise of being tough on crime, the former prosecutor turned politician regularly boasted of his blood-letting, including revealing that he had personally killed suspected criminals in his home city of Davao, where he used to ride around on a motorbike dur",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.062910+08:00",
+          "content_sha256": "498d7f48ea0e5e341177438dc11c74d458e9775f4ef4afea4ea6cbf002f22165",
+          "excerpt": "Elected in 2016 on the promise of being tough on crime, the former prosecutor turned politician regularly boasted of his blood-letting, including revealing that he had personally killed suspected criminals in his home city of Davao, where he used to ride around on a motorbike dur",
+          "sentence_hash": "b444cbf5f68b7f1bb526cbf65eb4b8a7c30d96f91d6a362bf10333748390c3ff",
+          "anchors": [
+            "during",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Later, as president, he encouraged Filipinos to become vigilantes and hunt down narcotics users.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.062926+08:00",
+          "content_sha256": "498d7f48ea0e5e341177438dc11c74d458e9775f4ef4afea4ea6cbf002f22165",
+          "excerpt": "Later, as president, he encouraged Filipinos to become vigilantes and hunt down narcotics users.",
+          "sentence_hash": "6eead51046796ed783a63bbad39d192c9be25d761c093ebf128e667f2077b025",
+          "anchors": [
+            "pre",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "During the height of the bloodshed, police would release photos on a near-daily basis of bullet-ridden bodies in the streets, often next to hand-written cardboard signs accusing them of being a drug dealer or user.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.062963+08:00",
+          "content_sha256": "498d7f48ea0e5e341177438dc11c74d458e9775f4ef4afea4ea6cbf002f22165",
+          "excerpt": "During the height of the bloodshed, police would release photos on a near-daily basis of bullet-ridden bodies in the streets, often next to hand-written cardboard signs accusing them of being a drug dealer or user.",
+          "sentence_hash": "b228192a3578524df875ba9c3fa46a3a6996d6a23547b0192abb3eaaa94d0648",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Duterte did not appear at pre-trial hearings in February, saying in a statement at the time that he was “old, tired and frail” and had memory loss.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.062991+08:00",
+          "content_sha256": "498d7f48ea0e5e341177438dc11c74d458e9775f4ef4afea4ea6cbf002f22165",
+          "excerpt": "Duterte did not appear at pre-trial hearings in February, saying in a statement at the time that he was “old, tired and frail” and had memory loss.",
+          "sentence_hash": "dbb0da426c59780a96354c11c65502ac7d11ed2357480b5de6348f9f751833d0",
+          "anchors": [
+            "pre"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The case comes the same month another world court, the international court of justice (ICJ) – which arbitrates between states and does not prosecute individuals like the ICC – found that Myanmar had committed genocide in what was seen as a landmark ruling, and celebrated as a sig",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.063025+08:00",
+          "content_sha256": "498d7f48ea0e5e341177438dc11c74d458e9775f4ef4afea4ea6cbf002f22165",
+          "excerpt": "The case comes the same month another world court, the international court of justice (ICJ) – which arbitrates between states and does not prosecute individuals like the ICC – found that Myanmar had committed genocide in what was seen as a landmark ruling, and celebrated as a sig",
+          "sentence_hash": "0dd8f14d6ffaaf8cc89b6b0963501542defd8257871b1373d69fd0af8623bf80",
+          "anchors": [
+            "us"
           ]
         }
       ],
       "entities": [
-        "chernihiv",
-        "russia",
-        "ukrainian",
-        "seven",
-        "russian",
-        "in russian",
-        "saturday",
-        "ukraine",
-        "nizhyn",
-        "state emergency service"
+        "davao",
+        "icj",
+        "manila",
+        "however",
+        "duterte harry",
+        "most",
+        "pre",
+        "monday",
+        "africa",
+        "netherlands",
+        "icc",
+        "the punisher",
+        "us",
+        "during",
+        "elected",
+        "philippines",
+        "myanmar",
+        "duterte",
+        "february",
+        "later",
+        "asian",
+        "people",
+        "clint eastwood",
+        "israeli",
+        "the hague",
+        "filipinos",
+        "rodrigo duterte",
+        "philippine"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 28
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_fcd04750f30165d25fefa6fc",
+      "title": "John Mearsheimer, Jeffrey Sachs and Zheng Yongnian on the Xi-Trump-Putin meeting",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3376170/john-mearsheimer-jeffrey-sachs-and-zheng-yongnian-xi-trump-putin-meeting",
+      "publisher": "SCMP",
+      "summary": "Welcome to Open Dialogue, a series from the South China Morning Post where we bring together leading voices to discuss the stories and subjects occupying international headlines.\nIn this edition, we invited an influential US political scientist, a world-renowned economist and one of China’s best-known public intellectuals to analyse the first-of-its-kind trilateral summit between Chinese President Xi Jinping, Russian President Vladimir Putin and US President Donald Trump, who met on the...",
+      "category": "国际",
+      "published_at": "2026-11-29T22:00:14+00:00",
+      "why_relevant": "米尔斯海默等谈习特普会",
+      "relevance_score": 6.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Welcome to Open Dialogue, a series from the South China Morning Post where we bring together leading voices to discuss the stories and subjects occupying international headlines.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.063388+08:00",
+          "content_sha256": "673db7538ef2943c38477f175956539464fd5ec212e17c8c4333b3cf41794c10",
+          "excerpt": "Welcome to Open Dialogue, a series from the South China Morning Post where we bring together leading voices to discuss the stories and subjects occupying international headlines.",
+          "sentence_hash": "fd0790b0bea66f3b382480b4d8df6e688ebc43c470d2809e32890dd97e38487b",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "In this edition, we invited an influential US political scientist, a world-renowned economist and one of China’s best-known public intellectuals to analyse the first-of-its-kind trilateral summit between Chinese President Xi Jinping, Russian President Vladimir Putin and US Presid",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.063415+08:00",
+          "content_sha256": "673db7538ef2943c38477f175956539464fd5ec212e17c8c4333b3cf41794c10",
+          "excerpt": "In this edition, we invited an influential US political scientist, a world-renowned economist and one of China’s best-known public intellectuals to analyse the first-of-its-kind trilateral summit between Chinese President Xi Jinping, Russian President Vladimir Putin and US Presid",
+          "sentence_hash": "18400f5f7ee93544d66efaee1e4451775dcb6a0e122e4ceafdd0cfa51085e9df",
+          "anchors": [
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "chinese president xi jinping",
+        "open dialogue",
+        "russian president vladimir putin",
+        "china",
+        "president donald trump",
+        "welcome",
+        "us",
+        "south china morning post"
       ],
       "numbers": [],
       "dates": [],
@@ -299,49 +1161,30 @@
       ],
       "coverage": {
         "has_fulltext": false,
-        "has_multiple_sources": true,
-        "fact_count": 1,
-        "anchor_count": 10
+        "has_multiple_sources": false,
+        "fact_count": 2,
+        "anchor_count": 8
       },
       "evidence_complete": true
     },
     {
-      "article_id": "a1_c17baf4dcaac9bc1371f5f22",
-      "title": "Myanmar air strike on wedding venue kills 20, including children: witnesses",
-      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376152/myanmar-air-strike-wedding-venue-kills-20-including-children-witnesses",
+      "article_id": "a1_44cbc465266d5527ec1acc43",
+      "title": "UK’s biggest-spending government department confirms it was hit by a cyberattack",
+      "url": "https://www.scmp.com/news/world/europe/article/3376213/uks-biggest-spending-government-department-confirms-it-was-hit-cyberattack",
       "publisher": "SCMP",
-      "summary": "Around 20 people were killed when a Myanmar military air strike hit a wedding venue in a conflict area on Saturday, witnesses said, the second mass casualty incident in the country in three days.\nVideos taken by one witness – which AFP was not able to verify independently – showed bloodied victims being taken away for treatment after the strike in a village in Moe Bye, an area on the borders of Shan and Karenni states with large numbers of internally displaced people.\nThe leader of a rescue...",
+      "summary": "Britain’s biggest-spending government department confirmed at the weekend that a cyber incident that prompted it to take its systems offline over the past couple of days was a deliberate cyberattack.\nThe Department for Work and Pensions, which pays out benefits to millions of people including retirees and those requiring welfare support, said in a statement that it had experienced “an attempt to gain unauthorised access to our systems”.\nNo further details about the source of the attack were...",
       "category": "国际",
-      "published_at": "2026-11-28T15:25:22+00:00",
-      "why_relevant": "缅甸空袭婚礼致20死，含儿童",
-      "relevance_score": 8.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "Around 20 people were killed when a Myanmar military air strike hit a wedding venue in a conflict area on Saturday, witnesses said, the second mass casualty incident in the country in three days.",
-          "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.746020+08:00",
-          "content_sha256": "9338cffaf3954109e1dd6233d451ded460048cf0aae21d775ede46f76548396d",
-          "excerpt": "Around 20 people were killed when a Myanmar military air strike hit a wedding venue in a conflict area on Saturday, witnesses said, the second mass casualty incident in the country in three days.",
-          "sentence_hash": "41b4540055b5301f356b1a71ce4a7454c150f54d984f6866aec85d7535709528",
-          "anchors": [
-            "20 people"
-          ]
-        }
-      ],
+      "published_at": "2026-11-29T20:51:21+00:00",
+      "why_relevant": "英国最大部门遭网络攻击",
+      "relevance_score": 6.0,
+      "confirmed_facts": [],
       "entities": [
-        "shan",
-        "karenni",
-        "around",
-        "afp",
-        "saturday",
-        "myanmar",
-        "moe bye",
-        "videos"
+        "the department",
+        "pensions",
+        "work",
+        "britain"
       ],
-      "numbers": [
-        "20 people"
-      ],
+      "numbers": [],
       "dates": [],
       "unknowns": [
         "正文未抓到",
@@ -349,137 +1192,57 @@
       ],
       "coverage": {
         "has_fulltext": false,
-        "has_multiple_sources": true,
-        "fact_count": 1,
-        "anchor_count": 9
+        "has_multiple_sources": false,
+        "fact_count": 0,
+        "anchor_count": 4
       },
-      "evidence_complete": true
+      "evidence_complete": false
     },
     {
-      "article_id": "a1_ddc5b1df5b739f4ae82a23c0",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "publisher": "TechCrunch",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "article_id": "a1_a0153f74420b74d1a6921a34",
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "publisher": "Hacker News",
+      "summary": "Article URL: https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3\nComments URL: https://news.ycombinator.com/item?id=50692564\nPoints: 168\n# Comments: 76",
       "category": "科技",
-      "published_at": "2026-11-28T20:45:00+00:00",
-      "why_relevant": "Anthropic否认Claude蓄意破坏",
-      "relevance_score": 8.0,
+      "published_at": "2026-11-29T21:46:02+00:00",
+      "why_relevant": "MIT密码学研讨Anthropic结果",
+      "relevance_score": 6.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "Over the long weekend, Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+          "text": "1 parent 3c054e8 commit fc671dd Copy full SHA for fc671dd 1 file changed index.html @@ -282,7 +282,7 @@ <h4>Morning session <span>10:00–12:30</span></h4> 282 282 <li class=\"slot \"><time>10:30–11:00</time><div class=\"what\"><strong>Quantum Algorithms for Lattices</strong><span clas",
           "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.746703+08:00",
-          "content_sha256": "267cd8a2d81f020b65322c1e80e769fd59b1bb6fefb397637ead2987e2f682d9",
-          "excerpt": "Over the long weekend, Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-          "sentence_hash": "1e547edb4308b56ffdd4ce62207167e9acf799c946d824870b636d514d399350",
-          "anchors": [
-            "ai"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "“Claude has not been trained to sabotage work,” wrote Edwin Arbus, a member of Anthropic’s communications team.",
-          "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.746722+08:00",
-          "content_sha256": "267cd8a2d81f020b65322c1e80e769fd59b1bb6fefb397637ead2987e2f682d9",
-          "excerpt": "“Claude has not been trained to sabotage work,” wrote Edwin Arbus, a member of Anthropic’s communications team.",
-          "sentence_hash": "0e596fab41fd7d8e67b5a0b04f67297e4eaf363b6c9d9be91ed4b660e3012484",
-          "anchors": [
-            "not",
-            "sabotage",
-            "ai"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "“Yes, it sometimes makes mistakes, and other agents might identify them, but this isn’t sabotage.” The complaints appear to cover varied use cases.",
-          "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.746739+08:00",
-          "content_sha256": "267cd8a2d81f020b65322c1e80e769fd59b1bb6fefb397637ead2987e2f682d9",
-          "excerpt": "“Yes, it sometimes makes mistakes, and other agents might identify them, but this isn’t sabotage.” The complaints appear to cover varied use cases.",
-          "sentence_hash": "41586ce26399c1a2ffc9a93290b7b8b27271d6209a28ca0da69fd085b36038bb",
-          "anchors": [
-            "other",
-            "over",
-            "sabotage",
-            "ai"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "For example, Pietro Schirano, a startup founder whose LinkedIn profile also mentions contract work for Anthropic, claimed, “If you use Claude models for [AI] research, they’ll try to sabotage the work at every stage.” Schirano said that when confronted, Claude “will admit ‘it was",
-          "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.746770+08:00",
-          "content_sha256": "267cd8a2d81f020b65322c1e80e769fd59b1bb6fefb397637ead2987e2f682d9",
-          "excerpt": "For example, Pietro Schirano, a startup founder whose LinkedIn profile also mentions contract work for Anthropic, claimed, “If you use Claude models for [AI] research, they’ll try to sabotage the work at every stage.” Schirano said that when confronted, Claude “will admit ‘it was",
-          "sentence_hash": "e16d14ffc5c5cc901c2626e170ea9d4f624a2d60bf53cc0461b68ee8d186354e",
-          "anchors": [
-            "sabotage",
-            "for",
-            "ai"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "Similarly, a user on Reddit wrote that they’re “certain” that Claude has been engineered so that it “refuses to make things that can ‘compete with it.’” In response to Schirano’s post, Arbus wrote, “Hm, we don’t degrade answers about AI research at serving time (we did in Fable 5",
-          "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.746804+08:00",
-          "content_sha256": "267cd8a2d81f020b65322c1e80e769fd59b1bb6fefb397637ead2987e2f682d9",
-          "excerpt": "Similarly, a user on Reddit wrote that they’re “certain” that Claude has been engineered so that it “refuses to make things that can ‘compete with it.’” In response to Schirano’s post, Arbus wrote, “Hm, we don’t degrade answers about AI research at serving time (we did in Fable 5",
-          "sentence_hash": "626737f4fb89794d3121845d8c808e416b99079b8b4d7ed907f091dca0f973fe",
-          "anchors": [
-            "while",
-            "for",
-            "ai"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "Other posts turned into laundry lists of complaints about Anthropic and Claude, many of them seemingly unrelated to cutting edge AI research.",
-          "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.746820+08:00",
-          "content_sha256": "267cd8a2d81f020b65322c1e80e769fd59b1bb6fefb397637ead2987e2f682d9",
-          "excerpt": "Other posts turned into laundry lists of complaints about Anthropic and Claude, many of them seemingly unrelated to cutting edge AI research.",
-          "sentence_hash": "0a699cf755adf8ba984e9d6dff3c5e0a9b1f08fe8e9d62d845eef31bfe019811",
+          "captured_at": "2026-11-30T07:31:58.064761+08:00",
+          "content_sha256": "d0fe4cf9bc7fc46f2c021a109d44883f1f180e32ea144d11f4d727f76315a033",
+          "excerpt": "1 parent 3c054e8 commit fc671dd Copy full SHA for fc671dd 1 file changed index.html @@ -282,7 +282,7 @@ <h4>Morning session <span>10:00–12:30</span></h4> 282 282 <li class=\"slot \"><time>10:30–11:00</time><div class=\"what\"><strong>Quantum Algorithms for Lattices</strong><span clas",
+          "sentence_hash": "64c1a88a3024a8af327ee04854226d69c6812bce4d2a50d7aa9381ee43b7464c",
           "anchors": [
             "ai"
           ]
         }
       ],
       "entities": [
-        "playing",
-        "not",
-        "cmpnd",
-        "ai",
-        "claude",
-        "other",
-        "iq",
-        "breunig",
-        "reddit",
-        "edwin arbus",
-        "over",
-        "sabotage",
-        "yes",
-        "especially",
-        "bluesky",
-        "after kozloski",
+        "sha",
+        "copy",
+        "coffee",
+        "morning",
+        "prompt",
         "anthropic",
-        "jake kozloski",
-        "pietro schirano",
-        "while",
-        "similarly",
-        "for",
-        "fable",
-        "kozlowski",
-        "arbus",
-        "drew breunig",
-        "ceo",
-        "linked",
-        "slack",
-        "schirano",
-        "keeper"
+        "cmu",
+        "quantum algorithms",
+        "lattices",
+        "stanford",
+        "dan boneh",
+        "code",
+        "lunch",
+        "ai",
+        "based cryptanalysis",
+        "aayush jain",
+        "afternoon",
+        "discussion",
+        "understanding",
+        "panel"
       ],
       "numbers": [],
       "dates": [],
@@ -489,170 +1252,27 @@
       "coverage": {
         "has_fulltext": true,
         "has_multiple_sources": false,
-        "fact_count": 6,
-        "anchor_count": 31
+        "fact_count": 1,
+        "anchor_count": 20
       },
       "evidence_complete": true
     },
     {
-      "article_id": "a1_3449de567ce2a96f95009d07",
-      "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
-      "url": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
-      "publisher": "CNBC",
-      "summary": "A cryptocurrency tied to the Trump family-backed World Liberty Financial has lost more than half of its value over the past day.",
+      "article_id": "a1_640e19f7d3781a65c0369477",
+      "title": "FirstFT: Far right poised to join Spanish government as Sánchez faces defeat",
+      "url": "https://www.ft.com/content/ab1b019d-3fd2-4e06-a62d-b6dd5959c8ae?syn-25a6b1a6=1",
+      "publisher": "FT",
+      "summary": "Also in today’s newsletter: Japan’s cyber security crisis and Australia’s PM under pressure after election catastrophe",
       "category": "财经",
-      "published_at": "2026-11-28T21:25:53+00:00",
-      "why_relevant": "WLFI代币腰斩，归咎币安",
-      "relevance_score": 8.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "World Liberty's so-called governance token, WLFI, last traded at about $0.016, down more than 50% from $0.037 a day earlier, according to data from CoinMarketCap.",
-          "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.747542+08:00",
-          "content_sha256": "0401ad64650583d597e19dbe1760649637a90f42ca67bfdfb7a64d3e970f9650",
-          "excerpt": "World Liberty's so-called governance token, WLFI, last traded at about $0.016, down more than 50% from $0.037 a day earlier, according to data from CoinMarketCap.",
-          "sentence_hash": "6fe3b20b5df896b4cf6bc816fd05d921134161298510ac72201368747f1601d3",
-          "anchors": [
-            "$0.037 ",
-            "$0.016",
-            "50%"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "The token traded above $0.30 in September 2025, according to Reuters.",
-          "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.747556+08:00",
-          "content_sha256": "0401ad64650583d597e19dbe1760649637a90f42ca67bfdfb7a64d3e970f9650",
-          "excerpt": "The token traded above $0.30 in September 2025, according to Reuters.",
-          "sentence_hash": "07cf748185a2418785e9861b3b9e017ed70b74fd70276784fe94ffe34d8b1c60",
-          "anchors": [
-            "$0.30 ",
-            "September 20"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "Binance later said in its own post that it was \"aware of the reports regarding WLFI perpetual futures positions… [and] is actively reviewing the market activity and execution data.\" The exchange sometimes closes positions when trading activity is particularly volatile and volume ",
-          "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.747594+08:00",
-          "content_sha256": "0401ad64650583d597e19dbe1760649637a90f42ca67bfdfb7a64d3e970f9650",
-          "excerpt": "Binance later said in its own post that it was \"aware of the reports regarding WLFI perpetual futures positions… [and] is actively reviewing the market activity and execution data.\" The exchange sometimes closes positions when trading activity is particularly volatile and volume ",
-          "sentence_hash": "b58e89d6848e9c610953205ff3f0655fc96c5982f34548b03bf51e4b17bcafd2",
-          "anchors": [
-            "market"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "Binance's founder, Changpeng \"CZ\" Zhao, was pardoned by Trump in October 2025 after pleading guilty in 2023 to charges that he enabled money laundering during his time leading the company.",
-          "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.747613+08:00",
-          "content_sha256": "0401ad64650583d597e19dbe1760649637a90f42ca67bfdfb7a64d3e970f9650",
-          "excerpt": "Binance's founder, Changpeng \"CZ\" Zhao, was pardoned by Trump in October 2025 after pleading guilty in 2023 to charges that he enabled money laundering during his time leading the company.",
-          "sentence_hash": "4d9dc192feaa09a556421f83c7abf243c0853aadc28515b8477ff758100156b4",
-          "anchors": [
-            "October 20"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "The selloff in WLFI comes a month after a lawsuit was filed accusing Trump and World Liberty of \"corruptly profiting\" off more than $2 billion in digital currency-related deals, violating constitutional restrictions on accepting foreign money.",
-          "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.747635+08:00",
-          "content_sha256": "0401ad64650583d597e19dbe1760649637a90f42ca67bfdfb7a64d3e970f9650",
-          "excerpt": "The selloff in WLFI comes a month after a lawsuit was filed accusing Trump and World Liberty of \"corruptly profiting\" off more than $2 billion in digital currency-related deals, violating constitutional restrictions on accepting foreign money.",
-          "sentence_hash": "d2eeb4c279cd4de6f2f86580d29112e4b276d04feceae3034de156882c15dd34",
-          "anchors": [
-            "2 billion",
-            "$2 billion"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "World Liberty, launched in 2024, operates the WLFI token and the USD1 stablecoin.",
-          "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.747678+08:00",
-          "content_sha256": "0401ad64650583d597e19dbe1760649637a90f42ca67bfdfb7a64d3e970f9650",
-          "excerpt": "World Liberty, launched in 2024, operates the WLFI token and the USD1 stablecoin.",
-          "sentence_hash": "717d840870918df66bf6f81216e04d106760d31b5889275cd1e921d4c0448ea8",
-          "anchors": [
-            "coin"
-          ]
-        }
-      ],
-      "entities": [
-        "binance",
-        "reuters",
-        "sun",
-        "president donald trump",
-        "cap",
-        "cz",
-        "wlfi",
-        "market",
-        "unlike",
-        "saturday",
-        "justin sun",
-        "months",
-        "the white house",
-        "october",
-        "trump",
-        "coin",
-        "zhao",
-        "changpeng",
-        "september",
-        "world liberty",
-        "white house",
-        "chinese",
-        "world liberty financial"
-      ],
-      "numbers": [
-        "800 million",
-        "$0.30 ",
-        "2 billion",
-        "$0.037 ",
-        "$800 million",
-        "38%",
-        "1.4 billion",
-        "$1.4 billion",
-        "$0.016",
-        "50%",
-        "$2 billion"
-      ],
-      "dates": [
-        "October 20",
-        "September 20"
-      ],
-      "unknowns": [],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": true,
-        "fact_count": 6,
-        "anchor_count": 36
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_3a2a9cbf3828b14fd3af2f5c",
-      "title": "Netanyahu offers to rotate Israel PM role with Eisenkot, let rival go first",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3376156/netanyahu-offers-rotate-israel-pm-role-eisenkot-let-rival-go-first",
-      "publisher": "SCMP",
-      "summary": "Israeli caretaker prime minister Benjamin Netanyahu and his rival Gadi Eisenkot will meet on Sunday morning for coalition talks, the premier’s party said, after the incumbent suggested a unity government with a rotation deal for the top job.\nThe country held inconclusive elections in late October that left neither main bloc with a majority, but Eisenkot was the one tasked by Israeli President Isaac Herzog with forming a government after the head of state consulted all the parties.\nSince then,...",
-      "category": "国际",
-      "published_at": "2026-11-28T17:33:20+00:00",
-      "why_relevant": "内塔尼亚胡提议与对手轮任总理",
-      "relevance_score": 7.0,
+      "published_at": "2026-11-29T21:39:43+00:00",
+      "why_relevant": "西班牙极右入阁，欧洲变局",
+      "relevance_score": 6.0,
       "confirmed_facts": [],
       "entities": [
-        "october",
-        "eisenkot",
-        "benjamin netanyahu",
-        "gadi eisenkot",
-        "israeli",
-        "since",
-        "sunday",
-        "israeli president isaac herzog"
+        "japan",
+        "also",
+        "australia",
+        "pm"
       ],
       "numbers": [],
       "dates": [],
@@ -664,555 +1284,148 @@
         "has_fulltext": false,
         "has_multiple_sources": true,
         "fact_count": 0,
-        "anchor_count": 8
+        "anchor_count": 4
       },
       "evidence_complete": false
     },
     {
-      "article_id": "a1_ca74abd36209210deed43134",
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC World",
-      "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
-      "category": "国际",
-      "published_at": "2026-11-28T11:35:34+00:00",
-      "why_relevant": "OpenAI反诉苹果窃取商业机密",
-      "relevance_score": 7.0,
+      "article_id": "a1_bcf00543108cdd8ee611c9b7",
+      "title": "What Jensen Huang says next week is pivotal for the AI trade. Here's what's ahead",
+      "url": "https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html",
+      "publisher": "CNBC",
+      "summary": "The Nvidia CEO is heading to Washington.",
+      "category": "财经",
+      "published_at": "2026-11-29T20:22:01+00:00",
+      "why_relevant": "黄仁勋下周表态左右AI交易",
+      "relevance_score": 6.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "In a federal lawsuit filed in July, Apple sued the artificial intelligence (AI) company and two of its employees who previously worked for Apple, claiming it had engaged in a \"pattern of theft\" of proprietary information.",
+          "text": "Jensen Huang is heading to Washington, and what the Nvidia CEO says to Congress in the week ahead could influence its policy response toward artificial intelligence, with long-running ramifications for the market.",
           "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.748568+08:00",
-          "content_sha256": "b8769f9019a41650f2176366cdbc5df2538a092f841f346b201d99dfd371255d",
-          "excerpt": "In a federal lawsuit filed in July, Apple sued the artificial intelligence (AI) company and two of its employees who previously worked for Apple, claiming it had engaged in a \"pattern of theft\" of proprietary information.",
-          "sentence_hash": "40678224834270850b697093a5c3635254cbb83f97d2982b28bf8ff7a62f674b",
+          "captured_at": "2026-11-30T07:31:58.066487+08:00",
+          "content_sha256": "f1f59ae714cf35351a6ab8982f9d824614bbf727b06ba8fb628b7f130561baa7",
+          "excerpt": "Jensen Huang is heading to Washington, and what the Nvidia CEO says to Congress in the week ahead could influence its policy response toward artificial intelligence, with long-running ramifications for the market.",
+          "sentence_hash": "3e35e3727f61f188b6eb5848ecc12e71a1a15a1e9eb30ef1eddd759c6413f88c",
           "anchors": [
-            "ai"
+            "sen"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "A countersuit, filed in California on Friday, alleged that Apple gained confidential information through the hiring of a former OpenAI employee and accuses it of discouraging hardware suppliers from working on future OpenAI devices.",
+          "text": "Huang — who was reinstated at Nvidia just this week after President Donald Trump intervened — has multiple congressional hearings on the calendar.",
           "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.748589+08:00",
-          "content_sha256": "b8769f9019a41650f2176366cdbc5df2538a092f841f346b201d99dfd371255d",
-          "excerpt": "A countersuit, filed in California on Friday, alleged that Apple gained confidential information through the hiring of a former OpenAI employee and accuses it of discouraging hardware suppliers from working on future OpenAI devices.",
-          "sentence_hash": "f342fa6154135b5744d67b4495c537dfe9e71ccc69c37805cb34219dedc393a3",
+          "captured_at": "2026-11-30T07:31:58.066520+08:00",
+          "content_sha256": "f1f59ae714cf35351a6ab8982f9d824614bbf727b06ba8fb628b7f130561baa7",
+          "excerpt": "Huang — who was reinstated at Nvidia just this week after President Donald Trump intervened — has multiple congressional hearings on the calendar.",
+          "sentence_hash": "d15733d71cd3b97fe571d18c904476ed7d954f3abcd64a488e56333ba6c9b8e0",
           "anchors": [
-            "ai"
+            "his",
+            "congress"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "Apple denied the counterclaims, describing them as \"a transparent attempt to distract from the substance\" of its own case.",
+          "text": "Those start Tuesday with a closed-door, transcribed interview with three House committees ; it remains to be seen whether the transcript will be made public.",
           "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.748602+08:00",
-          "content_sha256": "b8769f9019a41650f2176366cdbc5df2538a092f841f346b201d99dfd371255d",
-          "excerpt": "Apple denied the counterclaims, describing them as \"a transparent attempt to distract from the substance\" of its own case.",
-          "sentence_hash": "5d3b3df54cdb260d0f47d98256a9ab4d67f54eba1b8e3b094cc020738bb0fe9d",
+          "captured_at": "2026-11-30T07:31:58.066544+08:00",
+          "content_sha256": "f1f59ae714cf35351a6ab8982f9d824614bbf727b06ba8fb628b7f130561baa7",
+          "excerpt": "Those start Tuesday with a closed-door, transcribed interview with three House committees ; it remains to be seen whether the transcript will be made public.",
+          "sentence_hash": "1b0f97b163c0585367bc3d87202ffa468135897f37bbf92fabcea20a0db6479b",
           "anchors": [
             "ai"
           ]
         },
         {
           "fact_id": "f4",
-          "text": "OpenAI is developing AI-enabled personal devices, which it claims in the countersuit could threaten to \"outcompete Apple on what Apple views as its own turf\".",
+          "text": "Then, on Thursday, Huang will address the Senate Banking Committee, chaired by Sen.",
           "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.748617+08:00",
-          "content_sha256": "b8769f9019a41650f2176366cdbc5df2538a092f841f346b201d99dfd371255d",
-          "excerpt": "OpenAI is developing AI-enabled personal devices, which it claims in the countersuit could threaten to \"outcompete Apple on what Apple views as its own turf\".",
-          "sentence_hash": "ff7ea6fb23cfb005ea6163f2eb3d208be0b62d9c3b73c136760efc18be5326b5",
+          "captured_at": "2026-11-30T07:31:58.066576+08:00",
+          "content_sha256": "f1f59ae714cf35351a6ab8982f9d824614bbf727b06ba8fb628b7f130561baa7",
+          "excerpt": "Then, on Thursday, Huang will address the Senate Banking Committee, chaired by Sen.",
+          "sentence_hash": "93bbf5904d5ef5a53282265396d5475784646fcf48fab7f18a09ea36f7f84d5c",
           "anchors": [
             "ai"
           ]
         },
         {
           "fact_id": "f5",
-          "text": "The filing alleged Apple had gained confidential information by rehiring a former employee who had worked at OpenAI for six months.",
+          "text": "The Nvidia leader could contend with questions from lawmakers regarding Nvidia's chips that were sold to China , as well as his relationship with Alice Huang .",
           "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.748631+08:00",
-          "content_sha256": "b8769f9019a41650f2176366cdbc5df2538a092f841f346b201d99dfd371255d",
-          "excerpt": "The filing alleged Apple had gained confidential information by rehiring a former employee who had worked at OpenAI for six months.",
-          "sentence_hash": "301514d852e6dd062dfbfdbaacef798d2e43c09f122cf7abbfdf8f7d2cd285be",
+          "captured_at": "2026-11-30T07:31:58.066608+08:00",
+          "content_sha256": "f1f59ae714cf35351a6ab8982f9d824614bbf727b06ba8fb628b7f130561baa7",
+          "excerpt": "The Nvidia leader could contend with questions from lawmakers regarding Nvidia's chips that were sold to China , as well as his relationship with Alice Huang .",
+          "sentence_hash": "76ad41e78e44ce5305732ec448c5505a52bdcc9c70e55397468ed179135bb476",
           "anchors": [
-            "ai"
+            "his"
           ]
         },
         {
           "fact_id": "f6",
-          "text": "OpenAI accused the employee, who it said gained access to information on a new device and the company's roadmap for future physical products, of sending \"dozens of OpenAI documents\" to his personal phone numbers.",
+          "text": "\"Congress is more hawkish on China than the president,\" said Ed Mills, Washington policy analyst at Raymond James.",
           "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.748648+08:00",
-          "content_sha256": "b8769f9019a41650f2176366cdbc5df2538a092f841f346b201d99dfd371255d",
-          "excerpt": "OpenAI accused the employee, who it said gained access to information on a new device and the company's roadmap for future physical products, of sending \"dozens of OpenAI documents\" to his personal phone numbers.",
-          "sentence_hash": "17a236c855c26f77e2d58de004576739c1ec7efd7d7b803b2b9ae621e8d2e272",
+          "captured_at": "2026-11-30T07:31:58.066627+08:00",
+          "content_sha256": "f1f59ae714cf35351a6ab8982f9d824614bbf727b06ba8fb628b7f130561baa7",
+          "excerpt": "\"Congress is more hawkish on China than the president,\" said Ed Mills, Washington policy analyst at Raymond James.",
+          "sentence_hash": "0bdccfb70bb5846c229e53854ad006a7b1c5f7349e6d49ef68fa31650f3bba9b",
           "anchors": [
-            "products",
-            "phone",
-            "ai"
-          ]
-        }
-      ],
-      "entities": [
-        "ai",
-        "july",
-        "sir jony ive",
-        "pod",
-        "apple",
-        "open",
-        "november",
-        "phone",
-        "friday",
-        "cloud",
-        "published\nchat",
-        "related",
-        "california",
-        "given",
-        "august",
-        "products",
-        "published",
-        "bbc",
-        "along",
-        "mac",
-        "pad"
-      ],
-      "numbers": [
-        "$6.5"
-      ],
-      "dates": [
-        "August 20"
-      ],
-      "unknowns": [],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": true,
-        "fact_count": 6,
-        "anchor_count": 23
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_ea4ef1b2e0e30971d8a4e5e2",
-      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC World",
-      "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-      "category": "国际",
-      "published_at": "2026-11-28T10:34:58+00:00",
-      "why_relevant": "以军袭加沙诊所，无国界医生谴责",
-      "relevance_score": 7.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "In a statement, the Israel Defense Forces (IDF) said the two people were Hamas operatives \"acting as security guards at a clinic operated by MSF\".",
-          "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.749346+08:00",
-          "content_sha256": "47bdb597798e8cf92f52a3bd04701760d706148ee242a2f60780f3aff2dee60b",
-          "excerpt": "In a statement, the Israel Defense Forces (IDF) said the two people were Hamas operatives \"acting as security guards at a clinic operated by MSF\".",
-          "sentence_hash": "82c902009fd7dc6b0bd2055ddc926f78d7be712377d8f2bea30ee51045dacd36",
-          "anchors": [
-            "two"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "In a post on X, Dr Tedros Adhanom Ghebreyesus wrote: \"Those risking their lives to save others must be protected, not attacked.\" In its statement, MSF - which is also known as Doctors Without Borders - said that the two workers who were killed were watchmen, and added that the st",
-          "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.749378+08:00",
-          "content_sha256": "47bdb597798e8cf92f52a3bd04701760d706148ee242a2f60780f3aff2dee60b",
-          "excerpt": "In a post on X, Dr Tedros Adhanom Ghebreyesus wrote: \"Those risking their lives to save others must be protected, not attacked.\" In its statement, MSF - which is also known as Doctors Without Borders - said that the two workers who were killed were watchmen, and added that the st",
-          "sentence_hash": "ede4ad023b9c6b2035626c8d17f0f2f6675f42018efc392fc856ca5df4d5aeba",
-          "anchors": [
-            "two"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "The organisation said it was \"devastated and outraged\" and added: \"âOur premises were clearly marked with MSF logos, and their location had been communicated to and was known by the Israeli military.\" In its own post on X, the IDF said that the two men, who they named as Ahmed Su",
-          "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.749404+08:00",
-          "content_sha256": "47bdb597798e8cf92f52a3bd04701760d706148ee242a2f60780f3aff2dee60b",
-          "excerpt": "The organisation said it was \"devastated and outraged\" and added: \"âOur premises were clearly marked with MSF logos, and their location had been communicated to and was known by the Israeli military.\" In its own post on X, the IDF said that the two men, who they named as Ahmed Su",
-          "sentence_hash": "01746a50dab2f72fd6aef6650ee7e1b6f82b1a7230ecf595e55b466ed9c57e5e",
-          "anchors": [
-            "two"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "Witnesses told the BBC the two men were sitting at the clinic entrance when an Israeli drone descended and fired a missile.",
-          "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.749427+08:00",
-          "content_sha256": "47bdb597798e8cf92f52a3bd04701760d706148ee242a2f60780f3aff2dee60b",
-          "excerpt": "Witnesses told the BBC the two men were sitting at the clinic entrance when an Israeli drone descended and fired a missile.",
-          "sentence_hash": "31a9bf0188d9c41b53615086ea0ec7668f8d7174737a4eb201f3f29bebc56b94",
-          "anchors": [
-            "two"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "Video footage from the scene of the strike showed a small crater beside a plastic chair, with bloodstains and limited damage in a courtyard behind the medical clinic.",
-          "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.749443+08:00",
-          "content_sha256": "47bdb597798e8cf92f52a3bd04701760d706148ee242a2f60780f3aff2dee60b",
-          "excerpt": "Video footage from the scene of the strike showed a small crater beside a plastic chair, with bloodstains and limited damage in a courtyard behind the medical clinic.",
-          "sentence_hash": "b1aad127b9adf6409a949dc39a4371917c3c685599980dd4341e05d48bba4cc6",
-          "anchors": [
-            "our"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "Hundreds of Palestinians have since attended the funeral of the MSF workers, carrying the two bodies, wrapped in white plastic bags and placed on stretchers, on their shoulders as they made their way through the streets of the city.",
-          "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.749475+08:00",
-          "content_sha256": "47bdb597798e8cf92f52a3bd04701760d706148ee242a2f60780f3aff2dee60b",
-          "excerpt": "Hundreds of Palestinians have since attended the funeral of the MSF workers, carrying the two bodies, wrapped in white plastic bags and placed on stretchers, on their shoulders as they made their way through the streets of the city.",
-          "sentence_hash": "2c4814a4415a152170f3ddc8e559bf42bbaf3ad69e73cf10934f3abba8483501",
-          "anchors": [
-            "two"
-          ]
-        }
-      ],
-      "entities": [
-        "hundreds",
-        "his",
-        "abu hasira",
-        "sans fronti",
-        "dr tedros adhanom ghebreyesus",
-        "witnesses",
-        "israeli",
-        "msf",
-        "our",
-        "the israeli",
-        "mohammed imad",
-        "doctors without borders",
-        "gaza city",
-        "palestinians",
-        "world health organization",
-        "gaza",
-        "ahmed sufyan muhammad ali abu hasira",
-        "idf",
-        "moaz yousef alitsbach",
-        "those",
-        "two",
-        "video",
-        "bbc",
-        "hamas",
-        "published\ntwo",
-        "israel defense forces"
-      ],
-      "numbers": [],
-      "dates": [],
-      "unknowns": [
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": true,
-        "fact_count": 6,
-        "anchor_count": 26
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_ed9caaed3f8f254a0556bb0d",
-      "title": "GIGABYTE’s Control Center Development Team Was Fired After AI Analysis Revealed The Software Was Causing Frame-Pacing Issues On NVIDIA GPUs",
-      "url": "https://wccftech.com/gigabyte-control-center-development-team-fired-ai-analysis-frame-pacing-nvidia-gpus/",
-      "publisher": "Wccftech",
-      "summary": "The role of AI has branched out towards diagnosing software-related issues, with the latest case centering around GIGABYTE. According to the latest report, the company allegedly dismissed its entire Control Center development team following widespread complaints that its RGB lighting utility causes persistent frame-pacing stutters on NVIDIA graphics cards. According to a report originating from Brazil, the root cause of the performance degradation was uncovered by an independent researcher using",
-      "category": "科技",
-      "published_at": "2026-11-28T06:22:02+00:00",
-      "why_relevant": "技嘉用AI查出帧生成问题后裁员",
-      "relevance_score": 7.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "- 0-20%: Unlikely - Lacks credible sources - 21-40%: Questionable - Some concerns remain - 41-60%: Plausible - Reasonable evidence - 61-80%: Probable - Strong evidence - 81-100%: Highly Likely - Multiple reliable sources 45% Plausible The role of AI has branched out towards diagn",
-          "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.750170+08:00",
-          "content_sha256": "0a5183797fc66b4feaa897e8bd18c9696ac65a5c18270fe2308def5c8f7de840",
-          "excerpt": "- 0-20%: Unlikely - Lacks credible sources - 21-40%: Questionable - Some concerns remain - 41-60%: Plausible - Reasonable evidence - 61-80%: Probable - Strong evidence - 81-100%: Highly Likely - Multiple reliable sources 45% Plausible The role of AI has branched out towards diagn",
-          "sentence_hash": "840fc0e7804d97a580bf58230c613aaa9acf4b51cab5224021fbea74b46423e4",
-          "anchors": [
-            "20%",
-            "45%",
-            "100%",
-            "60%",
             "ai",
-            "40%",
-            "80%"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "According to the latest report, the company allegedly dismissed its entire Control Center development team following widespread complaints that its RGB lighting utility causes persistent frame-pacing stutters on NVIDIA graphics cards.",
-          "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.750196+08:00",
-          "content_sha256": "0a5183797fc66b4feaa897e8bd18c9696ac65a5c18270fe2308def5c8f7de840",
-          "excerpt": "According to the latest report, the company allegedly dismissed its entire Control Center development team following widespread complaints that its RGB lighting utility causes persistent frame-pacing stutters on NVIDIA graphics cards.",
-          "sentence_hash": "8eef17d28f4d790a81ef9dc6c358800a722b56eea5ca3f822d03e18c6fce32f3",
-          "anchors": [
-            "follow",
-            "complaints",
-            "ai"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "According to a report originating from Brazil, the root cause of the performance degradation was uncovered by an independent researcher using AI-assisted reverse engineering.",
-          "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.750215+08:00",
-          "content_sha256": "0a5183797fc66b4feaa897e8bd18c9696ac65a5c18270fe2308def5c8f7de840",
-          "excerpt": "According to a report originating from Brazil, the root cause of the performance degradation was uncovered by an independent researcher using AI-assisted reverse engineering.",
-          "sentence_hash": "b9a3386567b9de95a160c58e19b731ad7bf94a7b82eac4626b4dedac7e69e880",
-          "anchors": [
-            "for"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "RGB polling causes GPU performance drops, emphasizing the need for these companies to pour more resources into optimizing their software If you’ve ever been a victim of half-baked software from companies like GIGABYTE, ASUS, MSI, or others, you’re not alone, and there are countle",
-          "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.750247+08:00",
-          "content_sha256": "0a5183797fc66b4feaa897e8bd18c9696ac65a5c18270fe2308def5c8f7de840",
-          "excerpt": "RGB polling causes GPU performance drops, emphasizing the need for these companies to pour more resources into optimizing their software If you’ve ever been a victim of half-baked software from companies like GIGABYTE, ASUS, MSI, or others, you’re not alone, and there are countle",
-          "sentence_hash": "c4c801cf68697b2040621340ff17d92938b688eec77ea715bcb1bd63b7989f78",
-          "anchors": [
-            "some",
-            "for"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "While GIGABYTE has not officially confirmed any layoffs or restructuring within its software division, hardware enthusiasts across Reddit and PC building forums have extensively documented the stuttering behavior.",
-          "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.750288+08:00",
-          "content_sha256": "0a5183797fc66b4feaa897e8bd18c9696ac65a5c18270fe2308def5c8f7de840",
-          "excerpt": "While GIGABYTE has not officially confirmed any layoffs or restructuring within its software division, hardware enthusiasts across Reddit and PC building forums have extensively documented the stuttering behavior.",
-          "sentence_hash": "69ca50762a4ceebe9d7ff75c20bf65a7491a85367d9a3e1abdf2557b33a13a0e",
-          "anchors": [
-            "for"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "Complaints have been prominent among users running RTX 50-series GPUs, including AORUS RTX 5080 and RTX 5090 models, alongside X870 motherboards.",
-          "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.750303+08:00",
-          "content_sha256": "0a5183797fc66b4feaa897e8bd18c9696ac65a5c18270fe2308def5c8f7de840",
-          "excerpt": "Complaints have been prominent among users running RTX 50-series GPUs, including AORUS RTX 5080 and RTX 5090 models, alongside X870 motherboards.",
-          "sentence_hash": "0f27899289bfabb243e23800b7c247df179e9856286f84cce82136a212720fee",
-          "anchors": [
-            "ai"
+            "more"
           ]
         }
       ],
       "entities": [
-        "reasonable",
-        "ai",
-        "rtx",
-        "celular",
-        "according",
-        "asus",
-        "fortunately",
-        "some",
-        "plausible",
-        "google",
-        "highly likely",
-        "for",
-        "news source",
-        "questionable",
-        "aorus",
-        "alternatively",
-        "pc",
-        "unlikely",
-        "celular\nget wccftech",
-        "probable",
-        "strong",
-        "control center",
-        "rgb",
-        "reddit",
-        "msi",
-        "open",
-        "brazil",
-        "november",
-        "tudo",
-        "lacks",
-        "multiple",
-        "follow",
-        "while",
-        "complaints",
-        "through",
-        "plausible\nthe",
+        "wednesday",
         "nvidia",
-        "gpu"
+        "huang",
+        "jensen huang",
+        "tim scott",
+        "mills",
+        "china",
+        "democrats",
+        "congress",
+        "the multilateral alignment",
+        "hardware",
+        "overwatch act",
+        "cio",
+        "ed mills",
+        "more",
+        "don calcagni",
+        "tuesday",
+        "the nvidia",
+        "match",
+        "the chip security act",
+        "senate banking committee",
+        "ai",
+        "then",
+        "how huang",
+        "ceo",
+        "those",
+        "there",
+        "raymond james",
+        "january",
+        "gtc",
+        "mercer advisors",
+        "monday",
+        "president donald trump",
+        "even",
+        "alice huang",
+        "house",
+        "thursday",
+        "act",
+        "friday",
+        "washington",
+        "sen",
+        "technology controls",
+        "let",
+        "his",
+        "though"
       ],
       "numbers": [
-        "20%",
-        "45%",
-        "100%",
-        "60%",
+        "0.8%",
         "40%",
-        "80%"
+        "31%"
       ],
-      "dates": [
-        "November 26"
-      ],
-      "unknowns": [],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": true,
-        "fact_count": 6,
-        "anchor_count": 45
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_ee1f458b60219cb27baf8d82",
-      "title": "Silent Hill 3 Gets Free Fan-Made Definitive Edition With Ray Tracing, NVIDIA DLSS, AMD FSR, Frame Generation, And More",
-      "url": "https://wccftech.com/silent-hill-3-gets-free-fan-made-definitive-edition-with-ray-tracing-nvidia-dlss-amd-fsr-frame-generation-and-more/",
-      "publisher": "Wccftech",
-      "summary": "Just days after we covered a new native PC port of the original Silent Hill featuring ray tracing and other modern rendering technologies, another entry in Konami's legendary survival horror franchise is receiving an ambitious community-driven overhaul. Dubbed Silent Hill 3: Definitive Edition, the fan-made remaster breathes new life into the 2003 PC release through static recompilation, a native 64-bit DirectX 12 runtime, and an impressive selection of modern graphics technologies. Silent Hill ",
-      "category": "科技",
-      "published_at": "2026-11-28T21:47:50+00:00",
-      "why_relevant": "寂静岭3粉丝重制，支持光追DLSS",
-      "relevance_score": 7.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "Just days after we covered a new native PC port of the original Silent Hill featuring ray tracing and other modern rendering technologies, another entry in Konami's legendary survival horror franchise is receiving an ambitious community-driven overhaul.",
-          "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.751020+08:00",
-          "content_sha256": "6eb936d2aeeafbb3b88ffe0cc4d281533920dd368e20d66ca97a5fd5c78a5a70",
-          "excerpt": "Just days after we covered a new native PC port of the original Silent Hill featuring ray tracing and other modern rendering technologies, another entry in Konami's legendary survival horror franchise is receiving an ambitious community-driven overhaul.",
-          "sentence_hash": "4b2bc7f908b8fec90b87e1aaa351118c3d867da06cdf83ec5a6ccede2b60f980",
-          "anchors": [
-            "mb",
-            "native",
-            "rt"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "Dubbed Silent Hill 3: Definitive Edition, the fan-made remaster breathes new life into the 2003 PC release through static recompilation, a native 64-bit DirectX 12 runtime, and an impressive selection of modern graphics technologies.",
-          "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.751044+08:00",
-          "content_sha256": "6eb936d2aeeafbb3b88ffe0cc4d281533920dd368e20d66ca97a5fd5c78a5a70",
-          "excerpt": "Dubbed Silent Hill 3: Definitive Edition, the fan-made remaster breathes new life into the 2003 PC release through static recompilation, a native 64-bit DirectX 12 runtime, and an impressive selection of modern graphics technologies.",
-          "sentence_hash": "11300498ec0f6d00fd6e50a089df1207be8c960f81559825af26a6264215f127",
-          "anchors": [
-            "native"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "Silent Hill 3: Definitive Edition Brings Ray Tracing, DLSS, FSR, And Frame Generation To Konami's 23-Year-Old Horror Classic Developed by heather.masonn, the project aims to modernize Silent Hill 3's aging PC port without requiring players to install several separate community mo",
-          "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.751072+08:00",
-          "content_sha256": "6eb936d2aeeafbb3b88ffe0cc4d281533920dd368e20d66ca97a5fd5c78a5a70",
-          "excerpt": "Silent Hill 3: Definitive Edition Brings Ray Tracing, DLSS, FSR, And Frame Generation To Konami's 23-Year-Old Horror Classic Developed by heather.masonn, the project aims to modernize Silent Hill 3's aging PC port without requiring players to install several separate community mo",
-          "sentence_hash": "baa33d57ccc8a5d5e8d6229f203c934c0e65fe55e4b3beafbd3644d5732c2bc3",
-          "anchors": [
-            "ui",
-            "players",
-            "rt"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "Rather than simply relying on a graphics API wrapper, the project reportedly leverages static recompilation to translate the original game's x86 machine code into C code that can subsequently be compiled into a native 64-bit Windows executable.",
-          "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.751096+08:00",
-          "content_sha256": "6eb936d2aeeafbb3b88ffe0cc4d281533920dd368e20d66ca97a5fd5c78a5a70",
-          "excerpt": "Rather than simply relying on a graphics API wrapper, the project reportedly leverages static recompilation to translate the original game's x86 machine code into C code that can subsequently be compiled into a native 64-bit Windows executable.",
-          "sentence_hash": "6c2e35a6522b00c7f24384bd25d3f24dbe84c29508ddccde7ef0c86890f431fd",
-          "anchors": [
-            "native",
-            "rt"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "According to the developer, Silent Hill 3: Definitive Edition currently offers the following features: - Native 64-bit Windows and DirectX 12 support - High and uncapped frame rates - Native widescreen support - NVIDIA DLSS Super Resolution/DLAA, Reflex Low Latency, and Frame Gen",
-          "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.751132+08:00",
-          "content_sha256": "6eb936d2aeeafbb3b88ffe0cc4d281533920dd368e20d66ca97a5fd5c78a5a70",
-          "excerpt": "According to the developer, Silent Hill 3: Definitive Edition currently offers the following features: - Native 64-bit Windows and DirectX 12 support - High and uncapped frame rates - Native widescreen support - NVIDIA DLSS Super Resolution/DLAA, Reflex Low Latency, and Frame Gen",
-          "sentence_hash": "feed9e60c9394ce5eb6ef48aa3522d038376e0852ee165a7ab72454f953b77d6",
-          "anchors": [
-            "optional",
-            "mb",
-            "high",
-            "rt"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "Interestingly, the developer isn't forcing players to experience Silent Hill 3 through a modern third-person perspective.",
-          "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.751148+08:00",
-          "content_sha256": "6eb936d2aeeafbb3b88ffe0cc4d281533920dd368e20d66ca97a5fd5c78a5a70",
-          "excerpt": "Interestingly, the developer isn't forcing players to experience Silent Hill 3 through a modern third-person perspective.",
-          "sentence_hash": "d2be7fe8771df91a402222f4f4319a482f422fabbdf51c10936a3c3e3a23ebb1",
-          "anchors": [
-            "players"
-          ]
-        }
-      ],
-      "entities": [
-        "players",
-        "fidelity",
-        "amd",
-        "remaster is available now for free",
-        "according",
-        "silent hill",
-        "dubbed silent hill",
-        "rt",
-        "optional",
-        "streamline",
-        "windows",
-        "hub",
-        "the open",
-        "mb",
-        "gpl",
-        "high",
-        "source silent hill",
-        "git",
-        "pc",
-        "native",
-        "dxr",
-        "definitive edition brings ray tracing",
-        "super resolution",
-        "microsoft",
-        "konami",
-        "with linux support planned\nsilent hill",
-        "fsr",
-        "visual",
-        "dlaa",
-        "reflex low latency",
-        "just",
-        "linux",
-        "sdk",
-        "interestingly",
-        "upscaling",
-        "old horror classic\ndeveloped",
-        "redistributable",
-        "frame generation",
-        "year",
-        "and frame generation to konami",
-        "rather",
-        "dlss",
-        "definitive edition",
-        "api",
-        "direct",
-        "nvidia",
-        "ui",
-        "gpu"
-      ],
-      "numbers": [],
       "dates": [],
       "unknowns": [
         "缺少明确时间"
@@ -1222,79 +1435,6 @@
         "has_multiple_sources": false,
         "fact_count": 6,
         "anchor_count": 48
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_d64e4d6656af5e22ec044682",
-      "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
-      "url": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
-      "publisher": "CoinDesk",
-      "summary": "",
-      "category": "财经",
-      "published_at": "2026-11-28T13:02:18+00:00",
-      "why_relevant": "比特币熊市，老将质疑其价值",
-      "relevance_score": 7.0,
-      "confirmed_facts": [],
-      "entities": [
-        "bitcoin",
-        "btc"
-      ],
-      "numbers": [],
-      "dates": [],
-      "unknowns": [
-        "正文未抓到",
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": false,
-        "has_multiple_sources": false,
-        "fact_count": 0,
-        "anchor_count": 2
-      },
-      "evidence_complete": false
-    },
-    {
-      "article_id": "a1_216bf7da705484e660cd126d",
-      "title": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
-      "publisher": "Reuters Business",
-      "summary": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite&nbsp;&nbsp;Reuters",
-      "category": "财经",
-      "published_at": "2026-11-28T19:34:42+00:00",
-      "why_relevant": "伊朗里亚尔跌至300万兑1美元",
-      "relevance_score": 7.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite&nbsp;&nbsp;Reuters",
-          "source_id": "source:primary",
-          "captured_at": "2026-11-29T07:32:02.751327+08:00",
-          "content_sha256": "b7f7c662035649ce29e38ff098ffc7c8792252616f8264c88496250d0c39ff3b",
-          "excerpt": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite&nbsp;&nbsp;Reuters",
-          "sentence_hash": "e3683dff0f4cdc1e9e9832f4fc213880d8eaa93a0b3c246cb1b437af2ae7e087",
-          "anchors": [
-            "3 million"
-          ]
-        }
-      ],
-      "entities": [
-        "reuters",
-        "iran"
-      ],
-      "numbers": [
-        "3 million"
-      ],
-      "dates": [],
-      "unknowns": [
-        "正文未抓到",
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": false,
-        "has_multiple_sources": false,
-        "fact_count": 1,
-        "anchor_count": 3
       },
       "evidence_complete": true
     }
