@@ -75,6 +75,20 @@ If everything is set up correctly, you should receive a digest on WeChat / Teleg
 3. Configure cron-job.org to call the workflow with `workflow_dispatch` at **07:30 Beijing time** every day
 4. You can also trigger a run manually via `Actions → Run workflow`
 
+### 证据质量与模型对照
+
+数字校验现在区分正文/摘要支持、提取器漏识别、仅标题支持与当前证据中缺失；
+质量报告使用 `schema_version: 2`，不要直接与旧口径混算。重要新闻抓不到全文时，
+会有预算地补查同题来源；仍无全文则收缩为来源快讯。有证据问题的条目单独修订，
+裁判失败和修订结果会写入质量报告。
+
+离线重放：`python -m digest.quality_replay 2026-11-29-AM`。
+追加 `--models deepseek-flash deepseek-v4-pro` 可使用同一素材对照写稿和裁判模型，
+需要环境变量 `DEEPSEEK_API_KEY`，会产生 API 用量，不推送消息、不改历史档案。
+可用 `DIGEST_CRITIQUE_MODEL` 单独指定生产裁判模型；默认仍为 Flash。
+实现边界、重放结果和操作说明见
+[质量修复复核](docs/quality/2026-11-29/evidence-repair-review.md)。
+
 ### Weekly review
 
 日报会维护最近 30 天的活跃事件总览：`digests/ACTIVE_EVENTS.md`。每篇日报顶部先给出 3 条“1 分钟先读”，正文只在材料不足、单一信源或来源冲突时标记证据提示。

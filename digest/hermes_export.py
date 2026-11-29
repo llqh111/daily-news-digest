@@ -95,9 +95,13 @@ def export_run(root: Path, run_key: str) -> Path:
         "delivery_successful": bool(run.get("delivered_at")),
         "exported_at": datetime.now(timezone.utc).isoformat(),
         "quality": {
+            "schema_version": quality.get("schema_version", 1),
             "total_items": quality.get("total_items", 0),
             "items_with_unsupported_numbers": quality.get("items_with_unsupported_numbers", 0),
             "unsupported_ratio": quality.get("unsupported_ratio", 0.0),
+            "items_without_fulltext": quality.get("items_without_fulltext"),
+            "items_with_headline_only_numbers": quality.get("items_with_headline_only_numbers"),
+            "rewrite": quality.get("rewrite"),
         },
         "items": [_export_item(item) for item in items if isinstance(item, dict)],
     }

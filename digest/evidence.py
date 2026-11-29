@@ -18,6 +18,7 @@ from .config import (
 )
 from .scoring import extract_proper_nouns
 from .factcheck import extract_numerical_claims
+from .numeric_evidence import numerical_claims
 
 log = logging.getLogger(__name__)
 
@@ -256,6 +257,18 @@ def build_evidence_card(article: dict, session_logical_date: str = "") -> dict:
 
         card["numbers"] = list(set(numbers))
         card["dates"] = list(set(dates))
+        # Keep numeric evidence with source provenance, independent of the legacy
+        # extractor's 15-claim limit and English-only unit patterns.
+        numeric_texts = [(title, "headline", "source:primary"),
+                         (summary, "summary", "source:primary")]
+        if fulltext:
+            numeric_texts.append((fulltext, "fulltext", "source:backfill" if backfill_info else "source:primary"))
+        card["number_evidence"] = [
+            {**claim, "content_level": level, "source_id": source_id,
+             "origin": "numbers" if claim["text"] in card["numbers"] else "text"}
+            for text, level, source_id in numeric_texts
+            for claim in numerical_claims(text)
+        ]
 
         # --- 3. Confirmed Facts ---
         # 简单的切句逻辑

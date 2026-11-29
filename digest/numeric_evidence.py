@@ -1,0 +1,105 @@
+"""Conservative bilingual number matching; values are evidence, not fact verdicts."""
+from __future__ import annotations
+
+import math
+import re
+
+_SMALL = dict(zip(
+    "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split(),
+    range(20),
+))
+_SMALL.update(dict(zip("twenty thirty forty fifty sixty seventy eighty ninety".split(), range(20, 100, 10))))
+_WORDS = "|".join(_SMALL)
+_NUMBER = rf"(?:\d+(?:,\d{{3}})*(?:\.\d+)?|(?:{_WORDS})\b(?:[- ](?:{_WORDS})\b)?)"
+_SCALE = r"trillion\b|billion\b|million\b|thousand\b|hundred\b|万亿|亿|万|千|[bmk]\b"
+_UNIT = (
+    r"US dollars?\b|dollars?\b|USD\b|yuan\b|CNY\b|RMB\b|人民币|美元|元|"
+    r"percentage points?\b|percent\b|百分点|%|people\b|persons?\b|civilians?\b|dead\b|killed\b|"
+    r"injured\b|wounded\b|casualties\b|victims?\b|troops\b|soldiers\b|jobs\b|人|"
+    r"drones?\b|aircraft\b|架|barrels?\b|桶|tons?\b|tonnes?\b|吨|hectares?\b|公顷"
+)
+_CLAIM = re.compile(
+    rf"(?<![\w.])(?P<prefix>US\$|USD\s*|CNY\s*|RMB\s*|\$|¥|￥)?"
+    rf"(?P<number>[+-]?{_NUMBER})\s*(?P<scale>{_SCALE})?\s*(?P<unit>{_UNIT})?",
+    re.IGNORECASE,
+)
+# Chinese text does not have word boundaries before Arabic numbers.
+_CHINESE_BOUNDARY = re.compile(r"(?<=[\u4e00-\u9fff])(?=[+\-\d$¥￥])")
+_MULTIPLIERS = {"hundred": 100, "thousand": 1e3, "k": 1e3, "千": 1e3,
+                "million": 1e6, "m": 1e6, "billion": 1e9, "b": 1e9,
+                "trillion": 1e12, "万亿": 1e12, "亿": 1e8, "万": 1e4}
+
+
+def numerical_claims(text: str) -> list[dict]:
+    """Extract only quantities with a currency, magnitude or recognized unit.
+
+    Bare years, model/version numbers and URL digits are deliberately ignored.
+    Currency/count dimensions prevent a matching amount from validating casualties.
+    """
+    text = re.sub(r"https?://\S+", "", text or "")
+    text = _CHINESE_BOUNDARY.sub(" ", text)
+    claims = []
+    for match in _CLAIM.finditer(text):
+        prefix, raw, scale, unit = (match.group(k) or "" for k in ("prefix", "number", "scale", "unit"))
+        if not (prefix or scale or unit):
+            continue
+        raw, scale, unit = raw.lower(), scale.lower(), unit.lower()
+        if scale in ("b", "m", "k") and not (prefix or unit):
+            continue  # '4K' display modes are not monetary/quantity claims.
+        try:
+            value = float(raw.replace(",", ""))
+        except ValueError:
+            value = sum(_SMALL[w] for w in re.split("[- ]", raw))
+        value *= _MULTIPLIERS.get(scale, 1)
+        if not math.isfinite(value):
+            continue
+        if prefix.upper().strip() in ("$", "US$", "USD") or unit in ("美元", "usd", "dollar", "dollars", "us dollar", "us dollars"):
+            dimension = "USD"
+        elif prefix or unit in ("人民币", "元", "yuan", "cny", "rmb"):
+            dimension = "CNY"
+        elif unit.startswith("percentage point") or unit == "百分点":
+            dimension = "percentage_points"
+        elif unit == "%" or unit == "percent":
+            dimension = "percent"
+        elif re.fullmatch(r"people|persons?|civilians?|dead|killed|injured|wounded|casualties|victims?|troops|soldiers|jobs|人", unit):
+            dimension = "people"
+        elif re.fullmatch(r"drones?|aircraft|架", unit):
+            dimension = "aircraft"
+        elif unit:
+            dimension = {"桶": "barrels", "barrel": "barrels", "吨": "tons", "ton": "tons",
+                         "tonne": "tons", "tonnes": "tons", "公顷": "hectares", "hectare": "hectares"}.get(unit, unit)
+        else:
+            dimension = "number"  # Legacy cards may retain only '3 million'.
+        claims.append({"text": match.group().strip(), "value": value, "unit": dimension})
+    # A quoted exchange rate has an implicit denominator of one dollar.
+    if re.search(r"\bper (?:US )?dollar\b", text, re.IGNORECASE):
+        claims.append({"text": "per dollar", "value": 1.0, "unit": "USD"})
+    return claims
+
+
+def same_number(claim: dict, evidence: dict) -> bool:
+    units = {claim["unit"], evidence["unit"]}
+    if len(units) > 1 and ("number" not in units or "percent" in units):
+        return False
+    # Tiny nonzero token prices must not match zero via an absolute tolerance.
+    return math.isclose(claim["value"], evidence["value"], rel_tol=0.01, abs_tol=0.0)
+
+
+def card_number_evidence(card: dict) -> list[dict]:
+    """Read new cards and replay old cards without treating cluster titles as facts."""
+    if "number_evidence" in card:
+        return card["number_evidence"]
+    level = "fulltext" if card.get("coverage", {}).get("has_fulltext") else (
+        "summary" if card.get("summary") or any(s.get("content_level") == "summary" for s in card.get("sources", [])) else "headline"
+    )
+    number_source = "source:backfill" if any(source.get("id") == "source:backfill" for source in card.get("sources", [])) else "source:primary"
+    evidence = []
+    texts = [(text, "numbers", level, number_source) for text in card.get("numbers", [])]
+    texts += [(fact.get("text", ""), "text", level, fact.get("source_id", number_source))
+              for fact in card.get("confirmed_facts", [])]
+    texts += [(card.get("summary", ""), "text", "summary", "source:primary"),
+              (card.get("headline", ""), "text", "headline", "source:primary")]
+    for text, origin, content_level, source_id in texts:
+        evidence.extend({**claim, "origin": origin, "content_level": content_level,
+                         "source_id": source_id} for claim in numerical_claims(text))
+    return evidence

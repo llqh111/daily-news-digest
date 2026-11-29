@@ -25,10 +25,11 @@ _DIGEST = (
 
 
 class TestEvaluateDigest:
-    def test_parse_failure_returns_pass(self):
-        """裁判输出无法解析 → 视为通过（overall=10），绝不阻断推送。"""
+    def test_parse_failure_is_recorded_without_a_fake_score(self):
+        """裁判输出无法解析 → 记录失败，不伪造通过评分。"""
         report = evaluate_digest(_DIGEST, call=_llm_returning("这不是 JSON"))
-        assert report["overall"] >= 10
+        assert report["overall"] is None
+        assert report["status"] == "parse_failed"
         assert report["issues"] == []
 
     def test_parses_structured_json(self):

@@ -1,24 +1,21 @@
-"""自评重写环：DeepSeek 给自己的成稿打分，低于阈值重写一次。
+"""证据驱动的局部修订；裁判故障单独记录，不伪造通过评分。
 
-为什么纯 DeepSeek：本项目只有 DeepSeek API，而「让模型当裁判审自己」
-（LLM-as-judge）恰好是它擅长、又不需要任何外部依赖的事。
-
-降级哲学（与 triage/scout 一致）：
-  · 裁判调用/解析失败 → 视为通过（overall=10），用原稿。
-  · 重写调用失败 → 用原稿。
-  · 重写后做「来源标记数不降 + 长度不暴跌」硬校验——破格式就弃用重写。
-质量增强绝不阻断推送：宁可不改，不可改坏。
+最多修订配置数量的条目，其余问题或失败修订退回标明来源的快讯。
+无证据卡的旧调用仍保留整稿润色与来源、结构保全校验。
 """
 
 from __future__ import annotations
 
 import json
 import logging
+import math
 import re
 
 from .ai import _call_deepseek_once, strip_audit_block
-from .quality import DigestLayoutError, validate_digest_layout
-from .config import CRITIQUE_MODEL, EVIDENCE_GUIDED_REWRITE_ENABLED, REWRITE_THRESHOLD, SELF_CRITIQUE_ENABLED
+from .quality import (DigestLayoutError, parse_main_items, replace_main_items,
+                      validate_digest_layout, validate_main_digest_evidence)
+from .config import (CRITIQUE_MODEL, EVIDENCE_GUIDED_REWRITE_ENABLED,
+                     EVIDENCE_REWRITE_MAX_ITEMS, REWRITE_THRESHOLD, SELF_CRITIQUE_ENABLED)
 from .factcheck import sanity_check_output
 
 log = logging.getLogger(__name__)
@@ -52,11 +49,11 @@ def _parse_judge_report(content: str) -> dict | None:
     payload = match.group(0)
     try:
         obj = json.loads(payload)
-        return {
-            "overall": float(obj.get("overall", 10)),
-            "issues": [str(issue) for issue in obj.get("issues", []) if issue],
-        }
-    except json.JSONDecodeError:
+        overall = float(obj["overall"])
+        if not math.isfinite(overall) or not 1 <= overall <= 10 or not isinstance(obj.get("issues", []), list):
+            return None
+        return {"overall": overall, "issues": [str(issue) for issue in obj.get("issues", []) if issue]}
+    except (KeyError, TypeError, ValueError):
         pass
 
     overall_match = re.search(r'"overall"\s*:\s*(-?\d+(?:\.\d+)?)', payload)
@@ -72,14 +69,17 @@ def _parse_judge_report(content: str) -> dict | None:
             raw_issues = raw_issues[1:-1]
         issues = [part.strip() for part in re.split(r'"\s*,\s*"', raw_issues) if part.strip()]
 
+    overall = float(overall_match.group(1))
+    if not math.isfinite(overall) or not 1 <= overall <= 10:
+        return None
     log.warning("自评裁判输出不是严格 JSON，已使用宽容解析保留评分与问题")
-    return {"overall": float(overall_match.group(1)), "issues": issues}
+    return {"overall": overall, "issues": issues}
 
 
-def evaluate_digest(summary: str, call=None) -> dict:
+def evaluate_digest(summary: str, call=None, *, model: str | None = None) -> dict:
     """让 DeepSeek 当裁判给成稿打分。返回 {"overall": float, "issues": [str, ...]}。
 
-    任何调用/解析失败 → 返回 {"overall": 10.0, "issues": []}（视为通过）。
+    调用/解析失败时 overall=None，status 记录失败类型。
     call 可注入（测试用），默认走真实 _call_deepseek_once。
     """
     call = call or _call_deepseek_once
@@ -92,6 +92,7 @@ def evaluate_digest(summary: str, call=None) -> dict:
         "3. 本土化与个人雷达：对中国/读者的影响是否具体（非泛泛「利好行业」）；\n"
         "4. 重复：是否有两条在讲同一件事；\n"
         "5. 来源：每条是否带「📰 来源」。\n"
+        "每条问题必须注明对应的 article_id，无法定位的全局问题说明为全局。\n"
         "\n"
         "【输出要求】只输出纯 JSON，不要任何其他文字或代码块：\n"
         '{"overall": 7, "issues": ["问题一", "问题二"]}\n'
@@ -100,18 +101,111 @@ def evaluate_digest(summary: str, call=None) -> dict:
     user = f"以下是待审阅的晨报全文：\n\n{summary}"
 
     try:
-        data = call(system, user, model=CRITIQUE_MODEL)
+        data = call(system, user, model=model or CRITIQUE_MODEL)
         content = data["choices"][0]["message"]["content"]
     except Exception as e:
-        log.warning(f"自评裁判调用失败，视为通过：{type(e).__name__}: {e}")
-        return {"overall": 10.0, "issues": []}
+        log.warning(f"自评裁判调用失败，记录失败：{type(e).__name__}: {e}")
+        return {"overall": None, "issues": [], "status": "call_failed"}
 
+    if not isinstance(content, str):
+        return {"overall": None, "issues": [], "status": "parse_failed"}
     content = re.sub(r"<think>[\s\S]*?</think>", "", content).strip()
     report = _parse_judge_report(content)
     if report is not None:
-        return report
-    log.warning(f"自评裁判输出无法解析为 JSON，视为通过。原始输出前 200 字：{content[:200]!r}")
-    return {"overall": 10.0, "issues": []}
+        return {**report, "status": "complete"}
+    log.warning(f"自评裁判输出无法解析为 JSON，记录失败。原始输出前 200 字：{content[:200]!r}")
+    return {"overall": None, "issues": [], "status": "parse_failed"}
+
+
+def revise_evidence_item(block: str, card: dict, issues: list[str], call=None) -> str:
+    """Only the flagged article and its evidence enter a bounded repair call."""
+    call = call or _call_deepseek_once
+    evidence = {key: card.get(key) for key in ("headline", "confirmed_facts", "summary",
+                                              "number_evidence", "numbers", "unknowns", "sources")}
+    system = (
+        "你是中文新闻编辑，只修订这一条新闻。保留内部 article_id 注释、标题、"
+        "【核心事实】【深层逻辑】【后市/影响】和来源行；来源行一字不改。"
+        "只使用给定证据，删除没有依据的数字和结论；推断必须用可能、尚待确认等措辞。"
+        "不得添加数字、人名、引语、新闻或板块，不要写导语和手记。直接输出单条完整正文。"
+    )
+    prompt = f"问题：{json.dumps(issues, ensure_ascii=False)}\n证据：{json.dumps(evidence, ensure_ascii=False)}\n原稿：\n{block}"
+    data = call(system, prompt, model=CRITIQUE_MODEL, max_tokens=2000)
+    return data["choices"][0]["message"]["content"]
+
+
+def _unsupported_claims(report: dict) -> set[tuple]:
+    return {(item["article_id"], claim["unit"], claim["value"])
+            for item in report.get("items", []) for claim in item.get("claim_checks", [])
+            if claim["status"] == "unsupported"}
+
+
+def _repair_evidence_items(summary: str, quality_report: dict, cards: list[dict],
+                           telemetry: dict, revise_item=None, protected_ids=()) -> str:
+    revise_item = revise_item or revise_evidence_item
+    card_map = {card["article_id"]: card for card in cards}
+    content_map = {item["article_id"]: item["content"] for item in parse_main_items(summary)}
+    replacements = {}
+    targets = [item for item in quality_report.get("items", [])
+               if item.get("has_unsupported_numbers") and item["article_id"] not in protected_ids]
+    telemetry.update(mode="evidence_items", triggered=bool(targets), items=[])
+    scaffold = "## 🌍 国际要闻\n\n## 💻 科技与 AI\n\n## 💰 财经市场\n"
+    for index, item in enumerate(targets):
+        aid = item["article_id"]
+        outcome = {"article_id": aid, "status": "budget_exhausted"}
+        telemetry["items"].append(outcome)
+        card = card_map.get(aid)
+        if not card or aid not in content_map:
+            outcome["status"] = "missing_evidence"
+            continue
+        original = f"<!-- article_id:{aid} -->\n{content_map[aid]}"
+        before = validate_main_digest_evidence(original, [card])
+        try:
+            if index >= EVIDENCE_REWRITE_MAX_ITEMS:
+                raise RuntimeError("局部修订预算已耗尽")
+            repair_issues = list(item.get("judge_issues", []))
+            if item.get("unsupported_list"):
+                repair_issues.append(f"移除或按证据修正无依据数字：{item['unsupported_list']}")
+            rewritten = strip_audit_block(revise_item(original, card, repair_issues)).strip()
+            validate_digest_layout(scaffold + rewritten, [aid])
+            if re.search(r"(?m)^##\s|^『", rewritten):
+                raise DigestLayoutError("单条修订包含额外板块")
+            source_pattern = r"(?m)^>\s*📰\s*来源[^\n]*"
+            if re.findall(source_pattern, rewritten) != re.findall(source_pattern, original):
+                raise DigestLayoutError("单条修订改动来源行")
+            after = validate_main_digest_evidence(rewritten, [card])
+            if (after["items_with_unsupported_numbers"] or after["items_with_headline_only_numbers"] or
+                _unsupported_claims(after) - _unsupported_claims(before)):
+                raise DigestLayoutError("修订仍含无依据数字")
+            replacements[aid] = rewritten
+            outcome["status"] = "accepted"
+        except Exception as exc:
+            log.warning("条目 %s 修订失败，尝试来源快讯：%s", aid, type(exc).__name__)
+            # Deterministic fallback removes unsupported analysis instead of
+            # silently republishing the rejected draft. Metadata must be real.
+            from .ai import _render_source_item
+            primary = next((source for source in card.get("sources", []) if source.get("role") == "primary"), {})
+            article = {"article_id": aid, "title": card.get("headline"),
+                       "source": primary.get("publisher"), "link": primary.get("url")}
+            try:
+                fallback = _render_source_item(article)
+                # Preserve the exact citation already validated by the pipeline.
+                source_pattern = r"(?m)^>\s*📰\s*来源[^\n]*"
+                source_lines = re.findall(source_pattern, original)
+                if source_lines:
+                    fallback = re.sub(source_pattern, lambda _: source_lines[0], fallback)
+                validate_digest_layout(scaffold + fallback, [aid])
+                replacements[aid] = fallback
+                outcome["status"] = "source_fallback"
+            except DigestLayoutError:
+                outcome["status"] = "unresolved"
+    result = replace_main_items(summary, replacements)
+    if replacements:
+        # The old narrative may repeat a corrected claim.
+        first_section = re.search(r"(?m)^##\s", result)
+        if first_section:
+            result = result[first_section.start():]
+        result = re.split(r"(?m)^(?:『编辑手记[^\n]*』|##\s+编辑手记[^\n]*)", result, maxsplit=1)[0].rstrip()
+    return result
 
 
 def revise_digest(summary: str, issues: list[str], call=None) -> str:
@@ -141,12 +235,15 @@ def revise_digest(summary: str, issues: list[str], call=None) -> str:
 def refine_digest(summary: str, *, quality_report: dict | None = None,
                   evidence_cards: list[dict] | None = None,
                   enabled: bool | None = None,
-                  evaluate=None, revise=None) -> str:
+                  evaluate=None, revise=None, revise_item=None,
+                  telemetry: dict | None = None, protected_ids=()) -> str:
     """自评重写主流程：评分/事实校验 → 触发重写 → 保全校验 → 采用或回退。
 
     enabled / evaluate / revise 可注入（测试用），默认读 config + 真实实现。
     """
     enabled = SELF_CRITIQUE_ENABLED if enabled is None else enabled
+    telemetry = telemetry if telemetry is not None else {}
+    telemetry.update(triggered=False, status="skipped", mode="none")
     if not enabled or not summary:
         return summary
 
@@ -156,12 +253,40 @@ def refine_digest(summary: str, *, quality_report: dict | None = None,
     try:
         report = evaluate(summary)
     except Exception as e:
-        log.warning(f"自评评分异常，跳过重写：{type(e).__name__}: {e}")
+        log.warning("自评评分异常，仍执行确定性证据校验：%s", type(e).__name__)
+        report = {"overall": None, "issues": [], "status": "call_failed"}
+
+    overall = report.get("overall")
+    issues = list(report.get("issues", []))
+    telemetry.update(judge_status=report.get("status", "complete"), judge_score=overall,
+                     judge_model=CRITIQUE_MODEL, status="not_needed")
+    log.info(f"📝 自评得分：{overall}（阈值 {REWRITE_THRESHOLD}）")
+
+    if EVIDENCE_GUIDED_REWRITE_ENABLED and evidence_cards and quality_report:
+        repair_report = {**quality_report, "items": [dict(item) for item in quality_report.get("items", [])]}
+        if overall is not None and overall <= REWRITE_THRESHOLD and issues:
+            for item in repair_report["items"]:
+                mapped_issues = [issue for issue in issues if re.search(
+                    r"(?<![\w])" + re.escape(item["article_id"]) + r"(?![\w])", issue)]
+                if mapped_issues:
+                    item["has_unsupported_numbers"] = True  # Select this block, not the whole digest.
+                    item["judge_issues"] = mapped_issues
+        summary = _repair_evidence_items(summary, repair_report, evidence_cards,
+                                         telemetry, revise_item, protected_ids)
+        if telemetry["items"]:
+            telemetry["status"] = "complete" if all(item["status"] in ("accepted", "source_fallback")
+                for item in telemetry["items"]) else "partial"
+        else:
+            telemetry["status"] = "judge_unavailable" if overall is None else "not_needed"
+        telemetry["unmapped_judge_issues"] = [issue for issue in issues if not any(
+            item["article_id"] in issue for item in repair_report["items"])]
+        # Thin/source-only items and unaffected articles must not enter a full
+        # rewrite after a targeted repair. The numeric score is observational.
         return summary
 
-    overall = report.get("overall", 10)
-    issues = report.get("issues", [])
-    log.info(f"📝 自评得分：{overall}（阈值 {REWRITE_THRESHOLD}）")
+    if overall is None:
+        telemetry["status"] = "judge_unavailable"
+        return summary
 
     # 将质量报告发现的事实幻觉注入到 issues
     has_hallucination = False
@@ -182,6 +307,7 @@ def refine_digest(summary: str, *, quality_report: dict | None = None,
         return summary
 
     log.info(f"触发重写。问题：{issues}")
+    telemetry.update(triggered=True, mode="whole_digest", status="rejected")
     try:
         rewritten = revise(summary, issues)
     except Exception as e:
@@ -212,7 +338,6 @@ def refine_digest(summary: str, *, quality_report: dict | None = None,
 
     # ── 事实幻觉倒退校验（如果传入了 evidence_cards）──
     if evidence_cards:
-        from .quality import validate_main_digest_evidence
         new_qreport = validate_main_digest_evidence(rewritten, evidence_cards)
         new_unsupported = new_qreport.get("items_with_unsupported_numbers", 0)
         old_unsupported = quality_report.get("items_with_unsupported_numbers", 0) if quality_report else 0
@@ -223,4 +348,5 @@ def refine_digest(summary: str, *, quality_report: dict | None = None,
     for w in sanity_check_output(rewritten):
         log.warning(f"重写稿 sanity 提示：{w}")
     log.info("✅ 重写稿通过保全校验，采用")
+    telemetry["status"] = "accepted"
     return rewritten

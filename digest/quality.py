@@ -5,6 +5,7 @@ from __future__ import annotations
 import logging
 import re
 from collections import Counter
+from .numeric_evidence import card_number_evidence, numerical_claims, same_number
 from .config import (
     EVIDENCE_VALIDATION_ENABLED,
     EVIDENCE_VALIDATION_MODE,
@@ -66,81 +67,43 @@ def validate_digest_layout(markdown_content: str, expected_article_ids: list[str
         raise DigestLayoutError("；".join(errors))
 
 _ARTICLE_ID_COMMENT_RE = re.compile(r"^[ \t]*<!--\s*article_id:[^>]+-->\s*\r?\n?", re.MULTILINE)
-_MAIN_ITEM_END_RE = re.compile(r"(?m)^##\s")
-_NUMBER_RE = re.compile(
-    r"(?<![\d.])(\$?\d{1,3}(?:,\d{3})*(?:\.\d+)?|\$?\d+(?:\.\d+)?)\s*"
-    r"(trillion|billion|million|thousand|亿|万|千|美元|元|人|架|%|percent)",
-    re.IGNORECASE,
-)
+
+
+def main_item_spans(markdown_content: str) -> list[tuple[str, int, int]]:
+    """Bound blocks without swallowing section headings or the editorial."""
+    markers = list(re.finditer(r"<!--\s*article_id:([^>\s]+)\s*-->", markdown_content))
+    spans = []
+    for index, marker in enumerate(markers):
+        end = markers[index + 1].start() if index + 1 < len(markers) else len(markdown_content)
+        boundary = re.search(r"(?m)^##\s|^『(?:编辑手记|今日导语)", markdown_content[marker.end():end])
+        if boundary:
+            end = marker.end() + boundary.start()
+        spans.append((marker.group(1), marker.start(), end))
+    return spans
 
 
 def parse_main_items(markdown_content: str) -> list[dict]:
-    """
-    从主新闻 Markdown 中提取每条新闻的 article_id 和正文内容。
-    返回列表，每个元素形如 {"article_id": "...", "content": "..."}
-    """
-    items = []
-    # 假设新闻条目是以标题行开头的段落，标题行中可能包含注释
-    # 例如：
-    # <!-- article_id:a1_xxx -->
-    # **🔥 标题**
-    # 正文内容...
-
-    # 我们按 <!-- article_id: 拆分
-    parts = markdown_content.split("<!-- article_id:")
-    for part in parts[1:]:
-        # 提取 ID
-        idx = part.find("-->")
-        if idx == -1:
-            continue
-        article_id = part[:idx].strip()
-
-        # 提取接下来的文本（直到下一个条目或者结束）
-        # 这里用一种简单方式：直接拿这部分的全部文字去测，因为已经是分离的块了。
-        content = part[idx+3:].strip()
-        # split ????? article_id ???????????????????
-        # ??????????????????????????
-        end_match = _MAIN_ITEM_END_RE.search(content)
-        if end_match:
-            content = content[:end_match.start()].rstrip()
+    return [{"article_id": aid, "content": markdown_content[start:end].split("-->", 1)[1].strip()}
+            for aid, start, end in main_item_spans(markdown_content)]
 
 
-        items.append({
-            "article_id": article_id,
-            "content": content
-        })
-
-    return items
+def replace_main_items(markdown_content: str, replacements: dict[str, str]) -> str:
+    """Replace selected blocks only; preserve every byte outside their spans."""
+    for aid, start, end in reversed(main_item_spans(markdown_content)):
+        if aid in replacements:
+            markdown_content = markdown_content[:start] + replacements[aid].rstrip() + "\n\n" + markdown_content[end:]
+    return markdown_content
 
 
 
 def strip_internal_article_ids(markdown_content: str) -> str:
-    """????????? article_id ????????????????"""
+    """Remove internal article IDs before delivery."""
     return _ARTICLE_ID_COMMENT_RE.sub("", markdown_content)
 
 
 def extract_and_normalize_numbers(text: str) -> list[float]:
-    """
-    从文本提取数字并进行规范化，转成浮点数，方便进行比较。
-    依赖 factcheck.extract_numerical_claims
-    """
-    nums = []
-    for match in _NUMBER_RE.finditer(text):
-        raw_number, unit = match.groups()
-        number = float(raw_number.replace(",", "").lstrip("$"))
-        unit = (unit or "").lower()
-        if unit == "trillion" or unit == "万亿":
-            number *= 1e12
-        elif unit == "billion" or unit == "亿":
-            number *= 1e9 if unit == "billion" else 1e8
-        elif unit == "million":
-            number *= 1e6
-        elif unit == "thousand" or unit == "千":
-            number *= 1e3
-        elif unit == "万":
-            number *= 1e4
-        nums.append(number)
-    return nums
+    """Normalize supported bilingual quantities; compatibility API for callers."""
+    return [claim["value"] for claim in numerical_claims(text)]
 
 
 def validate_main_digest_evidence(markdown_content: str, evidence_cards: list[dict]) -> dict:
@@ -158,6 +121,9 @@ def validate_main_digest_evidence(markdown_content: str, evidence_cards: list[di
     total_unsupported = 0
     missing_evidence = 0
     seen_ids = set()
+    status_counts = Counter()
+    limited_items = 0
+    headline_only_items = 0
 
     for item in items:
         aid = item["article_id"]
@@ -165,7 +131,8 @@ def validate_main_digest_evidence(markdown_content: str, evidence_cards: list[di
         content = item["content"]
 
         # 提取成稿数字
-        draft_nums = extract_and_normalize_numbers(content)
+        claim_text = re.sub(r"(?m)^>\s*📰\s*来源[^\n]*", "", content)
+        draft_claims = numerical_claims(claim_text)
 
         # 找对应的 card
         card = card_map.get(aid)
@@ -179,26 +146,24 @@ def validate_main_digest_evidence(markdown_content: str, evidence_cards: list[di
             })
             continue
 
-        # 提取卡片数字
-        evidence_num_texts = card.get("numbers", [])
-        evidence_nums = []
-        for text in evidence_num_texts:
-            evidence_nums.extend(extract_and_normalize_numbers(text))
-
-        # 比较
-        unsupported = []
-        for dnum in draft_nums:
-            # 判断 dnum 是否在 evidence_nums 中（允许 1% 误差）
-            found = False
-            for enum in evidence_nums:
-                if enum == 0 and dnum == 0:
-                    found = True
-                    break
-                elif enum != 0 and abs(dnum - enum) / abs(enum) < 0.01:
-                    found = True
-                    break
-            if not found:
-                unsupported.append(dnum)
+        evidence = card_number_evidence(card)
+        checks = []
+        for claim in draft_claims:
+            matches = [entry for entry in evidence if same_number(claim, entry)]
+            substantive = [entry for entry in matches if entry.get("content_level") != "headline"]
+            if substantive:
+                status = "supported" if any(entry.get("origin") == "numbers" for entry in substantive) else "extraction_miss"
+            else:
+                status = "headline_only" if matches else "unsupported"
+            status_counts[status] += 1
+            checks.append({**claim, "status": status,
+                           "evidence": [{k: entry.get(k) for k in ("text", "source_id", "content_level")} for entry in (substantive or matches)[:3]]})
+        unsupported = [c["value"] for c in checks if c["status"] == "unsupported"]
+        has_fulltext = card.get("coverage", {}).get("has_fulltext")
+        if has_fulltext is False:
+            limited_items += 1
+        if any(c["status"] == "headline_only" for c in checks):
+            headline_only_items += 1
 
         if len(unsupported) > UNSUPPORTED_NUMBER_THRESHOLD:
             total_unsupported += 1
@@ -208,12 +173,19 @@ def validate_main_digest_evidence(markdown_content: str, evidence_cards: list[di
         report_items.append({
             "article_id": aid,
             "has_unsupported_numbers": len(unsupported) > 0,
-            "unsupported_list": unsupported
+            "unsupported_list": unsupported,
+            "claim_checks": checks,
+            "has_fulltext": has_fulltext,
         })
 
     unmatched_evidence_ids = sorted(set(card_map) - seen_ids)
     return {
+        "schema_version": 2,
         "total_items": len(items),
+        "items_without_fulltext": limited_items,
+        "limited_evidence_ratio": limited_items / len(items) if items else 0.0,
+        "items_with_headline_only_numbers": headline_only_items,
+        "number_check_counts": dict(status_counts),
         "items_with_unsupported_numbers": total_unsupported,
         "items_with_missing_evidence": missing_evidence,
         "unmatched_evidence_ids": unmatched_evidence_ids,
@@ -232,9 +204,13 @@ def summarize_quality_window(reports: list[dict]) -> dict:
         total += r.get("total_items", 0)
         unsupported += r.get("items_with_unsupported_numbers", 0)
 
+    versions = sorted({report.get("schema_version", 1) for report in reports})
+    comparable = len(versions) <= 1
     return {
+        "schema_versions": versions,
+        "comparable": comparable,
         "window_reports": len(reports),
         "total_items": total,
         "total_unsupported": unsupported,
-        "overall_unsupported_ratio": unsupported / total if total else 0.0
+        "overall_unsupported_ratio": (unsupported / total if total else 0.0) if comparable else None
     }

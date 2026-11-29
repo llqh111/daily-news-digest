@@ -483,7 +483,7 @@ SEMANTIC_SUMMARY_CHARS = 120
 # 成稿后让 DeepSeek 打分，低于阈值带着问题清单重写一次。
 # 重写后做「来源数不降 + 长度不暴跌」硬校验，破格式就弃用——质量增强绝不阻断推送。
 SELF_CRITIQUE_ENABLED = True
-CRITIQUE_MODEL = DEEPSEEK_MODEL
+CRITIQUE_MODEL = os.getenv("DIGEST_CRITIQUE_MODEL", DEEPSEEK_MODEL)
 REWRITE_THRESHOLD = 6.0              # overall < 此分触发重写（保守起步，少重写省 token）
 REWRITE_MAX = 1                      # 最多重写次数（防烧钱/死循环）
 
@@ -505,14 +505,16 @@ FINAL_DEDUP_ENABLED = True
 FINAL_DEDUP_THRESHOLD = 0.84      # 比去重稍松：跨板块撞题判定
 
 # ── #3 参考源深度天花板回填（digest/backfill.py）────
-# 对「高分 + reference 源 + fulltext 空」的条目，搜同题全文源回填正文。
+# 对所有来源的高分无全文条目，搜同题全文源回填正文。
 BACKFILL_ENABLED = True
-BACKFILL_MIN_SCORE = 8.0          # 仅给重要的 reference 条目花搜索预算
-BACKFILL_MAX = 3                  # 每期最多回填几条（每条 1 搜 1 抓，护栏）
-# 能抓到全文的同题源白名单（reference 源走 Google News 代理抓不到正文）。
+BACKFILL_MIN_SCORE = 8.0          # 所有来源：重要条目无全文时补查
+BACKFILL_MAX = 3                  # 每期最多回填几条
+BACKFILL_FETCHES_PER_ITEM = 2      # 每条 1 搜，最多 2 次正文抓取
+BACKFILL_MIN_CHARS = 200           # 拒绝标题、登录提示等过短的正文
+# 可用于同题正文回填的来源白名单。
 PREFERRED_FULLTEXT_DOMAINS = (
-    "bbc.co", "theguardian.com", "aljazeera.com",
-    "cnbc.com", "dw.com", "nikkei.com",
+    "bbc.com", "bbc.co.uk", "theguardian.com", "aljazeera.com",
+    "cnbc.com", "dw.com", "nikkei.com", "apnews.com", "reuters.com",
 )
 
 # ── #4 每条信息密度地板（digest/finalcheck.py）──────
@@ -533,7 +535,8 @@ EVIDENCE_VALIDATION_ENABLED = True
 EVIDENCE_VALIDATION_MODE = "observe"   # observe | enforce
 EVIDENCE_REPORT_ENABLED = True
 
-EVIDENCE_GUIDED_REWRITE_ENABLED = False
+EVIDENCE_GUIDED_REWRITE_ENABLED = True
+EVIDENCE_REWRITE_MAX_ITEMS = 3     # 每期只局部修订问题条目，限制调用预算
 UNSUPPORTED_NUMBER_THRESHOLD = 0       # observe 阶段只记录
 EVIDENCE_SIDECAR_RETENTION_DAYS = 180
 QUALITY_REPORT_RETENTION_DAYS = 90

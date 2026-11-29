@@ -88,6 +88,7 @@ from digest.factcheck import (  # noqa: E402
     sanity_check_output,
 )
 from digest.ai import (  # noqa: E402
+    apply_evidence_briefs,
     DEEPSEEK_API_KEY,
     _build_system_prompt,
     _articles_to_text,
@@ -157,9 +158,10 @@ def _prepend_selection_table(summary: str, articles: list[dict]) -> str:
     table = "\n".join(rows) + "\n"
 
     # 尝试插在「今日导语」段落之后（找第一个 ## 标题之前）
-    first_section = summary.find("\n## ")
-    if first_section != -1:
-        return summary[:first_section] + "\n\n" + table + summary[first_section:]
+    first_section = re.search(r"(?m)^## ", summary)
+    if first_section:
+        position = first_section.start()
+        return summary[:position] + "\n\n" + table + summary[position:]
     return table + "\n" + summary
 
 
@@ -400,8 +402,8 @@ def main() -> None:
         log.info("📰 抓取精选新闻的正文全文（仅 triage 选中条目）...")
         attach_fulltexts(articles)
 
-        # ── #3 参考源深度回填：高分 reference 条目抓不到正文时，搜同题全文源回填 ──
-        log.info("📚 参考源深度回填（backfill）...")
+        # ── #3 所有来源的重要条目无全文时，搜同题全文源回填 ──
+        log.info("📚 无全文条目回填（backfill）...")
         backfill_reference_depth(articles)
 
         # ── #1 跨期事件串联：给确定是「旧事进展」的条目打 progress_of 标记 ──
@@ -427,8 +429,20 @@ def main() -> None:
         evidence_cards = [a["evidence_card"] for a in articles if "evidence_card" in a]
         quality_report = validate_main_digest_evidence(summary, evidence_cards)
         source_only = any(article.get("summary_mode") == "source_only" for article in articles)
-        if not source_only:
-            summary = refine_digest(summary, quality_report=quality_report, evidence_cards=evidence_cards)
+        rewrite_status = {}
+        protected_ids = [a["article_id"] for a in articles if a.get("summary_mode") in ("source_only", "evidence_brief")]
+        if not source_only and len(protected_ids) < len(articles):
+            summary = refine_digest(summary, quality_report=quality_report, evidence_cards=evidence_cards,
+                                    telemetry=rewrite_status, protected_ids=protected_ids)
+        else:
+            rewrite_status.update(status="skipped", reason="source_only_or_all_briefs", triggered=False)
+        fallback_ids = {item["article_id"] for item in rewrite_status.get("items", [])
+                        if item["status"] == "source_fallback"}
+        for article in articles:
+            if article["article_id"] in fallback_ids:
+                article["summary_mode"] = "source_only"
+        source_only = source_only or bool(fallback_ids)
+        summary = apply_evidence_briefs(summary, articles)
         # 重写后先清理内部审计，避免附加板块插入到审计或错误位置。
         summary = strip_audit_block(summary)
         validate_digest_layout(summary, expected_article_ids)
@@ -454,8 +468,9 @@ def main() -> None:
         # ── 插入信号监测板块（每期 3 条）──
         summary = _insert_signals_section(summary, signals)
         # ── 追加自媒体选题 ──
-        if not source_only:
-            summary += generate_topics(articles, gaps)
+        topic_articles = [a for a in articles if a.get("summary_mode") not in ("source_only", "evidence_brief")]
+        if not source_only and topic_articles:
+            summary += generate_topics(topic_articles, gaps)
         summary = _insert_evidence_notices(summary, articles)
 
         # ── 去除 AI 自我审计块（内部自检用，读者无需看到）──
@@ -464,6 +479,7 @@ def main() -> None:
 
         # ── 在最终成稿上重新生成质量报告用于持久化 ──
         final_quality_report = validate_main_digest_evidence(summary, evidence_cards)
+        final_quality_report["rewrite"] = rewrite_status
 
         # article_id is an internal validation marker and must never reach readers.
         summary = strip_internal_article_ids(summary)

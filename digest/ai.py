@@ -20,7 +20,7 @@ import requests
 from .config import TZ, BATCH_SIZE, DEEPSEEK_MODEL, _PERSONAL_RE
 from .factcheck import build_factcheck_notes, sanity_check_output
 from .storage import load_recent_digests
-from .quality import DigestLayoutError, parse_main_items, validate_digest_layout
+from .quality import DigestLayoutError, parse_main_items, replace_main_items, validate_digest_layout
 
 log = logging.getLogger(__name__)
 
@@ -357,7 +357,7 @@ def _log_sanity(content: str) -> None:
 def summarize_with_deepseek(articles: list[dict]) -> str:
     """AI 服务无法成稿时提供来源快讯，不编造分析。"""
     try:
-        return _summarize_with_deepseek(articles)
+        return apply_evidence_briefs(_summarize_with_deepseek(articles), articles)
     except DeepSeekContentRejected:
         log.warning("DEEPSEEK_CONTENT_REJECTED: 改用原始来源快讯，跳过后续 AI 改写")
         reason = "部分素材未通过 AI 服务内容审核"
@@ -403,6 +403,26 @@ def _render_source_item(article: dict) -> str:
         "- **【后市/影响】**：本条不作影响判断。\n"
         f"> 📰 来源：{_plain_source_text(article['source'])}（{article['link']}）"
     )
+
+
+def apply_evidence_briefs(summary: str, articles: list[dict]) -> str:
+    """No fulltext means an attributed bulletin, never a three-paragraph inference."""
+    replacements = {}
+    for article in articles:
+        card = article.get("evidence_card", {})
+        if article.get("summary_mode") == "source_only" or card.get("coverage", {}).get("has_fulltext") is not False:
+            continue
+        article["summary_mode"] = "evidence_brief"
+        replacements[article["article_id"]] = _render_source_item(article).replace(
+            "原始来源快讯：", "来源快讯（仅标题或摘要）：")
+    if not replacements:
+        return summary
+    summary = replace_main_items(summary, replacements)
+    # A generated lead/editorial may have amplified the discarded thin analysis.
+    first_section = re.search(r"(?m)^##\s", summary)
+    if first_section:
+        summary = summary[first_section.start():]
+    return re.split(r"(?m)^(?:『编辑手记[^\n]*』|##\s+编辑手记[^\n]*)", summary, maxsplit=1)[0].rstrip()
 
 
 def _repair_batch_output(text: str, articles: list[dict]) -> str:

@@ -17,6 +17,7 @@ def _enable(monkeypatch, *, min_score=8.0, max_count=3, max_chars=2800):
     monkeypatch.setattr(backfill, "BACKFILL_MIN_SCORE", min_score)
     monkeypatch.setattr(backfill, "BACKFILL_MAX", max_count)
     monkeypatch.setattr(backfill, "FULLTEXT_MAX_CHARS", max_chars)
+    monkeypatch.setattr(backfill, "BACKFILL_MIN_CHARS", 4)
     monkeypatch.setattr(
         backfill, "PREFERRED_FULLTEXT_DOMAINS", ("bbc.co", "theguardian.com")
     )
@@ -41,7 +42,7 @@ def test_disabled_is_noop(monkeypatch):
 
 
 def test_ineligible_items_untouched(monkeypatch):
-    # Arrange — non-reference / has-fulltext / low-score 都不该被碰
+    # Non-reference sources are now eligible; fulltext and low-score remain excluded.
     _enable(monkeypatch)
     searched = []
     monkeypatch.setattr(
@@ -58,7 +59,7 @@ def test_ineligible_items_untouched(monkeypatch):
     backfill.backfill_reference_depth(articles)
 
     # Assert
-    assert searched == []
+    assert searched == ["non-ref"]
     for a in articles:
         assert "backfill_source" not in a
 
@@ -71,17 +72,17 @@ def test_backfills_whitelisted_domain_and_truncates(monkeypatch):
         "web_search",
         lambda q, num=5: [
             {"url": "https://spam.example.com/x"},
-            {"url": "https://www.bbc.co/news/story"},
+            {"url": "https://www.bbc.co/news/story", "title": "重要新闻"},
         ],
     )
-    monkeypatch.setattr(backfill, "fetch_one_fulltext", lambda art: "A" * 50)
+    monkeypatch.setattr(backfill, "fetch_one_fulltext", lambda art: "重要新闻" + "A" * 50)
     art = {"title": "重要新闻", "reference": True, "fulltext": "", "score": 9.0}
 
     # Act
     backfill.backfill_reference_depth([art])
 
     # Assert
-    assert art["fulltext"] == "A" * 10  # 截断到 FULLTEXT_MAX_CHARS
+    assert art["fulltext"] == "重要新闻" + "A" * 6  # 截断到 FULLTEXT_MAX_CHARS
     assert art["backfill_source"] == "https://www.bbc.co/news/story"
 
 
