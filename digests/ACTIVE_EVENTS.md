@@ -1,6 +1,78 @@
 # 活跃事件总览
 
-> 最近 30 天仍有新进展的新闻主线。更新于 2026-11-30 07:34。
+> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-01 07:34。
+
+## google-labs-code/stitch-skills
+- 状态：更新中；首见 2026-11-19；最近更新 2026-12-01
+- 最新事实：A collection of agent skills and plugins for Google Stitch, following the Agent Skills open standard.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261119_ef7ade4a0548`
+
+## jingyaogong/minimind
+- 状态：更新中；首见 2026-11-21；最近更新 2026-12-01
+- 最新事实：中文 | English - 此开源项目旨在完全从 0 开始，仅用 3 块钱成本与 2 小时训练时间，即可训练出规模约为 64M 的超小语言模型 MiniMind。
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261121_b458ef72c195`
+
+## Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges
+- 状态：更新中；首见 2026-11-30；最近更新 2026-12-01
+- 最新事实：Rodrigo Duterte has become the first Asian leader to go on trial at the international criminal court, where the former president of the Philippines has pleaded not guilty to charges of crimes against humanity for his deadly “war on drugs”.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261130_bee3becbfee8`
+
+## February's Steam Next Fest is canceled as Valve is swamped by AI slop
+- 状态：更新中；首见 2026-12-01；最近更新 2026-12-01
+- 最新事实：Valve has canceled the next edition of its Steam Next Fest demo promotion event, originally scheduled for February 2027, citing “the recent substantial increase in games… shipping on Steam” and the delays that increase is causing in Valve’s traditional review process.
+- 事件 ID：`evt_20261201_d8f2bd9febd4`
+
+## Trump officials warn US companies of China risks amid Nvidia scandal
+- 状态：更新中；首见 2026-12-01；最近更新 2026-12-01
+- 最新事实：The United States on Monday issued a dire new warning to American companies operating in China, saying that recent moves by Beijing have led to a deteriorating business environment that makes it increasingly risky for firms to comply with US laws and may cause them to rethink the
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261201_73d58ef6ca55`
+
+## Xi Jinping invites Kim Jong-un to China for state visit
+- 状态：更新中；首见 2026-12-01；最近更新 2026-12-01
+- 最新事实：Previous visits have been either classified as unofficial or official visits – a rung lower.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261201_2a520e367078`
+
+## Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe
+- 状态：更新中；首见 2026-12-01；最近更新 2026-12-01
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261201_6439cf30b133`
+
+## Tesla-SpaceX merger talks: 3 key questions for investors
+- 状态：更新中；首见 2026-12-01；最近更新 2026-12-01
+- 最新事实：SpaceX may be inching closer to a merger with Tesla in a deal that would unite Elon Musk's enterprises into a $3.2 trillion colossus, based on current market values.
+- 事件 ID：`evt_20261201_5e1ddc0b8dce`
+
+## Russia proposes local ceasefire to repair power line to Zaporizhzhia nuclear plant
+- 状态：更新中；首见 2026-12-01；最近更新 2026-12-01
+- 最新事实：“Presumably, it [the ceasefire] will ‌be introduced starting on December 5 for repairs to the Ferrosplavna line,” Interfax news agency quoted Alexei Likhachev, Rosatom director general, as saying.
+- 事件 ID：`evt_20261201_b40b8733fbea`
+
+## Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes
+- 状态：更新中；首见 2026-12-01；最近更新 2026-12-01
+- 最新事实：Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes European states reiterate support for Kyiv but say they fear broader escalation of conflict following attacks on Russian ships off Libya and Finland.
+- 事件 ID：`evt_20261201_6ba8b01a2162`
+
+## OpenAI echoes Anthropic’s call to pace AI, minus the details
+- 状态：更新中；首见 2026-12-01；最近更新 2026-12-01
+- 最新事实：A few hours after Anthropic CEO Dario Amodei published a detailed essay outlining legislative proposals for pacing the frontier of AI, OpenAI CEO Sam Altman and President Greg Brockman wrote their own blog post in a similar spirit — albeit with far fewer details and no mention of
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261201_f6051fdd9e80`
+
+## Quantum-resistant signatures for bitcoin wallets proposed by Localhost
+- 状态：更新中；首见 2026-12-01；最近更新 2026-12-01
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261201_a7b044ad73bc`
+
+## What Spain's election means for Europe
+- 状态：更新中；首见 2026-12-01；最近更新 2026-12-01
+- 最新事实：Mujtaba Rahman, Managing Director for Europe at the political risk consultancy, Eurasia Group, said "the lurch to the right in Spain" was consistent with "a more general trend" that will be reflected in next year's polls.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261201_391e2a51bc93`
 
 ## Four federal cases trace $974M in Nvidia chips and servers to China
 - 状态：更新中；首见 2026-11-30；最近更新 2026-11-30
@@ -38,12 +110,6 @@
 - 最新事实：There has been no Saudi confirmation of the attacks and it is unclear if there was any damage, but Saudi-led forces said they had attacked Houthi sites at the Yemeni port of Ras Isa and intercepted three cruise missiles.
 - 仍待观察：缺少明确时间
 - 事件 ID：`evt_20261130_fe8c2fc104a3`
-
-## Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges
-- 状态：更新中；首见 2026-11-30；最近更新 2026-11-30
-- 最新事实：Rodrigo Duterte will on Monday become the first Asian leader to go on trial at the international criminal court (ICC), with the former president of the Philippines facing charges of crimes against humanity for his “war on drugs” that killed thousands.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261130_bee3becbfee8`
 
 ## John Mearsheimer, Jeffrey Sachs and Zheng Yongnian on the Xi-Trump-Putin meeting
 - 状态：更新中；首见 2026-11-30；最近更新 2026-11-30
@@ -612,12 +678,6 @@
 - 仍待观察：缺少明确时间
 - 事件 ID：`evt_20261121_ac2aa26d8230`
 
-## jingyaogong/minimind
-- 状态：更新中；首见 2026-11-21；最近更新 2026-11-21
-- 最新事实：中文 | English - 此开源项目旨在完全从 0 开始，仅用 3 块钱成本与 2 小时训练时间，即可训练出规模约为 64M 的超小语言模型 MiniMind。
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261121_b458ef72c195`
-
 ## NVIDIA Fuels Accelerated Computing at Microsoft With Vera Rubin Deployments at Azure, RTX Blackwell & Open Models For Windows PCs
 - 状态：更新中；首见 2026-11-21；最近更新 2026-11-21
 - 最新事实：NVIDIA and Microsoft are bringing accelerated computing across Azure and Windows PCs, powered by next-gen infrastructure.
@@ -741,12 +801,6 @@
 - 状态：更新中；首见 2026-11-19；最近更新 2026-11-19
 - 最新事实：The Israeli military said the "targeted" operation aimed to dismantle a "terror tunnel" west of the so-called Yellow Line, which marks the more than 60% of Gaza's territory occupied by Israel.
 - 事件 ID：`evt_20261119_7971a6d03b7e`
-
-## google-labs-code/stitch-skills
-- 状态：更新中；首见 2026-11-19；最近更新 2026-11-19
-- 最新事实：A collection of agent skills and plugins for Google Stitch, following the Agent Skills open standard.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261119_ef7ade4a0548`
 
 ## Running the full server-side Datasette Python app in the browser with service workers and Pyodide
 - 状态：更新中；首见 2026-11-19；最近更新 2026-11-19
@@ -2023,76 +2077,4 @@
 - 状态：更新中；首见 2026-11-01；最近更新 2026-11-01
 - 最新事实：Serbia after Vucic: The winners are losing patience October 31, 2026 Aleksandar Vucic is accustomed to the spotlight.
 - 事件 ID：`evt_20261101_95d8e7f961e2`
-
-## thedotmack/claude-mem
-- 状态：更新中；首见 2026-10-10；最近更新 2026-10-31
-- 最新事实：🇨🇳 中文 • 🇹🇼 繁體中文 • 🇯🇵 日本語 • 🇵🇹 Português • 🇧🇷 Português • 🇰🇷 한국어 • 🇪🇸 Español • 🇩🇪 Deutsch • 🇫🇷 Français • 🇮🇱 עברית • 🇸🇦 العربية • 🇷🇺 Русский • 🇵🇱 Polski • 🇨🇿 Čeština • 🇳🇱 Nederlands • 🇹🇷 Türkçe • 🇺🇦 Українська • 🇻🇳 Tiếng Việt • 🇵🇭 Tagalog • 🇮🇩 Indonesia • 🇹🇭 ไทย • 🇮🇳 हिन्दी • 🇧🇩 
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261010_f9bc3c9eedd3`
-
-## Wall Street drops to its worst day since June after tech sell-off deepens
-- 状态：更新中；首见 2026-10-31；最近更新 2026-10-31
-- 最新事实：Wall Street drops to its worst day since June after tech sell-off deepens Worries are rising about whether hundreds of billions of dollars in AI investment will produce enough profit and productivity to be worth it A sell-off for tech stocks got even worse on Friday on worries th
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261031_9324acbfd84a`
-
-## Crypto giant Binance attempting to recover $6.3bn stolen in hack linked to North Korea
-- 状态：更新中；首见 2026-10-31；最近更新 2026-10-31
-- 最新事实：Crypto giant Binance attempting to recover $6.3bn stolen in hack linked to North Korea - Published Binance, the world's largest cryptocurrency exchange, says it has frozen around half of the funds stolen in a "complex" hack, after $6.3bn (Â£4.7bn) was accessed in what is believed
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261031_f8f2229db442`
-
-## How crypto hacking funds isolated North Korea’s nuclear programme
-- 状态：更新中；首见 2026-10-31；最近更新 2026-10-31
-- 最新事实：The isolated, secretive and autocratic country is largely cut off from the world’s economic system – but when it comes to generating foreign earnings it relies on some of the world’s most sophisticated hacking.
-- 事件 ID：`evt_20261031_832d3779127c`
-
-## US tech stocks tumble as concerns over AI spending intensify
-- 状态：更新中；首见 2026-10-31；最近更新 2026-10-31
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261031_148773f069bf`
-
-## Stocks fall on AI cash burn worries while bonds rally with oil
-- 状态：更新中；首见 2026-10-31；最近更新 2026-10-31
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261031_b36749d37cba`
-
-## Nasdaq 100 Hits Third Correction of 2026 on Unwinding Tech Stock Bets
-- 状态：更新中；首见 2026-10-31；最近更新 2026-10-31
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261031_5a1b86e49682`
-
-## European Central Bank head resigns, allowing EU leaders to choose successor before French election
-- 状态：更新中；首见 2026-10-31；最近更新 2026-10-31
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261031_04a2b490b0bb`
-
-## Canada and EU announce new alliance open to like-minded countries
-- 状态：更新中；首见 2026-10-31；最近更新 2026-10-31
-- 最新事实：Canada and Europe have announced a new alliance of like-minded nations to serve as both a “protective canopy under which our citizens can thrive” and a powerful hedge against the unpredictable nature of geopolitics, while welcoming other countries to join.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261031_c129da5705d6`
-
-## Poland deploys riot police, as court chief’s ousting sparks crisis
-- 状态：更新中；首见 2026-10-31；最近更新 2026-10-31
-- 最新事实：Poland deploys riot police, as court chief’s ousting sparks crisis President Karol Nawrocki called off a visit to Africa in mid-flight, returning to Warsaw to deal with the turmoil at home Poland’s President Karol Nawrocki called off a visit to Africa in mid-flight, as riot polic
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261031_acfbd44449b4`
-
-## Anthropic orders AI tool Claude to stop remaking video games
-- 状态：更新中；首见 2026-10-31；最近更新 2026-10-31
-- 最新事实：Anthropic orders AI tool Claude to stop remaking video games Update: Anthropic has confirmed it's released an update to Opus 5.5 to "steer" Claude Code away from "recreating someone else's specific game." It appears Anthropic may be (quietly) taking action to stem the flood of AI
-- 事件 ID：`evt_20261031_b503453d7719`
-
-## A Supply Chain Attack Put Malicious Anthropic Claude Extensions on Thousands of Devices
-- 状态：更新中；首见 2026-10-31；最近更新 2026-10-31
-- 最新事实：The AI software-development platform Cursor, which is owned by SpaceX, had a malicious Anthropic Claude Code extension for Windows, macOS, and Linux live in its integrated development environment extension marketplace for roughly 11 hours on Thursday.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261031_4a04aa85d7ce`
-
-## CopilotKit/OpenBot
-- 状态：更新中；首见 2026-10-31；最近更新 2026-10-31
-- 最新事实：The AI assistant your company can actually own.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261031_7155f1ae17ec`
 

@@ -1,0 +1,237 @@
+{
+  "schema_version": 2,
+  "total_items": 13,
+  "items_without_fulltext": 2,
+  "limited_evidence_ratio": 0.15384615384615385,
+  "items_with_headline_only_numbers": 0,
+  "number_check_counts": {
+    "extraction_miss": 2,
+    "supported": 5
+  },
+  "items_with_unsupported_numbers": 0,
+  "items_with_missing_evidence": 0,
+  "unmatched_evidence_ids": [],
+  "validation_complete": true,
+  "unsupported_ratio": 0.0,
+  "items": [
+    {
+      "article_id": "a1_6ca6de455aedcdbff9e655d4",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_0fb839fcf9f9a1dd7d5fd460",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_0017e7d6764814f8f05a8246",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_c7bc79007599622fba18bc82",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_38d29d3f2f016d2e46affe72",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_b3b94a052ba9167e7bfd276b",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_f41c17e5d0ba3fecfc9e7d98",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [
+        {
+          "text": "40%",
+          "value": 40.0,
+          "unit": "percent",
+          "status": "extraction_miss",
+          "evidence": [
+            {
+              "text": "40 percent",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "50%",
+          "value": 50.0,
+          "unit": "percent",
+          "status": "extraction_miss",
+          "evidence": [
+            {
+              "text": "50 percent",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        }
+      ],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_9d5f4691fdf57bba4cfb262f",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_b8bcb9cacaa65a7b6e0a95ec",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_9ea6904b58ef429ba7f3216f",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_71b9832f9510d091c823f56c",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": false
+    },
+    {
+      "article_id": "a1_ce4512e4f49c82f0293c48f9",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [
+        {
+          "text": "3.2 万亿美元",
+          "value": 3200000000000.0,
+          "unit": "USD",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "$3.2 trillion",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "3.2 万亿美元",
+          "value": 3200000000000.0,
+          "unit": "USD",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "$3.2 trillion",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "74%",
+          "value": 74.0,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "74%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "35%",
+          "value": 35.0,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "35%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "520 美元",
+          "value": 520.0,
+          "unit": "USD",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "$520",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        }
+      ],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_c57df70b6b837b6373d69ef1",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": false
+    }
+  ],
+  "rewrite": {
+    "triggered": true,
+    "status": "complete",
+    "mode": "evidence_items",
+    "judge_status": "complete",
+    "judge_score": 6.0,
+    "judge_model": "deepseek-flash",
+    "items": [
+      {
+        "article_id": "a1_6ca6de455aedcdbff9e655d4",
+        "status": "accepted"
+      },
+      {
+        "article_id": "a1_0fb839fcf9f9a1dd7d5fd460",
+        "status": "accepted"
+      },
+      {
+        "article_id": "a1_38d29d3f2f016d2e46affe72",
+        "status": "accepted"
+      },
+      {
+        "article_id": "a1_b3b94a052ba9167e7bfd276b",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_9d5f4691fdf57bba4cfb262f",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_9ea6904b58ef429ba7f3216f",
+        "status": "source_fallback"
+      }
+    ],
+    "unmapped_judge_issues": []
+  }
+}

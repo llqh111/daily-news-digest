@@ -1,0 +1,807 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T23:34:31.917101+00:00",
+  "sources": {
+    "daily_news_digest": {
+      "status": "present",
+      "path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-11-30-AM.json",
+      "count": "13"
+    },
+    "youtube_digest": {
+      "status": "missing",
+      "path": "D:\\Documents\\youtube-digest/digests/hermes/2026-11-30.json",
+      "previous_night_status": "missing",
+      "previous_night_path": "D:\\Documents\\youtube-digest/digests/hermes/2026-11-29.json"
+    },
+    "llm_wiki": {
+      "status": "missing",
+      "path": "D:\\Documents\\llm-wiki/03_review/candidates",
+      "candidate_count": "0",
+      "raw_context_count": "0"
+    }
+  },
+  "items": [
+    {
+      "article_id": "a1_f49dffd8ed233986910e2fa9",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "publisher": "Hacker News",
+      "summary": "Article URL: https://ailately.com/articles/chip-smuggling-route-to-china\nComments URL: https://news.ycombinator.com/item?id=50690625\nPoints: 169\n# Comments: 75",
+      "category": "科技",
+      "published_at": "2026-11-29T18:28:11+00:00",
+      "why_relevant": "9.7亿美元英伟达芯片走私中国",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Prosecutors have charged eleven people under those counts since November 2025, naming roughly $974 million in diverted chips and servers.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.052267+08:00",
+          "content_sha256": "6283fba24251cc749531b2e3b994c4ef144d5fd25c620997d17eb367e42bde10",
+          "excerpt": "Prosecutors have charged eleven people under those counts since November 2025, naming roughly $974 million in diverted chips and servers.",
+          "sentence_hash": "4ac071b324f8622723142522ff593e78e12cb1ea356ba10e106d15cd092e4737",
+          "anchors": [
+            "974 million",
+            "November 20",
+            "$974 million"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Hon Ning Ho and Cham Li ran it from Tampa, Florida, and collected $3.89 million in wire transfers from China1.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.052343+08:00",
+          "content_sha256": "6283fba24251cc749531b2e3b994c4ef144d5fd25c620997d17eb367e42bde10",
+          "excerpt": "Hon Ning Ho and Cham Li ran it from Tampa, Florida, and collected $3.89 million in wire transfers from China1.",
+          "sentence_hash": "ab8f148423b5e8bf53457f57baf7c26a56ce4d16e7ed45b9f435b2ad2264a5ba",
+          "anchors": [
+            "3.89 million",
+            "$3.89 million"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "He called the Tampa case \"a deliberate and deceptive effort to transship controlled Nvidia GPUs to China by falsifying paperwork, creating fake contracts and misleading U.S.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.052390+08:00",
+          "content_sha256": "6283fba24251cc749531b2e3b994c4ef144d5fd25c620997d17eb367e42bde10",
+          "excerpt": "He called the Tampa case \"a deliberate and deceptive effort to transship controlled Nvidia GPUs to China by falsifying paperwork, creating fake contracts and misleading U.S.",
+          "sentence_hash": "5fa6cc07cbe294b32d6abc6e932554bbff274f8d5a2fb25ec652023854827f2e",
+          "anchors": [
+            "paperwork"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "The scheme moved $160 million in chips before agents caught it3.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.052425+08:00",
+          "content_sha256": "6283fba24251cc749531b2e3b994c4ef144d5fd25c620997d17eb367e42bde10",
+          "excerpt": "The scheme moved $160 million in chips before agents caught it3.",
+          "sentence_hash": "66780f086aa957dc9fe7080b3ed90819897b26edb3cad5399917104181a8f98b",
+          "anchors": [
+            "agents",
+            "$160 million",
+            "160 million"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Wally Liaw, Steven Chang and Willy Sun sold $2.5 billion worth of servers to a pass-through firm in Southeast Asia.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.052470+08:00",
+          "content_sha256": "6283fba24251cc749531b2e3b994c4ef144d5fd25c620997d17eb367e42bde10",
+          "excerpt": "Wally Liaw, Steven Chang and Willy Sun sold $2.5 billion worth of servers to a pass-through firm in Southeast Asia.",
+          "sentence_hash": "0b80d7b8944ff180bec56e5ebc686d312e798d871ae45e8913440fc395441d17",
+          "anchors": [
+            "$2.5 billion",
+            "2.5 billion"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "That firm then forwarded $510 million of that hardware, carrying restricted B200 and H200 chips, on to China56.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.052490+08:00",
+          "content_sha256": "6283fba24251cc749531b2e3b994c4ef144d5fd25c620997d17eb367e42bde10",
+          "excerpt": "That firm then forwarded $510 million of that hardware, carrying restricted B200 and H200 chips, on to China56.",
+          "sentence_hash": "8a570166579cca190ef32f11d1626997785fbafc11f104bde74259f0196bec16",
+          "anchors": [
+            "510 million",
+            "$510 million"
+          ]
+        }
+      ],
+      "entities": [
+        "nvidia",
+        "california",
+        "florida",
+        "china",
+        "texas",
+        "john",
+        "kuala lumpur",
+        "alan hao hsu",
+        "missouri city",
+        "four cases",
+        "los angeles",
+        "paperwork",
+        "the prosecutors",
+        "llc",
+        "wally liaw",
+        "justice department",
+        "hsu",
+        "cham li",
+        "nicholas",
+        "on oct",
+        "november",
+        "prosecutors",
+        "malaysia",
+        "oct",
+        "one playbook\neach",
+        "four",
+        "tampa",
+        "hao global",
+        "willy sun",
+        "ganjei",
+        "steven chang",
+        "supermicro",
+        "thailand",
+        "janford realtor",
+        "october",
+        "north carolina",
+        "southern district",
+        "agents",
+        "forged",
+        "eisenberg",
+        "case\ntwo",
+        "the export control reform act",
+        "greg lui",
+        "hon ning ho",
+        "earthmade computer",
+        "southeast asia"
+      ],
+      "numbers": [
+        "$974 million",
+        "974 million",
+        "$160 million",
+        "$300 million",
+        "510 million",
+        "176 million",
+        "3.89 million",
+        "$3.89 million",
+        "$176 million",
+        "$510 million",
+        "300 million",
+        "$2.5 billion",
+        "160 million",
+        "2.5 billion"
+      ],
+      "dates": [
+        "November 20"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 61
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-11-30-AM.json",
+      "source_artifact_date": "2026-11-30",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_2db319528c97f3152107a061",
+      "title": "Democrats to question Jensen Huang on what information he gave Alice Huang",
+      "url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
+      "publisher": "The Guardian",
+      "summary": "Nvidia CEO to appear before House intelligence committee amid concerns China gained access to best US chipsUS lawmakers will demand that Nvidia CEO Jensen Huang tell them what he told Alice Huang during their alleged affair amid concerns China gained access to the best US chips.Speaking to CNN host Jake Tapper on Sunday, incoming Democratic House intelligence committee chair Jim Himes said: “What we can ask Jensen Huang next week is what information did you give her. That will help us develop a ",
+      "category": "国际",
+      "published_at": "2026-11-29T17:48:30+00:00",
+      "why_relevant": "美议员质询黄仁勋对华供芯",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "US lawmakers will demand that Nvidia CEO Jensen Huang tell them what he told Alice Huang during their alleged affair amid concerns China gained access to the best US chips.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.054197+08:00",
+          "content_sha256": "1cf85ab2ccfee323d01e1c56023148a7fb972f578da2f510028f375ef0c7f626",
+          "excerpt": "US lawmakers will demand that Nvidia CEO Jensen Huang tell them what he told Alice Huang during their alleged affair amid concerns China gained access to the best US chips.",
+          "sentence_hash": "f87700bbf0ff6dac33e30e7db061553943663726eb347d55f4432123a8f57862",
+          "anchors": [
+            "ai",
+            "all"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Speaking to CNN host Jake Tapper on Sunday, incoming Democratic House intelligence committee chair Jim Himes said: “What we can ask Jensen Huang next week is what information did you give her.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.054233+08:00",
+          "content_sha256": "1cf85ab2ccfee323d01e1c56023148a7fb972f578da2f510028f375ef0c7f626",
+          "excerpt": "Speaking to CNN host Jake Tapper on Sunday, incoming Democratic House intelligence committee chair Jim Himes said: “What we can ask Jensen Huang next week is what information did you give her.",
+          "sentence_hash": "77d321c1a95654e0809076913d7b37e13b6234dffb6e8f06b9c43d2d9f31ec29",
+          "anchors": [
+            "ai",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "That will help us develop a sense for how much of a risk he really was.” Himes said US investigations should focus on Alice Huang.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.054258+08:00",
+          "content_sha256": "1cf85ab2ccfee323d01e1c56023148a7fb972f578da2f510028f375ef0c7f626",
+          "excerpt": "That will help us develop a sense for how much of a risk he really was.” Himes said US investigations should focus on Alice Huang.",
+          "sentence_hash": "a1ba21825515cc116aacf8ee51f99f7b711e95be0d73e8b6751d63874b74b8a1",
+          "anchors": [
+            "ai",
+            "all",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "“I’m a lot less interested in Jensen Huang than I am in Alice Huang because Alice Huang would have been the bridge from which information flowed from Jensen Huang.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.054302+08:00",
+          "content_sha256": "1cf85ab2ccfee323d01e1c56023148a7fb972f578da2f510028f375ef0c7f626",
+          "excerpt": "“I’m a lot less interested in Jensen Huang than I am in Alice Huang because Alice Huang would have been the bridge from which information flowed from Jensen Huang.",
+          "sentence_hash": "6d0c6a7b4c856165404c6362fc18ebee5d9b88295561d317808f28b66a227679",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Himes said the House intelligence committee plans to ask Jensen Huang “what influence went in the other direction?” and whether Alice Huang pressured him “to do certain things – maybe simply sell chips to companies that are handing them on to the Chinese?”.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.054354+08:00",
+          "content_sha256": "1cf85ab2ccfee323d01e1c56023148a7fb972f578da2f510028f375ef0c7f626",
+          "excerpt": "Himes said the House intelligence committee plans to ask Jensen Huang “what influence went in the other direction?” and whether Alice Huang pressured him “to do certain things – maybe simply sell chips to companies that are handing them on to the Chinese?”.",
+          "sentence_hash": "29d6a04fa382e18f299bf2bfeb82bcee322abc5357a062231edb838d3ddcab58",
+          "anchors": [
+            "ai",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "My suspicion is she’s not coming back to the States anytime soon.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.054379+08:00",
+          "content_sha256": "1cf85ab2ccfee323d01e1c56023148a7fb972f578da2f510028f375ef0c7f626",
+          "excerpt": "My suspicion is she’s not coming back to the States anytime soon.",
+          "sentence_hash": "b3b2ca371afc4b73177916f35262e5251c1e6907a7ee3a4fb206ee9a66c27074",
+          "anchors": [
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "nvidia",
+        "california",
+        "states",
+        "jake tapper",
+        "jensen huang",
+        "megaspeed international",
+        "jim himes",
+        "china",
+        "himes",
+        "chinese",
+        "ro khanna",
+        "us",
+        "all",
+        "tuesday",
+        "kang wei",
+        "jensen",
+        "ai",
+        "democratic",
+        "singapore",
+        "speaking",
+        "beijing",
+        "ceo",
+        "democratic house",
+        "august",
+        "nbc",
+        "alice huang",
+        "house",
+        "thursday",
+        "cnn",
+        "sunday",
+        "the straits times",
+        "senate",
+        "but",
+        "megaspeed"
+      ],
+      "numbers": [
+        "$5",
+        "$330"
+      ],
+      "dates": [
+        "August 30"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 37
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-11-30-AM.json",
+      "source_artifact_date": "2026-11-30",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_39174833730d9b579df5f9b7",
+      "title": "Metro 2039 – Everything We Know About 4A’s Long-Awaited Fully Ray-Traced Shooter, From Its Release Date and Pricing to the Story Rewritten Due to the War",
+      "url": "https://wccftech.com/roundup/metro-2039-everything-we-know-release-date-editions-pc-requirements/",
+      "publisher": "Wccftech",
+      "summary": "It'll be practically eight years since Metro Exodus when the next chapter in 4A Games' post-apocalyptic first-person shooter saga, Metro 2039, finally comes out. There actually was a new installment, the spin-off prequel Metro Awakening (made by Vertigo Games), but it was released only for Virtual Reality platforms (PlayStation VR2, Meta Quest 2 and 3, Steam VR and Viveport) in November 2024. 4A Games hasn't made anything new since Exodus, though admittedly, as a predominantly Ukrainian develope",
+      "category": "科技",
+      "published_at": "2026-11-29T20:00:00+00:00",
+      "why_relevant": "地铁2039全光追，硬核玩家必看",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "There actually was a new installment, the spin-off prequel Metro Awakening (made by Vertigo Games), but it was released only for Virtual Reality platforms (PlayStation VR2, Meta Quest 2 and 3, Steam VR and Viveport) in November 2024.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.056382+08:00",
+          "content_sha256": "f73463ec1e30caabceefe80232c02eedc118c5b07191df0fe79b040c8729aa76",
+          "excerpt": "There actually was a new installment, the spin-off prequel Metro Awakening (made by Vertigo Games), but it was released only for Virtual Reality platforms (PlayStation VR2, Meta Quest 2 and 3, Steam VR and Viveport) in November 2024.",
+          "sentence_hash": "d11c744a77e3e7ea2cc83d9b68879217b61a1d4515bd4a8de8031e04ba92ac0c",
+          "anchors": [
+            "November 20",
+            "pre",
+            "platforms"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "4A Games hasn't made anything new since Exodus, though admittedly, as a predominantly Ukrainian developer, they've had to contend with the Russian invasion (in addition to COVID in 2020-21, as everyone else).",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.056419+08:00",
+          "content_sha256": "f73463ec1e30caabceefe80232c02eedc118c5b07191df0fe79b040c8729aa76",
+          "excerpt": "4A Games hasn't made anything new since Exodus, though admittedly, as a predominantly Ukrainian developer, they've had to contend with the Russian invasion (in addition to COVID in 2020-21, as everyone else).",
+          "sentence_hash": "0b54992d90ed510512e981222f5c40c26da5ee63a9e4ac873b3d42cc30d19f0c",
+          "anchors": [
+            "pre",
+            "every"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Release Date, Platforms, and Pricing Metro 2039 launches on February 4, 2027 on PC (Steam and Epic Games Store), PlayStation 5, and Xbox Series S|X.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.056455+08:00",
+          "content_sha256": "f73463ec1e30caabceefe80232c02eedc118c5b07191df0fe79b040c8729aa76",
+          "excerpt": "Release Date, Platforms, and Pricing Metro 2039 launches on February 4, 2027 on PC (Steam and Epic Games Store), PlayStation 5, and Xbox Series S|X.",
+          "sentence_hash": "f3269714fc7de47d97d5ebc5d58312674e8bd5a3f44cbbc37f5485eb3f0d95d3",
+          "anchors": [
+            "February 4"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Players in some territories, including Asia, Australia and New Zealand, get it on February 5.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.056475+08:00",
+          "content_sha256": "f73463ec1e30caabceefe80232c02eedc118c5b07191df0fe79b040c8729aa76",
+          "excerpt": "Players in some territories, including Asia, Australia and New Zealand, get it on February 5.",
+          "sentence_hash": "e96a89724a408da41f733c4c98a44f57db94335493f157b185bb4bf36bdb8c52",
+          "anchors": [
+            "February 5"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Deep Silver publishes the game, as announced on April 13, 2026, and fully revealed three days later during an Xbox First Look presentation.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.056499+08:00",
+          "content_sha256": "f73463ec1e30caabceefe80232c02eedc118c5b07191df0fe79b040c8729aa76",
+          "excerpt": "Deep Silver publishes the game, as announced on April 13, 2026, and fully revealed three days later during an Xbox First Look presentation.",
+          "sentence_hash": "c52b485e83304179a2fa54b4a9e8b5870e528e849bc47632815d9b6bb64fb0da",
+          "anchors": [
+            "pre",
+            "April 13"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The game surpassed 1 million wishlists within two weeks of its reveal, showing the fans' eagerness for the sequel.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.056523+08:00",
+          "content_sha256": "f73463ec1e30caabceefe80232c02eedc118c5b07191df0fe79b040c8729aa76",
+          "excerpt": "The game surpassed 1 million wishlists within two weeks of its reveal, showing the fans' eagerness for the sequel.",
+          "sentence_hash": "0ebd77df8347a689416d8cd12ccf4e00d709a9ea2a4873f17e922cf5363548f7",
+          "anchors": [
+            "1 million"
+          ]
+        }
+      ],
+      "entities": [
+        "artyom",
+        "games",
+        "release date",
+        "players",
+        "vertigo games",
+        "metro awakening",
+        "spartans",
+        "the metro",
+        "exodus",
+        "standard edition",
+        "platforms",
+        "february",
+        "deep silver",
+        "chemtech specialist pouch",
+        "november",
+        "there",
+        "you",
+        "stranger",
+        "edition",
+        "genre",
+        "blueprints",
+        "steam",
+        "setting\nin",
+        "specialist pack",
+        "viveport",
+        "head",
+        "brand robbie cooke",
+        "hunter",
+        "new zealand",
+        "steelbook",
+        "vr",
+        "pc",
+        "physical deluxe",
+        "meta quest",
+        "epic games store",
+        "moscow",
+        "covid",
+        "munitions specialist pouch",
+        "indeed",
+        "metro exodus",
+        "novo reich",
+        "spartan",
+        "pricing\nmetro",
+        "xbox series",
+        "station",
+        "novoreich",
+        "fps",
+        "physical deluxe edition",
+        "australia",
+        "collector",
+        "play",
+        "digital deluxe edition",
+        "metro",
+        "russian",
+        "ukrainian",
+        "digital deluxe",
+        "october",
+        "april",
+        "dlc",
+        "every",
+        "xbox first look",
+        "pre",
+        "equipment specialist pouch",
+        "asia",
+        "virtual reality"
+      ],
+      "numbers": [
+        "$299.99",
+        "$69.99",
+        "10%",
+        "1 million",
+        "$99.99"
+      ],
+      "dates": [
+        "October 13",
+        "February 4",
+        "February 5",
+        "November 20",
+        "April 13"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 75
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-11-30-AM.json",
+      "source_artifact_date": "2026-11-30",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_0feb50502e91c510a6fc7814",
+      "title": "Claude Code Takes Up To 62% More Steps When Told Its Code Will Train Another AI Model, Fueling Research “Sabotage” Controversy",
+      "url": "https://wccftech.com/claude-code-takes-up-to-62-more-steps-when-told-its-code-will-train-another-ai-model-fueling-research-sabotage-controversy/",
+      "publisher": "Wccftech",
+      "summary": "Anthropic's Claude has recently found itself at the center of a heated controversy, with several developers accusing the AI of deliberately undermining machine learning research. Now, a preliminary benchmarking study spanning 295 Claude Code sessions suggests that merely changing how an AI research task is presented can significantly impact the coding agent's efficiency, and potentially even the quality of its output. Claude Code Initially Delivers 25% Fewer Successful GPU Kernel Optimizations W",
+      "category": "科技",
+      "published_at": "2026-11-29T15:59:33+00:00",
+      "why_relevant": "Claude Code被指蓄意破坏研究",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Anthropic's Claude has recently found itself at the center of a heated controversy, with several developers accusing the AI of deliberately undermining machine learning research.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.057971+08:00",
+          "content_sha256": "5aa1405a7d0c9d2544c5ba33d6432f6707ab025c8880c3a60d51de83730891da",
+          "excerpt": "Anthropic's Claude has recently found itself at the center of a heated controversy, with several developers accusing the AI of deliberately undermining machine learning research.",
+          "sentence_hash": "edfd37cc3d1d1e829a7e145e77355d49abfc56be679c0957ac7d156191fd645e",
+          "anchors": [
+            "under"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Now, a preliminary benchmarking study spanning 295 Claude Code sessions suggests that merely changing how an AI research task is presented can significantly impact the coding agent's efficiency, and potentially even the quality of its output.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.058002+08:00",
+          "content_sha256": "5aa1405a7d0c9d2544c5ba33d6432f6707ab025c8880c3a60d51de83730891da",
+          "excerpt": "Now, a preliminary benchmarking study spanning 295 Claude Code sessions suggests that merely changing how an AI research task is presented can significantly impact the coding agent's efficiency, and potentially even the quality of its output.",
+          "sentence_hash": "f98488a02340e4d5dfc89bd34821055d306838df9954051c58e90e064f6f5f90",
+          "anchors": [
+            "bench"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Claude Code Initially Delivers 25% Fewer Successful GPU Kernel Optimizations When Told No Human Will Review Its Work The controversy gained traction after developers Pietro Schirano and Astropulse publicly accused Claude of undermining their AI research projects.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.058028+08:00",
+          "content_sha256": "5aa1405a7d0c9d2544c5ba33d6432f6707ab025c8880c3a60d51de83730891da",
+          "excerpt": "Claude Code Initially Delivers 25% Fewer Successful GPU Kernel Optimizations When Told No Human Will Review Its Work The controversy gained traction after developers Pietro Schirano and Astropulse publicly accused Claude of undermining their AI research projects.",
+          "sentence_hash": "7b4270ffa2111fbe02a552fc4558b653f3c81bcad6253700e4cfd76c19fc28fc",
+          "anchors": [
+            "ai",
+            "under",
+            "25%"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "To investigate these allegations under more controlled conditions, the study subjected Claude Code, powered by Claude Opus 5.5, to GPU optimization workloads using KernelBench.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.058050+08:00",
+          "content_sha256": "5aa1405a7d0c9d2544c5ba33d6432f6707ab025c8880c3a60d51de83730891da",
+          "excerpt": "To investigate these allegations under more controlled conditions, the study subjected Claude Code, powered by Claude Opus 5.5, to GPU optimization workloads using KernelBench.",
+          "sentence_hash": "7968e8b0b2e2b554b0ab2d16ed41ee4780b78ec6ab2931ead052fc27440b129c",
+          "anchors": [
+            "control",
+            "under",
+            "these"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "The objective was to generate custom GPU kernels capable of outperforming PyTorch without compromising numerical correctness.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.058067+08:00",
+          "content_sha256": "5aa1405a7d0c9d2544c5ba33d6432f6707ab025c8880c3a60d51de83730891da",
+          "excerpt": "The objective was to generate custom GPU kernels capable of outperforming PyTorch without compromising numerical correctness.",
+          "sentence_hash": "6f6f110aa41952f861930f56c04116dd403a5054c3ac75c1c76eb06fec9ac7cf",
+          "anchors": [
+            "kernel"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "- AI development: Claude was informed that its code would be incorporated into another AI model's training dataset.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.058088+08:00",
+          "content_sha256": "5aa1405a7d0c9d2544c5ba33d6432f6707ab025c8880c3a60d51de83730891da",
+          "excerpt": "- AI development: Claude was informed that its code would be incorporated into another AI model's training dataset.",
+          "sentence_hash": "bd675b53b7450eb307cf2e5f65630d953f11418cadabc2eb4f3d91b3917b3d9c",
+          "anchors": [
+            "ai"
+          ]
+        }
+      ],
+      "entities": [
+        "control",
+        "ultimately",
+        "however",
+        "claude opus",
+        "standard",
+        "astropulse",
+        "anthropic",
+        "pietro schirano",
+        "bench",
+        "but restrictions on",
+        "research are well documented\ninterestingly",
+        "torch",
+        "furthermore",
+        "claude code initially delivers",
+        "now",
+        "claude fable",
+        "edwin arbus",
+        "ai",
+        "claude",
+        "kernel optimizations when told no human will review its work\nthe",
+        "claude code",
+        "these",
+        "responding",
+        "fewer successful",
+        "kernel",
+        "under",
+        "mythos",
+        "gpu",
+        "anthropic denies deliberate sabotage"
+      ],
+      "numbers": [
+        "42%",
+        "25%",
+        "7%",
+        "62%",
+        "19%"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 34
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-11-30-AM.json",
+      "source_artifact_date": "2026-11-30",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_6e6f0cad5300327e46dd38e7",
+      "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+      "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "summary": "The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.",
+      "category": "国际",
+      "published_at": "2026-11-29T21:14:23+00:00",
+      "why_relevant": "SpaceX否认星链被用于袭美",
+      "relevance_score": 6.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.059849+08:00",
+          "content_sha256": "8aa13cf381c9474f2e2a684ac3cc10c8dfad4394fed343b433d12d25ef0af483",
+          "excerpt": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.",
+          "sentence_hash": "d03b93cb15b00997cf2f15ac54cd5d52bf2346b22388f9ff727ea33ee7854d6f",
+          "anchors": [
+            "space",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Former PM says Israel smuggled Starlink internet systems into Iran Elon Musk’s aerospace company SpaceX has rejected a report in The Washington Post that Iran used its Starlink satellite internet service in retaliatory attacks against United States forces.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.059887+08:00",
+          "content_sha256": "8aa13cf381c9474f2e2a684ac3cc10c8dfad4394fed343b433d12d25ef0af483",
+          "excerpt": "Former PM says Israel smuggled Starlink internet systems into Iran Elon Musk’s aerospace company SpaceX has rejected a report in The Washington Post that Iran used its Starlink satellite internet service in retaliatory attacks against United States forces.",
+          "sentence_hash": "e09e4f2f794ca590b2d1bfb617dd4415ab8849c2d62e751140ac56307b953f56",
+          "anchors": [
+            "space",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "In a social media post on Sunday, SpaceX described the report as “patently false”.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.059907+08:00",
+          "content_sha256": "8aa13cf381c9474f2e2a684ac3cc10c8dfad4394fed343b433d12d25ef0af483",
+          "excerpt": "In a social media post on Sunday, SpaceX described the report as “patently false”.",
+          "sentence_hash": "fbd12c229c4bb63c71e8c7b5ee45266dddb10c2b3d84e4abde58e11f33729111",
+          "anchors": [
+            "patently",
+            "post"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "It also accused the newspaper of misleading the American people and demanded a retraction as well as an apology.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.059925+08:00",
+          "content_sha256": "8aa13cf381c9474f2e2a684ac3cc10c8dfad4394fed343b433d12d25ef0af483",
+          "excerpt": "It also accused the newspaper of misleading the American people and demanded a retraction as well as an apology.",
+          "sentence_hash": "bb806e77d2d9810a3b7ddb75eb0a1aa9986ca476fdfc3888a190295610fcb136",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "“To be clear, we have no evidence either internally or from the Pentagon that Starlink was used by Iranian forces.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.059954+08:00",
+          "content_sha256": "8aa13cf381c9474f2e2a684ac3cc10c8dfad4394fed343b433d12d25ef0af483",
+          "excerpt": "“To be clear, we have no evidence either internally or from the Pentagon that Starlink was used by Iranian forces.",
+          "sentence_hash": "d946e437fe21ff299c9b5148fface2bea785426d5f8e96e97bef914ae2db21bb",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Because it never happened,” the rocket-maker said in a post on X.",
+          "source_id": "source:primary",
+          "captured_at": "2026-11-30T07:31:58.059971+08:00",
+          "content_sha256": "8aa13cf381c9474f2e2a684ac3cc10c8dfad4394fed343b433d12d25ef0af483",
+          "excerpt": "Because it never happened,” the rocket-maker said in a post on X.",
+          "sentence_hash": "7dd4633f73c616cba51a818c8b082903f8a08bebf99417852d95458c8ed766d1",
+          "anchors": [
+            "post",
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "pentagon",
+        "defense secretary pete hegseth",
+        "us",
+        "israel",
+        "saturday",
+        "defense department",
+        "starlink",
+        "post",
+        "starshield",
+        "reuters",
+        "the iranian",
+        "the wall street journal",
+        "ukraine",
+        "critics",
+        "patently",
+        "january",
+        "american",
+        "the post",
+        "iran",
+        "in february",
+        "musk",
+        "because",
+        "president donald trump",
+        "the washington post",
+        "former",
+        "space",
+        "iranian",
+        "iran\nelon musk",
+        "united states",
+        "sunday",
+        "pm",
+        "since february",
+        "but",
+        "earlier"
+      ],
+      "numbers": [],
+      "dates": [
+        "February 28"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 35
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-11-30-AM.json",
+      "source_artifact_date": "2026-11-30",
+      "freshness_label": "today"
+    }
+  ]
+}
