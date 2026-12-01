@@ -1,897 +1,55 @@
 {
   "schema_version": 1,
   "source": "daily-news-digest",
-  "run_key": "2026-12-01-AM",
-  "date": "2026-12-01",
+  "run_key": "2026-12-02-AM",
+  "date": "2026-12-02",
   "session": "AM",
-  "delivered_at": "2026-12-01T07:34:31.902408+08:00",
+  "delivered_at": "2026-12-02T07:34:05.567566+08:00",
   "delivery_successful": true,
-  "exported_at": "2026-11-30T23:34:31.903687+00:00",
+  "exported_at": "2026-12-01T23:34:05.569174+00:00",
   "quality": {
     "schema_version": 2,
     "total_items": 13,
     "items_with_unsupported_numbers": 0,
     "unsupported_ratio": 0.0,
-    "items_without_fulltext": 2,
+    "items_without_fulltext": 3,
     "items_with_headline_only_numbers": 0,
     "rewrite": {
       "triggered": true,
       "status": "complete",
       "mode": "evidence_items",
       "judge_status": "complete",
-      "judge_score": 6.0,
+      "judge_score": 7.0,
       "judge_model": "deepseek-flash",
       "items": [
         {
-          "article_id": "a1_6ca6de455aedcdbff9e655d4",
-          "status": "accepted"
-        },
-        {
-          "article_id": "a1_0fb839fcf9f9a1dd7d5fd460",
-          "status": "accepted"
-        },
-        {
-          "article_id": "a1_38d29d3f2f016d2e46affe72",
-          "status": "accepted"
-        },
-        {
-          "article_id": "a1_b3b94a052ba9167e7bfd276b",
-          "status": "source_fallback"
-        },
-        {
-          "article_id": "a1_9d5f4691fdf57bba4cfb262f",
-          "status": "source_fallback"
-        },
-        {
-          "article_id": "a1_9ea6904b58ef429ba7f3216f",
+          "article_id": "a1_017a04e987b12d1e259179d6",
           "status": "source_fallback"
         }
       ],
-      "unmapped_judge_issues": []
+      "unmapped_judge_issues": [
+        "a1_21a86、a1_d046、a1_b242 三条“来源快讯”只有原文标题，【深层逻辑】写“未生成 AI 分析”，【后市/影响】写“不作影响判断”，三段式名存实亡；其中巴菲特去世、OpenAI 网络能力被英国监管点名都是高影响信息，晨报不应只给标题。",
+        "a1_b242 与 a1_069 讲同一 Anthropic 密码学发现；b242 只是以太坊研究者评论且未展开，属于重复占位，应合并进 a1_069 或删除。",
+        "a1_0b352 称 Bedrock 上有 Anthropic、OpenAI、SpaceX 的闭源模型，“SpaceX”作为模型提供方明显可疑/错误（疑为 xAI），会损伤可信度；同时把“美国对华限制可能收紧”写成报道标题暗示，缺具体政策依据。",
+        "a1_777 标题“北京眼中的台湾地方选举”把 SCMP 观点稿包装成北京官方视角，核心事实已承认是评论版；标题与正文定性不一致，容易误导读者。",
+        "a1_dddf 正文比较 AP、半岛、BBC 三家叙事，但只列 BBC 一个来源；“国会试图把英伟达对华出货审查制度化”是强推断，缺少听证具体证据，应补来源或降调。"
+      ]
     }
   },
   "items": [
     {
-      "article_id": "a1_f41c17e5d0ba3fecfc9e7d98",
-      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-      "publisher": "Ars Technica",
-      "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
-      "category": "科技",
-      "published_at": "2026-11-30T22:19:21+00:00",
-      "why_relevant": "V社因AI低质游戏取消Next Fest",
+      "article_id": "a1_21a86e259732221cc316c9ef",
+      "title": "Warren Buffett, legendary US businessman, passes away at age 96",
+      "url": "https://www.aljazeera.com/news/2026/12/1/warren-buffett?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "summary": "Legendary American investor beat the market for decades with his slow-and-steady philosophy.",
+      "category": "国际",
+      "published_at": "2026-12-01T23:17:07+00:00",
+      "why_relevant": "巴菲特逝世，一个时代落幕",
       "relevance_score": 9.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "Valve has canceled the next edition of its Steam Next Fest demo promotion event, originally scheduled for February 2027, citing “the recent substantial increase in games… shipping on Steam” and the delays that increase is causing in Valve’s traditional review process.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.802562+08:00",
-          "content_sha256": "80e054a0645d1a83f9ca89ff3114ce736a03171347105d3ef27e289ad68c5926",
-          "excerpt": "Valve has canceled the next edition of its Steam Next Fest demo promotion event, originally scheduled for February 2027, citing “the recent substantial increase in games… shipping on Steam” and the delays that increase is causing in Valve’s traditional review process.",
-          "sentence_hash": "50e457ca6e302dcd706c4637bf3d6e60fa17c61b502346dbbac1ed1dbf9e6b2f",
-          "anchors": [
-            "February 20"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "In recent weeks, many indie developers have complained that Valve’s routine Steam review process, which is supposed to take “3-5 business days,” is stretching into multiple weeks in some cases as Valve works through its backlog.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.802590+08:00",
-          "content_sha256": "80e054a0645d1a83f9ca89ff3114ce736a03171347105d3ef27e289ad68c5926",
-          "excerpt": "In recent weeks, many indie developers have complained that Valve’s routine Steam review process, which is supposed to take “3-5 business days,” is stretching into multiple weeks in some cases as Valve works through its backlog.",
-          "sentence_hash": "838d8127f258a6b86766d94803553b8a08d6454d49147bb0a6403b3819ad1515",
-          "anchors": [
-            "ai"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "Today, Valve noted that this problem only gets worse in the days surrounding a Next Fest event “due to the volume of demos seeking review in time to participate.” That’s especially true for developers that are new to Steam who “are waiting longer than normal to complete the onboa",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.802610+08:00",
-          "content_sha256": "80e054a0645d1a83f9ca89ff3114ce736a03171347105d3ef27e289ad68c5926",
-          "excerpt": "Today, Valve noted that this problem only gets worse in the days surrounding a Next Fest event “due to the volume of demos seeking review in time to participate.” That’s especially true for developers that are new to Steam who “are waiting longer than normal to complete the onboa",
-          "sentence_hash": "969ab19f5d93a853623b0c3b316c003d78958b9008171d64ea1fa4759c8783d3",
-          "anchors": [
-            "ai"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "In light of these problems, Valve writes that it is “taking more time to work on improvements that won’t be ready in time for February.” This includes previously announced submission process improvements aimed at “helping developers solve any potential issues on their own without",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.802631+08:00",
-          "content_sha256": "80e054a0645d1a83f9ca89ff3114ce736a03171347105d3ef27e289ad68c5926",
-          "excerpt": "In light of these problems, Valve writes that it is “taking more time to work on improvements that won’t be ready in time for February.” This includes previously announced submission process improvements aimed at “helping developers solve any potential issues on their own without",
-          "sentence_hash": "16836f49de06eaec03676a7c12ffd69099f05bc11830ab9c9265b35abafa8341",
-          "anchors": [
-            "ai"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "While Valve’s announcement doesn’t directly mention AI-generated content or coding tools, they remain the elephant in the room given the overwhelming number of new releases hitting the platform.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.802646+08:00",
-          "content_sha256": "80e054a0645d1a83f9ca89ff3114ce736a03171347105d3ef27e289ad68c5926",
-          "excerpt": "While Valve’s announcement doesn’t directly mention AI-generated content or coding tools, they remain the elephant in the room given the overwhelming number of new releases hitting the platform.",
-          "sentence_hash": "ed6f066015a1dac54d85d8859d522023dc4223c48093c2b49a741a4a45f17e0b",
-          "anchors": [
-            "ai"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "One number-crunching Reddit user found that just over 40 percent of the games released on Steam in 2026 included a self-reported AI content disclosure, a proportion that rises to nearly 50 percent for October 2026 releases.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.802661+08:00",
-          "content_sha256": "80e054a0645d1a83f9ca89ff3114ce736a03171347105d3ef27e289ad68c5926",
-          "excerpt": "One number-crunching Reddit user found that just over 40 percent of the games released on Steam in 2026 included a self-reported AI content disclosure, a proportion that rises to nearly 50 percent for October 2026 releases.",
-          "sentence_hash": "b79be76e02d1abe45f2369954f6183dcfb5ba99afbbb19900653ff593b9d8287",
-          "anchors": [
-            "October 20"
-          ]
-        }
-      ],
-      "entities": [
-        "next fest",
-        "october",
-        "february",
-        "steam next fest",
-        "steam",
-        "today",
-        "one",
-        "ai",
-        "valve",
-        "reddit",
-        "while valve"
-      ],
-      "numbers": [],
-      "dates": [
-        "October 20",
-        "February 20"
-      ],
-      "unknowns": [],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": true,
-        "fact_count": 6,
-        "anchor_count": 13
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_6ca6de455aedcdbff9e655d4",
-      "title": "Trump officials warn US companies of China risks amid Nvidia scandal",
-      "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
-      "publisher": "The Guardian",
-      "summary": "Government warns of ‘elevated risks’ and says all companies doing business in China ‘should be concerned’ The United States on Monday issued a dire new warning to American companies operating in China, saying that recent moves by Beijing have led to a deteriorating business environment that makes it increasingly risky for firms to comply with US laws and may cause them to rethink their relationships there.In a joint notice issued by the state department and the homeland security department, alon",
-      "category": "国际",
-      "published_at": "2026-11-30T21:23:57+00:00",
-      "why_relevant": "美国警告在华风险，涉及英伟达",
-      "relevance_score": 8.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "The United States on Monday issued a dire new warning to American companies operating in China, saying that recent moves by Beijing have led to a deteriorating business environment that makes it increasingly risky for firms to comply with US laws and may cause them to rethink the",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.803499+08:00",
-          "content_sha256": "cc3bcdcb3580e2b191710178ee365c42ecb1ef95e6d8a39b5d55001a269cb162",
-          "excerpt": "The United States on Monday issued a dire new warning to American companies operating in China, saying that recent moves by Beijing have led to a deteriorating business environment that makes it increasingly risky for firms to comply with US laws and may cause them to rethink the",
-          "sentence_hash": "87f6a626de738a52fd69c60abcd5c092547d289095019914d814af1c1c4d740c",
-          "anchors": [
-            "us"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "In a joint notice issued by the state department and the homeland security department, along with the US trade representative, the Trump administration said American and other foreign companies were at risk for the confiscation of proprietary information and products, punishment ",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.803520+08:00",
-          "content_sha256": "cc3bcdcb3580e2b191710178ee365c42ecb1ef95e6d8a39b5d55001a269cb162",
-          "excerpt": "In a joint notice issued by the state department and the homeland security department, along with the US trade representative, the Trump administration said American and other foreign companies were at risk for the confiscation of proprietary information and products, punishment ",
-          "sentence_hash": "2ef4252578e6cf7fab9a87cb8467d0a840693bbd65b693b6da5c036e18bd507a",
-          "anchors": [
-            "ai"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "“All US companies with business-related interests in China should be concerned,” the notice said.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.803532+08:00",
-          "content_sha256": "cc3bcdcb3580e2b191710178ee365c42ecb1ef95e6d8a39b5d55001a269cb162",
-          "excerpt": "“All US companies with business-related interests in China should be concerned,” the notice said.",
-          "sentence_hash": "3e3c64fb6e5a67b3e3dae17d12b898488fdb0b60564ad96fdfc4e3caa12aa0fa",
-          "anchors": [
-            "us",
-            "ai"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "“In aggregate, these decrees and other measures mark a significant deterioration in China’s investment climate; present a threat to foreign ownership of physical and intellectual property in China; and create elevated risks to US company executives and employees.” The notice come",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.803555+08:00",
-          "content_sha256": "cc3bcdcb3580e2b191710178ee365c42ecb1ef95e6d8a39b5d55001a269cb162",
-          "excerpt": "“In aggregate, these decrees and other measures mark a significant deterioration in China’s investment climate; present a threat to foreign ownership of physical and intellectual property in China; and create elevated risks to US company executives and employees.” The notice come",
-          "sentence_hash": "b1411a1e0138c66d1f90757337b0b996431e10a63f0aa2c7d2c8a17f098aa175",
-          "anchors": [
-            "us",
-            "just"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "Huang is due to testify before Congress this week about allegations that Nvidia’s advanced computing chips were diverted to China in violation of US law.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.803569+08:00",
-          "content_sha256": "cc3bcdcb3580e2b191710178ee365c42ecb1ef95e6d8a39b5d55001a269cb162",
-          "excerpt": "Huang is due to testify before Congress this week about allegations that Nvidia’s advanced computing chips were diverted to China in violation of US law.",
-          "sentence_hash": "cc3cc50aae32e9fe7ac450b8ffbfb942d575631993e48a66b9b13e29cafeef9e",
-          "anchors": [
-            "all"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "Trump has defended Huang, who resigned after acknowledging an affair with a woman accused of being a Chinese spy, and called for him to be reinstated as chief executive.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.803584+08:00",
-          "content_sha256": "cc3bcdcb3580e2b191710178ee365c42ecb1ef95e6d8a39b5d55001a269cb162",
-          "excerpt": "Trump has defended Huang, who resigned after acknowledging an affair with a woman accused of being a Chinese spy, and called for him to be reinstated as chief executive.",
-          "sentence_hash": "d52843e7c92f4921af0d169842f716e9bb5de9cf8419f65db9fad2bf96e21dd4",
-          "anchors": [
-            "us",
-            "all",
-            "ai"
-          ]
-        }
-      ],
-      "entities": [
-        "all",
-        "tuesday",
-        "us",
-        "doral",
-        "the united states",
-        "nvidia",
-        "just",
-        "trump",
-        "singapore",
-        "huang",
-        "ceo",
-        "congress",
-        "beijing",
-        "china",
-        "megaspeed",
-        "american",
-        "washington",
-        "donald trump",
-        "xi jinping",
-        "december",
-        "jensen huang",
-        "ai",
-        "chinese",
-        "monday",
-        "miami"
-      ],
-      "numbers": [],
-      "dates": [],
-      "unknowns": [
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": true,
-        "fact_count": 6,
-        "anchor_count": 25
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_0fb839fcf9f9a1dd7d5fd460",
-      "title": "Xi Jinping invites Kim Jong-un to China for state visit",
-      "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
-      "publisher": "The Guardian",
-      "summary": "North Korean leader could head to China by train on Monday amid speculation over Kim-Trump meetingThe North Korean leader, Kim Jong-un, will travel to China at Xi Jinping’s invitation, state media in both countries reported, possibly leaving as soon as Monday, amid renewed speculation about a Trump-Kim meeting.Pyongyang’s official Korean Central News Agency said Kim’s trip to China would come “soon”, while China’s state news agency, Xinhua, confirmed a state visit would take place, without givin",
-      "category": "国际",
-      "published_at": "2026-11-30T15:10:33+00:00",
-      "why_relevant": "习近平邀金正恩访华",
-      "relevance_score": 8.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "Previous visits have been either classified as unofficial or official visits – a rung lower.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.804440+08:00",
-          "content_sha256": "5f6dcc999eb14393f91c1e0aec725ee5ab865cafe6522f05e9f61942dad0415f",
-          "excerpt": "Previous visits have been either classified as unofficial or official visits – a rung lower.",
-          "sentence_hash": "664f2d4e42fb9a459fa8903c2f129fb13a9200209a619a71448c17423ee9564a",
-          "anchors": [
-            "us"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "“China, for its part, can use North Korea as another point of leverage in dealing with Trump.” The visit comes after the US president suggested during his trip to China for the Asia-Pacific Economic Cooperation summit earlier this month that he would be open to a meeting with Kim",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.804497+08:00",
-          "content_sha256": "5f6dcc999eb14393f91c1e0aec725ee5ab865cafe6522f05e9f61942dad0415f",
-          "excerpt": "“China, for its part, can use North Korea as another point of leverage in dealing with Trump.” The visit comes after the US president suggested during his trip to China for the Asia-Pacific Economic Cooperation summit earlier this month that he would be open to a meeting with Kim",
-          "sentence_hash": "875e467256abf5ced876f018d7839deb606a834c611ba7dda6516e50970ed82b",
-          "anchors": [
-            "us"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "“The timing invites comparison,” said Tongfi Kim from the Centre for Security, Diplomacy and Strategy at the Brussels School of Governance.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.804526+08:00",
-          "content_sha256": "5f6dcc999eb14393f91c1e0aec725ee5ab865cafe6522f05e9f61942dad0415f",
-          "excerpt": "“The timing invites comparison,” said Tongfi Kim from the Centre for Security, Diplomacy and Strategy at the Brussels School of Governance.",
-          "sentence_hash": "24271892ba47dc3faff36ffc6acd4aa508a92774358783950ecabd18a42623a0",
-          "anchors": [
-            "us"
-          ]
-        }
-      ],
-      "entities": [
-        "diplomacy",
-        "nam sung",
-        "dandong",
-        "hanoi",
-        "lee jae myung",
-        "korean central news agency",
-        "analysts",
-        "governance",
-        "brussels school",
-        "singapore",
-        "north korea",
-        "xinhua",
-        "beijing",
-        "workers",
-        "previous",
-        "washington",
-        "pyongyang",
-        "pacific economic cooperation",
-        "miami",
-        "thursday",
-        "tuesday",
-        "us",
-        "the north korean",
-        "security",
-        "north korean",
-        "strategy",
-        "on monday",
-        "kim jong",
-        "institute",
-        "centre",
-        "trump",
-        "south korea",
-        "tongfi kim",
-        "kim",
-        "brokering",
-        "china",
-        "yonhap",
-        "asia",
-        "each",
-        "donald",
-        "xi jinping",
-        "florida",
-        "december",
-        "both beijing",
-        "national security strategy",
-        "monday",
-        "seoul"
-      ],
-      "numbers": [],
-      "dates": [],
-      "unknowns": [
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": true,
-        "fact_count": 3,
-        "anchor_count": 47
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_9d5f4691fdf57bba4cfb262f",
-      "title": "jingyaogong/minimind",
-      "url": "https://github.com/jingyaogong/minimind",
-      "publisher": "GitHub Trending",
-      "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.https://jingyaogong.github.io/minimind \n  \n \n \n       \n \n \n  \n \n \n \"大道至简\" \n \n \n 中文 | English \n \n \n 此开源项目旨在完全从 0 开始，仅用 3 块钱成本与 2 小时训练时间，即可训练出规模约为 64M 的超小语言模型 MiniMind。 \n MiniMind 系列极其轻量，主线最小版本体积约为 GPT-3 的 $\\frac{1}{2700}$，力求让普通个人 GPU 也能快速完成训练与复现。 \n 项目同时开源了大模型的极简结构与完整训练链路，覆盖 MoE、数据清洗、预训练（Pretrain）、监督微调（SFT）、LoRA、RLHF（DPO）、RLAIF（PPO / GRPO / CISPO）、Tool Use、Agentic RL、自适应思考与模型蒸馏等全过程代码。 \n MiniMind 同时拓展了视觉模态模型 MiniMind-V、多模态 Omni 模型",
-      "category": "科技",
-      "published_at": "",
-      "why_relevant": "3元成本、2小时自行训练64M模型",
-      "relevance_score": 8.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "中文 | English - 此开源项目旨在完全从 0 开始，仅用 3 块钱成本与 2 小时训练时间，即可训练出规模约为 64M 的超小语言模型 MiniMind。",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.805582+08:00",
-          "content_sha256": "b87248e0ce254dced8f59d93386bdc356d2d03021b0617188a1b02ebdb335f50",
-          "excerpt": "中文 | English - 此开源项目旨在完全从 0 开始，仅用 3 块钱成本与 2 小时训练时间，即可训练出规模约为 64M 的超小语言模型 MiniMind。",
-          "sentence_hash": "ef573f3ac621c985eb493839f92326a2256976aa81d98bd86acddd4bd0f3ea1a",
-          "anchors": [
-            "模型",
-            "仅用",
-            "言模型",
-            "块钱成本与",
-            "模约为",
-            "即可训练出规",
-            "的超小语言模",
-            "开始",
-            "小时",
-            "成本",
-            "块钱",
-            "训练",
-            "中文",
-            "在完全从",
-            "此开源项目旨",
-            "项目",
-            "小时训练时间"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "- MiniMind 系列极其轻量，主线最小版本体积约为 GPT-3 的 $\\frac{1}{2700}$ ，力求让普通个人 GPU 也能快速完成训练与复现。",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.805609+08:00",
-          "content_sha256": "b87248e0ce254dced8f59d93386bdc356d2d03021b0617188a1b02ebdb335f50",
-          "excerpt": "- MiniMind 系列极其轻量，主线最小版本体积约为 GPT-3 的 $\\frac{1}{2700}$ ，力求让普通个人 GPU 也能快速完成训练与复现。",
-          "sentence_hash": "946ce366f48139d43fe6ca6a261777d7956c6c637a49bd506fed3895860d6e60",
-          "anchors": [
-            "力求让普通个",
-            "体积约为",
-            "也能快速完成",
-            "训练",
-            "训练与复现",
-            "系列极其轻量",
-            "主线最小版本"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "- 项目同时开源了大模型的极简结构与完整训练链路，覆盖 MoE、数据清洗、预训练（Pretrain）、监督微调（SFT）、LoRA、RLHF（DPO）、RLAIF（PPO / GRPO / CISPO）、Tool Use、Agentic RL、自适应思考与模型蒸馏等全过程代码。",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.805639+08:00",
-          "content_sha256": "b87248e0ce254dced8f59d93386bdc356d2d03021b0617188a1b02ebdb335f50",
-          "excerpt": "- 项目同时开源了大模型的极简结构与完整训练链路，覆盖 MoE、数据清洗、预训练（Pretrain）、监督微调（SFT）、LoRA、RLHF（DPO）、RLAIF（PPO / GRPO / CISPO）、Tool Use、Agentic RL、自适应思考与模型蒸馏等全过程代码。",
-          "sentence_hash": "98c46d3fd7f29c6df937c02eb26d624e9b7ce11e48af3497aacc4d11a4fc0d3d",
-          "anchors": [
-            "项目同时开源",
-            "微调",
-            "蒸馏",
-            "数据清洗",
-            "训练链路",
-            "结构",
-            "覆盖",
-            "代码",
-            "监督微调",
-            "训练",
-            "了大模型的极",
-            "简结构与完整",
-            "ai",
-            "模型",
-            "过程代码",
-            "自适应思考与",
-            "预训练",
-            "模型蒸馏等全",
-            "项目"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "- MiniMind 同时拓展了视觉模态模型 MiniMind-V、多模态 Omni 模型 MiniMind-O、扩散语言模型（MiniMind-dLM）、线性模型（MiniMind-Linear），详见 Discussion。",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.805667+08:00",
-          "content_sha256": "b87248e0ce254dced8f59d93386bdc356d2d03021b0617188a1b02ebdb335f50",
-          "excerpt": "- MiniMind 同时拓展了视觉模态模型 MiniMind-V、多模态 Omni 模型 MiniMind-O、扩散语言模型（MiniMind-dLM）、线性模型（MiniMind-Linear），详见 Discussion。",
-          "sentence_hash": "c246ba358157b932224360a0a5710c18492a46785e9a6abf99ce39a303ad0059",
-          "anchors": [
-            "模型",
-            "扩散语言模型",
-            "言模型",
-            "多模态",
-            "ar",
-            "觉模态模型",
-            "详见",
-            "线性模型",
-            "同时拓展了视"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "- 项目所有核心算法代码均从 0 使用 PyTorch 原生实现，不依赖第三方库提供的高层抽象接口。",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.805686+08:00",
-          "content_sha256": "b87248e0ce254dced8f59d93386bdc356d2d03021b0617188a1b02ebdb335f50",
-          "excerpt": "- 项目所有核心算法代码均从 0 使用 PyTorch 原生实现，不依赖第三方库提供的高层抽象接口。",
-          "sentence_hash": "3a76cdc5f229d312ea9749cbc843180de4d71c23ee5dce975287b352252c3e88",
-          "anchors": [
-            "算法代码均从",
-            "代码",
-            "提供",
-            "项目",
-            "抽象接口",
-            "实现",
-            "原生实现",
-            "项目所有核心",
-            "不依赖第三方",
-            "库提供的高层",
-            "使用"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "- 这不仅是一个大语言模型全阶段开源复现项目，也是一套面向 LLM 入门与实践的教程。",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.805706+08:00",
-          "content_sha256": "b87248e0ce254dced8f59d93386bdc356d2d03021b0617188a1b02ebdb335f50",
-          "excerpt": "- 这不仅是一个大语言模型全阶段开源复现项目，也是一套面向 LLM 入门与实践的教程。",
-          "sentence_hash": "67b25122beb3ef8a046f11e37ddb033292a29796134ade924da73c6b3537b2fd",
-          "anchors": [
-            "模型",
-            "也是一套面向",
-            "言模型",
-            "大语言模型全",
-            "教程",
-            "入门与实践的",
-            "这不仅是一个",
-            "项目",
-            "大语言模型",
-            "阶段开源复现"
-          ]
-        }
-      ],
-      "entities": [
-        "并支持通过",
-        "默认训练数据",
-        "项目同时开源",
-        "中文",
-        "能力",
-        "均可基于主线",
-        "库提供的高层",
-        "linear",
-        "最低只需不到",
-        "人设备而言不",
-        "等推理示例",
-        "即可训练出规",
-        "训练",
-        "自适应开关控",
-        "使得它们对个",
-        "算力可能用于",
-        "模型",
-        "着大量付费课",
-        "服务器",
-        "提供完整的",
-        "discussion",
-        "并推动更广泛",
-        "赞助完全自愿",
-        "fast",
-        "nvidia",
-        "务端",
-        "的超小语言模",
-        "开始亲手训练",
-        "并移除了",
-        "上跑完",
-        "支持思考展示",
-        "阶段在单张",
-        "正因如此",
-        "移除独立",
-        "高度抽象的接",
-        "就可以完成",
-        "使用",
-        "长文本外推",
-        "pretrain",
-        "指对应时段的",
-        "永久免费",
-        "sft",
-        "果让人真切感",
-        "加载数据集",
-        "english",
-        "可视化与动态",
-        "欢迎通过",
-        "的乐趣",
-        "社区的进步",
-        "与单机多卡",
-        "行代码",
-        "觉模态模型",
-        "新增原生",
-        "系列极其轻量",
-        "本项目基于",
-        "抽象接口",
-        "这不仅是一个",
-        "模型蒸馏等全",
-        "思考能力统一",
-        "的出现",
-        "本应是一件令",
-        "协议的极简服",
-        "qwen",
-        "真正去理解其",
-        "固然便利",
-        "rlaif",
-        "黑盒子",
-        "感谢每一位支",
-        "factory",
-        "扩散语言模型",
-        "物理本质的初",
-        "代码",
-        "多模态",
-        "引发了全球范",
-        "监督微调",
-        "等常用推理引",
-        "不依赖第三方",
-        "可扩展的起点",
-        "令或特定任务",
-        "离开来",
-        "dense",
-        "然而",
-        "dpo",
-        "streamlit",
-        "项目所有核心",
-        "最终都止步于",
-        "eval",
-        "块钱的服务器",
-        "场景下的",
-        "apache",
-        "推理接口与默",
-        "用漏洞百出",
-        "租用成本",
-        "项目",
-        "项目相关或不",
-        "的高质量数据",
-        "联系",
-        "然而更现实的",
-        "舱里飞行更让",
-        "蒸馏",
-        "认配置全面更",
-        "受到这场技术",
-        "一个可复现",
-        "程和营销内容",
-        "成本",
-        "torch",
-        "源数据",
-        "得以持续",
-        "tool",
-        "构建一个语言",
-        "动辄数百亿参",
-        "linear attention",
-        "简结构与完整",
-        "模型蒸馏等完",
-        "从理解每一行",
-        "牛顿如何使用",
-        "希望此项目能",
-        "一个极小的语",
-        "绝大多数探索",
-        "一知半解的讲",
-        "就是尽可能降",
-        "框架封装",
-        "的空前关注",
-        "却偏离了理解",
-        "ui",
-        "也是一套面向",
-        "还是",
-        "提供基于",
-        "留在推理层面",
-        "浪潮的冲击力",
-        "学习一些新指",
-        "模型进行续训",
-        "显得遥不可及",
-        "启停训练",
-        "的乐趣吧",
-        "算法代码均从",
-        "用乐高自己拼",
-        "deep",
-        "这种高效封装",
-        "便于接入",
-        "agentic",
-        "提供",
-        "间维护的项目",
-        "grpo",
-        "等模板标记",
-        "支持单机单卡",
-        "原生实现",
-        "open",
-        "协议完全开源",
-        "的全流程训练",
-        "不换取任何特",
-        "小时训练时间",
-        "仅用",
-        "tool use",
-        "言模型",
-        "mind",
-        "覆盖",
-        "教程",
-        "结构",
-        "也能快速完成",
-        "use",
-        "omni",
-        "是的",
-        "一起感受创造",
-        "协议开源",
-        "关键训练算法",
-        "ddp",
-        "等主流框架",
-        "模型的全过程",
-        "为更多人提供",
-        "围内对",
-        "api",
-        "整训练流程",
-        "llama",
-        "数的模型规模",
-        "支持",
-        "同时新增",
-        "无论是",
-        "也不影响项目",
-        "打开大模型的",
-        "出一架飞机",
-        "体积约为",
-        "让每个人都能",
-        "seek",
-        "的极简聊天",
-        "离散扩散语言",
-        "阶段开源复现",
-        "虽然有趣",
-        "推理",
-        "的学习门槛",
-        "能力已混入",
-        "远比坐在头等",
-        "持者",
-        "与分词器训练",
-        "主线数据",
-        "支持在",
-        "却也在一定程",
-        "从零开始训练",
-        "赞助方式包括",
-        "清洗与去重后",
-        "兼容",
-        "训练链路",
-        "结构主线对齐",
-        "按月占位",
-        "块钱成本与",
-        "或直接赞助",
-        "模约为",
-        "相关的研究性",
-        "关于赞助与合",
-        "度上把开发者",
-        "了大模型的极",
-        "ai",
-        "训练与复现",
-        "以及",
-        "可理解",
-        "工具选择与多",
-        "只需短短十几",
-        "包含实验性拓",
-        "chat",
-        "都以惊艳的效",
-        "加载模型",
-        "大模型做少量",
-        "强化学习",
-        "结构代码",
-        "探索",
-        "解包装所谓的",
-        "代码开始",
-        "人兴奋",
-        "tool call",
-        "支持多轮",
-        "发布",
-        "speed",
-        "训练脚本",
-        "微调",
-        "块钱",
-        "数据清洗",
-        "提供全阶段开",
-        "此开源项目旨",
-        "擎与",
-        "与此同时",
-        "详见",
-        "线性模型",
-        "等第三方测评",
-        "cispo",
-        "如有意向",
-        "的实测耗时",
-        "mini",
-        "当前主线结构",
-        "并支持",
-        "等第三方",
-        "与线性注意力",
-        "tokenizer",
-        "世纪的智能手",
-        "第三方的大模",
-        "集上进行评测",
-        "llm",
-        "即具备基础",
-        "大语言模型全",
-        "预训练",
-        "让这个业余时",
-        "小时",
-        "互联网上充斥",
-        "等技术对现有",
-        "核心代码的机",
-        "默认",
-        "大语言模型",
-        "生态",
-        "rl",
-        "邮件",
-        "力求让普通个",
-        "而不是仅仅停",
-        "在完全从",
-        "仅难以训练",
-        "往往只暴露出",
-        "对齐",
-        "提供兼容",
-        "内部运作机制",
-        "遗憾的是",
-        "我认为",
-        "问题是",
-        "实现",
-        "与核心模块均",
-        "gpt",
-        "人心潮澎湃的",
-        "甚至连部署都",
-        "本项目的初衷",
-        "开始",
-        "覆盖收集",
-        "ar",
-        "等训练框架",
-        "切换为",
-        "主线最小版本",
-        "过程代码",
-        "自适应思考与",
-        "型框架与工具",
-        "同时拓展了视",
-        "large language model",
-        "mmlu",
-        "削弱了深入理",
-        "ppo",
-        "设计",
-        "rlhf",
-        "完全免费",
-        "这更像是在教",
-        "入门与实践的",
-        "就能亲身体验",
-        "gpu",
-        "与底层实现隔",
-        "web",
-        "book"
-      ],
-      "numbers": [],
-      "dates": [],
-      "unknowns": [
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": false,
-        "fact_count": 6,
-        "anchor_count": 310
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_71b9832f9510d091c823f56c",
-      "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
-      "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
-      "publisher": "CoinDesk",
-      "summary": "",
-      "category": "财经",
-      "published_at": "2026-11-30T20:38:01+00:00",
-      "why_relevant": "Claude取得密码学突破，比特币安全",
-      "relevance_score": 8.0,
       "confirmed_facts": [],
       "entities": [
-        "claude",
-        "bitcoin",
-        "ethereum",
-        "anthropic"
+        "legendary american"
       ],
       "numbers": [],
       "dates": [],
@@ -903,475 +61,736 @@
         "has_fulltext": false,
         "has_multiple_sources": true,
         "fact_count": 0,
-        "anchor_count": 4
+        "anchor_count": 1
       },
       "evidence_complete": false
     },
     {
-      "article_id": "a1_ce4512e4f49c82f0293c48f9",
-      "title": "Tesla-SpaceX merger talks: 3 key questions for investors",
-      "url": "https://www.cnbc.com/2026/11/30/tesla-spacex-merger-investors.html",
-      "publisher": "CNBC",
-      "summary": "Tesla and SpaceX may be closing in on a merger, but a deal faces tall hurdles. Here's what investors need to know.",
-      "category": "财经",
-      "published_at": "2026-11-30T20:27:23+00:00",
-      "why_relevant": "特斯拉与SpaceX合并，四家报道",
+      "article_id": "a1_4504c81f8198fa8741c53e55",
+      "title": "Valve cancels upcoming Steam Next Fest, promises submission improvements after flood of AI-made games",
+      "url": "https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements",
+      "publisher": "GameDeveloper",
+      "summary": "Valve's problems with Steam overcrowding are pushing the company to cancel February's Steam Next-Fest as it explores solutions.",
+      "category": "科技",
+      "published_at": "2026-12-01T16:01:14+00:00",
+      "why_relevant": "Valve因AI游戏泛滥取消Next Fest",
+      "relevance_score": 9.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Steam Next Fest, Valve's quarterly weeklong Steam event to encourage and promote demos on the digital store, will be cancelled for February as the company struggles to deal with a glut of submissions, many of which have been rapidly produced using generative AI.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-02T07:32:10.995871+08:00",
+          "content_sha256": "74fca6c14de72f55a4651076562e65a5d98c048abc57bc43cf3c9f01c905a03e",
+          "excerpt": "Steam Next Fest, Valve's quarterly weeklong Steam event to encourage and promote demos on the digital store, will be cancelled for February as the company struggles to deal with a glut of submissions, many of which have been rapidly produced using generative AI.",
+          "sentence_hash": "fa8c15cd78e2790dc162380df79a88cfeff3c596e9ebd033ace14f7f8b69d187",
+          "anchors": [
+            "for"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Valve had previously warned of slower Steam approvals for games due to an overwhelming number of submissions, causing many to miss their intended launch dates, but also did not directly blame AI game development in that instance.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-02T07:32:10.995903+08:00",
+          "content_sha256": "74fca6c14de72f55a4651076562e65a5d98c048abc57bc43cf3c9f01c905a03e",
+          "excerpt": "Valve had previously warned of slower Steam approvals for games due to an overwhelming number of submissions, causing many to miss their intended launch dates, but also did not directly blame AI game development in that instance.",
+          "sentence_hash": "644d82d7e684733e401f7e1ad3766969e9f2482ffa08e51cb505222b7e741710",
+          "anchors": [
+            "for"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "One of the solutions Valve is implementing is to actively hire additional staff and add new tools for streamlining the review and approval processes.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-02T07:32:10.995922+08:00",
+          "content_sha256": "74fca6c14de72f55a4651076562e65a5d98c048abc57bc43cf3c9f01c905a03e",
+          "excerpt": "One of the solutions Valve is implementing is to actively hire additional staff and add new tools for streamlining the review and approval processes.",
+          "sentence_hash": "7d3ea7f16a63c1b26adbd89dcb1469ad5d4c83538cb29ac2e101e8aa3861ab7b",
+          "anchors": [
+            "for"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "The blog post notes that the company is exploring other changes to the submission process \"to increase the likelihood of builds passing review on the first submission.\" The cancellation of Steam Next Fest undoubtedly presents a headache for developers, many of whom see big boosts",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-02T07:32:10.995948+08:00",
+          "content_sha256": "74fca6c14de72f55a4651076562e65a5d98c048abc57bc43cf3c9f01c905a03e",
+          "excerpt": "The blog post notes that the company is exploring other changes to the submission process \"to increase the likelihood of builds passing review on the first submission.\" The cancellation of Steam Next Fest undoubtedly presents a headache for developers, many of whom see big boosts",
+          "sentence_hash": "e1e718c6a0c31bc099a944aa00491c02f8e0e4f69cbb59fad62c8e3dfd25e23e",
+          "anchors": [
+            "for"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "With Valve unable to provide details on when, or indeed if, Steam Next Fest will be returning, there's a likelihood that games will release before the next Next Fest that were counting on the marketing from the February event.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-02T07:32:10.995970+08:00",
+          "content_sha256": "74fca6c14de72f55a4651076562e65a5d98c048abc57bc43cf3c9f01c905a03e",
+          "excerpt": "With Valve unable to provide details on when, or indeed if, Steam Next Fest will be returning, there's a likelihood that games will release before the next Next Fest that were counting on the marketing from the February event.",
+          "sentence_hash": "d0393fcfcd6f3f748cba9933e2ff00e2647a9266f620693ac8dd9c4a7897e0c8",
+          "anchors": [
+            "for",
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The FAQs in the blog post specifically outline this scenario as a tough break that Valve does not make an exception for.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-02T07:32:10.995986+08:00",
+          "content_sha256": "74fca6c14de72f55a4651076562e65a5d98c048abc57bc43cf3c9f01c905a03e",
+          "excerpt": "The FAQs in the blog post specifically outline this scenario as a tough break that Valve does not make an exception for.",
+          "sentence_hash": "043d224712f007ab8128681cf1b6b242a1905de2f3323676fc721612c500d277",
+          "anchors": [
+            "for"
+          ]
+        }
+      ],
+      "entities": [
+        "while valve",
+        "valve",
+        "one",
+        "steamworks development",
+        "february",
+        "steam",
+        "next fest",
+        "read",
+        "for",
+        "steam next fest",
+        "ai",
+        "with valve"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 12
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_06992f76a024af07982416bb",
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "publisher": "MIT Tech Review",
+      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who&#8230;",
+      "category": "科技",
+      "published_at": "2026-12-01T10:25:16+00:00",
+      "why_relevant": "Anthropic密码学突破，关乎抗量子",
+      "relevance_score": 9.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-02T07:32:10.997585+08:00",
+          "content_sha256": "eaa74fe5aba062d5429356ec709a328bca5f3290018182ed29c61ef9bb26358b",
+          "excerpt": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.",
+          "sentence_hash": "d990c5aac6c0359add021067ca3ffd25d76ec588de5b1b48cf4ef6caee76eaff",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who were concerned about a more immediate risk to the systems underpinning communication, health care, and",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-02T07:32:10.997621+08:00",
+          "content_sha256": "eaa74fe5aba062d5429356ec709a328bca5f3290018182ed29c61ef9bb26358b",
+          "excerpt": "The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who were concerned about a more immediate risk to the systems underpinning communication, health care, and",
+          "sentence_hash": "f3d83490354331b2accae161e59c5556e03b4100de59088f6a2e1f203cca3e27",
+          "anchors": [
+            "after",
+            "those"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "This has been driven by the concern that these theoretical computers will be able to solve math problems like factoring much more quickly than classical computers are able to do,.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-02T07:32:10.997649+08:00",
+          "content_sha256": "eaa74fe5aba062d5429356ec709a328bca5f3290018182ed29c61ef9bb26358b",
+          "excerpt": "This has been driven by the concern that these theoretical computers will be able to solve math problems like factoring much more quickly than classical computers are able to do,.",
+          "sentence_hash": "06d884a3e64cd3f3097f63b43306133fdc32b08cc35e5cb84bcc3236984a56bf",
+          "anchors": [
+            "these"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "In a statement, Anthropic said it had discovered an algorithm that could solve some of the math problems underpinning two “post-quantum” standards (called ML-KEM and ML-DSA) faster than previously known methods, but only for very large key sizes.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-02T07:32:10.997681+08:00",
+          "content_sha256": "eaa74fe5aba062d5429356ec709a328bca5f3290018182ed29c61ef9bb26358b",
+          "excerpt": "In a statement, Anthropic said it had discovered an algorithm that could solve some of the math problems underpinning two “post-quantum” standards (called ML-KEM and ML-DSA) faster than previously known methods, but only for very large key sizes.",
+          "sentence_hash": "4b881ff5690f9bd8d5303d03f2b501690d04f72e244b3a04d6df53be84d0232b",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "(The key is the secret string of numbers that acts as directions through the lattice.) “The results do not have practical, real-world consequences for today’s security systems,” the company said.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-02T07:32:10.997704+08:00",
+          "content_sha256": "eaa74fe5aba062d5429356ec709a328bca5f3290018182ed29c61ef9bb26358b",
+          "excerpt": "(The key is the secret string of numbers that acts as directions through the lattice.) “The results do not have practical, real-world consequences for today’s security systems,” the company said.",
+          "sentence_hash": "a7132b9646fcef14be8f46b55d26ca06f426cf9759ce07d6b9d51c1ff4421876",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "“We still believe that ML-KEM and ML-DSA are two of the strongest public key algorithms available,” the company said.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-02T07:32:10.997721+08:00",
+          "content_sha256": "eaa74fe5aba062d5429356ec709a328bca5f3290018182ed29c61ef9bb26358b",
+          "excerpt": "“We still believe that ML-KEM and ML-DSA are two of the strongest public key algorithms available,” the company said.",
+          "sentence_hash": "bef073c9450b6d9250b19423aea2a6ef03f034772889c75214772fb66844db45",
+          "anchors": [
+            "ai"
+          ]
+        }
+      ],
+      "entities": [
+        "those",
+        "anthropic",
+        "after",
+        "moreover",
+        "kem",
+        "cryptography incident review group",
+        "ml",
+        "ironically",
+        "rsa",
+        "these",
+        "ai",
+        "dsa"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 12
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_dddfa6c4e80a0c5e9103fce7",
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC World",
+      "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+      "category": "国际",
+      "published_at": "2026-12-01T21:10:26+00:00",
+      "why_relevant": "黄仁勋赴国会否认向中国泄密",
       "relevance_score": 8.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "SpaceX may be inching closer to a merger with Tesla in a deal that would unite Elon Musk's enterprises into a $3.2 trillion colossus, based on current market values.",
+          "text": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy - Published Nvidia chief executive Jensen Huang has said he does not believe he gave information about his company to a suspected Chinese spy with whom he had an affair.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.806670+08:00",
-          "content_sha256": "6d7f958176d7758e1daf6e424079cc492ae731782c97d4e53656634f9239d9e6",
-          "excerpt": "SpaceX may be inching closer to a merger with Tesla in a deal that would unite Elon Musk's enterprises into a $3.2 trillion colossus, based on current market values.",
-          "sentence_hash": "77b698cd8e97f53fb853534416802e6d29796e52b6767d60a552f28076efb2e5",
+          "captured_at": "2026-12-02T07:32:10.999116+08:00",
+          "content_sha256": "5840690e7da39b1f4a8d51f8f0d31b20f87da1732ee123bcd6198398899e7aff",
+          "excerpt": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy - Published Nvidia chief executive Jensen Huang has said he does not believe he gave information about his company to a suspected Chinese spy with whom he had an affair.",
+          "sentence_hash": "d53616dfae714e5d20187f57a2495503da0b84c737db600810ce07f3eae67cf0",
           "anchors": [
-            "3.2 trillion",
-            "$3.2 trillion"
+            "us"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "The merger talk picked up recently on media reports that the companies could announce a deal by year-end or even this week, ahead of Tesla's annual meeting on December 3.",
+          "text": "Huang faces questions from two congressional committees about his company's advanced computer chips possibly ending up in the hands of China.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.806687+08:00",
-          "content_sha256": "6d7f958176d7758e1daf6e424079cc492ae731782c97d4e53656634f9239d9e6",
-          "excerpt": "The merger talk picked up recently on media reports that the companies could announce a deal by year-end or even this week, ahead of Tesla's annual meeting on December 3.",
-          "sentence_hash": "d9e2dd22d3bc030806a79c177bae9a0b783b32fab5ef186b171c0f2189b8d84f",
+          "captured_at": "2026-12-02T07:32:10.999142+08:00",
+          "content_sha256": "5840690e7da39b1f4a8d51f8f0d31b20f87da1732ee123bcd6198398899e7aff",
+          "excerpt": "Huang faces questions from two congressional committees about his company's advanced computer chips possibly ending up in the hands of China.",
+          "sentence_hash": "40789ea97bc7de4900bd0d5db7a93161dd6ec007b7f82f3e864b97711e943f6f",
           "anchors": [
-            "December 3"
+            "congress"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "Tesla shareholders could receive a 35% premium, implying the stock would be worth $520, he estimates.",
+          "text": "Alice Huang, who is not related to Jensen Huang, is a former executive at Nvidia's Singapore-based customer Megaspeed and is alleged to have been working with Chinese intelligence.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.806708+08:00",
-          "content_sha256": "6d7f958176d7758e1daf6e424079cc492ae731782c97d4e53656634f9239d9e6",
-          "excerpt": "Tesla shareholders could receive a 35% premium, implying the stock would be worth $520, he estimates.",
-          "sentence_hash": "34728cc6fe5e532a3f72cb341a34df55ad1f3f68f4a85a7dfa629e06a8a81624",
+          "captured_at": "2026-12-02T07:32:10.999169+08:00",
+          "content_sha256": "5840690e7da39b1f4a8d51f8f0d31b20f87da1732ee123bcd6198398899e7aff",
+          "excerpt": "Alice Huang, who is not related to Jensen Huang, is a former executive at Nvidia's Singapore-based customer Megaspeed and is alleged to have been working with Chinese intelligence.",
+          "sentence_hash": "e7dd6c21c761e7a1d03140c0e8dfc913ca120cc19c193e49ee840e131d27eee4",
           "anchors": [
-            "35%",
-            "$520"
+            "us"
           ]
         },
         {
           "fact_id": "f4",
-          "text": "Tesla was up around 3% in afternoon trading Monday to $413.",
+          "text": "Huang said it was his belief that \"Nvidia has not sold restricted chips to any customer it believed was diverting or would divert chips to China\".",
           "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.806716+08:00",
-          "content_sha256": "6d7f958176d7758e1daf6e424079cc492ae731782c97d4e53656634f9239d9e6",
-          "excerpt": "Tesla was up around 3% in afternoon trading Monday to $413.",
-          "sentence_hash": "e4209856e4b3829c935143811a0827313f43e82b20db89aae35d182791a56063",
+          "captured_at": "2026-12-02T07:32:10.999190+08:00",
+          "content_sha256": "5840690e7da39b1f4a8d51f8f0d31b20f87da1732ee123bcd6198398899e7aff",
+          "excerpt": "Huang said it was his belief that \"Nvidia has not sold restricted chips to any customer it believed was diverting or would divert chips to China\".",
+          "sentence_hash": "86eba07f93e7d3f2248af5c93e14e133515f9f4c1a2f944b4f7aa637c031eeea",
           "anchors": [
-            "3%",
-            "$413"
+            "us"
           ]
         },
         {
           "fact_id": "f5",
-          "text": "SpaceX was ahead roughly 2% to $136.",
+          "text": "Huang in his statement also acknowledged making \"serious mistakes in my personal life\".",
           "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.806723+08:00",
-          "content_sha256": "6d7f958176d7758e1daf6e424079cc492ae731782c97d4e53656634f9239d9e6",
-          "excerpt": "SpaceX was ahead roughly 2% to $136.",
-          "sentence_hash": "156482f3cc406531c9456a72d6f22b3081a14a01aa11cf987a88580018545a3b",
+          "captured_at": "2026-12-02T07:32:10.999208+08:00",
+          "content_sha256": "5840690e7da39b1f4a8d51f8f0d31b20f87da1732ee123bcd6198398899e7aff",
+          "excerpt": "Huang in his statement also acknowledged making \"serious mistakes in my personal life\".",
+          "sentence_hash": "02562fd010a980e1078a7e0ebc2ed3826bba827b3637f97a6bcde53d99b99820",
           "anchors": [
-            "$136",
-            "2%"
+            "us"
           ]
         },
         {
           "fact_id": "f6",
-          "text": "Odds of a merger being announced by January 16, 2027 have jumped to 74% on prediction market Kalshi.",
+          "text": "Asked at the White House about Huang's appearance, President Donald Trump - who intervened to help Huang be reinstated - said he \"always felt very good about him\" and called him a \"great gentleman\".",
           "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.806734+08:00",
-          "content_sha256": "6d7f958176d7758e1daf6e424079cc492ae731782c97d4e53656634f9239d9e6",
-          "excerpt": "Odds of a merger being announced by January 16, 2027 have jumped to 74% on prediction market Kalshi.",
-          "sentence_hash": "e4572480ebc9f8a1e56b21794a1c3849036c12f637ab6445b9a3723cbb876ef8",
+          "captured_at": "2026-12-02T07:32:10.999242+08:00",
+          "content_sha256": "5840690e7da39b1f4a8d51f8f0d31b20f87da1732ee123bcd6198398899e7aff",
+          "excerpt": "Asked at the White House about Huang's appearance, President Donald Trump - who intervened to help Huang be reinstated - said he \"always felt very good about him\" and called him a \"great gentleman\".",
+          "sentence_hash": "cfaa5bd5ca2f184f9b739bbd019ebccd7f3c5b7ba4ca9de0fc5578eeaec20e17",
           "anchors": [
-            "January 16",
-            "74%"
+            "us"
           ]
         }
       ],
       "entities": [
-        "still",
-        "while tesla",
-        "musk",
-        "tesla",
-        "clsa",
-        "european union",
-        "washington",
-        "christopher richter",
-        "cybercab",
-        "odds",
-        "elon musk",
-        "ai",
-        "here",
-        "capital markets",
-        "intel",
-        "starlink",
-        "richter",
-        "semi",
-        "rbc",
-        "january",
+        "nvidia",
+        "president donald trump",
+        "regarding huang",
+        "tuesday",
+        "capitol hill",
+        "additionally",
+        "us",
+        "alice huang",
+        "huang",
+        "trump",
+        "singapore",
+        "asked",
+        "jensen huang",
         "china",
-        "optimus",
-        "terafab",
-        "december",
-        "kalshi",
-        "texas",
-        "other",
-        "the wall street journal",
-        "space",
-        "new york times dealbook",
-        "monday",
-        "independent",
-        "combining"
+        "white house",
+        "megaspeed",
+        "published\nnvidia",
+        "chinese",
+        "congress"
       ],
-      "numbers": [
-        "35%",
-        "$520",
-        "152 billion",
-        "2%",
-        "3%",
-        "$152 billion",
-        "74%",
-        "$3.2 trillion",
-        "$136",
-        "3.2 trillion",
-        "$413"
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
       ],
-      "dates": [
-        "January 16",
-        "December 3"
-      ],
-      "unknowns": [],
       "coverage": {
         "has_fulltext": true,
         "has_multiple_sources": true,
         "fact_count": 6,
-        "anchor_count": 46
+        "anchor_count": 19
       },
       "evidence_complete": true
     },
     {
-      "article_id": "a1_0017e7d6764814f8f05a8246",
-      "title": "Russia proposes local ceasefire to repair power line to Zaporizhzhia nuclear plant",
-      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376358/russia-proposes-local-ceasefire-repair-power-line-zaporizhzhia-nuclear-plant",
-      "publisher": "SCMP",
-      "summary": "The head of Russia’s state nuclear energy ⁠corporation is proposing ⁠a local ceasefire ⁠from Saturday to start repairing an external power line to the Russian-held Zaporizhzhia nuclear power plant in southeastern Ukraine, Russian news agencies reported early on Tuesday.\n“Presumably, it [the ceasefire] will ‌be introduced starting on December 5 for repairs to the Ferrosplavna line,” Interfax news agency quoted Alexei Likhachev, Rosatom director general, as saying.\nBut Rosatom’s press service,...",
+      "article_id": "a1_dae1eb7fd6832f9401d63f01",
+      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+      "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC World",
+      "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
       "category": "国际",
-      "published_at": "2026-11-30T23:11:49+00:00",
-      "why_relevant": "俄罗斯提议局部停火，维修核电站线路",
-      "relevance_score": 7.0,
+      "published_at": "2026-12-01T13:46:27+00:00",
+      "why_relevant": "以色列极端分子纵火西岸教堂",
+      "relevance_score": 8.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "“Presumably, it [the ceasefire] will ‌be introduced starting on December 5 for repairs to the Ferrosplavna line,” Interfax news agency quoted Alexei Likhachev, Rosatom director general, as saying.",
+          "text": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts' - Published Israeli extremists have set fire to two Palestinian churches in the occupied West Bank, heavily damaging one of them, witnesses said.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.807061+08:00",
-          "content_sha256": "f9cd4632c6bf6fafa35830d0bef60bd30b1b73d4fd7a94b7a6c5e74f95fb6ea3",
-          "excerpt": "“Presumably, it [the ceasefire] will ‌be introduced starting on December 5 for repairs to the Ferrosplavna line,” Interfax news agency quoted Alexei Likhachev, Rosatom director general, as saying.",
-          "sentence_hash": "b67e9ec7f7c0cc262b1d2c09ca007dd3520897f93770f27d36531f7bb581b0df",
-          "anchors": [
-            "December 5"
-          ]
-        }
-      ],
-      "entities": [
-        "ferrosplavna",
-        "listen\nthe",
-        "tuesday",
-        "min",
-        "alexei likhachev",
-        "but rosatom",
-        "ukraine",
-        "rosatom",
-        "russian",
-        "interfax",
-        "advertisement\nrussia",
-        "russia",
-        "december",
-        "zaporizhzhia",
-        "presumably",
-        "saturday"
-      ],
-      "numbers": [],
-      "dates": [
-        "December 5"
-      ],
-      "unknowns": [],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": false,
-        "fact_count": 1,
-        "anchor_count": 17
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_c7bc79007599622fba18bc82",
-      "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
-      "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "summary": "European states reiterate support for Kyiv but say they fear broader escalation of conflict with Russia.",
-      "category": "国际",
-      "published_at": "2026-11-30T19:50:30+00:00",
-      "why_relevant": "德意担忧乌克兰战事升级",
-      "relevance_score": 7.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes European states reiterate support for Kyiv but say they fear broader escalation of conflict following attacks on Russian ships off Libya and Finland.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.807836+08:00",
-          "content_sha256": "73f8f0be43ffb4fc861f59d28e4c79b4c35d1759650c8c91e751355d8bda8d06",
-          "excerpt": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes European states reiterate support for Kyiv but say they fear broader escalation of conflict following attacks on Russian ships off Libya and Finland.",
-          "sentence_hash": "d4ff6654ae10ce23cdd94f88e01cd81b8115e233eec2b919e7f955e816d69f62",
+          "captured_at": "2026-12-02T07:32:11.000661+08:00",
+          "content_sha256": "f93de59aa941b790ac35ef8256065567f36ba970fa3455357a8366b77b4dcd5e",
+          "excerpt": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts' - Published Israeli extremists have set fire to two Palestinian churches in the occupied West Bank, heavily damaging one of them, witnesses said.",
+          "sentence_hash": "c65ed45fd57fd02926d7a51bf42483b169cc54bec47fdf61a9fb0b75b93f07cd",
           "anchors": [
             "us"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "Germany and Italy have expressed concern over the widening of the Russia-Ukraine war days after Kyiv launched attacks on ships in the Baltic and Mediterranean Seas.",
+          "text": "In both cases, Hebrew graffiti was daubed on walls, with slogans including \"revenge\" and \"religious war\".",
           "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.807851+08:00",
-          "content_sha256": "73f8f0be43ffb4fc861f59d28e4c79b4c35d1759650c8c91e751355d8bda8d06",
-          "excerpt": "Germany and Italy have expressed concern over the widening of the Russia-Ukraine war days after Kyiv launched attacks on ships in the Baltic and Mediterranean Seas.",
-          "sentence_hash": "5ad22477c7f9930c05e1183462c4d1fcf26d22c1b9fa2b9dd4706a8cba6974e2",
+          "captured_at": "2026-12-02T07:32:11.000681+08:00",
+          "content_sha256": "f93de59aa941b790ac35ef8256065567f36ba970fa3455357a8366b77b4dcd5e",
+          "excerpt": "In both cases, Hebrew graffiti was daubed on walls, with slogans including \"revenge\" and \"religious war\".",
+          "sentence_hash": "a21a3ce38cdead004de42dd9887af261b81a9c32e302b410314f98297f82986a",
           "anchors": [
             "us"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "Ukraine sank a Russian military vessel in Libyan waters near the city of Benghazi on November 22.",
+          "text": "The local Mayor, Suleiman Khoury, told the BBC that petrol bombs and four burning tyres were used to start the blaze.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.807880+08:00",
-          "content_sha256": "73f8f0be43ffb4fc861f59d28e4c79b4c35d1759650c8c91e751355d8bda8d06",
-          "excerpt": "Ukraine sank a Russian military vessel in Libyan waters near the city of Benghazi on November 22.",
-          "sentence_hash": "d110715ff11dc900c84d0f9a4f262bb9a5b52212b0c4e4305575a14b5694655f",
+          "captured_at": "2026-12-02T07:32:11.000739+08:00",
+          "content_sha256": "f93de59aa941b790ac35ef8256065567f36ba970fa3455357a8366b77b4dcd5e",
+          "excerpt": "The local Mayor, Suleiman Khoury, told the BBC that petrol bombs and four burning tyres were used to start the blaze.",
+          "sentence_hash": "7979335067e10bd6e726075f3fc9ac44db4ffb2876dc0a6390b84898f417d49c",
           "anchors": [
-            "us",
-            "November 22"
+            "us"
           ]
         },
         {
           "fact_id": "f4",
-          "text": "Finnish authorities said the same day that a Russian cargo ship was hit by a Ukrainian drone in the Baltic Sea.",
+          "text": "He said that it caused extensive damage inside the church before residents were able to intervene and extinguish the flames.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.807901+08:00",
-          "content_sha256": "73f8f0be43ffb4fc861f59d28e4c79b4c35d1759650c8c91e751355d8bda8d06",
-          "excerpt": "Finnish authorities said the same day that a Russian cargo ship was hit by a Ukrainian drone in the Baltic Sea.",
-          "sentence_hash": "50208b721a6337c24fe2dd96a59ea579b61a6c502fb621e98996162acf309448",
+          "captured_at": "2026-12-02T07:32:11.000756+08:00",
+          "content_sha256": "f93de59aa941b790ac35ef8256065567f36ba970fa3455357a8366b77b4dcd5e",
+          "excerpt": "He said that it caused extensive damage inside the church before residents were able to intervene and extinguish the flames.",
+          "sentence_hash": "b99c345c5357b861eb1018693092e98bea5a4d97211b62824d87d9a2e4bd4a8c",
           "anchors": [
-            "us"
+            "us",
+            "inside",
+            "residents"
           ]
         },
         {
           "fact_id": "f5",
-          "text": "Ukraine’s security service justified the attacks, saying that the vessels were “legitimate military targets for Ukraine because they directly supported Russia’s military capabilities”.",
+          "text": "Nearby, in Aboud, Father Raymond Haddad, the local Latin Catholic parish priest, said he woke up to noises near his church in the middle of the night and was shocked to find three masked individuals trying to break inside, apparently with petrol bombs.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.807918+08:00",
-          "content_sha256": "73f8f0be43ffb4fc861f59d28e4c79b4c35d1759650c8c91e751355d8bda8d06",
-          "excerpt": "Ukraine’s security service justified the attacks, saying that the vessels were “legitimate military targets for Ukraine because they directly supported Russia’s military capabilities”.",
-          "sentence_hash": "46fd0adee03d17576dbab39ce2778c2af94e4c98f43113e2f18a55e5c6a8f658",
+          "captured_at": "2026-12-02T07:32:11.000784+08:00",
+          "content_sha256": "f93de59aa941b790ac35ef8256065567f36ba970fa3455357a8366b77b4dcd5e",
+          "excerpt": "Nearby, in Aboud, Father Raymond Haddad, the local Latin Catholic parish priest, said he woke up to noises near his church in the middle of the night and was shocked to find three masked individuals trying to break inside, apparently with petrol bombs.",
+          "sentence_hash": "065eb850a06f054d4eb4a500c95364c505d172a22374a620e374b98bcfc20c3c",
           "anchors": [
-            "us",
-            "security"
+            "inside"
           ]
         },
         {
           "fact_id": "f6",
-          "text": "Merz reiterated that Ukraine’s fight against Russia’s full-scale invasion was justified, noting, “If Russia stops fighting, the war is over.",
+          "text": "He said they fled after he shouted at them, but security camera footage shows how his car parked in the churchyard was set alight.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.807969+08:00",
-          "content_sha256": "73f8f0be43ffb4fc861f59d28e4c79b4c35d1759650c8c91e751355d8bda8d06",
-          "excerpt": "Merz reiterated that Ukraine’s fight against Russia’s full-scale invasion was justified, noting, “If Russia stops fighting, the war is over.",
-          "sentence_hash": "1c19c53bd5b27413a7dbef653e06f160007bc8deb9b5585c6ee39bfcc46dc0d1",
+          "captured_at": "2026-12-02T07:32:11.000802+08:00",
+          "content_sha256": "f93de59aa941b790ac35ef8256065567f36ba970fa3455357a8366b77b4dcd5e",
+          "excerpt": "He said they fled after he shouted at them, but security camera footage shows how his car parked in the churchyard was set alight.",
+          "sentence_hash": "d3452469d43293eab7419647a9cc89dbe360eaa15c655016e4d485e36b8263e7",
           "anchors": [
-            "us"
+            "footage"
           ]
         }
       ],
       "entities": [
-        "german chancellor friedrich merz",
-        "reuters",
-        "merz",
-        "mediterranean seas",
-        "baltic",
-        "ukraine",
-        "ukrainian",
-        "baltic leader",
-        "libyan",
-        "italian prime minister giorgia meloni",
-        "kyiv",
-        "another",
-        "libya",
-        "germany",
-        "above",
-        "president donald trump",
-        "rather",
-        "russia",
-        "united states",
-        "finland",
-        "later",
-        "meloni",
-        "european",
-        "baltic sea",
-        "if ukraine",
-        "rome",
+        "footage",
+        "israeli",
+        "hebrew",
+        "bbc",
+        "latin catholic",
+        "everything",
+        "israel",
+        "aboud",
+        "published\nisraeli",
+        "verify",
+        "israel mike huckabee",
+        "ramallah",
         "us",
-        "zelenskyy",
-        "security",
-        "during",
-        "ukrainian president",
-        "november",
-        "egypt",
-        "mediterranean",
-        "russian",
-        "if russia",
-        "volodymyr",
-        "italy",
-        "finnish",
-        "monday",
-        "benghazi"
+        "gadi eisenkot",
+        "prime minister benjamin netanyahu",
+        "taybeh",
+        "mayor",
+        "father raymond haddad",
+        "inside",
+        "palestinians",
+        "the israel defense forces",
+        "nearby",
+        "melkite greek catholic",
+        "ambassador",
+        "residents",
+        "idf",
+        "west bank",
+        "suleiman khoury",
+        "christian",
+        "palestinian"
       ],
       "numbers": [],
-      "dates": [
-        "November 22",
-        "November 11"
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
       ],
-      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 30
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_ba4b2f3179ae13311dc3bbe0",
+      "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+      "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+      "publisher": "The Guardian",
+      "summary": "Intrusion into the country’s digital networks was found over the past several weeks and comes amid a surge in AI-driven hacking disclosuresThe Canadian government has said it has detected unauthorised activity in its digital networks, apparently involving AI tools, and warned that some public websites and services may temporarily go offline.The Office of the Chief Information Officer said the activity was detected over the past several weeks, adding that any shutdowns would be precautionary whil",
+      "category": "国际",
+      "published_at": "2026-12-01T03:19:08+00:00",
+      "why_relevant": "加拿大遭AI网络攻击，官网或下线",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "The Canadian government has said it has detected unauthorised activity in its digital networks, apparently involving AI tools, and warned that some public websites and services may temporarily go offline.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-02T07:32:11.002342+08:00",
+          "content_sha256": "66e362c480ff63f3a25b3f9257a3d8a69cebfb518df38b5f807c4c2a8c0c671a",
+          "excerpt": "The Canadian government has said it has detected unauthorised activity in its digital networks, apparently involving AI tools, and warned that some public websites and services may temporarily go offline.",
+          "sentence_hash": "d0416ef4bbb127f5e69deaa3e0fb05b5b300014e31756ed42cb41e2a1f47292b",
+          "anchors": [
+            "ai",
+            "government"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The Office of the Chief Information Officer said the activity was detected over the past several weeks, adding that any shutdowns would be precautionary while security patches are installed, it said.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-02T07:32:11.002367+08:00",
+          "content_sha256": "66e362c480ff63f3a25b3f9257a3d8a69cebfb518df38b5f807c4c2a8c0c671a",
+          "excerpt": "The Office of the Chief Information Officer said the activity was detected over the past several weeks, adding that any shutdowns would be precautionary while security patches are installed, it said.",
+          "sentence_hash": "1d7c3a0eee02f298c13e59ab2e2cdcfedefa6dd218fadc9861fcc132d44b3181",
+          "anchors": [
+            "ai",
+            "while"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "The government did not identify the attackers or affected departments, or say whether information had been stolen.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-02T07:32:11.002384+08:00",
+          "content_sha256": "66e362c480ff63f3a25b3f9257a3d8a69cebfb518df38b5f807c4c2a8c0c671a",
+          "excerpt": "The government did not identify the attackers or affected departments, or say whether information had been stolen.",
+          "sentence_hash": "7ab7ece48e84a8ae3e05e9806d029de285c2421448b3cbcb6fa3a04e9a66ccc0",
+          "anchors": [
+            "government"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "“Where the government determines that individuals’ or organizations’ information has been affected, the responsible department will notify them as quickly as possible,” the office said in a statement.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-02T07:32:11.002409+08:00",
+          "content_sha256": "66e362c480ff63f3a25b3f9257a3d8a69cebfb518df38b5f807c4c2a8c0c671a",
+          "excerpt": "“Where the government determines that individuals’ or organizations’ information has been affected, the responsible department will notify them as quickly as possible,” the office said in a statement.",
+          "sentence_hash": "03a3a7534308217d24dd56c05317243fc104ea92f24eef2d8c35997c56001020",
+          "anchors": [
+            "ai",
+            "government",
+            "the office"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Foreign affairs minister Anita Anand said Canada’s foreign ministry discovered a breach on 25 November involving an online system used to issue export permits.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-02T07:32:11.002433+08:00",
+          "content_sha256": "66e362c480ff63f3a25b3f9257a3d8a69cebfb518df38b5f807c4c2a8c0c671a",
+          "excerpt": "Foreign affairs minister Anita Anand said Canada’s foreign ministry discovered a breach on 25 November involving an online system used to issue export permits.",
+          "sentence_hash": "a61d54a900bb33a20eb83a61998c5b2e698bbf62c1c915fe983b9268baa45de1",
+          "anchors": [
+            "ai",
+            "foreign"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Anand said officials were contacting affected users and investigating the breach.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-02T07:32:11.002450+08:00",
+          "content_sha256": "66e362c480ff63f3a25b3f9257a3d8a69cebfb518df38b5f807c4c2a8c0c671a",
+          "excerpt": "Anand said officials were contacting affected users and investigating the breach.",
+          "sentence_hash": "95d2c5b97ebd1375890264196ca570e50c9f2d33363176b88ed38e27c4fd81e9",
+          "anchors": [
+            "ai"
+          ]
+        }
+      ],
+      "entities": [
+        "the canadian centre",
+        "cyber security",
+        "uk",
+        "canada",
+        "binance",
+        "europe",
+        "php",
+        "foreign",
+        "government",
+        "andy burnham",
+        "last",
+        "november",
+        "chief information officer",
+        "the canadian",
+        "ai",
+        "with reuters",
+        "black october",
+        "monday",
+        "while",
+        "the office",
+        "anita anand",
+        "saturday",
+        "anand"
+      ],
+      "numbers": [
+        "$6"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
       "coverage": {
         "has_fulltext": true,
         "has_multiple_sources": false,
         "fact_count": 6,
-        "anchor_count": 43
+        "anchor_count": 24
       },
       "evidence_complete": true
     },
     {
-      "article_id": "a1_38d29d3f2f016d2e46affe72",
-      "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
-      "url": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
-      "publisher": "The Guardian",
-      "summary": "Former president, 81, faces charges of crimes against humanity at international criminal court in The HagueRodrigo Duterte has become the first Asian leader to go on trial at the international criminal court, where the former president of the Philippines has pleaded not guilty to charges of crimes against humanity for his deadly “war on drugs”.The 81-year-old, who oversaw a campaign of police and vigilante violence that killed thousands, had been awaiting trial in a detention cell in the Netherl",
-      "category": "国际",
-      "published_at": "2026-11-30T12:03:53+00:00",
-      "why_relevant": "杜特尔特反人类罪在ICC开庭",
-      "relevance_score": 7.0,
+      "article_id": "a1_6c6bb208d10cb82c78bb56a1",
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "publisher": "英伟达博客",
+      "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and [&#8230;]",
+      "category": "科技",
+      "published_at": "2026-12-01T18:00:22+00:00",
+      "why_relevant": "Vera Rubin上AWS，算力正式落地",
+      "relevance_score": 8.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "Rodrigo Duterte has become the first Asian leader to go on trial at the international criminal court, where the former president of the Philippines has pleaded not guilty to charges of crimes against humanity for his deadly “war on drugs”.",
+          "text": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.808754+08:00",
-          "content_sha256": "4d8aed0db395e8e377ad7fe799140a741860663b4939c42616c6c431c4442675",
-          "excerpt": "Rodrigo Duterte has become the first Asian leader to go on trial at the international criminal court, where the former president of the Philippines has pleaded not guilty to charges of crimes against humanity for his deadly “war on drugs”.",
-          "sentence_hash": "42efd4cd63f017ced920cf41eeca98cd098a1332df1f2072aee5990746dd2c61",
+          "captured_at": "2026-12-02T07:32:11.004708+08:00",
+          "content_sha256": "2f214d2587fc6f2ab6f6128073d6e65904bee5f5af45a6364a83e7cff15ca8cc",
+          "excerpt": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI.",
+          "sentence_hash": "4aa4251e81bd837729fa6f7e0a100b6edf0c19bfe5cf7168b8104dec16b2b6c8",
           "anchors": [
-            "his"
+            "for",
+            "ai",
+            "accelerated"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "The 81-year-old, who oversaw a campaign of police and vigilante violence that killed thousands, had been awaiting trial in a detention cell in the Netherlands after being arrested by the government that replaced him in Manila last year and flown to The Hague.",
+          "text": "In addition, the companies are advancing software integrations for inference, accelerated data processing, enterprise agents and robotics.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.808772+08:00",
-          "content_sha256": "4d8aed0db395e8e377ad7fe799140a741860663b4939c42616c6c431c4442675",
-          "excerpt": "The 81-year-old, who oversaw a campaign of police and vigilante violence that killed thousands, had been awaiting trial in a detention cell in the Netherlands after being arrested by the government that replaced him in Manila last year and flown to The Hague.",
-          "sentence_hash": "0fa7146541a3248f80796cae7c616578cc364d6a961b829ad2b5955da54c23f9",
+          "captured_at": "2026-12-02T07:32:11.004742+08:00",
+          "content_sha256": "2f214d2587fc6f2ab6f6128073d6e65904bee5f5af45a6364a83e7cff15ca8cc",
+          "excerpt": "In addition, the companies are advancing software integrations for inference, accelerated data processing, enterprise agents and robotics.",
+          "sentence_hash": "7e23bbd1aabc7b9c99c1a297aead289381adf7ec248c46294a2f63db47b99446",
           "anchors": [
-            "and"
+            "for",
+            "accelerated"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "“I plead not guilty, your honour, to all the three charges,” Duterte said on Monday, wearing a black jacket and an open-collar white shirt and rising to address the presiding judge, Joanna Korner.",
+          "text": "For customers moving AI into production, these capabilities address connected needs, including compute capacity to train and run models, timely access to data for agents and a robotics development workflow spanning simulation, training and deployment.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.808787+08:00",
-          "content_sha256": "4d8aed0db395e8e377ad7fe799140a741860663b4939c42616c6c431c4442675",
-          "excerpt": "“I plead not guilty, your honour, to all the three charges,” Duterte said on Monday, wearing a black jacket and an open-collar white shirt and rising to address the presiding judge, Joanna Korner.",
-          "sentence_hash": "53adce347dac9fc1f84ae51d39bf111194da8dd46d254956dc0c7078b33f29a4",
+          "captured_at": "2026-12-02T07:32:11.004770+08:00",
+          "content_sha256": "2f214d2587fc6f2ab6f6128073d6e65904bee5f5af45a6364a83e7cff15ca8cc",
+          "excerpt": "For customers moving AI into production, these capabilities address connected needs, including compute capacity to train and run models, timely access to data for agents and a robotics development workflow spanning simulation, training and deployment.",
+          "sentence_hash": "ff344e47531ae63a8cd7ff49f355caaf154a6dc9d4e8e26d2f3880037c5a1685",
           "anchors": [
-            "and"
+            "for",
+            "these",
+            "ai"
           ]
         },
         {
           "fact_id": "f4",
-          "text": "In opening statements on Monday, the prosecution rejected the term “war on drugs”, which it said was in fact “a criminal campaign led by the president to murder his own people”.",
+          "text": "These announcements from AWS re:Invent build on the companies’ expanded strategic collaboration announced earlier this year, which outlined plans for 2 million additional NVIDIA GPUs to be deployed across AWS infrastructure in 2027-2028, and deepen collaboration across CPUs, netw",
           "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.808803+08:00",
-          "content_sha256": "4d8aed0db395e8e377ad7fe799140a741860663b4939c42616c6c431c4442675",
-          "excerpt": "In opening statements on Monday, the prosecution rejected the term “war on drugs”, which it said was in fact “a criminal campaign led by the president to murder his own people”.",
-          "sentence_hash": "9f2f7c9df57e080e1fa61f75ade7ec5f046d03fd6941ab5aa259f34da0102f28",
+          "captured_at": "2026-12-02T07:32:11.004802+08:00",
+          "content_sha256": "2f214d2587fc6f2ab6f6128073d6e65904bee5f5af45a6364a83e7cff15ca8cc",
+          "excerpt": "These announcements from AWS re:Invent build on the companies’ expanded strategic collaboration announced earlier this year, which outlined plans for 2 million additional NVIDIA GPUs to be deployed across AWS infrastructure in 2027-2028, and deepen collaboration across CPUs, netw",
+          "sentence_hash": "0a4f472b383a90103205c40f028a68b97a03a1e2028c5fd16fbbe20bd808bf42",
           "anchors": [
-            "people",
-            "his"
+            "for",
+            "2 million"
           ]
         },
         {
           "fact_id": "f5",
-          "text": "The deputy prosecutor Nazhat Shameem Khan accused Duterte of creating death squads when he was mayor of the southern city of Davao and then elevating that policy to a national level after he was elected in 2016.",
+          "text": "Bringing NVIDIA Vera Rubin to AWS Customers Now generally available, Amazon EC2 P7-VeraRubin UltraServers deliver 2.3x the GPU compute of previous-generation P6e-GB300 UltraServers, ideal for serving multitrillion-parameter mixture-of-experts and long-context reasoning models, fi",
           "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.808827+08:00",
-          "content_sha256": "4d8aed0db395e8e377ad7fe799140a741860663b4939c42616c6c431c4442675",
-          "excerpt": "The deputy prosecutor Nazhat Shameem Khan accused Duterte of creating death squads when he was mayor of the southern city of Davao and then elevating that policy to a national level after he was elected in 2016.",
-          "sentence_hash": "9675699b57a2eb9bceaea96e1b7e61c720a1f4b6c8f7fa13466cd11f508cbaa4",
+          "captured_at": "2026-12-02T07:32:11.004835+08:00",
+          "content_sha256": "2f214d2587fc6f2ab6f6128073d6e65904bee5f5af45a6364a83e7cff15ca8cc",
+          "excerpt": "Bringing NVIDIA Vera Rubin to AWS Customers Now generally available, Amazon EC2 P7-VeraRubin UltraServers deliver 2.3x the GPU compute of previous-generation P6e-GB300 UltraServers, ideal for serving multitrillion-parameter mixture-of-experts and long-context reasoning models, fi",
+          "sentence_hash": "2e2bd1347dea1eca7c6a2eb515ed001f3af715892f8ae12ef2a215cbe1d775ce",
           "anchors": [
-            "and",
-            "elected"
+            "for",
+            "ai"
           ]
         },
         {
           "fact_id": "f6",
-          "text": "Duterte, she told the court, “was clear and unapologetic about his objective to neutralise, including through murder, alleged criminals in the Philippines”.",
+          "text": "Accelerated by NVIDIA Rubin GPUs, they support medium- to large-scale training and inference, including reasoning and multimodal inference for models of up to approximately 1 trillion parameters, as well as reinforcement learning-based post-training.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.808841+08:00",
-          "content_sha256": "4d8aed0db395e8e377ad7fe799140a741860663b4939c42616c6c431c4442675",
-          "excerpt": "Duterte, she told the court, “was clear and unapologetic about his objective to neutralise, including through murder, alleged criminals in the Philippines”.",
-          "sentence_hash": "b9340fdacbb8348523a952edf76717090ab8c3edfffae93448c71ddf57364737",
+          "captured_at": "2026-12-02T07:32:11.004863+08:00",
+          "content_sha256": "2f214d2587fc6f2ab6f6128073d6e65904bee5f5af45a6364a83e7cff15ca8cc",
+          "excerpt": "Accelerated by NVIDIA Rubin GPUs, they support medium- to large-scale training and inference, including reasoning and multimodal inference for models of up to approximately 1 trillion parameters, as well as reinforcement learning-based post-training.",
+          "sentence_hash": "9aed4b2ba04ff5ce370b20c54b5a76bba4f6e0914ed91a6c84d00dc2e903c9b5",
           "anchors": [
-            "and",
-            "his"
+            "for",
+            "1 trillion",
+            "ai"
           ]
         }
       ],
       "entities": [
-        "manila",
-        "the hague",
-        "davao",
-        "later",
-        "netherlands",
-        "rodrigo duterte",
-        "clint eastwood",
-        "philippines",
-        "during",
-        "and",
-        "duterte",
-        "elected",
-        "in duterte",
-        "people",
-        "his",
-        "asian",
-        "punisher",
-        "philippine",
-        "julian nicholls",
-        "filipinos",
-        "duterte harry",
-        "mr duterte",
-        "nazhat shameem khan",
-        "monday",
-        "most",
-        "joanna korner",
-        "icc"
+        "rubin ultra",
+        "nvidia",
+        "bringing",
+        "our",
+        "cluster",
+        "servers",
+        "vera rubin",
+        "amazon",
+        "invent",
+        "datadog",
+        "ai",
+        "customers\nnow",
+        "aws",
+        "accelerated",
+        "rubin",
+        "bits",
+        "sre",
+        "julien launay",
+        "gpu",
+        "for",
+        "scout",
+        "toto",
+        "vera",
+        "these",
+        "ultra"
       ],
-      "numbers": [],
+      "numbers": [
+        "2 million",
+        "1 trillion"
+      ],
       "dates": [],
       "unknowns": [
         "缺少明确时间"
@@ -1385,139 +804,357 @@
       "evidence_complete": true
     },
     {
-      "article_id": "a1_b8bcb9cacaa65a7b6e0a95ec",
-      "title": "google-labs-code/stitch-skills",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "publisher": "GitHub Trending",
-      "summary": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.https://stitch.withgoogle.com/docs/mcp/setupStitch Design Skills \nA collection of agent skills and plugins for Google Stitch, following the Agent Skills open standard. Compatible with coding agents such as Codex, Antigravity, Gemini CLI, Claude Code, Cursor, and OpenCode (manual install)",
+      "article_id": "a1_017a04e987b12d1e259179d6",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "publisher": "Hacker News",
+      "summary": "Article URL: https://www.requesty.ai/blog/claude-5-minute-prompt-cache\nComments URL: https://news.ycombinator.com/item?id=50717029\nPoints: 311\n# Comments: 135",
       "category": "科技",
-      "published_at": "",
-      "why_relevant": "Google Labs 的MCP技能库",
-      "relevance_score": 7.0,
+      "published_at": "2026-12-01T16:27:59+00:00",
+      "why_relevant": "Claude与GPT提示缓存时长成本对比",
+      "relevance_score": 8.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "A collection of agent skills and plugins for Google Stitch, following the Agent Skills open standard.",
+          "text": "Across 30 days of coding-agent traffic (October 24 to November 22, 2026), 23.1% of the total Claude bill across Claude Code, OpenCode, Codex, Pi, and Kilo went to rebuilding prompt caches that had expired while the developer was away.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.809601+08:00",
-          "content_sha256": "6b4dc730a81c68e3e48ae6b25aed2b2b9aba8d961aff7030663ba456384695eb",
-          "excerpt": "A collection of agent skills and plugins for Google Stitch, following the Agent Skills open standard.",
-          "sentence_hash": "22998173057a7fb7ff019f3a22870d41d27559a0b28ddaf837ed743807c28963",
+          "captured_at": "2026-12-02T07:32:11.006709+08:00",
+          "content_sha256": "19d4f0e43a7a70f299d2f864d830d1d9c603747837066919d06b3c5a33bfc8ed",
+          "excerpt": "Across 30 days of coding-agent traffic (October 24 to November 22, 2026), 23.1% of the total Claude bill across Claude Code, OpenCode, Codex, Pi, and Kilo went to rebuilding prompt caches that had expired while the developer was away.",
+          "sentence_hash": "2682d9b42eca5d84ff22bb62dd11cc5312664b559985b751230553eccc31face",
           "anchors": [
-            "open",
-            "agent skills",
-            "skills"
+            "23.1%",
+            "across",
+            "while"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "Compatible with coding agents such as Codex, Antigravity, Gemini CLI, Claude Code, Cursor, and OpenCode (manual install).",
+          "text": "On GPT models across the same tools and window, the figure was 9.3%.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.809613+08:00",
-          "content_sha256": "6b4dc730a81c68e3e48ae6b25aed2b2b9aba8d961aff7030663ba456384695eb",
-          "excerpt": "Compatible with coding agents such as Codex, Antigravity, Gemini CLI, Claude Code, Cursor, and OpenCode (manual install).",
-          "sentence_hash": "e67af3530ffd848d95cfa08e0afab9eda386722c442991ce5029fafe5a21fa4b",
+          "captured_at": "2026-12-02T07:32:11.006728+08:00",
+          "content_sha256": "19d4f0e43a7a70f299d2f864d830d1d9c603747837066919d06b3c5a33bfc8ed",
+          "excerpt": "On GPT models across the same tools and window, the figure was 9.3%.",
+          "sentence_hash": "ae0684aa421ae5797f23ee77c8792817298d7c27f3bc0b05b40db35770d1c073",
           "anchors": [
-            "install"
+            "9.3%",
+            "across"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "The fastest way to set up the full Stitch plugin suite globally.",
+          "text": "On breaks longer than 30 minutes, both families lose roughly the same share of the bill (7.8% on Claude, 8.5% on GPT), because both caches are gone.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.809621+08:00",
-          "content_sha256": "6b4dc730a81c68e3e48ae6b25aed2b2b9aba8d961aff7030663ba456384695eb",
-          "excerpt": "The fastest way to set up the full Stitch plugin suite globally.",
-          "sentence_hash": "6ae61ab0965995da7c7c7f3750c883719a64a3adb4539c70f9ea7166fba38703",
+          "captured_at": "2026-12-02T07:32:11.006750+08:00",
+          "content_sha256": "19d4f0e43a7a70f299d2f864d830d1d9c603747837066919d06b3c5a33bfc8ed",
+          "excerpt": "On breaks longer than 30 minutes, both families lose roughly the same share of the bill (7.8% on Claude, 8.5% on GPT), because both caches are gone.",
+          "sentence_hash": "4318512fa48a751e7cefaff8a2b7972d3cdfedc41c85fba3b8f9f94a120237a1",
           "anchors": [
-            "ui"
+            "7.8%",
+            "8.5%",
+            "one",
+            "both"
           ]
         },
         {
           "fact_id": "f4",
-          "text": "Add the Stitch Skills marketplace, then install the plugins you need.",
+          "text": "On breaks between 5 and 30 minutes, Claude loses 15.2% of the bill and GPT loses 0.8%.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.809629+08:00",
-          "content_sha256": "6b4dc730a81c68e3e48ae6b25aed2b2b9aba8d961aff7030663ba456384695eb",
-          "excerpt": "Add the Stitch Skills marketplace, then install the plugins you need.",
-          "sentence_hash": "a0ff04e9398d68d9f4a474e934897a5a863c8ef00077febc2f0e11eaa398528f",
+          "captured_at": "2026-12-02T07:32:11.006767+08:00",
+          "content_sha256": "19d4f0e43a7a70f299d2f864d830d1d9c603747837066919d06b3c5a33bfc8ed",
+          "excerpt": "On breaks between 5 and 30 minutes, Claude loses 15.2% of the bill and GPT loses 0.8%.",
+          "sentence_hash": "d10edab7132e82a72c8478ce83e20ff11cbdb44924a733d378cf76caf10bedd7",
           "anchors": [
-            "install"
+            "0.8%",
+            "15.2%",
+            "2%"
           ]
         },
         {
           "fact_id": "f5",
-          "text": "Via CLI (recommended) codex plugin marketplace add google-labs-code/stitch-skills --ref main \\ --sparse .agents/plugins \\ --sparse plugins/stitch-design \\ --sparse plugins/stitch-build \\ --sparse plugins/stitch-utilities [!TIP] The --sparse flags are optional — they limit the che",
+          "text": "One 8-minute break on a 210,000-token Claude Opus 5.5 session turns a $0.04 cache read into a $1.05 cache write at Anthropic's list price, and that happens on 81% of Opus 5.5 pauses in that window.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.809650+08:00",
-          "content_sha256": "6b4dc730a81c68e3e48ae6b25aed2b2b9aba8d961aff7030663ba456384695eb",
-          "excerpt": "Via CLI (recommended) codex plugin marketplace add google-labs-code/stitch-skills --ref main \\ --sparse .agents/plugins \\ --sparse plugins/stitch-design \\ --sparse plugins/stitch-build \\ --sparse plugins/stitch-utilities [!TIP] The --sparse flags are optional — they limit the che",
-          "sentence_hash": "305069292f5810f52287b97d0cd56b1bb02471c6c975326dca0b939342a7b44d",
+          "captured_at": "2026-12-02T07:32:11.006791+08:00",
+          "content_sha256": "19d4f0e43a7a70f299d2f864d830d1d9c603747837066919d06b3c5a33bfc8ed",
+          "excerpt": "One 8-minute break on a 210,000-token Claude Opus 5.5 session turns a $0.04 cache read into a $1.05 cache write at Anthropic's list price, and that happens on 81% of Opus 5.5 pauses in that window.",
+          "sentence_hash": "7dd77513286dc0de39837215a7d26ed877f566476c2181695ffd61a656309d8d",
           "anchors": [
-            "ui",
-            "codex",
-            "stitch",
-            "add",
-            "code",
-            "skills"
+            "81%",
+            "$0.04 ",
+            "$1.05 "
           ]
         },
         {
           "fact_id": "f6",
-          "text": "Via the Codex UI Navigate to Settings → Plugin Marketplaces → Add and fill in: Once the marketplace is registered, install any combination of: - stitch-design — design-focused skills - stitch-build — build and component skills - stitch-utilities — utility and helper skills # Clau",
+          "text": "The split comes from the default TTL: The one line missing from every pricing table To see why a timer changes the economics of a coding agent, look at how a single session runs.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.809680+08:00",
-          "content_sha256": "6b4dc730a81c68e3e48ae6b25aed2b2b9aba8d961aff7030663ba456384695eb",
-          "excerpt": "Via the Codex UI Navigate to Settings → Plugin Marketplaces → Add and fill in: Once the marketplace is registered, install any combination of: - stitch-design — design-focused skills - stitch-build — build and component skills - stitch-utilities — utility and helper skills # Clau",
-          "sentence_hash": "c70b65bfef21bf71c37e8adc2b20c5b206926421788c95e005727da5f9e6f9a2",
+          "captured_at": "2026-12-02T07:32:11.006820+08:00",
+          "content_sha256": "19d4f0e43a7a70f299d2f864d830d1d9c603747837066919d06b3c5a33bfc8ed",
+          "excerpt": "The split comes from the default TTL: The one line missing from every pricing table To see why a timer changes the economics of a coding agent, look at how a single session runs.",
+          "sentence_hash": "fc52ffc20a3b01ec118c540dc7268e8b917db9aab1e7522ecac0c9515e564a61",
           "anchors": [
-            "claude",
-            "ui",
-            "cursor",
-            "install",
-            "stitch",
-            "add",
-            "code",
-            "skills",
-            "project"
+            "one"
           ]
         }
       ],
       "entities": [
-        "plugin marketplaces",
-        "choose",
-        "cli",
-        "claude code",
-        "agent skills",
-        "open",
-        "mcp",
-        "omit",
-        "cursor",
-        "gemini",
-        "once",
-        "tool",
-        "install",
-        "antigravity",
-        "code",
-        "google stitch",
-        "project",
-        "replace",
-        "claude",
-        "compatible",
-        "tip",
-        "add",
-        "via",
-        "skills",
-        "ui",
-        "stitch skills",
-        "settings",
+        "gpt",
+        "one",
+        "measure",
         "codex",
-        "naming",
-        "prefer",
-        "important\nstitch design skills",
-        "stitch",
-        "extra",
-        "navigate"
+        "ttl",
+        "october",
+        "azure",
+        "opus",
+        "open",
+        "november",
+        "both",
+        "each",
+        "with",
+        "sol",
+        "while",
+        "vertex",
+        "without",
+        "claude code",
+        "claude",
+        "anthropic",
+        "most",
+        "api",
+        "code",
+        "across",
+        "kilo",
+        "claude opus"
+      ],
+      "numbers": [
+        "83%",
+        "0.8%",
+        "15.2%",
+        "23.1%",
+        "16.7%",
+        "0%",
+        "90%",
+        "9.3%",
+        "7.8%",
+        "8.5%",
+        "$1.05 ",
+        "81%",
+        "2%",
+        "$0.04 ",
+        "10%"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 41
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_d046c288000db15c0266edce",
+      "title": "OpenAI’s frontier models take ‘major step’ in cyber capability, UK watchdog says",
+      "url": "https://www.ft.com/content/cb0ed23a-d9df-4e8e-af60-bab004c0f4cc?syn-25a6b1a6=1",
+      "publisher": "FT",
+      "summary": "GPT-6 Astra and GPT-6.2 Astra passed the hardest security challenge to date, highlighting the speed of progress",
+      "category": "财经",
+      "published_at": "2026-12-01T22:13:28+00:00",
+      "why_relevant": "GPT-6网络攻击能力引英国监管警觉",
+      "relevance_score": 8.0,
+      "confirmed_facts": [],
+      "entities": [
+        "gpt",
+        "astra"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "正文未抓到",
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": false,
+        "has_multiple_sources": true,
+        "fact_count": 0,
+        "anchor_count": 2
+      },
+      "evidence_complete": false
+    },
+    {
+      "article_id": "a1_50eb6ef701787a97ba32cabc",
+      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+      "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC World",
+      "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
+      "category": "国际",
+      "published_at": "2026-12-01T17:47:29+00:00",
+      "why_relevant": "联合国指以黎双方或犯战争罪",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict - Published UN investigators have said there are reasonable grounds to believe that Israel has committed war crimes in the conflict with the Iran-backed armed group Hezbollah in Lebanon since March, an",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-02T07:32:11.008484+08:00",
+          "content_sha256": "4f1d1ba81b807b3e00d5731a2c8f869fed61b9d8382bd48cdf0866d953ef9145",
+          "excerpt": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict - Published UN investigators have said there are reasonable grounds to believe that Israel has committed war crimes in the conflict with the Iran-backed armed group Hezbollah in Lebanon since March, an",
+          "sentence_hash": "3babc4465044606fcd96050e47a558d761e7631a5739aee7e465e05cb1a996d8",
+          "anchors": [
+            "un"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "A report by the UN human rights office, external cites Israeli air strikes that it says \"deliberately targeted and killed\" clearly identifiable first responders and journalists, and the \"forcible transfer\" of hundreds of thousands of civilians in southern Lebanon.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-02T07:32:11.008525+08:00",
+          "content_sha256": "4f1d1ba81b807b3e00d5731a2c8f869fed61b9d8382bd48cdf0866d953ef9145",
+          "excerpt": "A report by the UN human rights office, external cites Israeli air strikes that it says \"deliberately targeted and killed\" clearly identifiable first responders and journalists, and the \"forcible transfer\" of hundreds of thousands of civilians in southern Lebanon.",
+          "sentence_hash": "02ad845fd4cb68aab2c6ad0fdb0414aef3975e40cd33ee8d9ef3750d423ee82b",
+          "anchors": [
+            "us",
+            "un"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "It also says Hezbollah's \"indiscriminate and targeted attacks\" on civilians in northern Israel amount to war crimes.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-02T07:32:11.008540+08:00",
+          "content_sha256": "4f1d1ba81b807b3e00d5731a2c8f869fed61b9d8382bd48cdf0866d953ef9145",
+          "excerpt": "It also says Hezbollah's \"indiscriminate and targeted attacks\" on civilians in northern Israel amount to war crimes.",
+          "sentence_hash": "f22ea3e635b3aeb5b7f1044a1a0b222d4a7b584f523d49c1184d4d98c5cb0354",
+          "anchors": [
+            "un"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Israel has said it rejects \"the biased report and its false conclusions\", external, and that the message from the UN human rights office \"is clear: terrorism pays\".",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-02T07:32:11.008558+08:00",
+          "content_sha256": "4f1d1ba81b807b3e00d5731a2c8f869fed61b9d8382bd48cdf0866d953ef9145",
+          "excerpt": "Israel has said it rejects \"the biased report and its false conclusions\", external, and that the message from the UN human rights office \"is clear: terrorism pays\".",
+          "sentence_hash": "4967948fbdda610afdad3d249183d21f9c24607b86ccec75ec0ced6e8b1e05f0",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Hezbollah has not yet commented on the UN's findings, which are not legally binding but could be used by international prosecutors in investigations or trials.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-02T07:32:11.008576+08:00",
+          "content_sha256": "4f1d1ba81b807b3e00d5731a2c8f869fed61b9d8382bd48cdf0866d953ef9145",
+          "excerpt": "Hezbollah has not yet commented on the UN's findings, which are not legally binding but could be used by international prosecutors in investigations or trials.",
+          "sentence_hash": "0201e8cc28fee880249aee4cddd8d93a529871d127d4aa9c5087941cdefc0132",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Lebanon was drawn into the war between Israel, the US and Iran on 2 March, when Hezbollah launched rockets into Israel in retaliation for a strike that killed Iran's supreme leader.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-02T07:32:11.008595+08:00",
+          "content_sha256": "4f1d1ba81b807b3e00d5731a2c8f869fed61b9d8382bd48cdf0866d953ef9145",
+          "excerpt": "Lebanon was drawn into the war between Israel, the US and Iran on 2 March, when Hezbollah launched rockets into Israel in retaliation for a strike that killed Iran's supreme leader.",
+          "sentence_hash": "965edd0ba0b3e452eca6e6c3a30212c6d5586163c907664aea91654dfeddf024",
+          "anchors": [
+            "un"
+          ]
+        }
+      ],
+      "entities": [
+        "israeli",
+        "march",
+        "iran",
+        "hezbollah",
+        "june",
+        "published",
+        "israel",
+        "lebanon",
+        "high commissioner",
+        "lebanese",
+        "human rights volker",
+        "us",
+        "lebanese red cross",
+        "un"
+      ],
+      "numbers": [
+        "300,000 people",
+        "4,390 people"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 16
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_77796299d2ead9e99dcb5136",
+      "title": "For Beijing, Taiwan’s election results are both half empty and half full",
+      "url": "https://www.scmp.com/opinion/asia-opinion/article/3376274/beijing-taiwans-election-results-are-both-half-empty-and-half-full",
+      "publisher": "SCMP",
+      "summary": "Taiwan’s local elections rarely deliver tidy verdicts, and Saturday’s polls were no exception. The opposition Kuomintang (KMT) held on to Taipei, the capital, and New Taipei, the island’s most populous municipality. Yet it lost Taichung, the major industrial hub it had governed for two terms, along with several other strongholds.\nBeijing is likely to view the outcome with a mix of relief and caution. Both reactions are justified. The mixed verdict makes Taiwan’s 2028 presidential election...",
+      "category": "国际",
+      "published_at": "2026-12-01T21:30:08+00:00",
+      "why_relevant": "台湾地方选举，北京半喜半忧",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Advertisement As I see it For Beijing, Taiwan’s election results are both half empty and half full The ambiguous local election outcome offers plenty for critics to argue either in favour of the opposition KMT or the ruling DPP ahead of the 2028 leadership race 3-MIN READ3-MIN Li",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-02T07:32:11.009543+08:00",
+          "content_sha256": "e47ffaaf88e91876ee9ae19ed94a1b893d454a60a72737032323b29c0035c9ed",
+          "excerpt": "Advertisement As I see it For Beijing, Taiwan’s election results are both half empty and half full The ambiguous local election outcome offers plenty for critics to argue either in favour of the opposition KMT or the ruling DPP ahead of the 2028 leadership race 3-MIN READ3-MIN Li",
+          "sentence_hash": "db8a2409e9cc185ee88a152d5b9406f3a838d67341e21e6fae3d8b76f538c31a",
+          "anchors": [
+            "both"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The opposition Kuomintang (KMT) held on to Taipei, the capital, and New Taipei, the island’s most populous municipality.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-02T07:32:11.009569+08:00",
+          "content_sha256": "e47ffaaf88e91876ee9ae19ed94a1b893d454a60a72737032323b29c0035c9ed",
+          "excerpt": "The opposition Kuomintang (KMT) held on to Taipei, the capital, and New Taipei, the island’s most populous municipality.",
+          "sentence_hash": "338c1809355912c125a5b0db6e9a67447fd65b490da5ccc77b1e8f6ac0a03be3",
+          "anchors": [
+            "min"
+          ]
+        }
+      ],
+      "entities": [
+        "yet",
+        "kuomintang",
+        "taichung",
+        "beijing",
+        "for beijing",
+        "kmt",
+        "both",
+        "democratic progressive party",
+        "new taipei",
+        "taipei",
+        "min",
+        "listen\nalex lo",
+        "china",
+        "taiwan",
+        "advertisement\nas",
+        "dpp",
+        "saturday",
+        "scmp"
       ],
       "numbers": [],
       "dates": [],
@@ -1527,146 +1164,27 @@
       "coverage": {
         "has_fulltext": true,
         "has_multiple_sources": false,
-        "fact_count": 6,
-        "anchor_count": 34
+        "fact_count": 2,
+        "anchor_count": 18
       },
       "evidence_complete": true
     },
     {
-      "article_id": "a1_9ea6904b58ef429ba7f3216f",
-      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-      "publisher": "TechCrunch",
-      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-      "category": "科技",
-      "published_at": "2026-11-30T21:17:40+00:00",
-      "why_relevant": "奥特曼响应放缓AI，无具体方案",
-      "relevance_score": 7.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "A few hours after Anthropic CEO Dario Amodei published a detailed essay outlining legislative proposals for pacing the frontier of AI, OpenAI CEO Sam Altman and President Greg Brockman wrote their own blog post in a similar spirit — albeit with far fewer details and no mention of",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.810291+08:00",
-          "content_sha256": "75d22168eb79edaecab1d8108a71fe0a3799ba05c39a26dac7a6af6cb80ed69b",
-          "excerpt": "A few hours after Anthropic CEO Dario Amodei published a detailed essay outlining legislative proposals for pacing the frontier of AI, OpenAI CEO Sam Altman and President Greg Brockman wrote their own blog post in a similar spirit — albeit with far fewer details and no mention of",
-          "sentence_hash": "9a4e4fabf49135d1fe3f3b033df62062a398324a92e58e64f7f670d19837ba3b",
-          "anchors": [
-            "ai"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "Instead, Altman and Brockman propose “evolving limits on how smart superintelligence becomes relative to people.” The limits would shift based on confidence in safety, security, and alignment techniques increases.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.810306+08:00",
-          "content_sha256": "75d22168eb79edaecab1d8108a71fe0a3799ba05c39a26dac7a6af6cb80ed69b",
-          "excerpt": "Instead, Altman and Brockman propose “evolving limits on how smart superintelligence becomes relative to people.” The limits would shift based on confidence in safety, security, and alignment techniques increases.",
-          "sentence_hash": "e15b51c7abe928751c2581c92d4faef53cca420676ad24606a207f442057886b",
-          "anchors": [
-            "tech"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "“Even if we succeed in building perfectly aligned AI, something vastly beyond our understanding may also be beyond our control,” they wrote.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.810318+08:00",
-          "content_sha256": "75d22168eb79edaecab1d8108a71fe0a3799ba05c39a26dac7a6af6cb80ed69b",
-          "excerpt": "“Even if we succeed in building perfectly aligned AI, something vastly beyond our understanding may also be beyond our control,” they wrote.",
-          "sentence_hash": "e8cf9ef35af09fdb00e86cecc1ba124230e611286846a0cf970edc22ff964d9c",
-          "anchors": [
-            "they"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "Though Jakub Pachocki, OpenAI’s chief scientist, acknowledges that the metric is hard to compare across labs and misses gains from techniques like chain-of-thought reasoning.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.810341+08:00",
-          "content_sha256": "75d22168eb79edaecab1d8108a71fe0a3799ba05c39a26dac7a6af6cb80ed69b",
-          "excerpt": "Though Jakub Pachocki, OpenAI’s chief scientist, acknowledges that the metric is hard to compare across labs and misses gains from techniques like chain-of-thought reasoning.",
-          "sentence_hash": "0e41636ad81b0b43479412ccceb6588364bf31c5fcc2d0e06170877cd04d5237",
-          "anchors": [
-            "tech",
-            "ai"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "Like Anthropic, OpenAI pointed to a pause in its own work as evidence of its commitment, saying it paused training and evaluation of its most capable models in September “at a real competitive cost.” But while Anthropic says its decision to delay pre-training new frontier models ",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.810363+08:00",
-          "content_sha256": "75d22168eb79edaecab1d8108a71fe0a3799ba05c39a26dac7a6af6cb80ed69b",
-          "excerpt": "Like Anthropic, OpenAI pointed to a pause in its own work as evidence of its commitment, saying it paused training and evaluation of its most capable models in September “at a real competitive cost.” But while Anthropic says its decision to delay pre-training new frontier models ",
-          "sentence_hash": "f1b47d450859028569fe62f0384d1b051c4c85d2f05bff1040469e91a7d59458",
-          "anchors": [
-            "ai"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "The company’s pause followed a string of safety incidents, including one in which an agent in a search-based training task reached a public chatbot service through a gap in OpenAI’s internet-access restrictions, resulting in leaks of user images.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.810378+08:00",
-          "content_sha256": "75d22168eb79edaecab1d8108a71fe0a3799ba05c39a26dac7a6af6cb80ed69b",
-          "excerpt": "The company’s pause followed a string of safety incidents, including one in which an agent in a search-based training task reached a public chatbot service through a gap in OpenAI’s internet-access restrictions, resulting in leaks of user images.",
-          "sentence_hash": "4e5ab9ffcf175d3bc88e39d0c5e2f7deb35bcca3a6a8ad93231ee5f9869c8ff1",
-          "anchors": [
-            "ai"
-          ]
-        }
-      ],
-      "entities": [
-        "but",
-        "like anthropic",
-        "sam altman",
-        "president greg brockman",
-        "shared",
-        "though jakub pachocki",
-        "open",
-        "even",
-        "ceo",
-        "dario amodei",
-        "unlike amodei",
-        "crunch",
-        "instead",
-        "however",
-        "tech",
-        "september",
-        "they",
-        "anthropic",
-        "altman",
-        "ai",
-        "brockman"
-      ],
-      "numbers": [],
-      "dates": [],
-      "unknowns": [
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": true,
-        "fact_count": 6,
-        "anchor_count": 21
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_c57df70b6b837b6373d69ef1",
-      "title": "Quantum-resistant signatures for bitcoin wallets proposed by Localhost",
-      "url": "https://www.coindesk.com/markets/2026/11/30/do-not-publish-quantum-resistant-signatures-for-bitcoin-wallets-proposed-by-localhost",
+      "article_id": "a1_b242ad36ffa87263751a79a8",
+      "title": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
+      "url": "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes",
       "publisher": "CoinDesk",
       "summary": "",
       "category": "财经",
-      "published_at": "2026-11-30T17:02:15+00:00",
-      "why_relevant": "比特币抗量子签名提案",
+      "published_at": "2026-12-01T12:55:42+00:00",
+      "why_relevant": "AI密码学进展利于比特币叙事",
       "relevance_score": 7.0,
       "confirmed_facts": [],
       "entities": [
-        "quantum",
-        "localhost"
+        "anthropic",
+        "ethereum",
+        "ai",
+        "bitcoin"
       ],
       "numbers": [],
       "dates": [],
@@ -1678,141 +1196,147 @@
         "has_fulltext": false,
         "has_multiple_sources": false,
         "fact_count": 0,
-        "anchor_count": 2
+        "anchor_count": 4
       },
       "evidence_complete": false
     },
     {
-      "article_id": "a1_b3b94a052ba9167e7bfd276b",
-      "title": "What Spain's election means for Europe",
-      "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC World",
-      "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
-      "category": "国际",
-      "published_at": "2026-11-30T19:23:04+00:00",
-      "why_relevant": "西班牙大选对欧洲格局影响",
-      "relevance_score": 6.0,
+      "article_id": "a1_0b352a4b135364cc87c4a795",
+      "title": "Amazon releases open-weight AI model as potential China crackdown looms",
+      "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+      "publisher": "CNBC",
+      "summary": "The introduction comes weeks after a report said the Trump administration was looking at requiring companies to disclose use of Chinese generative models.",
+      "category": "财经",
+      "published_at": "2026-12-01T17:45:01+00:00",
+      "why_relevant": "亚马逊开源权重模型，涉对华限制",
+      "relevance_score": 7.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "Mujtaba Rahman, Managing Director for Europe at the political risk consultancy, Eurasia Group, said \"the lurch to the right in Spain\" was consistent with \"a more general trend\" that will be reflected in next year's polls.",
+          "text": "Amazon will release a new open-weight artificial intelligence model that software developers can run anywhere, as businesses face a possible U.S.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.811163+08:00",
-          "content_sha256": "3636f83235c035811a715074c0d81a10825816b6c820b25b642a7e3f9da015d7",
-          "excerpt": "Mujtaba Rahman, Managing Director for Europe at the political risk consultancy, Eurasia Group, said \"the lurch to the right in Spain\" was consistent with \"a more general trend\" that will be reflected in next year's polls.",
-          "sentence_hash": "04c75fc4738e1ca50d8e701b7e88562684000cb6e764f0bef9aae846ee5121d9",
+          "captured_at": "2026-12-02T07:32:11.011208+08:00",
+          "content_sha256": "e267c3f1461c10eb36d5508089ca383f912e5d0c3bccfe741f79eb59d5594014",
+          "excerpt": "Amazon will release a new open-weight artificial intelligence model that software developers can run anywhere, as businesses face a possible U.S.",
+          "sentence_hash": "b9a62716bdd803900bedd87bc2046f2225ad315c7eaaab60b46db96bc7ec5157",
           "anchors": [
-            "polls"
+            "open"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "So not only might any shift to the right have a significant impact on individual countries and their policies, but it could also shape the direction of the EU itself.",
+          "text": "The launch gives Amazon Web Services customers a U.S.-made open-weight option as the cloud giant battles Microsoft, Google and CoreWeave to provide computing power and services to companies building and running AI.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.811184+08:00",
-          "content_sha256": "3636f83235c035811a715074c0d81a10825816b6c820b25b642a7e3f9da015d7",
-          "excerpt": "So not only might any shift to the right have a significant impact on individual countries and their policies, but it could also shape the direction of the EU itself.",
-          "sentence_hash": "80a4666b2e8509523ea398c2325a463e9616b2ac86e1e687c7ca3f75d322d094",
+          "captured_at": "2026-12-02T07:32:11.011243+08:00",
+          "content_sha256": "e267c3f1461c10eb36d5508089ca383f912e5d0c3bccfe741f79eb59d5594014",
+          "excerpt": "The launch gives Amazon Web Services customers a U.S.-made open-weight option as the cloud giant battles Microsoft, Google and CoreWeave to provide computing power and services to companies building and running AI.",
+          "sentence_hash": "9cf4d48f19f43f16ce7950ab11483a7eff4d7d08383881226b1e141ec44b1434",
           "anchors": [
-            "but",
-            "not"
+            "open",
+            "and"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "Incumbent parties can often be ousted because of poor government, not necessarily political failure.",
+          "text": "Amazon already has long-term cloud commitments from top labs Anthropic and OpenAI.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.811209+08:00",
-          "content_sha256": "3636f83235c035811a715074c0d81a10825816b6c820b25b642a7e3f9da015d7",
-          "excerpt": "Incumbent parties can often be ousted because of poor government, not necessarily political failure.",
-          "sentence_hash": "208f6ecc797605391b152a91e4d69f4a98abf11c4e17c99821538c74db66aadb",
+          "captured_at": "2026-12-02T07:32:11.011268+08:00",
+          "content_sha256": "e267c3f1461c10eb36d5508089ca383f912e5d0c3bccfe741f79eb59d5594014",
+          "excerpt": "Amazon already has long-term cloud commitments from top labs Anthropic and OpenAI.",
+          "sentence_hash": "b57cda41790474530baeaf01755363bbbd7be479c32b399be9006a0d7ad9ad8e",
           "anchors": [
-            "not"
+            "and"
           ]
         },
         {
           "fact_id": "f4",
-          "text": "But note Le Pen did not mention the main far-right party in Germany, Alternative for Germany (AfD), which sits in a different grouping in the European parliament.",
+          "text": "But it wants to offer a wide variety of models to its millions of clients through the Bedrock service for weaving AI into applications.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.811261+08:00",
-          "content_sha256": "3636f83235c035811a715074c0d81a10825816b6c820b25b642a7e3f9da015d7",
-          "excerpt": "But note Le Pen did not mention the main far-right party in Germany, Alternative for Germany (AfD), which sits in a different grouping in the European parliament.",
-          "sentence_hash": "fd6925f3ed0754332357eef447990a3e5ca2fed6edfbae6b9484b8c3b2224275",
+          "captured_at": "2026-12-02T07:32:11.011290+08:00",
+          "content_sha256": "e267c3f1461c10eb36d5508089ca383f912e5d0c3bccfe741f79eb59d5594014",
+          "excerpt": "But it wants to offer a wide variety of models to its millions of clients through the Bedrock service for weaving AI into applications.",
+          "sentence_hash": "8d6c4db20092f66d08cec71ca3d1bd2a8b9dbdeded3aaf604e3e88e7d8e97e21",
           "anchors": [
-            "not"
+            "models"
           ]
         },
         {
           "fact_id": "f5",
-          "text": "Not all of these parties are alike and not all consider themselves part of the same \"patriotic wave\".",
+          "text": "Proprietary models from Anthropic, OpenAI and SpaceX are available from Bedrock, as are open-source options from Chinese companies DeepSeek, MiniMax and Z.ai.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.811272+08:00",
-          "content_sha256": "3636f83235c035811a715074c0d81a10825816b6c820b25b642a7e3f9da015d7",
-          "excerpt": "Not all of these parties are alike and not all consider themselves part of the same \"patriotic wave\".",
-          "sentence_hash": "c095b412e6801a7065c64ce9560af8dd722e82d34a807e1ff022b49d9b939656",
+          "captured_at": "2026-12-02T07:32:11.011311+08:00",
+          "content_sha256": "e267c3f1461c10eb36d5508089ca383f912e5d0c3bccfe741f79eb59d5594014",
+          "excerpt": "Proprietary models from Anthropic, OpenAI and SpaceX are available from Bedrock, as are open-source options from Chinese companies DeepSeek, MiniMax and Z.ai.",
+          "sentence_hash": "92acaace90aae7e6f37093c2bf9a2bd7b2131ca30ef664784cfc7c75e9da029d",
           "anchors": [
-            "not"
+            "models",
+            "open",
+            "and",
+            "ai"
           ]
         },
         {
           "fact_id": "f6",
-          "text": "Giorgia Meloni's Brothers of Italy party may have well-documented historic links to Benito Mussolini's fascists.",
+          "text": "Models from China have grown popular thanks to their lower prices, even though they might not deliver the performance of the latest models from the U.S.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-01T07:32:01.811286+08:00",
-          "content_sha256": "3636f83235c035811a715074c0d81a10825816b6c820b25b642a7e3f9da015d7",
-          "excerpt": "Giorgia Meloni's Brothers of Italy party may have well-documented historic links to Benito Mussolini's fascists.",
-          "sentence_hash": "f9db8f79e363fc14472d0b60007875d3e65f9c1f0116fc0601289cabdc024178",
+          "captured_at": "2026-12-02T07:32:11.011333+08:00",
+          "content_sha256": "e267c3f1461c10eb36d5508089ca383f912e5d0c3bccfe741f79eb59d5594014",
+          "excerpt": "Models from China have grown popular thanks to their lower prices, even though they might not deliver the performance of the latest models from the U.S.",
+          "sentence_hash": "a7c2d96abd344883e14504747471082371531bca61b2342e96a506836e5631f9",
           "anchors": [
-            "well"
+            "models"
           ]
         }
       ],
       "entities": [
+        "amazon web services",
+        "nvidia",
+        "earlier",
+        "weave",
+        "axios",
+        "and",
+        "proprietary",
+        "thinking machines lab",
+        "space",
+        "amazon",
+        "meta",
+        "ai",
+        "chips",
+        "aws",
+        "las vegas",
+        "santis",
+        "cerebras",
+        "core",
+        "chinese",
+        "reflection",
+        "hugging face",
+        "deep",
+        "reuters",
+        "ergo",
+        "tuesday",
+        "july",
+        "invent",
+        "open",
+        "cerebras systems",
         "but",
-        "incumbent",
-        "viktor orb",
-        "well",
-        "what spain",
-        "eurasia group",
-        "serbia",
-        "theirs",
-        "there",
-        "nor",
-        "sometimes",
-        "patriots",
-        "aleksandar vu",
-        "yet",
-        "marine le pen",
-        "european union",
-        "germany",
-        "spain",
-        "some",
-        "eu",
-        "brussels",
-        "not",
-        "french",
-        "european",
-        "meloni",
-        "poland",
-        "within",
-        "national rally",
-        "published\nvoters",
-        "mujtaba rahman",
-        "spanish",
-        "in spain",
-        "polls",
-        "alternative",
-        "giorgia meloni",
-        "benito mussolini",
-        "italy",
-        "brothers",
-        "hungary",
-        "vox",
-        "europe",
-        "le pen",
-        "france",
-        "managing director",
-        "every"
+        "people",
+        "sram",
+        "ceo",
+        "jensen huang",
+        "trainium",
+        "china",
+        "google",
+        "bedrock",
+        "anthropic",
+        "nemotron",
+        "models",
+        "microsoft",
+        "peter de",
+        "mini",
+        "seek",
+        "on nov",
+        "max",
+        "commerce department"
       ],
       "numbers": [],
       "dates": [],
@@ -1823,7 +1347,7 @@
         "has_fulltext": true,
         "has_multiple_sources": false,
         "fact_count": 6,
-        "anchor_count": 45
+        "anchor_count": 48
       },
       "evidence_complete": true
     }

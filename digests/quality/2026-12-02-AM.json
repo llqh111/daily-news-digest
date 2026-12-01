@@ -1,0 +1,143 @@
+{
+  "schema_version": 2,
+  "total_items": 13,
+  "items_without_fulltext": 3,
+  "limited_evidence_ratio": 0.23076923076923078,
+  "items_with_headline_only_numbers": 0,
+  "number_check_counts": {
+    "supported": 1
+  },
+  "items_with_unsupported_numbers": 0,
+  "items_with_missing_evidence": 0,
+  "unmatched_evidence_ids": [],
+  "validation_complete": true,
+  "unsupported_ratio": 0.0,
+  "items": [
+    {
+      "article_id": "a1_21a86e259732221cc316c9ef",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": false
+    },
+    {
+      "article_id": "a1_dddfa6c4e80a0c5e9103fce7",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_dae1eb7fd6832f9401d63f01",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_ba4b2f3179ae13311dc3bbe0",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_50eb6ef701787a97ba32cabc",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_77796299d2ead9e99dcb5136",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_4504c81f8198fa8741c53e55",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_06992f76a024af07982416bb",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_6c6bb208d10cb82c78bb56a1",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [
+        {
+          "text": "200 万",
+          "value": 2000000.0,
+          "unit": "number",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "2 million",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        }
+      ],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_017a04e987b12d1e259179d6",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_d046c288000db15c0266edce",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": false
+    },
+    {
+      "article_id": "a1_b242ad36ffa87263751a79a8",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": false
+    },
+    {
+      "article_id": "a1_0b352a4b135364cc87c4a795",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    }
+  ],
+  "rewrite": {
+    "triggered": true,
+    "status": "complete",
+    "mode": "evidence_items",
+    "judge_status": "complete",
+    "judge_score": 7.0,
+    "judge_model": "deepseek-flash",
+    "items": [
+      {
+        "article_id": "a1_017a04e987b12d1e259179d6",
+        "status": "source_fallback"
+      }
+    ],
+    "unmapped_judge_issues": [
+      "a1_21a86、a1_d046、a1_b242 三条“来源快讯”只有原文标题，【深层逻辑】写“未生成 AI 分析”，【后市/影响】写“不作影响判断”，三段式名存实亡；其中巴菲特去世、OpenAI 网络能力被英国监管点名都是高影响信息，晨报不应只给标题。",
+      "a1_b242 与 a1_069 讲同一 Anthropic 密码学发现；b242 只是以太坊研究者评论且未展开，属于重复占位，应合并进 a1_069 或删除。",
+      "a1_0b352 称 Bedrock 上有 Anthropic、OpenAI、SpaceX 的闭源模型，“SpaceX”作为模型提供方明显可疑/错误（疑为 xAI），会损伤可信度；同时把“美国对华限制可能收紧”写成报道标题暗示，缺具体政策依据。",
+      "a1_777 标题“北京眼中的台湾地方选举”把 SCMP 观点稿包装成北京官方视角，核心事实已承认是评论版；标题与正文定性不一致，容易误导读者。",
+      "a1_dddf 正文比较 AP、半岛、BBC 三家叙事，但只列 BBC 一个来源；“国会试图把英伟达对华出货审查制度化”是强推断，缺少听证具体证据，应补来源或降调。"
+    ]
+  }
+}

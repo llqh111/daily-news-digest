@@ -1,6 +1,81 @@
 # 活跃事件总览
 
-> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-01 07:34。
+> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-02 07:34。
+
+## February's Steam Next Fest is canceled as Valve is swamped by AI slop
+- 状态：更新中；首见 2026-12-01；最近更新 2026-12-02
+- 最新事实：Steam Next Fest, Valve's quarterly weeklong Steam event to encourage and promote demos on the digital store, will be cancelled for February as the company struggles to deal with a glut of submissions, many of which have been rapidly produced using generative AI.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261201_d8f2bd9febd4`
+
+## Warren Buffett, legendary US businessman, passes away at age 96
+- 状态：更新中；首见 2026-12-02；最近更新 2026-12-02
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261202_13769c43bae1`
+
+## Anthropic’s bombshell cryptography breakthrough is kind of fine, actually
+- 状态：更新中；首见 2026-12-02；最近更新 2026-12-02
+- 最新事实：Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261202_d462795dbf1a`
+
+## Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy
+- 状态：更新中；首见 2026-12-02；最近更新 2026-12-02
+- 最新事实：Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy - Published Nvidia chief executive Jensen Huang has said he does not believe he gave information about his company to a suspected Chinese spy with whom he had an affair.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261202_a6666fb3ea45`
+
+## Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'
+- 状态：更新中；首见 2026-12-02；最近更新 2026-12-02
+- 最新事实：Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts' - Published Israeli extremists have set fire to two Palestinian churches in the occupied West Bank, heavily damaging one of them, witnesses said.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261202_2d631d0ffc7d`
+
+## Canada warns some public websites may go offline after detecting AI enabled cyber attack
+- 状态：更新中；首见 2026-12-02；最近更新 2026-12-02
+- 最新事实：The Canadian government has said it has detected unauthorised activity in its digital networks, apparently involving AI tools, and warned that some public websites and services may temporarily go offline.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261202_7b57d2da80a7`
+
+## NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI
+- 状态：更新中；首见 2026-12-02；最近更新 2026-12-02
+- 最新事实：Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261202_07ccdf4d7d0a`
+
+## Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses
+- 状态：更新中；首见 2026-12-02；最近更新 2026-12-02
+- 最新事实：Across 30 days of coding-agent traffic (October 24 to November 22, 2026), 23.1% of the total Claude bill across Claude Code, OpenCode, Codex, Pi, and Kilo went to rebuilding prompt caches that had expired while the developer was away.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261202_3cebbb8f4f01`
+
+## OpenAI’s frontier models take ‘major step’ in cyber capability, UK watchdog says
+- 状态：更新中；首见 2026-12-02；最近更新 2026-12-02
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261202_7d0cfe37b1c8`
+
+## UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict
+- 状态：更新中；首见 2026-12-02；最近更新 2026-12-02
+- 最新事实：UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict - Published UN investigators have said there are reasonable grounds to believe that Israel has committed war crimes in the conflict with the Iran-backed armed group Hezbollah in Lebanon since March, an
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261202_fb6f5d4a5095`
+
+## For Beijing, Taiwan’s election results are both half empty and half full
+- 状态：更新中；首见 2026-12-02；最近更新 2026-12-02
+- 最新事实：Advertisement As I see it For Beijing, Taiwan’s election results are both half empty and half full The ambiguous local election outcome offers plenty for critics to argue either in favour of the opposition KMT or the ruling DPP ahead of the 2028 leadership race 3-MIN READ3-MIN Li
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261202_838f6b2dd248`
+
+## Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes
+- 状态：更新中；首见 2026-12-02；最近更新 2026-12-02
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261202_7f87368a03e9`
+
+## Amazon releases open-weight AI model as potential China crackdown looms
+- 状态：更新中；首见 2026-12-02；最近更新 2026-12-02
+- 最新事实：Amazon will release a new open-weight artificial intelligence model that software developers can run anywhere, as businesses face a possible U.S.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261202_b372e26f9999`
 
 ## google-labs-code/stitch-skills
 - 状态：更新中；首见 2026-11-19；最近更新 2026-12-01
@@ -19,11 +94,6 @@
 - 最新事实：Rodrigo Duterte has become the first Asian leader to go on trial at the international criminal court, where the former president of the Philippines has pleaded not guilty to charges of crimes against humanity for his deadly “war on drugs”.
 - 仍待观察：缺少明确时间
 - 事件 ID：`evt_20261130_bee3becbfee8`
-
-## February's Steam Next Fest is canceled as Valve is swamped by AI slop
-- 状态：更新中；首见 2026-12-01；最近更新 2026-12-01
-- 最新事实：Valve has canceled the next edition of its Steam Next Fest demo promotion event, originally scheduled for February 2027, citing “the recent substantial increase in games… shipping on Steam” and the delays that increase is causing in Valve’s traditional review process.
-- 事件 ID：`evt_20261201_d8f2bd9febd4`
 
 ## Trump officials warn US companies of China risks amid Nvidia scandal
 - 状态：更新中；首见 2026-12-01；最近更新 2026-12-01
@@ -2030,51 +2100,4 @@
 - 最新事实：Why governors’ races are important in the 2026 US midterms Historic turnover in this election will allow dozens of states to vote on significant changes in leadership.
 - 仍待观察：缺少明确时间
 - 事件 ID：`evt_20261102_f1994aa9c2c1`
-
-## Michigan feud threatens Democratic unity in key Senate race
-- 状态：更新中；首见 2026-11-01；最近更新 2026-11-01
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261101_b0fca7ab7c43`
-
-## FBI blames North Korea for stolen billions from Binance in biggest hack in history
-- 状态：更新中；首见 2026-11-01；最近更新 2026-11-01
-- 最新事实：Advertisement FBI blames North Korea for stolen billions from Binance in biggest hack in history The US agency blames the attack on an entity known as TraderTraitor, the same actors behind a US$1.5 billion Bybit hack last year 1-MIN READ1-MIN Listen The theft of billions of dolla
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261101_accf31881aa0`
-
-## OpenAI Teases GPT-6.1 Astra Amid Relentless Hype Around The Mysterious GPT-6.2 Betelgeuse Model, As Another Evidence Surfaces Showing Kimi K3.1 Pro And GLM-5.3 As Products Of Distillation
-- 状态：更新中；首见 2026-11-01；最近更新 2026-11-01
-- 最新事实：At the other end of the spectrum, a personality test for Moonshot's Kimi K3.1 Pro and Z.ai's GLM-5.3 has revealed uncanny similarities with the GPT-6 Astra and Anthropic's Claude 5 series, respectively, which suggests that both of these models are likely a product of distillation
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261101_e0fdb76e2433`
-
-## US, Canada see growing interest in limited ceasefire in Black Sea
-- 状态：更新中；首见 2026-11-01；最近更新 2026-11-01
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261101_32cab810f336`
-
-## API credits benefit for eligible ChatGPT subscriptions
-- 状态：更新中；首见 2026-11-01；最近更新 2026-11-01
-- 最新事实：29th October 2026 - Link Blog API credits benefit for eligible ChatGPT subscriptions.
-- 事件 ID：`evt_20261101_f276d9f5433a`
-
-## Claude Code Game Restrictions Target Clones, But Developers Say Legitimate Projects Are Being Blocked
-- 状态：更新中；首见 2026-11-01；最近更新 2026-11-01
-- 最新事实：As first reported by Game Developer, the new instruction was discovered by X user Chasm, who claims it was introduced around October 27 through a server-delivered configuration identified as tengu_heron_brook.
-- 事件 ID：`evt_20261101_aa89ee81bb3b`
-
-## How We Took Over ChatGPT Accounts
-- 状态：更新中；首见 2026-11-01；最近更新 2026-11-01
-- 最新事实：31st October 2026 - Link Blog How We Took Over ChatGPT Accounts (via) Parameter Labs describe an exploit they found against ChatGPT's implementation of the artifacts pattern (OpenAI used to call this "Canvas" but it looks like the latest revision is called HTML previews), where i
-- 事件 ID：`evt_20261101_e6a3339b2c8a`
-
-## Traders are already placing leveraged bets on Anthropic’s IPO using crypto contracts
-- 状态：更新中；首见 2026-11-01；最近更新 2026-11-01
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261101_03458e9d3ef6`
-
-## Serbia after Vucic: The winners are losing patience
-- 状态：更新中；首见 2026-11-01；最近更新 2026-11-01
-- 最新事实：Serbia after Vucic: The winners are losing patience October 31, 2026 Aleksandar Vucic is accustomed to the spotlight.
-- 事件 ID：`evt_20261101_95d8e7f961e2`
 
