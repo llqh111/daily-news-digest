@@ -1,6 +1,80 @@
 # 活跃事件总览
 
-> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-02 07:34。
+> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-03 07:35。
+
+## cursor/plugins
+- 状态：更新中；首见 2026-11-23；最近更新 2026-12-03
+- 最新事实：Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261123_35d9d5ceecf8`
+
+## Rubio warns Ukraine war risks spreading into other countries
+- 状态：更新中；首见 2026-12-03；最近更新 2026-12-03
+- 最新事实：Rubio warns Ukraine war risks spreading into other countries - Published US Secretary of State Marco Rubio has warned that Russia's war on Ukraine is running the risk of "metastasising" elsewhere, because of the increasing use of drones and attacks on countries not directly invol
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261203_475ff186d278`
+
+## Russian strikes on Ukraine leave 17 dead, with Germany embassy hit
+- 状态：更新中；首见 2026-12-03；最近更新 2026-12-03
+- 最新事实：Advertisement Russian strikes on Ukraine leave 17 dead, with Germany embassy hit Several diplomatic properties have suffered light damage in recent Russian attacks, including the residence of the UK ambassador this week 2-MIN READ2-MIN Listen Russia launched drone and missile att
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261203_de298f30383f`
+
+## By rolling out red carpet for Kim, China is positioning itself as world’s mediator
+- 状态：更新中；首见 2026-12-03；最近更新 2026-12-03
+- 最新事实：Walking down the sumptuous red carpet in Beijing’s Great Hall of the People, Kim Jong-un beamed as he approached Xi Jinping, China’s leader.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261203_25e6a570d430`
+
+## Anthropic and OpenAI should release their secret internal models
+- 状态：更新中；首见 2026-12-03；最近更新 2026-12-03
+- 最新事实：You can watch or listen to me narrate this essay on YouTube, Spotify, and Apple Podcasts.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261203_21e467fad830`
+
+## US tech stocks fall after Huang’s testimony in Washington
+- 状态：更新中；首见 2026-12-03；最近更新 2026-12-03
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261203_7c1401b515be`
+
+## The Indonesians Paid $1 to Open Claude Accounts for Chinese Strangers
+- 状态：更新中；首见 2026-12-03；最近更新 2026-12-03
+- 最新事实：As Anthropic further tightened its restrictions, Chinese users are finding even more creative ways to access Claude models.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261203_b9235e7b52b6`
+
+## Nvidia’s top lawyer questioned by US Congress as Jensen Huang returns to Capitol Hill
+- 状态：更新中；首见 2026-12-03；最近更新 2026-12-03
+- 最新事实：Advertisement Nvidia’s top lawyer questioned by US Congress as Jensen Huang returns to Capitol Hill Huang meets Jim Himes, the top Democrat on the House Intelligence Committee, on Wednesday as Nvidia CEO’s grilling continues 2-MIN READ2-MIN 1 Listen Scrutiny of Jensen Huang and N
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261203_b64f4a384758`
+
+## Iran threatens to destroy regional energy infrastructure if its own facilities are attacked
+- 状态：更新中；首见 2026-12-03；最近更新 2026-12-03
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261203_ca78bbe07cc9`
+
+## Iran threatens to attack AI data centers; disgruntled US residents send addresses of facilities to target
+- 状态：更新中；首见 2026-12-03；最近更新 2026-12-03
+- 最新事实：Iran threatens to attack AI data centers; disgruntled US residents send addresses of facilities to target — users pitch sites in Texas, Arizona, Ohio, and Louisiana A unique response to the threat Iran's security chief has warned the nation will strike at economic targets includi
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261203_328cc81538b8`
+
+## OpenSSH Post-Quantum Cryptography
+- 状态：更新中；首见 2026-12-03；最近更新 2026-12-03
+- 最新事实：OpenSSH Post-Quantum Cryptography OpenSSH supports a number of cryptographic key agreement algorithms considered to be safe against attacks from quantum computers.
+- 事件 ID：`evt_20261203_5741b6bcab2f`
+
+## Dow posts longest win streak since May 2025; Nasdaq slips as tech sector falters: Live updates
+- 状态：更新中；首见 2026-12-03；最近更新 2026-12-03
+- 最新事实：The 30-stock Dow was up 321.99 points, or 0.63%, to close at 51,257.32.
+- 事件 ID：`evt_20261203_418958a76ebd`
+
+## Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%
+- 状态：更新中；首见 2026-12-03；最近更新 2026-12-03
+- 最新事实：Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261203_830e36941dd4`
 
 ## February's Steam Next Fest is canceled as Valve is swamped by AI slop
 - 状态：更新中；首见 2026-12-01；最近更新 2026-12-02
@@ -658,12 +732,6 @@
 - 状态：更新中；首见 2026-11-23；最近更新 2026-11-23
 - 最新事实：HONG KONG -- For two weeks, Venus thought he had made a smart investment.
 - 事件 ID：`evt_20261123_73cdb5a818b9`
-
-## cursor/plugins
-- 状态：更新中；首见 2026-11-23；最近更新 2026-11-23
-- 最新事实：Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261123_35d9d5ceecf8`
 
 ## Token fraud is here and it’s BAD (YouTube)
 - 状态：更新中；首见 2026-11-23；最近更新 2026-11-23
@@ -2026,78 +2094,4 @@
 - 最新事实：New-device 2FA prompt skipped At a consumer fintech app, a login routing change bypassed the new-device verification step.
 - 仍待观察：缺少明确时间
 - 事件 ID：`evt_20261103_6e56f49e24f8`
-
-## Iran's IRGC Navy says two tankers 'exploded' after hitting mines in Hormuz
-- 状态：更新中；首见 2026-11-02；最近更新 2026-11-02
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261102_d6a3dbcf3a6d`
-
-## Donchitos/Claude-Code-Game-Studios
-- 状态：更新中；首见 2026-11-02；最近更新 2026-11-02
-- 最新事实：49 agents.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261102_1b96f3db51c9`
-
-## FBI confirms North Korea's role in $6 billion Binance hack, asks DeFi community to block BTC, ETH, SOL addresses
-- 状态：更新中；首见 2026-11-02；最近更新 2026-11-02
-- 最新事实：FBI confirms North Korea's role in $6 billion Binance hack, asks DeFi community to block BTC, ETH, SOL addresses
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261102_185cac088385`
-
-## Kherson braces for return of war as localised Russia-Ukraine truce ends
-- 状态：更新中；首见 2026-11-02；最近更新 2026-11-02
-- 最新事实：On Sunday, Ukraine’s military said it evacuated 167 more people from threatened areas of the southern Kherson region, including 22 children and 21 people with limited mobility requiring special assistance.
-- 事件 ID：`evt_20261102_509cc6f03428`
-
-## lightpanda-io/browser
-- 状态：更新中；首见 2026-11-02；最近更新 2026-11-02
-- 最新事实：The headless browser built from scratch for AI agents and automation.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261102_2689e5da0761`
-
-## FirstFT: Gulf braced for renewed war between US and Iran
-- 状态：更新中；首见 2026-11-02；最近更新 2026-11-02
-- 最新事实：Also in today’s newsletter: Binance users pull $3.6bn from crypto exchange and a junk debt rout sparks ‘bloodbath’ for credit investors
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261102_ee9e3dd74d2d`
-
-## Asian Stocks to Fall as Tech Rout Fuels AI Fears: Markets Wrap
-- 状态：更新中；首见 2026-11-02；最近更新 2026-11-02
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261102_38ec383074e9`
-
-## Hong Kong summit to test Wall Street sentiment amid geopolitical strains, tech volatility
-- 状态：更新中；首见 2026-11-02；最近更新 2026-11-02
-- 最新事实：Hong Kong summit to test Wall Street sentiment amid geopolitical strains, tech volatility Financial heavyweights will share their thoughts on macroeconomic headwinds, including elevated interest rates and AI regulatory scrutiny When hundreds of global finance leaders converge in 
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261102_bb6ed61df4d8`
-
-## The US-China trade war seems to have subsided – but the sense of calm is misleading
-- 状态：更新中；首见 2026-11-02；最近更新 2026-11-02
-- 最新事实：Fears of new tariffs flare up from time to time when the US president goes off the rails – for instance, threatening to end US trade with countries with which it has a deficit unless the Federal Reserve cuts interest rates.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261102_f988e387ab75`
-
-## Trump floats 'concept' of US-Canada deal that includes pipeline after conversation with Carney
-- 状态：更新中；首见 2026-11-02；最近更新 2026-11-02
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261102_263e53b13de6`
-
-## HKUDS/DeepTutor
-- 状态：更新中；首见 2026-11-02；最近更新 2026-11-02
-- 最新事实：Vote on roadmap items or propose new ones at Roadmap, and see our Contributing Guide for branching strategy, coding standards, and how to get started.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261102_3444437c8dce`
-
-## mattpocock/skills
-- 状态：更新中；首见 2026-11-02；最近更新 2026-11-02
-- 最新事实：But while doing so, they take away your control and make bugs in the process hard to resolve.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261102_c789a46f0810`
-
-## Why governors’ races are important in the 2026 US midterms
-- 状态：更新中；首见 2026-11-02；最近更新 2026-11-02
-- 最新事实：Why governors’ races are important in the 2026 US midterms Historic turnover in this election will allow dozens of states to vote on significant changes in leadership.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261102_f1994aa9c2c1`
 

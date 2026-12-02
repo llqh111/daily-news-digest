@@ -1,0 +1,1405 @@
+{
+  "schema_version": 1,
+  "source": "daily-news-digest",
+  "run_key": "2026-12-03-AM",
+  "date": "2026-12-03",
+  "session": "AM",
+  "delivered_at": "2026-12-03T07:35:27.116280+08:00",
+  "delivery_successful": true,
+  "exported_at": "2026-12-02T23:35:27.118146+00:00",
+  "quality": {
+    "schema_version": 2,
+    "total_items": 13,
+    "items_with_unsupported_numbers": 0,
+    "unsupported_ratio": 0.0,
+    "items_without_fulltext": 3,
+    "items_with_headline_only_numbers": 1,
+    "rewrite": {
+      "triggered": true,
+      "status": "complete",
+      "mode": "evidence_items",
+      "judge_status": "complete",
+      "judge_score": 6.5,
+      "judge_model": "deepseek-flash",
+      "items": [
+        {
+          "article_id": "a1_4d8f9dc234627d27b528a4e5",
+          "status": "accepted"
+        }
+      ],
+      "unmapped_judge_issues": []
+    }
+  },
+  "items": [
+    {
+      "article_id": "a1_fe6085e29682585e0becf1ac",
+      "title": "Rubio warns Ukraine war risks spreading into other countries",
+      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC World",
+      "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+      "category": "国际",
+      "published_at": "2026-12-02T17:43:20+00:00",
+      "why_relevant": "乌克兰战火外溢北约担忧",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Rubio warns Ukraine war risks spreading into other countries - Published US Secretary of State Marco Rubio has warned that Russia's war on Ukraine is running the risk of \"metastasising\" elsewhere, because of the increasing use of drones and attacks on countries not directly invol",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.228168+08:00",
+          "content_sha256": "259d58da21cc4be399c22a30d5c8b972ef6cdcfeb1945aa5ab8c11558fd4c20e",
+          "excerpt": "Rubio warns Ukraine war risks spreading into other countries - Published US Secretary of State Marco Rubio has warned that Russia's war on Ukraine is running the risk of \"metastasising\" elsewhere, because of the increasing use of drones and attacks on countries not directly invol",
+          "sentence_hash": "d2ecfc784bf366e0e4cda7ba3d56b0d4c6a48c8d65693d19c8a8503b0502fc99",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "\"The only thing worse than the war that currently exists, is a war that spreads into other countries,\" Rubio said ahead of a Nato meeting of foreign ministers in Brussels.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.228216+08:00",
+          "content_sha256": "259d58da21cc4be399c22a30d5c8b972ef6cdcfeb1945aa5ab8c11558fd4c20e",
+          "excerpt": "\"The only thing worse than the war that currently exists, is a war that spreads into other countries,\" Rubio said ahead of a Nato meeting of foreign ministers in Brussels.",
+          "sentence_hash": "2fc2fb6e90fd7f2ae3084629723e4959e89c0a7c0657d4a7170b5c752154cc4f",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Since Russia launched its full-scale invasion of Ukraine in 2022, drones launched by both Moscow and Kyiv have frequently strayed into neighbouring countries, triggering air raid alerts and warnings of unintended escalation.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.228253+08:00",
+          "content_sha256": "259d58da21cc4be399c22a30d5c8b972ef6cdcfeb1945aa5ab8c11558fd4c20e",
+          "excerpt": "Since Russia launched its full-scale invasion of Ukraine in 2022, drones launched by both Moscow and Kyiv have frequently strayed into neighbouring countries, triggering air raid alerts and warnings of unintended escalation.",
+          "sentence_hash": "de3de4aac2870957c58b896bef12e988792c039eac46112d461e8b9f7942880d",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Russian missiles have landed in Poland, there have been warnings of Russian sabotage operations in Denmark, and Ukrainian drones have hit Russian tankers off the Libyan coast and in the Gulf of Finland.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.228292+08:00",
+          "content_sha256": "259d58da21cc4be399c22a30d5c8b972ef6cdcfeb1945aa5ab8c11558fd4c20e",
+          "excerpt": "Russian missiles have landed in Poland, there have been warnings of Russian sabotage operations in Denmark, and Ukrainian drones have hit Russian tankers off the Libyan coast and in the Gulf of Finland.",
+          "sentence_hash": "70474349297439f066fa93748511a332851c56c3b100ed243664ec57793e7aff",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "A war that was \"bad enough as it is\", Rubio said, now threatened to \"metastasise to other places in ways that are almost unimaginable in the dangers it poses.\" Russia's foreign ministry said on Wednesday that it had summoned the ambassadors of Libya and Albania to protest against",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.228337+08:00",
+          "content_sha256": "259d58da21cc4be399c22a30d5c8b972ef6cdcfeb1945aa5ab8c11558fd4c20e",
+          "excerpt": "A war that was \"bad enough as it is\", Rubio said, now threatened to \"metastasise to other places in ways that are almost unimaginable in the dangers it poses.\" Russia's foreign ministry said on Wednesday that it had summoned the ambassadors of Libya and Albania to protest against",
+          "sentence_hash": "f448837bfc92411e75240bc7e1ef1b00cea5babc495965486b4929f4c8afef56",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Last week, after three Russian cruise missiles crashed on Polish territory, Warsaw asked allies to consider shooting down Russian missiles over Ukrainian airspace if they were heading towards Nato territory.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.228378+08:00",
+          "content_sha256": "259d58da21cc4be399c22a30d5c8b972ef6cdcfeb1945aa5ab8c11558fd4c20e",
+          "excerpt": "Last week, after three Russian cruise missiles crashed on Polish territory, Warsaw asked allies to consider shooting down Russian missiles over Ukrainian airspace if they were heading towards Nato territory.",
+          "sentence_hash": "1cee304cdcb08e6c848554aa15127eff315aa809f4b79187f075fd4cf5504b7c",
+          "anchors": [
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "foreign minister johann wadephul",
+        "wednesday",
+        "albania",
+        "president donald trump",
+        "but",
+        "kushner",
+        "jared kushner",
+        "rubio",
+        "benghazi",
+        "us",
+        "russian president vladimir putin",
+        "brussels",
+        "libya",
+        "nato",
+        "poland",
+        "state marco rubio",
+        "denmark",
+        "russia",
+        "since russia",
+        "moscow",
+        "kyiv",
+        "ukraine",
+        "ukrainian",
+        "libyan",
+        "russian",
+        "lithuanian foreign minister kestutis budrys",
+        "last",
+        "putin",
+        "germany",
+        "finland",
+        "polish",
+        "gulf",
+        "warsaw",
+        "kirill dmitriev",
+        "president volodymyr",
+        "mark rutte",
+        "november",
+        "secretary",
+        "published"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 39
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_4d8f9dc234627d27b528a4e5",
+      "title": "Russian strikes on Ukraine leave 17 dead, with Germany embassy hit",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376630/russian-strikes-ukraine-leave-17-dead-germany-embassy-hit",
+      "publisher": "SCMP",
+      "summary": "Russia launched drone and missile attacks on Ukraine on Wednesday that killed at least 17 people, including eight in the capital Kyiv and its suburbs, officials said.\nThe capital’s historic centre and the German embassy were among the areas hit.\nMoscow has intensified its aerial bombardment of Ukraine as winter sets in, launching repeated strikes on the country’s energy network and other critical infrastructure, like major bridges.\nThe strikes come as US-led efforts to broker a peace deal remain",
+      "category": "国际",
+      "published_at": "2026-12-02T17:51:41+00:00",
+      "why_relevant": "俄袭乌致17死，德使馆被击中",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Advertisement Russian strikes on Ukraine leave 17 dead, with Germany embassy hit Several diplomatic properties have suffered light damage in recent Russian attacks, including the residence of the UK ambassador this week 2-MIN READ2-MIN Listen Russia launched drone and missile att",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.229833+08:00",
+          "content_sha256": "0a1509582b1f557608b38d99ae4f9dcd3fb57b4b9ac756b79ffdcac18a3cb755",
+          "excerpt": "Advertisement Russian strikes on Ukraine leave 17 dead, with Germany embassy hit Several diplomatic properties have suffered light damage in recent Russian attacks, including the residence of the UK ambassador this week 2-MIN READ2-MIN Listen Russia launched drone and missile att",
+          "sentence_hash": "5d4ad1de89d7c56f1dd67f7833aafb92a40c90b0fbbc6d1029e291e1c5cf914a",
+          "anchors": [
+            "17 people",
+            "17 dead"
+          ]
+        }
+      ],
+      "entities": [
+        "moscow",
+        "wednesday",
+        "kyiv",
+        "german",
+        "ukraine",
+        "advertisement\nrussian",
+        "russian",
+        "listen\nrussia",
+        "min",
+        "several",
+        "uk",
+        "germany"
+      ],
+      "numbers": [
+        "17 people",
+        "17 dead"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 1,
+        "anchor_count": 14
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_9c5909383feeffff8a8a0de7",
+      "title": "By rolling out red carpet for Kim, China is positioning itself as world’s mediator",
+      "url": "https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin",
+      "publisher": "The Guardian",
+      "summary": "Xi knows it will be a major diplomatic coup if he can deliver Donald Trump a meeting with North Korean leaderWalking down the sumptuous red carpet in Beijing’s Great Hall of the People, Kim Jong-un beamed as he approached Xi Jinping, China’s leader.The two men, three decades apart in age but joined by communist ideologies and a diplomatic alliance, greeted each other warmly as a military band provided a triumphant soundtrack on Tuesday. A choir of children dressed in matching red and black unifo",
+      "category": "国际",
+      "published_at": "2026-12-02T06:28:52+00:00",
+      "why_relevant": "北京红毯接待金正恩，调停者角色",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Walking down the sumptuous red carpet in Beijing’s Great Hall of the People, Kim Jong-un beamed as he approached Xi Jinping, China’s leader.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.232085+08:00",
+          "content_sha256": "e40b8ba0224f311055ac46b62222c1c5417aa33a4748bf89678f3cab63494a90",
+          "excerpt": "Walking down the sumptuous red carpet in Beijing’s Great Hall of the People, Kim Jong-un beamed as he approached Xi Jinping, China’s leader.",
+          "sentence_hash": "4770f2ddcd61724506f388ef61a75ba6132e590785c4c37a2c587f0febfe41e2",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The two men, three decades apart in age but joined by communist ideologies and a diplomatic alliance, greeted each other warmly as a military band provided a triumphant soundtrack on Tuesday.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.232124+08:00",
+          "content_sha256": "e40b8ba0224f311055ac46b62222c1c5417aa33a4748bf89678f3cab63494a90",
+          "excerpt": "The two men, three decades apart in age but joined by communist ideologies and a diplomatic alliance, greeted each other warmly as a military band provided a triumphant soundtrack on Tuesday.",
+          "sentence_hash": "9260bbb9a457c736f77bb1bb66c7943d955d67c4780cbbac8e736f5fe5487f7d",
+          "anchors": [
+            "but"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "On Wednesday morning, there was heightened security in central Beijing as Kim and Ri drove to participate in a tea ceremony with Xi and his wife, Peng Liyuan.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.232191+08:00",
+          "content_sha256": "e40b8ba0224f311055ac46b62222c1c5417aa33a4748bf89678f3cab63494a90",
+          "excerpt": "On Wednesday morning, there was heightened security in central Beijing as Kim and Ri drove to participate in a tea ceremony with Xi and his wife, Peng Liyuan.",
+          "sentence_hash": "f375703f55e935b5c03d450ccb00ff91394ca5e5a369414af86987150e93b568",
+          "anchors": [
+            "there"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Xi used the visit to call on China and North Korea to “unleash the potential” of future cooperation.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.232220+08:00",
+          "content_sha256": "e40b8ba0224f311055ac46b62222c1c5417aa33a4748bf89678f3cab63494a90",
+          "excerpt": "Xi used the visit to call on China and North Korea to “unleash the potential” of future cooperation.",
+          "sentence_hash": "d342ee7cc8b3f5f5f758d2bafab82be3c8a571e7b8b4d4f1aaea77306db19983",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "It was not always thus.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.232235+08:00",
+          "content_sha256": "e40b8ba0224f311055ac46b62222c1c5417aa33a4748bf89678f3cab63494a90",
+          "excerpt": "It was not always thus.",
+          "sentence_hash": "b972d06b2fb223c04dc1eb8a797e36946f7069e70e3574fafa52241e094cb12b",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "But in a world of reshaping alliances – with the US kowtowing to autocratic regimes, while China, North Korea, and Iran, provide support for Russia’s war in Ukraine – Beijing-Pyongyang relations are at a high point in the Xi-Kim era.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.232305+08:00",
+          "content_sha256": "e40b8ba0224f311055ac46b62222c1c5417aa33a4748bf89678f3cab63494a90",
+          "excerpt": "But in a world of reshaping alliances – with the US kowtowing to autocratic regimes, while China, North Korea, and Iran, provide support for Russia’s war in Ukraine – Beijing-Pyongyang relations are at a high point in the Xi-Kim era.",
+          "sentence_hash": "20936facfb665c9f5b6ebb6ea2e5d5fba414ada9fea4f5112de3b87adaf3bc67",
+          "anchors": [
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "pyongyang",
+        "walking",
+        "people",
+        "the north korean",
+        "apec",
+        "xi jinping",
+        "us",
+        "but",
+        "john delury",
+        "the china",
+        "hopkins",
+        "although north korea",
+        "nanjing center",
+        "kim",
+        "north korean",
+        "peng liyuan",
+        "russia",
+        "north korea",
+        "tuesday",
+        "instead",
+        "donald trump",
+        "moscow",
+        "pacific economic cooperation",
+        "there",
+        "ukraine",
+        "trump",
+        "beijing",
+        "trum",
+        "iran",
+        "great hall",
+        "ri sol",
+        "asia",
+        "vladimir putin",
+        "although",
+        "kim jong",
+        "china",
+        "but kim",
+        "on wednesday"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 38
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_6aa1bc746bbc488bea95b55a",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "publisher": "Hacker News",
+      "summary": "Article URL: https://www.dwarkesh.com/p/no-internal-external-gap\nComments URL: https://news.ycombinator.com/item?id=50735572\nPoints: 395\n# Comments: 216",
+      "category": "科技",
+      "published_at": "2026-12-02T20:28:54+00:00",
+      "why_relevant": "Anthropic/OpenAI内部模型之争",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "You can watch or listen to me narrate this essay on YouTube, Spotify, and Apple Podcasts.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.234377+08:00",
+          "content_sha256": "dfeb24f0079f25b75e6814a947d194f202826bc0da58d914a2ca79433afbed74",
+          "excerpt": "You can watch or listen to me narrate this essay on YouTube, Spotify, and Apple Podcasts.",
+          "sentence_hash": "cfa4621587839c8dff81514d9f93d092d421218edf79805b7c4501b360ec5b53",
+          "anchors": [
+            "and"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "In it, he suggested some legislation that could help us limit the speed at which recursive self-improvement goes.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.234407+08:00",
+          "content_sha256": "dfeb24f0079f25b75e6814a947d194f202826bc0da58d914a2ca79433afbed74",
+          "excerpt": "In it, he suggested some legislation that could help us limit the speed at which recursive self-improvement goes.",
+          "sentence_hash": "0b9fed0119642b8dfb9cde4f74af186d88b4c17237f49d09dd5d3ee79576f90d",
+          "anchors": [
+            "rsi"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "One of his ideas was to impose a waiting period, which could be 60 to 90 days initially but could get much longer later, during which an AI lab is not allowed to use a model it has just trained to help develop an even more capable one.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.234443+08:00",
+          "content_sha256": "dfeb24f0079f25b75e6814a947d194f202826bc0da58d914a2ca79433afbed74",
+          "excerpt": "One of his ideas was to impose a waiting period, which could be 60 to 90 days initially but could get much longer later, during which an AI lab is not allowed to use a model it has just trained to help develop an even more capable one.",
+          "sentence_hash": "eca1f0e881a12aebd1fac372f4355c0d9f85731cbe657e1780c3d18c2d62dab4",
+          "anchors": [
+            "one",
+            "but",
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "I think this is a good idea, but I want to propose an amendment that would make it an even better one: the model has to be externally deployed to the public during this waiting period.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.234475+08:00",
+          "content_sha256": "dfeb24f0079f25b75e6814a947d194f202826bc0da58d914a2ca79433afbed74",
+          "excerpt": "I think this is a good idea, but I want to propose an amendment that would make it an even better one: the model has to be externally deployed to the public during this waiting period.",
+          "sentence_hash": "1efb5dfdc67e88d5866f013c1d463212d63981a49d50d5284be7420b980cb007",
+          "anchors": [
+            "one",
+            "but",
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "I think a policy like this, if it were imposed on the entire AI industry, would be incredibly valuable in helping us iterate on alignment, in waking up the public and governments, in preventing some crazy concentration of power inside the leading AI company, and in reducing race ",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.234516+08:00",
+          "content_sha256": "dfeb24f0079f25b75e6814a947d194f202826bc0da58d914a2ca79433afbed74",
+          "excerpt": "I think a policy like this, if it were imposed on the entire AI industry, would be incredibly valuable in helping us iterate on alignment, in waking up the public and governments, in preventing some crazy concentration of power inside the leading AI company, and in reducing race ",
+          "sentence_hash": "9f4ab58058f9040a588321c8211fab7200547c0eb892c0569b361ef1be00ef86",
+          "anchors": [
+            "and"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Too dangerous for the public, too dangerous for RSI Before we get into the benefits of this policy and why I think it would have them, let me be clear about what I’m not saying.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.234551+08:00",
+          "content_sha256": "dfeb24f0079f25b75e6814a947d194f202826bc0da58d914a2ca79433afbed74",
+          "excerpt": "Too dangerous for the public, too dangerous for RSI Before we get into the benefits of this policy and why I think it would have them, let me be clear about what I’m not saying.",
+          "sentence_hash": "0d32745a8e77f0badf446c9db983bc0eac4d513bd4bd84feab5790e383903cb4",
+          "anchors": [
+            "and",
+            "too"
+          ]
+        }
+      ],
+      "entities": [
+        "ai",
+        "you",
+        "one",
+        "american",
+        "before",
+        "but",
+        "dario amodei",
+        "spotify",
+        "and",
+        "tube",
+        "rsi",
+        "fable",
+        "now",
+        "ml",
+        "apple podcasts",
+        "mythos",
+        "too",
+        "they",
+        "labs"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 19
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_29f47c6da6534aa62ecde22c",
+      "title": "US tech stocks fall after Huang’s testimony in Washington",
+      "url": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410?syn-25a6b1a6=1",
+      "publisher": "FT",
+      "summary": "Nvidia shares lower following CEO’s admission that chips had been smuggled into China",
+      "category": "财经",
+      "published_at": "2026-12-02T21:18:00+00:00",
+      "why_relevant": "黄仁勋承认芯片走私，科技股承压",
+      "relevance_score": 8.0,
+      "confirmed_facts": [],
+      "entities": [
+        "nvidia",
+        "ceo",
+        "china"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "正文未抓到",
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": false,
+        "has_multiple_sources": false,
+        "fact_count": 0,
+        "anchor_count": 3
+      },
+      "evidence_complete": false
+    },
+    {
+      "article_id": "a1_8764a245d6baa4c81f64b286",
+      "title": "The Indonesians Paid $1 to Open Claude Accounts for Chinese Strangers",
+      "url": "https://www.chinatalk.media/p/the-indonesians-paid-1-to-open-claude",
+      "publisher": "ChinaTalk",
+      "summary": "Anthropic bans access to Claude from China. Sellers trek through Indonesian villages by motorcycle to find people willing to open accounts for Chinese users, for pay.",
+      "category": "国际",
+      "published_at": "2026-12-02T10:50:26+00:00",
+      "why_relevant": "印尼人代开Claude账号，封锁侧写",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "As Anthropic further tightened its restrictions, Chinese users are finding even more creative ways to access Claude models.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.236925+08:00",
+          "content_sha256": "f7f647189568ea987082513fd8e5cbfa5af8cbc193e1f9bb321dbfdea9c7c351",
+          "excerpt": "As Anthropic further tightened its restrictions, Chinese users are finding even more creative ways to access Claude models.",
+          "sentence_hash": "07b84866cd9166307315d3fdc2fde32300b90d1164296fd6e96b157c052d11e7",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "On Indonesian islands, Chinese resellers are recruiting villagers to hand over their national ID information and register Claude accounts for Chinese buyers.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.236981+08:00",
+          "content_sha256": "f7f647189568ea987082513fd8e5cbfa5af8cbc193e1f9bb321dbfdea9c7c351",
+          "excerpt": "On Indonesian islands, Chinese resellers are recruiting villagers to hand over their national ID information and register Claude accounts for Chinese buyers.",
+          "sentence_hash": "fc51e43eba8b425ce447a77b2d219f3be6c01557a1cfd8d1974b37333b0dba29",
+          "anchors": [
+            "one"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "— Irene Sellers set off from Bali by motorcycle, in search of Indonesians willing to open Claude accounts for customers in China, where Anthropic doesn’t offer the service.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.237045+08:00",
+          "content_sha256": "f7f647189568ea987082513fd8e5cbfa5af8cbc193e1f9bb321dbfdea9c7c351",
+          "excerpt": "— Irene Sellers set off from Bali by motorcycle, in search of Indonesians willing to open Claude accounts for customers in China, where Anthropic doesn’t offer the service.",
+          "sentence_hash": "acb91ac7daab61c1bcfd3a6094ce01d656de100fa6e0f2f63bf28b2a81ff366a",
+          "anchors": [
+            "one",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "“Riding 1,500 km to pick up Claude accounts!” read the title of a video that “OnChain Chris” (链上Chris) posted on the Chinese social media platform RedNote.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.237083+08:00",
+          "content_sha256": "f7f647189568ea987082513fd8e5cbfa5af8cbc193e1f9bb321dbfdea9c7c351",
+          "excerpt": "“Riding 1,500 km to pick up Claude accounts!” read the title of a video that “OnChain Chris” (链上Chris) posted on the Chinese social media platform RedNote.",
+          "sentence_hash": "76f6399d12217894171dbb3d69501607178244c51db5713562679b8d851d08f9",
+          "anchors": [
+            "链上",
+            "id"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "An animated map of Sumatra, Indonesia’s largest island, is shown alongside footage shot over a rider’s handlebars.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.237112+08:00",
+          "content_sha256": "f7f647189568ea987082513fd8e5cbfa5af8cbc193e1f9bb321dbfdea9c7c351",
+          "excerpt": "An animated map of Sumatra, Indonesia’s largest island, is shown alongside footage shot over a rider’s handlebars.",
+          "sentence_hash": "56c387b2d346b0f6c3eb3095d46e4f96c606653df2209ecfc6a9e5c680b46eae",
+          "anchors": [
+            "one",
+            "id"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Chris told me his team was looking for people in Indonesia to open and verify Claude accounts for customers in China.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.237138+08:00",
+          "content_sha256": "f7f647189568ea987082513fd8e5cbfa5af8cbc193e1f9bb321dbfdea9c7c351",
+          "excerpt": "Chris told me his team was looking for people in Indonesia to open and verify Claude accounts for customers in China.",
+          "sentence_hash": "1c08b9733df157a4dd12bacd0f10706a44cc4e3411843e47c127a43981e3545f",
+          "anchors": [
+            "one",
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "anthropic",
+        "today",
+        "rupiah",
+        "back",
+        "nbc",
+        "victoria",
+        "sumatra",
+        "indonesians",
+        "jack",
+        "us",
+        "chinese",
+        "francis cheng",
+        "azwa",
+        "bali",
+        "chain chris",
+        "on indonesian",
+        "nov",
+        "indonesia",
+        "id",
+        "lumajang regency",
+        "note",
+        "she",
+        "hong kong",
+        "indonesian rupiah",
+        "riding",
+        "red",
+        "pronojiwo",
+        "indonesian",
+        "afp",
+        "chris",
+        "one",
+        "claude",
+        "bandar lampung",
+        "these",
+        "zilan qian",
+        "cnn",
+        "irene\nsellers",
+        "talk",
+        "链上",
+        "china",
+        "as anthropic",
+        "november",
+        "east java"
+      ],
+      "numbers": [
+        "3%",
+        "$1"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 45
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_7d4a9105b1bbfd369ad86851",
+      "title": "Nvidia’s top lawyer questioned by US Congress as Jensen Huang returns to Capitol Hill",
+      "url": "https://www.scmp.com/news/us/diplomacy/article/3376631/nvidias-top-lawyer-questioned-us-congress-jensen-huang-returns-capitol-hill",
+      "publisher": "SCMP",
+      "summary": "Scrutiny of Jensen Huang and Nvidia continued for a second day on Wednesday, with the company’s general counsel facing US House lawmakers as Huang returned to Capitol Hill.\nA day after Huang’s marathon interview, Nvidia General Counsel Tim Teter sat for a similar closed-door, transcribed interview with the House Foreign Affairs Committee and the Select Committee on China.\nHuang told lawmakers on Tuesday that Teter was responsible for export-control compliance, customer due diligence and dealings",
+      "category": "国际",
+      "published_at": "2026-12-02T20:09:48+00:00",
+      "why_relevant": "英伟达法务被质询，出口管制焦点",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Advertisement Nvidia’s top lawyer questioned by US Congress as Jensen Huang returns to Capitol Hill Huang meets Jim Himes, the top Democrat on the House Intelligence Committee, on Wednesday as Nvidia CEO’s grilling continues 2-MIN READ2-MIN 1 Listen Scrutiny of Jensen Huang and N",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.238009+08:00",
+          "content_sha256": "fb9b3d4b113ba73d5aaf009c1730573182722fd823fcc7d2cbf14a26e53486b7",
+          "excerpt": "Advertisement Nvidia’s top lawyer questioned by US Congress as Jensen Huang returns to Capitol Hill Huang meets Jim Himes, the top Democrat on the House Intelligence Committee, on Wednesday as Nvidia CEO’s grilling continues 2-MIN READ2-MIN 1 Listen Scrutiny of Jensen Huang and N",
+          "sentence_hash": "a3d50ccdb1a199db1321af235c78e84ba0f44f95ddf328fe4ef930b46f5444ec",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "A day after Huang’s marathon interview, Nvidia General Counsel Tim Teter sat for a similar closed-door, transcribed interview with the House Foreign Affairs Committee and the Select Committee on China.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.238047+08:00",
+          "content_sha256": "fb9b3d4b113ba73d5aaf009c1730573182722fd823fcc7d2cbf14a26e53486b7",
+          "excerpt": "A day after Huang’s marathon interview, Nvidia General Counsel Tim Teter sat for a similar closed-door, transcribed interview with the House Foreign Affairs Committee and the Select Committee on China.",
+          "sentence_hash": "eceae39758e44e6a053988b63f3423f772b22d546c65fe50c490eaa3b4b0a99d",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Huang told lawmakers on Tuesday that Teter was responsible for export-control compliance, customer due diligence and dealings with government agencies, committee leaders said.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.238076+08:00",
+          "content_sha256": "fb9b3d4b113ba73d5aaf009c1730573182722fd823fcc7d2cbf14a26e53486b7",
+          "excerpt": "Huang told lawmakers on Tuesday that Teter was responsible for export-control compliance, customer due diligence and dealings with government agencies, committee leaders said.",
+          "sentence_hash": "9136644632df18cbba79425f13f9250d2d3964cb13de58860d4f01998406d31d",
+          "anchors": [
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "nvidia general counsel tim teter",
+        "tuesday",
+        "listen\nscrutiny",
+        "wednesday",
+        "house",
+        "democrat",
+        "nvidia",
+        "us",
+        "min",
+        "capitol hill",
+        "select committee",
+        "huang",
+        "teter",
+        "ceo",
+        "jim himes",
+        "house foreign affairs committee",
+        "jensen huang",
+        "capitol hill\nhuang",
+        "house intelligence committee",
+        "china",
+        "congress",
+        "advertisement\nnvidia"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 3,
+        "anchor_count": 22
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_60d609e7c967a37455802def",
+      "title": "Iran threatens to destroy regional energy infrastructure if its own facilities are attacked",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeUswaU10bzFLcVFiUXB4MEtidi1ZOWs0Wk03c0xvYVIzd3V1U1NLMEVvQVpDcUlXYzAwUmkweDQzSy1JX24xLWpBUG00LVE5OWZMWE5HaG5NVzZVQ3pYRDZWYlRFTWV1eEtkQThldGNEWnktOTRxYUZ6WE1iWDJXakVMZWpxaGFsRGthNWxNWjh6aXRPN1lxNHVxSy15MERJZVR6czZmSjRkZHVucmZORWJBaEJuLXhMUlNETjJyV281ZXh2YURmRC1uY1V6QQ?oc=5",
+      "publisher": "Reuters",
+      "summary": "Iran threatens to destroy regional energy infrastructure if its own facilities are attacked&nbsp;&nbsp;Reuters",
+      "category": "国际",
+      "published_at": "2026-12-02T19:03:44+00:00",
+      "why_relevant": "伊朗威胁摧毁区域能源设施",
+      "relevance_score": 7.0,
+      "confirmed_facts": [],
+      "entities": [
+        "reuters",
+        "iran"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "正文未抓到",
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": false,
+        "has_multiple_sources": true,
+        "fact_count": 0,
+        "anchor_count": 2
+      },
+      "evidence_complete": false
+    },
+    {
+      "article_id": "a1_ee3cc023dc51f57ed6a04461",
+      "title": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "publisher": "GitHub Trending",
+      "summary": "Cursor plugin specification and official pluginsCursor plugins \nOfficial Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest. \nPlugins \n \n  \n   \n   name \n   Plugin \n   Author \n   Category \n   description (from marketplace) \n   \n  \n  \n   \n   teaching \n   Teaching \n   Cursor \n   Utilities \n   Skill mapping, practice plans, and learning retrospectives. \n   \n   \n   con",
+      "category": "科技",
+      "published_at": "",
+      "why_relevant": "Cursor官方插件规范，AI编程实用",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.240072+08:00",
+          "content_sha256": "e5ba24f7856e3769c2bc15f5514596d2481837a4f6b2ac058d3a15059e462cb0",
+          "excerpt": "Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products.",
+          "sentence_hash": "603b673cebb61e2630a40390e6cf30c931d7ae839911224334fd228a5f8370c3",
+          "anchors": [
+            "pr",
+            "plugins",
+            "ci"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.240100+08:00",
+          "content_sha256": "e5ba24f7856e3769c2bc15f5514596d2481837a4f6b2ac058d3a15059e462cb0",
+          "excerpt": "Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest.",
+          "sentence_hash": "4a14dd7a4081deb07e1fd527c89972e670babfa21ff74e28bad6bf7322c3c676",
+          "anchors": [
+            "cursor"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Plugins name Plugin Author Category description (from marketplace) teaching Teaching Cursor Utilities Skill mapping, practice plans, and learning retrospectives.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.240128+08:00",
+          "content_sha256": "e5ba24f7856e3769c2bc15f5514596d2481837a4f6b2ac058d3a15059e462cb0",
+          "excerpt": "Plugins name Plugin Author Category description (from marketplace) teaching Teaching Cursor Utilities Skill mapping, practice plans, and learning retrospectives.",
+          "sentence_hash": "1e29f551c3c5092673cd079bd9b4bcf49283fcee3af6eb90709bb98649f44dfd",
+          "anchors": [
+            "pr",
+            "each",
+            "script"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "continual-learning Continual Learning Eric Zakariasson Developer Tools Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.240155+08:00",
+          "content_sha256": "e5ba24f7856e3769c2bc15f5514596d2481837a4f6b2ac058d3a15059e462cb0",
+          "excerpt": "continual-learning Continual Learning Eric Zakariasson Developer Tools Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only.",
+          "sentence_hash": "923788668d0dc2058f1cca3fb681edee1da13f61bb258788966bcaaba18dde0f",
+          "anchors": [
+            "script"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "cursor-team-kit Cursor Team Kit Eric Zakariasson Developer Tools Internal team workflows for CI, code review, shipping, local automation, and verification.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.240181+08:00",
+          "content_sha256": "e5ba24f7856e3769c2bc15f5514596d2481837a4f6b2ac058d3a15059e462cb0",
+          "excerpt": "cursor-team-kit Cursor Team Kit Eric Zakariasson Developer Tools Internal team workflows for CI, code review, shipping, local automation, and verification.",
+          "sentence_hash": "54ad084e7f46c80db4ed4d9d588570957e2abdfdfa67dac965611bc27a6a0fec",
+          "anchors": [
+            "cursor"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "thermos Thermos Cursor Developer Tools Thermo-nuclear branch review: deep security/correctness audits, harsh code-quality rubrics, parallel subagents, thermos orchestration, and optional merge-ready PR flows.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.240214+08:00",
+          "content_sha256": "e5ba24f7856e3769c2bc15f5514596d2481837a4f6b2ac058d3a15059e462cb0",
+          "excerpt": "thermos Thermos Cursor Developer Tools Thermo-nuclear branch review: deep security/correctness audits, harsh code-quality rubrics, parallel subagents, thermos orchestration, and optional merge-ready PR flows.",
+          "sentence_hash": "da524b5d49e4481892b33b65675e9c7fe65bd0a25f358bd99ed1a2a41edd9b05",
+          "anchors": [
+            "agents"
+          ]
+        }
+      ],
+      "entities": [
+        "review canvas cursor developer tools render",
+        "each",
+        "origin apps cursor developer tools skills",
+        "thermos cursor developer tools thermo",
+        "fetch",
+        "ci",
+        "figma",
+        "the algorithm",
+        "cursor",
+        "ralph loop cursor developer tools iterative",
+        "cursor origin",
+        "git",
+        "orchestrate cursor developer tools fan",
+        "continual learning eric zakariasson developer tools incremental",
+        "create plugin cursor developer tools scaffold",
+        "type",
+        "agents eric zakariasson developer tools patterns",
+        "cli",
+        "hub app",
+        "agents",
+        "ai",
+        "cursor team kit eric zakariasson developer tools internal",
+        "plugins",
+        "sdk",
+        "plugin author category",
+        "ralph wiggum",
+        "agent compatibility cursor developer tools",
+        "grok vo",
+        "official cursor",
+        "api",
+        "docs canvas cursor developer tools render",
+        "script",
+        "cursor developer tools build",
+        "saa",
+        "origin",
+        "dylan gattey developer tools dylan",
+        "includes",
+        "lauren tan developer tools",
+        "advisor cursor developer tools consult",
+        "pr",
+        "ui",
+        "teaching cursor utilities skill"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 42
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_466842574afa4561b6e466ae",
+      "title": "Iran threatens to attack AI data centers; disgruntled US residents send addresses of facilities to target",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
+      "publisher": "Tom's Hardware",
+      "summary": "Iran's security chief has warned that the nation will strike AI data centers if the war with the US resumes. Some residents are keen to take him up on his offer.",
+      "category": "科技",
+      "published_at": "2026-12-02T17:38:11+00:00",
+      "why_relevant": "AI数据中心成军事目标，风险信号",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Iran threatens to attack AI data centers; disgruntled US residents send addresses of facilities to target — users pitch sites in Texas, Arizona, Ohio, and Louisiana A unique response to the threat Iran's security chief has warned the nation will strike at economic targets includi",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.242374+08:00",
+          "content_sha256": "7d69b8195b32864f083b2c41dcfed320a1f58349fb5a2c828e2a96ae5dab21d3",
+          "excerpt": "Iran threatens to attack AI data centers; disgruntled US residents send addresses of facilities to target — users pitch sites in Texas, Arizona, Ohio, and Louisiana A unique response to the threat Iran's security chief has warned the nation will strike at economic targets includi",
+          "sentence_hash": "5bba477ed67a8e291b4dfc545f15062130c480a6229c22bc6fd182fbf2dd04a2",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Rezaei made the comments in an interview with CNN earlier this week, stating in no uncertain terms that if the war resumes, Iran \"will strike American economic targets,\" threatening to cripple the American economy to a degree not seen since the great depression.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.242442+08:00",
+          "content_sha256": "7d69b8195b32864f083b2c41dcfed320a1f58349fb5a2c828e2a96ae5dab21d3",
+          "excerpt": "Rezaei made the comments in an interview with CNN earlier this week, stating in no uncertain terms that if the war resumes, Iran \"will strike American economic targets,\" threatening to cripple the American economy to a degree not seen since the great depression.",
+          "sentence_hash": "738bd97c91e9f77ecfff68a97b8447964b3df0f949ec836e9b6e9f3e8652c18a",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "However, in response to reports of his comments by TMZ, users on X have flocked to offer up suggestions for unwanted AI data centers stateside that they would like to see targeted.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.242493+08:00",
+          "content_sha256": "7d69b8195b32864f083b2c41dcfed320a1f58349fb5a2c828e2a96ae5dab21d3",
+          "excerpt": "However, in response to reports of his comments by TMZ, users on X have flocked to offer up suggestions for unwanted AI data centers stateside that they would like to see targeted.",
+          "sentence_hash": "e7170a7b16bf79cdb9edf2188811266271ac8b072be5a9e553035ab3fc11b50e",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "While many of the comments are no doubt tongue-in-cheek, the overwhelming response to the viral post shows a clear disdain for AI installations across the country, with ironic calls for Rezaei to run for office in 2028.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.242530+08:00",
+          "content_sha256": "7d69b8195b32864f083b2c41dcfed320a1f58349fb5a2c828e2a96ae5dab21d3",
+          "excerpt": "While many of the comments are no doubt tongue-in-cheek, the overwhelming response to the viral post shows a clear disdain for AI installations across the country, with ironic calls for Rezaei to run for office in 2028.",
+          "sentence_hash": "77817c9015a469365799c539912d01dc75e8cfb3b8c01a2a2d18780f774e8bfe",
+          "anchors": [
+            "many",
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "\"Please oh please don’t do the one on 3801 Britton Rd, Mansfield, TX 76063,\" a Texas boxing podcast replied.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.242559+08:00",
+          "content_sha256": "7d69b8195b32864f083b2c41dcfed320a1f58349fb5a2c828e2a96ae5dab21d3",
+          "excerpt": "\"Please oh please don’t do the one on 3801 Britton Rd, Mansfield, TX 76063,\" a Texas boxing podcast replied.",
+          "sentence_hash": "52c7483f3a491030e62dbb9fd5f6e113b345e0093da17a2d6a128def35e1a3a4",
+          "anchors": [
+            "please"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "\"Yo Iran security chief, feel free to do some target practice,\" another user responded with a map highlighting data center sites in Arizona.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.242595+08:00",
+          "content_sha256": "7d69b8195b32864f083b2c41dcfed320a1f58349fb5a2c828e2a96ae5dab21d3",
+          "excerpt": "\"Yo Iran security chief, feel free to do some target practice,\" another user responded with a map highlighting data center sites in Arizona.",
+          "sentence_hash": "ad16af84d47ccccaefb6d5ea510e115401c1d0c66f9ce7d45b633c26cd9abc77",
+          "anchors": [
+            "other",
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "while",
+        "please",
+        "britton rd",
+        "download",
+        "you",
+        "texas",
+        "however",
+        "get tom",
+        "us",
+        "supreme national security council",
+        "arizona",
+        "while mohsen rezaei",
+        "other",
+        "open",
+        "favorite",
+        "also",
+        "google",
+        "stargate",
+        "abu dhabi",
+        "hardware",
+        "mansfield",
+        "tx",
+        "ohio",
+        "ai",
+        "many",
+        "dubai",
+        "trump",
+        "bahrain",
+        "american",
+        "iran",
+        "android",
+        "discover",
+        "middle east",
+        "rezaei",
+        "cnn",
+        "tom",
+        "tmz",
+        "united states",
+        "yo iran",
+        "secretary",
+        "louisiana"
+      ],
+      "numbers": [
+        "$30 billion",
+        "30 billion"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 43
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_25339b701bab1746b4b7c16f",
+      "title": "OpenSSH Post-Quantum Cryptography",
+      "url": "https://www.openssh.org/pq.html",
+      "publisher": "Hacker News",
+      "summary": "Article URL: https://www.openssh.org/pq.html\nComments URL: https://news.ycombinator.com/item?id=50734745\nPoints: 146\n# Comments: 13",
+      "category": "科技",
+      "published_at": "2026-12-02T19:42:32+00:00",
+      "why_relevant": "OpenSSH抗量子加密进展",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "OpenSSH Post-Quantum Cryptography OpenSSH supports a number of cryptographic key agreement algorithms considered to be safe against attacks from quantum computers.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.244398+08:00",
+          "content_sha256": "aaca5e998a97842a37e42ccfdd223dd429f21c3203107894776e42431b50bcdb",
+          "excerpt": "OpenSSH Post-Quantum Cryptography OpenSSH supports a number of cryptographic key agreement algorithms considered to be safe against attacks from quantum computers.",
+          "sentence_hash": "8540725a10f727de1808abcca7051098e64ad5bf026f8d52903cbc500068d2cb",
+          "anchors": [
+            "crypto",
+            "algorithms"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "We recommend that all SSH connections use these algorithms.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.244421+08:00",
+          "content_sha256": "aaca5e998a97842a37e42ccfdd223dd429f21c3203107894776e42431b50bcdb",
+          "excerpt": "We recommend that all SSH connections use these algorithms.",
+          "sentence_hash": "8234f789d55c0e91be52767a4eaa25ceef18d9f5b5fa9537f133ac14fed0f4fb",
+          "anchors": [
+            "algorithms"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "OpenSSH has offered post-quantum key agreement (KexAlgorithms) by default since release 9.0 (April 2022), initially via the sntrup761x25519-sha512 algorithm.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.244444+08:00",
+          "content_sha256": "aaca5e998a97842a37e42ccfdd223dd429f21c3203107894776e42431b50bcdb",
+          "excerpt": "OpenSSH has offered post-quantum key agreement (KexAlgorithms) by default since release 9.0 (April 2022), initially via the sntrup761x25519-sha512 algorithm.",
+          "sentence_hash": "ed6aa9517ed0b7fa180cf9119b274f42f1a3210a5c17c7dad9783b8c3cac0a13",
+          "anchors": [
+            "post",
+            "April 20"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "More recently, in OpenSSH 9.9, we have added a second post-quantum key agreement mlkem768x25519-sha256 and it was made the new default scheme in OpenSSH 10.0 (April 2025).",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.244472+08:00",
+          "content_sha256": "aaca5e998a97842a37e42ccfdd223dd429f21c3203107894776e42431b50bcdb",
+          "excerpt": "More recently, in OpenSSH 9.9, we have added a second post-quantum key agreement mlkem768x25519-sha256 and it was made the new default scheme in OpenSSH 10.0 (April 2025).",
+          "sentence_hash": "486c792b5cfd3628f7b1366209ee65a39f3eed08bdba2c9ac17eff4e06a0653f",
+          "anchors": [
+            "post",
+            "April 20"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "To encourage migration to these stronger algorithms, OpenSSH 10.1 will warn the user when a non post-quantum key agreement scheme is selected, with the following message: ** WARNING: connection is not using a post-quantum key exchange algorithm.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.244503+08:00",
+          "content_sha256": "aaca5e998a97842a37e42ccfdd223dd429f21c3203107894776e42431b50bcdb",
+          "excerpt": "To encourage migration to these stronger algorithms, OpenSSH 10.1 will warn the user when a non post-quantum key agreement scheme is selected, with the following message: ** WARNING: connection is not using a post-quantum key exchange algorithm.",
+          "sentence_hash": "f33c4704a4add02d097acd268f7104f4cae1ed0d86f5482e2353403f135f144d",
+          "anchors": [
+            "warn",
+            "post",
+            "algorithms"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "See https://openssh.com/pq.html This warning is displayed by default but may be disabled via the WarnWeakCrypto option in ssh_config(5).",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.244529+08:00",
+          "content_sha256": "aaca5e998a97842a37e42ccfdd223dd429f21c3203107894776e42431b50bcdb",
+          "excerpt": "See https://openssh.com/pq.html This warning is displayed by default but may be disabled via the WarnWeakCrypto option in ssh_config(5).",
+          "sentence_hash": "18ae90fb17fb8394b8f5c78a099c2359b0cc3328156c5fc39023d987a750f061",
+          "anchors": [
+            "open",
+            "warn",
+            "ssh"
+          ]
+        }
+      ],
+      "entities": [
+        "see",
+        "crypto",
+        "post",
+        "kex",
+        "more",
+        "fortunately",
+        "background",
+        "april",
+        "estimates",
+        "ssh",
+        "warn",
+        "weak",
+        "most",
+        "qc",
+        "open",
+        "quantum cryptography\nopen",
+        "algorithms",
+        "such"
+      ],
+      "numbers": [],
+      "dates": [
+        "April 20"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 19
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_a14f8c6499260f1db9649a5d",
+      "title": "Dow posts longest win streak since May 2025; Nasdaq slips as tech sector falters: Live updates",
+      "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
+      "publisher": "CNBC",
+      "summary": "Selling pressure resumed in key stocks related to the artificial intelligence trade after they kicked off December's trading on a winning note.",
+      "category": "财经",
+      "published_at": "2026-12-02T21:10:46+00:00",
+      "why_relevant": "道指连涨，AI股承压回调",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "The 30-stock Dow was up 321.99 points, or 0.63%, to close at 51,257.32.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.247028+08:00",
+          "content_sha256": "788e92583cbf906e7ad65eb9ceb51e7dee7db2802d49ca9bec0982cd480bfdc0",
+          "excerpt": "The 30-stock Dow was up 321.99 points, or 0.63%, to close at 51,257.32.",
+          "sentence_hash": "49c21715ccbec205992f77cd41d55398a6e14dfeab7e47224d6eaeb9c4d229f8",
+          "anchors": [
+            "0.63%",
+            "3%"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "It was the seventh straight winning session for the 30-stock index, marking its longest positive streak since May 2025.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.247062+08:00",
+          "content_sha256": "788e92583cbf906e7ad65eb9ceb51e7dee7db2802d49ca9bec0982cd480bfdc0",
+          "excerpt": "It was the seventh straight winning session for the 30-stock index, marking its longest positive streak since May 2025.",
+          "sentence_hash": "3569bc3e9527e663e138e008eeebb5eea881afbc7a97c7045f8d041ef64f0246",
+          "anchors": [
+            "May 20",
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "The tech-heavy Nasdaq slid 0.45% to end at 24,689.01, and the S&P 500 inched down 0.04% to 7,401.26.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.247087+08:00",
+          "content_sha256": "788e92583cbf906e7ad65eb9ceb51e7dee7db2802d49ca9bec0982cd480bfdc0",
+          "excerpt": "The tech-heavy Nasdaq slid 0.45% to end at 24,689.01, and the S&P 500 inched down 0.04% to 7,401.26.",
+          "sentence_hash": "5c395a405d7afc4a59aa8ec2c46603ecbea7d98ada78a8dcaa665dd4f34a2db0",
+          "anchors": [
+            "0.04%",
+            "0.45%",
+            "4%",
+            "dow"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Gains in healthcare and financial stocks boosted the Dow as investors rotated away from technology stocks.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.247112+08:00",
+          "content_sha256": "788e92583cbf906e7ad65eb9ceb51e7dee7db2802d49ca9bec0982cd480bfdc0",
+          "excerpt": "Gains in healthcare and financial stocks boosted the Dow as investors rotated away from technology stocks.",
+          "sentence_hash": "a88ed26c27b731186f7e50b358bfb62e689ce7aeb199c2dafd59b97ef5bdea6e",
+          "anchors": [
+            "health",
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Amgen and UnitedHealth rose 3% and 2%, respectively, while Visa advanced nearly 2%.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.247135+08:00",
+          "content_sha256": "788e92583cbf906e7ad65eb9ceb51e7dee7db2802d49ca9bec0982cd480bfdc0",
+          "excerpt": "Amgen and UnitedHealth rose 3% and 2%, respectively, while Visa advanced nearly 2%.",
+          "sentence_hash": "fe5674faf0df42f9840e27999f53d0f23617e6ea19959bd21e75f72707ca4fd7",
+          "anchors": [
+            "2%",
+            "3%"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "In prepared remarks before his testimony, he said he did not believe Megaspeed executive Alice Huang was a Chinese intelligence asset or spy during his \"interactions\" with her.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.247170+08:00",
+          "content_sha256": "788e92583cbf906e7ad65eb9ceb51e7dee7db2802d49ca9bec0982cd480bfdc0",
+          "excerpt": "In prepared remarks before his testimony, he said he did not believe Megaspeed executive Alice Huang was a Chinese intelligence asset or spy during his \"interactions\" with her.",
+          "sentence_hash": "2d70acb7df370c82c7e8078c6e34870df136be8ea052174547b2cde329032ac7",
+          "anchors": [
+            "intel",
+            "ai"
+          ]
+        }
+      ],
+      "entities": [
+        "oracle",
+        "marvell",
+        "four",
+        "wednesday",
+        "cnbc",
+        "health",
+        "however",
+        "sandven",
+        "chinese",
+        "nasdaq composite",
+        "us",
+        "marvell\nthe marvell technology group ltd",
+        "sean conlon",
+        "other",
+        "terry sandven",
+        "dow",
+        "the dow jones industrial average",
+        "dec",
+        "equities",
+        "megaspeed",
+        "wall street",
+        "tuesday",
+        "getty images\nchipmaker",
+        "morgan stanley",
+        "ai",
+        "bank asset management group",
+        "hours ago\nwall street",
+        "qualcomm",
+        "barclays",
+        "nvidia",
+        "amgen",
+        "sandisk",
+        "nasdaq",
+        "united",
+        "intel",
+        "california",
+        "bloomberg",
+        "gains",
+        "malley",
+        "shares",
+        "some",
+        "hours ago\ndow",
+        "alice huang",
+        "tom",
+        "joseph moore",
+        "santa clara",
+        "david paul morris",
+        "visa"
+      ],
+      "numbers": [
+        "$196 ",
+        "$320 ",
+        "0.04%",
+        "4%",
+        "0.63%",
+        "3%",
+        "$210 ",
+        "2%",
+        "0.45%"
+      ],
+      "dates": [
+        "May 20"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 58
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_b20c3ccafe2b459bb84ac36b",
+      "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
+      "publisher": "CoinDesk",
+      "summary": "",
+      "category": "财经",
+      "published_at": "2026-12-02T16:00:00+00:00",
+      "why_relevant": "稳定币支付量增45%，链上信号",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-03T07:32:31.247359+08:00",
+          "content_sha256": "8a91d8f6deb2c7dcdd25ca8f6a0a2143e1f110799c8ed980437301b6d2bbdf86",
+          "excerpt": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
+          "sentence_hash": "8a91d8f6deb2c7dcdd25ca8f6a0a2143e1f110799c8ed980437301b6d2bbdf86",
+          "anchors": [
+            "45%"
+          ]
+        }
+      ],
+      "entities": [
+        "short",
+        "crypto long",
+        "stablecoin"
+      ],
+      "numbers": [
+        "45%"
+      ],
+      "dates": [],
+      "unknowns": [
+        "正文未抓到",
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": false,
+        "has_multiple_sources": false,
+        "fact_count": 1,
+        "anchor_count": 4
+      },
+      "evidence_complete": true
+    }
+  ]
+}
