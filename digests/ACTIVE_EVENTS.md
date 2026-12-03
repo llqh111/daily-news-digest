@@ -1,6 +1,79 @@
 # 活跃事件总览
 
-> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-03 07:35。
+> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-04 07:34。
+
+## obra/superpowers
+- 状态：更新中；首见 2026-09-10；最近更新 2026-12-04
+- 最新事实：Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20260910_4b107807fac9`
+
+## firecrawl/firecrawl
+- 状态：更新中；首见 2026-11-23；最近更新 2026-12-04
+- 最新事实：Knowledge infrastructure to make your agents smarter.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261123_b20e6ee671cc`
+
+## China’s DeepSeek Doubles Down On Domestic AI Hardware With Massive 160,000 Huawei Ascend Chip Cluster For Gigawatt Computing Center, Leaving NVIDIA In The Dust
+- 状态：更新中；首见 2026-12-04；最近更新 2026-12-04
+- 最新事实：The location is ideal for this ambitious deployment since it’s situated along the northern foothills of the Yinshan Mountains, making the surrounding area abundant in wind and solar power, with average annual temperatures near 4.3 degrees Celsius.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261204_ff2165555257`
+
+## Jensen Huang says AI chips were smuggled into China in bruising Senate hearing
+- 状态：更新中；首见 2026-12-04；最近更新 2026-12-04
+- 最新事实：Jensen Huang says AI chips were smuggled into China in bruising Senate hearing - Published Nvidia boss Jensen Huang has told US senators he believes the firm's AI chips were smuggled into China, during a fierce three-hour grilling on Capitol Hill.
+- 事件 ID：`evt_20261204_063c1550af1a`
+
+## Rubio says Russia not serious about Ukraine peace deal, sources say
+- 状态：更新中；首见 2026-12-04；最近更新 2026-12-04
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261204_111fd640a29d`
+
+## China proposes ‘emotions kill switch’ for robot companions
+- 状态：更新中；首见 2026-12-04；最近更新 2026-12-04
+- 最新事实：China has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing a kill switch for robots’ “emotional mode” when acting as a companion.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261204_7d2464dbd098`
+
+## China vows to engage both US parties in Congress as chip curbs loom
+- 状态：更新中；首见 2026-12-04；最近更新 2026-12-04
+- 最新事实：China vows to engage both US parties in Congress as chip curbs loom Senior Chinese diplomat calls for better ties as US lawmakers push legislation targeting Beijing’s semiconductor and car industries A senior Chinese diplomat said on Thursday that Beijing will reach out to both m
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261204_bc6cd43f4ae6`
+
+## Quoting Matthew Prince
+- 状态：更新中；首见 2026-12-04；最近更新 2026-12-04
+- 最新事实：3rd December 2026 Do not ignore this.
+- 事件 ID：`evt_20261204_e76252cdd54b`
+
+## AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'
+- 状态：更新中；首见 2026-12-04；最近更新 2026-12-04
+- 最新事实：An artificial intelligence breakthrough in cryptography, which helps secure the internet, is sending shockwaves across industries and hitting a cybersecurity sector already scrambling to patch vulnerabilities and respond to attacks.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261204_081aaff83d41`
+
+## Bitcoin Core developers promise quantum fix proposals by end of January 2027
+- 状态：更新中；首见 2026-12-04；最近更新 2026-12-04
+- 最新事实：Bitcoin Core developers promise quantum fix proposals by end of January 2027
+- 仍待观察：正文未抓到
+- 事件 ID：`evt_20261204_5ad818ac55fe`
+
+## Takeaways from Nvidia CEO Jensen Huang's grilling by US senators
+- 状态：更新中；首见 2026-12-04；最近更新 2026-12-04
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261204_416ed571fda5`
+
+## AI startup Cognition valued at $78 billion in $3 billion funding round
+- 状态：更新中；首见 2026-12-04；最近更新 2026-12-04
+- 最新事实：AI startup Cognition valued at $78 billion in $3 billion funding round&nbsp;&nbsp;Reuters
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261204_0ee0a63b823e`
+
+## Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off
+- 状态：更新中；首见 2026-12-04；最近更新 2026-12-04
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261204_520bd63f6eeb`
 
 ## cursor/plugins
 - 状态：更新中；首见 2026-11-23；最近更新 2026-12-03
@@ -710,12 +783,6 @@
 - 仍待观察：正文未抓到；缺少明确时间
 - 事件 ID：`evt_20261123_cd019a3b490d`
 
-## firecrawl/firecrawl
-- 状态：更新中；首见 2026-11-23；最近更新 2026-11-23
-- 最新事实：Knowledge infrastructure to make your agents smarter.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261123_b20e6ee671cc`
-
 ## Unreal Engine 5.9 Preview 2 Brings Browser-Based Gaming To Blueprint-Only Projects, Enables AI Workflows By Default And Improves Rendering
 - 状态：更新中；首见 2026-11-23；最近更新 2026-11-23
 - 最新事实：According to Epic Games' official release notes, one of the biggest changes is that developers can now package Blueprint-only projects for web browsers without adding C++ classes.
@@ -763,12 +830,6 @@
 - 状态：更新中；首见 2026-11-23；最近更新 2026-11-23
 - 仍待观察：正文未抓到；缺少明确时间
 - 事件 ID：`evt_20261123_75964ce1edc7`
-
-## obra/superpowers
-- 状态：更新中；首见 2026-09-10；最近更新 2026-11-21
-- 最新事实：Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20260910_4b107807fac9`
 
 ## Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day of trading
 - 状态：更新中；首见 2026-11-21；最近更新 2026-11-21
@@ -2022,76 +2083,4 @@
 - 最新事实：Stock futures gained Tuesday evening as strong results from chipmaker Advanced Micro Devices boosted sentiment and traders largely anticipated Democrats to win the House of Representatives — and possibly squeak out a majority in the Senate — as results of 2026 U.S.
 - 仍待观察：缺少明确时间
 - 事件 ID：`evt_20261104_024cf529c40b`
-
-## Netanyahu is pressing Trump to attack Iran after US midterm elections, officials say
-- 状态：更新中；首见 2026-11-03；最近更新 2026-11-03
-- 最新事实：Netanyahu is pressing Trump to attack Iran after US midterm elections, officials say Netanyahu is working with senior US figures to persuade Trump to launch a quick but extensive air campaign in Iran, an official said Israeli Prime Minister Benjamin Netanyahu is pushing for anoth
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261103_e41ab9d76b24`
-
-## War, tariffs and China: What the US midterms mean for the Asia-Pacific
-- 状态：更新中；首见 2026-11-03；最近更新 2026-11-03
-- 最新事实：War, tariffs and China: What the US midterms mean for the Asia-Pacific Hit hard by Donald Trump’s tariffs and the war on Iran, countries in the Asia-Pacific region want ‘enormous changes’ in US foreign policy.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261103_bb4ead6e5df9`
-
-## Russian bombing kills 26 people at Ukraine aid centre, Kyiv says
-- 状态：更新中；首见 2026-11-03；最近更新 2026-11-03
-- 最新事实：Russian bombing kills 26 people at Ukraine aid centre, Kyiv says - Published At least 26 people were killed after Russian bombs hit an aid distribution centre, in an attack that Ukraine's leader has called "utterly horrific".
-- 事件 ID：`evt_20261103_a5014725e91b`
-
-## Anthropic clamps down on Claude’s AI video game clones
-- 状态：更新中；首见 2026-11-03；最近更新 2026-11-03
-- 最新事实：Last week, a user on X posted a screenshot allegedly showing two new sentences added to Claude Code’s system prompt: “Do build original games, games in a genre, and games from the user’s own designs and assets.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261103_31c3e8daa381`
-
-## OpenAI considers rebranding data centers to 'AI compute campuses" as data center backlash intensifies
-- 状态：更新中；首见 2026-11-03；最近更新 2026-11-03
-- 最新事实：OpenAI considers rebranding data centers to 'AI compute campuses" as data center backlash intensifies — company reportedly sees 2028 presidential election becoming an 'AI issue' OpenAI plans community agreements and infrastructure commitments as it prepares to rebrand data center
-- 事件 ID：`evt_20261103_2edd2b6f76a3`
-
-## Bitcoin traders eye post-election rally as exchange outflows point to supply squeeze
-- 状态：更新中；首见 2026-11-03；最近更新 2026-11-03
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261103_120359d35179`
-
-## Nasdaq 100 Enters Correction as Megacap Results Amplify AI Fears
-- 状态：更新中；首见 2026-11-03；最近更新 2026-11-03
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261103_8bdd83c46e41`
-
-## Marvell to buy data centre component maker Lumentum in $115bn AI bet
-- 状态：更新中；首见 2026-11-03；最近更新 2026-11-03
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261103_5b0db992298d`
-
-## ‘Sharper, longer slowdown’ predicted for Australian economy as fifth interest rate hike looms
-- 状态：更新中；首见 2026-11-03；最近更新 2026-11-03
-- 最新事实：Belinda Allen, the head of Australian economics at CBA, said the extended Middle East conflict, collapsing house prices and a more aggressive central bank would drive real GDP down to just 1% by the middle of next year, nearly half the previous estimate of 1.8%.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261103_1d156c3e8b5d`
-
-## Fighting returns to Kherson region after longest Ukraine war ceasefire
-- 状态：更新中；首见 2026-11-03；最近更新 2026-11-03
-- 最新事实：The ceasefire - the longest since the start of Russia's full-scale invasion in 2022 - allowed hundreds of people trapped in the Russian-occupied Ukrainian town of Oleshky and its surroundings to be evacuated.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261103_42d10c4a369c`
-
-## Trump to remove Rwanda and South Africa from US trade deal
-- 状态：更新中；首见 2026-11-03；最近更新 2026-11-03
-- 最新事实：Trump to remove Rwanda and South Africa from US trade deal - Published US President Donald Trump has notified Congress of his intention to remove South Africa and Rwanda from a preferential trade programme, from 1 January 2027.
-- 事件 ID：`evt_20261103_76e905544142`
-
-## beenuar/AiSOC
-- 状态：更新中；首见 2026-11-03；最近更新 2026-11-03
-- 最新事实：Technical Guide (PDF) · Docs · Architecture · What actually works · Discussions Telemetry arrives from your security tools.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261103_9cd648b74762`
-
-## Launch HN: Momentic (YC W24) – Agents that catch bugs by using your app
-- 状态：更新中；首见 2026-11-03；最近更新 2026-11-03
-- 最新事实：New-device 2FA prompt skipped At a consumer fintech app, a login routing change bypassed the new-device verification step.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261103_6e56f49e24f8`
 
