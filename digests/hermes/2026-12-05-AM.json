@@ -1,0 +1,1480 @@
+{
+  "schema_version": 1,
+  "source": "daily-news-digest",
+  "run_key": "2026-12-05-AM",
+  "date": "2026-12-05",
+  "session": "AM",
+  "delivered_at": "2026-12-05T07:33:47.623695+08:00",
+  "delivery_successful": true,
+  "exported_at": "2026-12-04T23:33:47.625498+00:00",
+  "quality": {
+    "schema_version": 2,
+    "total_items": 13,
+    "items_with_unsupported_numbers": 0,
+    "unsupported_ratio": 0.0,
+    "items_without_fulltext": 3,
+    "items_with_headline_only_numbers": 1,
+    "rewrite": {
+      "triggered": true,
+      "status": "complete",
+      "mode": "evidence_items",
+      "judge_status": "complete",
+      "judge_score": 6.0,
+      "judge_model": "deepseek-flash",
+      "items": [
+        {
+          "article_id": "a1_a446bb9b2ad6fc30ad549a51",
+          "status": "accepted"
+        },
+        {
+          "article_id": "a1_82104e131f6a1131270a9d0b",
+          "status": "accepted"
+        },
+        {
+          "article_id": "a1_ada34f56d8d87c6a2132fff4",
+          "status": "source_fallback"
+        },
+        {
+          "article_id": "a1_dc3c712a83eee8be9a470302",
+          "status": "source_fallback"
+        },
+        {
+          "article_id": "a1_3fe9bf2bedcef0ac6a1f34ca",
+          "status": "source_fallback"
+        },
+        {
+          "article_id": "a1_09949a6cefd56445a9affe80",
+          "status": "source_fallback"
+        }
+      ],
+      "unmapped_judge_issues": []
+    }
+  },
+  "items": [
+    {
+      "article_id": "a1_a446bb9b2ad6fc30ad549a51",
+      "title": "Trump touts US lead in AI race with China as TSMC pledges another US$100 billion",
+      "url": "https://www.scmp.com/news/us/article/3376941/trump-touts-us-lead-ai-race-china-tsmc-pledges-another-us100-billion",
+      "publisher": "SCMP",
+      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC), the world’s biggest artificial intelligence chipmaker, announced an additional US$100 billion investment in the US on Friday as Washington seeks to onshore chipmaking, the technology underpinning its AI race with China.\n“Whoever wins the superintelligence wins, and we have a good lead,” US President Donald Trump said while attending a groundbreaking ceremony in Phoenix, Arizona, marking the latest expansion of TSMC’s US operations.\nTrump...",
+      "category": "国际",
+      "published_at": "2026-12-04T21:52:05+00:00",
+      "why_relevant": "台积电追加千亿，芯片地缘核心",
+      "relevance_score": 9.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Advertisement Trump touts US lead in AI race with China as TSMC pledges another US$100 billion Taiwanese semiconductor giant breaks ground on latest Arizona plant as Washington seeks to bolster domestic chip production 2-MIN READ2-MIN 3 Listen Nayan Sethin Washington Taiwan Semic",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.117827+08:00",
+          "content_sha256": "e5b3727cfb2238a10469b69509552491b014f7a6b8de56f06d613d0c6d84cb53",
+          "excerpt": "Advertisement Trump touts US lead in AI race with China as TSMC pledges another US$100 billion Taiwanese semiconductor giant breaks ground on latest Arizona plant as Washington seeks to bolster domestic chip production 2-MIN READ2-MIN 3 Listen Nayan Sethin Washington Taiwan Semic",
+          "sentence_hash": "d47fc991429c0bf36f11bbb70b71147c5b1e1d2d15cff50b6769932631c616f4",
+          "anchors": [
+            "$100 billion",
+            "ai",
+            "100 billion"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "“Whoever wins the superintelligence wins, and we have a good lead,” US President Donald Trump said while attending a groundbreaking ceremony in Phoenix, Arizona, marking the latest expansion of TSMC’s US operations.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.117862+08:00",
+          "content_sha256": "e5b3727cfb2238a10469b69509552491b014f7a6b8de56f06d613d0c6d84cb53",
+          "excerpt": "“Whoever wins the superintelligence wins, and we have a good lead,” US President Donald Trump said while attending a groundbreaking ceremony in Phoenix, Arizona, marking the latest expansion of TSMC’s US operations.",
+          "sentence_hash": "2ad3fb373d37e8aa2e1f361e4d48e69c83e18bcb8e4a596d6448cb8d078d0d31",
+          "anchors": [
+            "ai"
+          ]
+        }
+      ],
+      "entities": [
+        "advertisement\ntrump",
+        "whoever",
+        "trump",
+        "phoenix",
+        "taiwanese",
+        "tsmc",
+        "friday",
+        "china",
+        "listen\nnayan sethin washington\ntaiwan semiconductor manufacturing company",
+        "president donald trump",
+        "min",
+        "us",
+        "arizona",
+        "washington",
+        "ai"
+      ],
+      "numbers": [
+        "$100 billion",
+        "100 billion"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 2,
+        "anchor_count": 17
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_dc3c712a83eee8be9a470302",
+      "title": "Bitcoin plunges below $50,000 on fears AI could crack its security",
+      "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+      "publisher": "FT",
+      "summary": "World’s largest crypto token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
+      "category": "财经",
+      "published_at": "2026-12-04T21:38:03+00:00",
+      "why_relevant": "比特币破5万，币圈重磅信号",
+      "relevance_score": 9.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Bitcoin fell below $50,000 for the first time in two years on Friday on fears artificial intelligence would one day crack its encryption.",
+          "source_id": "source:backfill",
+          "captured_at": "2026-12-05T07:31:58.120040+08:00",
+          "content_sha256": "2ddc03e5cb909f3e64bd7b4891ac2b07c8a49c885f7309d953157c21b0b0a4d7",
+          "excerpt": "Bitcoin fell below $50,000 for the first time in two years on Friday on fears artificial intelligence would one day crack its encryption.",
+          "sentence_hash": "90427d7e33c6282c4e72b81fbb0d93770889f7f30f17b98c45bd7ca5ca6781e4",
+          "anchors": [
+            "coin",
+            "$50,000 "
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The world's largest cryptocurrency was last trading lower by 7% at $48,256.48, according to CoinMetrics.",
+          "source_id": "source:backfill",
+          "captured_at": "2026-12-05T07:31:58.120215+08:00",
+          "content_sha256": "2ddc03e5cb909f3e64bd7b4891ac2b07c8a49c885f7309d953157c21b0b0a4d7",
+          "excerpt": "The world's largest cryptocurrency was last trading lower by 7% at $48,256.48, according to CoinMetrics.",
+          "sentence_hash": "53b9c3fb4241b4615bf3525c630beaa2beae25315965f9438ea9f72179025590",
+          "anchors": [
+            "$48,256.48",
+            "7%",
+            "large"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Earlier, it fell as low as $47,468.29.",
+          "source_id": "source:backfill",
+          "captured_at": "2026-12-05T07:31:58.120374+08:00",
+          "content_sha256": "2ddc03e5cb909f3e64bd7b4891ac2b07c8a49c885f7309d953157c21b0b0a4d7",
+          "excerpt": "Earlier, it fell as low as $47,468.29.",
+          "sentence_hash": "1842aef8434098cc210a996a299c565227b1ef27a4393e3b73a4ca0cc368c183",
+          "anchors": [
+            "$47,468.29"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Bitcoin plunged on Thursday after intelligence agencies and tech giants urged an upgrade of security infrastructure to so-called post-quantum cryptography — standards designed to withstand future attacks from quantum computers and other emerging technologies.",
+          "source_id": "source:backfill",
+          "captured_at": "2026-12-05T07:31:58.120554+08:00",
+          "content_sha256": "2ddc03e5cb909f3e64bd7b4891ac2b07c8a49c885f7309d953157c21b0b0a4d7",
+          "excerpt": "Bitcoin plunged on Thursday after intelligence agencies and tech giants urged an upgrade of security infrastructure to so-called post-quantum cryptography — standards designed to withstand future attacks from quantum computers and other emerging technologies.",
+          "sentence_hash": "ecfb4457dd7e371a4205e7c2d18e281e09c938bc5d6be78a7f6cc299530ffb91",
+          "anchors": [
+            "coin"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "The NSA and other government bodies said recent AI advances do not pose an \"immediate and widespread threat\" to cryptography currently in use.",
+          "source_id": "source:backfill",
+          "captured_at": "2026-12-05T07:31:58.120737+08:00",
+          "content_sha256": "2ddc03e5cb909f3e64bd7b4891ac2b07c8a49c885f7309d953157c21b0b0a4d7",
+          "excerpt": "The NSA and other government bodies said recent AI advances do not pose an \"immediate and widespread threat\" to cryptography currently in use.",
+          "sentence_hash": "a976b00a922c6ab45c6eaa104e592b946bfebbe8f4b84d0d1bc536cc3272901d",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Bitcoin saw its \"largest capitulation day ever\" on Thursday, according to data platform Glassnode.",
+          "source_id": "source:backfill",
+          "captured_at": "2026-12-05T07:31:58.120903+08:00",
+          "content_sha256": "2ddc03e5cb909f3e64bd7b4891ac2b07c8a49c885f7309d953157c21b0b0a4d7",
+          "excerpt": "Bitcoin saw its \"largest capitulation day ever\" on Thursday, according to data platform Glassnode.",
+          "sentence_hash": "f2859cf7d1b1e038c9e7ed05617d760bf0419e382f13f90bacb8210c9515fa54",
+          "anchors": [
+            "coin",
+            "large"
+          ]
+        }
+      ],
+      "entities": [
+        "glassnode",
+        "nsa",
+        "coinglass",
+        "miller",
+        "friday",
+        "october",
+        "bitcoin",
+        "bill miller",
+        "cnbc",
+        "liquidations",
+        "the national security agency",
+        "june",
+        "bracket",
+        "miller value partners",
+        "wednesday",
+        "coin",
+        "higher federal reserve",
+        "until",
+        "but",
+        "thursday",
+        "you",
+        "there",
+        "think",
+        "kelly",
+        "earlier",
+        "power lunch",
+        "fed",
+        "large",
+        "metrics",
+        "ai",
+        "brian kelly"
+      ],
+      "numbers": [
+        "$126,000 ",
+        "4 billion",
+        "$4 billion",
+        "$2.7 billion",
+        "3.2 billion",
+        "$48,256.48",
+        "7%",
+        "60%",
+        "$50,000 ",
+        "$47,468.29",
+        "2.7 billion",
+        "$3.2 billion"
+      ],
+      "dates": [
+        "October 20",
+        "June 20"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 45
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_3fe9bf2bedcef0ac6a1f34ca",
+      "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+      "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+      "publisher": "CNBC",
+      "summary": "Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC.",
+      "category": "财经",
+      "published_at": "2026-12-04T23:04:12+00:00",
+      "why_relevant": "英伟达迟报财报并查前销售主管",
+      "relevance_score": 9.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Nvidia said on Friday that it will miss the deadline for submitting its quarterly earnings filing, as the chipmaker continues to deal with the fallout of the Jensen Huang saga.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.122344+08:00",
+          "content_sha256": "b1538aef07045ed2deb4c23d4d1e351e9c4a95aced12313d435e6f1923cdf4f5",
+          "excerpt": "Nvidia said on Friday that it will miss the deadline for submitting its quarterly earnings filing, as the chipmaker continues to deal with the fallout of the Jensen Huang saga.",
+          "sentence_hash": "e0f2d7ea113e0c803f59db783f8e2555b063a7b4eb4a642d373ce64ff174374d",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The company said in a filing that the board commenced an investigation of Huang on Nov.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.122366+08:00",
+          "content_sha256": "b1538aef07045ed2deb4c23d4d1e351e9c4a95aced12313d435e6f1923cdf4f5",
+          "excerpt": "The company said in a filing that the board commenced an investigation of Huang on Nov.",
+          "sentence_hash": "d9f961b6e95bc2a03b65da62dbc0f011f511c17f3373d20359d35a4a3e230710",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "law or its policies, including its Code of Conduct and Conflict of Interest Policy.\" Nvidia' said it's also investigating relationships between Huang and employees, as well as between Ajay Puri, a former executive vice president, and a former sales leader at Super Micro Computer.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.122405+08:00",
+          "content_sha256": "b1538aef07045ed2deb4c23d4d1e351e9c4a95aced12313d435e6f1923cdf4f5",
+          "excerpt": "law or its policies, including its Code of Conduct and Conflict of Interest Policy.\" Nvidia' said it's also investigating relationships between Huang and employees, as well as between Ajay Puri, a former executive vice president, and a former sales leader at Super Micro Computer.",
+          "sentence_hash": "46802f1325fa6254c0a713a109e976a78f2aee48596ff88cebba1aad20bae836",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Chen left Super Micro, which manufacturers servers containing Nvidia chips, earlier this year.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.122427+08:00",
+          "content_sha256": "b1538aef07045ed2deb4c23d4d1e351e9c4a95aced12313d435e6f1923cdf4f5",
+          "excerpt": "Chen left Super Micro, which manufacturers servers containing Nvidia chips, earlier this year.",
+          "sentence_hash": "868c1a7f3626c9be5f55f92523aa4461951198923b0ecf8dac696b33fb5a97c9",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "\"In addition, the investigation is reviewing whether there have been violations of export control rules,\" the filing said.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.122445+08:00",
+          "content_sha256": "b1538aef07045ed2deb4c23d4d1e351e9c4a95aced12313d435e6f1923cdf4f5",
+          "excerpt": "\"In addition, the investigation is reviewing whether there have been violations of export control rules,\" the filing said.",
+          "sentence_hash": "cea6d4b4f1630cfb6fbe7ca25478c5c80a0ba85265740e67b31f4c84f43ead04",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "It's the first time Nvidia has failed to submit its quarterly filing on time since September 2006, when the board's audit committee and outside counsel were reviewing Nvidia's stock-option rules.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.122470+08:00",
+          "content_sha256": "b1538aef07045ed2deb4c23d4d1e351e9c4a95aced12313d435e6f1923cdf4f5",
+          "excerpt": "It's the first time Nvidia has failed to submit its quarterly filing on time since September 2006, when the board's audit committee and outside counsel were reviewing Nvidia's stock-option rules.",
+          "sentence_hash": "0132f3319414d828b73434bc4f9a332c4a13b16fd0745c21e56b94e47dab0df6",
+          "anchors": [
+            "ai",
+            "September 20"
+          ]
+        }
+      ],
+      "entities": [
+        "congressional",
+        "chinese",
+        "nov",
+        "super micro",
+        "alice huang",
+        "interest policy",
+        "november",
+        "washington",
+        "wednesday",
+        "ajay puri",
+        "ceo",
+        "thursday",
+        "colette kress",
+        "cenly chen",
+        "ubs",
+        "in march",
+        "september",
+        "megaspeed",
+        "they",
+        "code",
+        "puri",
+        "nasdaq",
+        "singaporean",
+        "friday",
+        "taiwan",
+        "wall street journal",
+        "conflict",
+        "senate",
+        "huang",
+        "jensen huang",
+        "chen",
+        "conduct",
+        "tuesday",
+        "nvidia",
+        "super micro computer",
+        "ai",
+        "capitol hill"
+      ],
+      "numbers": [
+        "25%",
+        "1%",
+        "8%"
+      ],
+      "dates": [
+        "September 20"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 41
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_82104e131f6a1131270a9d0b",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC World",
+      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "category": "国际",
+      "published_at": "2026-12-04T22:26:29+00:00",
+      "why_relevant": "博尔顿获刑，五家媒体头条",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Bolton, 78, who served as national security adviser during President Donald Trump's first presidential term but was fired in 2019, pleaded guilty in June as part of an agreement with prosecutors.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.123912+08:00",
+          "content_sha256": "e450fced4e19aca033cfbf6bec561bbc1e24cdd60391a9e88d7bcc9ebc26d176",
+          "excerpt": "Bolton, 78, who served as national security adviser during President Donald Trump's first presidential term but was fired in 2019, pleaded guilty in June as part of an agreement with prosecutors.",
+          "sentence_hash": "5bc94617a7407bf6379d6e4e3e62eaa1c5d3f559a560f479832240b29baa7d36",
+          "anchors": [
+            "prosecutors"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "This sentence is on top of a previously agreed $2.25m (Â£1.73m) fine.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.123929+08:00",
+          "content_sha256": "e450fced4e19aca033cfbf6bec561bbc1e24cdd60391a9e88d7bcc9ebc26d176",
+          "excerpt": "This sentence is on top of a previously agreed $2.25m (Â£1.73m) fine.",
+          "sentence_hash": "c71d4a46847c0dd070b696d63538e613626dc049eab36e1a732c30901afe61cf",
+          "anchors": [
+            "$2.25",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Bolton was accused of sending diary-style reflections of his time at the White House - which contained top-secret information - to his wife and daughter using non-governmental accounts.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.123950+08:00",
+          "content_sha256": "e450fced4e19aca033cfbf6bec561bbc1e24cdd60391a9e88d7bcc9ebc26d176",
+          "excerpt": "Bolton was accused of sending diary-style reflections of his time at the White House - which contained top-secret information - to his wife and daughter using non-governmental accounts.",
+          "sentence_hash": "3f238c442ce918cd9bb5ab43bc710c97d3da97ee3debf35f87c0c383e63aa67d",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Judge Chuang specifically noted that Bolton quickly used the classified information in a book after he left his role, calling it \"problematic\".",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.123975+08:00",
+          "content_sha256": "e450fced4e19aca033cfbf6bec561bbc1e24cdd60391a9e88d7bcc9ebc26d176",
+          "excerpt": "Judge Chuang specifically noted that Bolton quickly used the classified information in a book after he left his role, calling it \"problematic\".",
+          "sentence_hash": "326e34f3fb677cb030462aa1c7f733311340322c0e35b6107e5916db002b2147",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "He acknowledged Bolton's offence was not as serious as similar cases involving high ranking government officials who got lenient sentences.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.123992+08:00",
+          "content_sha256": "e450fced4e19aca033cfbf6bec561bbc1e24cdd60391a9e88d7bcc9ebc26d176",
+          "excerpt": "He acknowledged Bolton's offence was not as serious as similar cases involving high ranking government officials who got lenient sentences.",
+          "sentence_hash": "0538b8b40eb885a83db4d3d3386e1e9fcbe5a6896c9a8db31fcd29884aa08a63",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The judge said the sentence was for \"a serious mistake in the broader context of otherwise honourable service\" by Bolton.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.124028+08:00",
+          "content_sha256": "e450fced4e19aca033cfbf6bec561bbc1e24cdd60391a9e88d7bcc9ebc26d176",
+          "excerpt": "The judge said the sentence was for \"a serious mistake in the broader context of otherwise honourable service\" by Bolton.",
+          "sentence_hash": "68bf3c629d4b4ee09ffb39f7195474ff827a49ba3bd04fc97d16a91e2a9e6b21",
+          "anchors": [
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "dc",
+        "theodore chuang",
+        "hillary clinton",
+        "white house",
+        "bolton",
+        "president donald trump",
+        "prosecutors",
+        "middle east",
+        "june",
+        "washington",
+        "signal",
+        "defence secretary pete hegseth",
+        "trump",
+        "conversely",
+        "hypocrisy",
+        "us",
+        "john bolton",
+        "published\nformer trump",
+        "federal",
+        "judge chuang"
+      ],
+      "numbers": [
+        "$2.25"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 21
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_ada34f56d8d87c6a2132fff4",
+      "title": "A misread paper, a market panic and the real question: is encryption still safe?",
+      "url": "https://www.scmp.com/news/us/science-technology/article/3376935/misread-paper-market-panic-and-real-question-encryption-still-safe",
+      "publisher": "SCMP",
+      "summary": "A misinterpretation of cryptography research and the speculation that followed helped wipe 10 per cent off the value of a major cryptocurrency and prompted a rare “migrate immediately” warning from the US National Security Agency.\nThe panic was built on a misunderstanding – but the technical claim underneath it deserves serious scrutiny.\nOn November 30, the US artificial intelligence company Anthropic published four theoretical papers on lattice cryptography – a branch of encryption designed to.",
+      "category": "国际",
+      "published_at": "2026-12-04T18:42:53+00:00",
+      "why_relevant": "误读密码学论文致市场恐慌",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Anthropic’s AI-assisted cryptography research raises questions about long-term digital security and possible parallels with Chinese findings 5-MIN READ5-MIN 1 Listen Zhang Tongin Washington A misinterpretation of cryptography research and the speculation that followed helped wipe",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.124681+08:00",
+          "content_sha256": "5ea505216208ef8efddd4fa0ef6b5599ea0a533b869d5efbc26b367c8a7695a6",
+          "excerpt": "Anthropic’s AI-assisted cryptography research raises questions about long-term digital security and possible parallels with Chinese findings 5-MIN READ5-MIN 1 Listen Zhang Tongin Washington A misinterpretation of cryptography research and the speculation that followed helped wipe",
+          "sentence_hash": "9249b09599041017bcdfbba1eb8480af0b209b66406b95e4a5be0f269b234607",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The panic was built on a misunderstanding – but the technical claim underneath it deserves serious scrutiny.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.124702+08:00",
+          "content_sha256": "5ea505216208ef8efddd4fa0ef6b5599ea0a533b869d5efbc26b367c8a7695a6",
+          "excerpt": "The panic was built on a misunderstanding – but the technical claim underneath it deserves serious scrutiny.",
+          "sentence_hash": "6e554b232d783ea65b7cc7244681380f381073fac00726500340b14b21e36803",
+          "anchors": [
+            "us",
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "On November 30, the US artificial intelligence company Anthropic published four theoretical papers on lattice cryptography – a branch of encryption designed to resist attacks by quantum computers.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.124723+08:00",
+          "content_sha256": "5ea505216208ef8efddd4fa0ef6b5599ea0a533b869d5efbc26b367c8a7695a6",
+          "excerpt": "On November 30, the US artificial intelligence company Anthropic published four theoretical papers on lattice cryptography – a branch of encryption designed to resist attacks by quantum computers.",
+          "sentence_hash": "1d5e6c3898dbd2dec61fbbfd779165ad07ad6b98c31922809c42e3938ec5bc61",
+          "anchors": [
+            "November 30"
+          ]
+        }
+      ],
+      "entities": [
+        "listen\nzhang tongin washington",
+        "chinese",
+        "anthropic",
+        "min",
+        "us",
+        "on november",
+        "national security agency",
+        "ai",
+        "advertisement"
+      ],
+      "numbers": [],
+      "dates": [
+        "November 30"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 3,
+        "anchor_count": 10
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_121ea435e167ff417d509666",
+      "title": "China-linked hackers used AI to breach US agencies, NYT reports",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
+      "publisher": "Reuters",
+      "summary": "China-linked hackers used AI to breach US agencies, NYT reports&nbsp;&nbsp;Reuters",
+      "category": "国际",
+      "published_at": "2026-12-04T21:34:46+00:00",
+      "why_relevant": "中国关联黑客借AI攻破美机构",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "China-linked hackers used AI to breach US agencies, NYT reports&nbsp;&nbsp;Reuters",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.124893+08:00",
+          "content_sha256": "913a9a750ef992a050945d9080631b81bc5943771912cfc1035dce361c827d55",
+          "excerpt": "China-linked hackers used AI to breach US agencies, NYT reports&nbsp;&nbsp;Reuters",
+          "sentence_hash": "a6a5708fe982c6b93a73ed4b5c079344e85b773e6c5566553266a99a08f2b936",
+          "anchors": [
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "us",
+        "reuters",
+        "ai",
+        "nyt",
+        "china"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "正文未抓到",
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": false,
+        "has_multiple_sources": true,
+        "fact_count": 1,
+        "anchor_count": 5
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_5040322f736b0ba054ccbf54",
+      "title": "EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWNyQUxIU0VpSHM5V0d2dGV6Ry1ELVhGeXRiQmhhenBVNko4Q3F6bGJuNFZOVmp5OE1UUWRmcDk1dFRwZDktVDVYTTFzOEVnT2V2N1JLaGtkclFEV195LU13a3NYcldyY3NXVFNUSkoxb0pEZmFmNHpGMG1Fa2FEYURFaUdUcnFuX3NtbldLS2JEcmRCejhIS2pTWmgyeTBlLVlwX3pNei1WeDFZMmxUREEzQ0VlbG9pVFpxam1R?oc=5",
+      "publisher": "Reuters",
+      "summary": "EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say&nbsp;&nbsp;Reuters",
+      "category": "国际",
+      "published_at": "2026-12-04T18:00:37+00:00",
+      "why_relevant": "中国卫星武器反导试验，太空军事",
+      "relevance_score": 8.0,
+      "confirmed_facts": [],
+      "entities": [
+        "reuters",
+        "china"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "正文未抓到",
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": false,
+        "has_multiple_sources": false,
+        "fact_count": 0,
+        "anchor_count": 2
+      },
+      "evidence_complete": false
+    },
+    {
+      "article_id": "a1_aa1c61dba8db32fe79131e14",
+      "title": "Teardown PC Technical Analysis – Voxel Ray Tracing Meets NVIDIA DLSS 4.5 & AMD FSR 4.1",
+      "url": "https://wccftech.com/how-to/teardown-pc-technical-analysis-voxel-ray-tracing-meets-nvidia-dlss-4-5-amd-fsr-4-1/",
+      "publisher": "Wccftech",
+      "summary": "In an era of increasingly complex geometry, photorealistic assets, and computationally expensive rendering techniques, Teardown stands out as a rather unconventional technical achievement. Developed by Tuxedo Labs, the critically acclaimed destruction sandbox eschews traditional polygonal geometry in favor of a fully destructible, voxel-based world brought to life through real-time software ray tracing. On November 3, Tuxedo Labs released a free update introducing native support for NVIDIA DLSS ",
+      "category": "科技",
+      "published_at": "2026-12-04T20:40:14+00:00",
+      "why_relevant": "Teardown实测DLSS4.5与FSR4.1",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "On November 3, Tuxedo Labs released a free update introducing native support for NVIDIA DLSS Super Resolution and AMD FSR Upscaling, modernizing the game's temporal image reconstruction capabilities more than four years after its official release.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.126563+08:00",
+          "content_sha256": "00138d19aac174e51698992c26754a4d9820c454073609e4ff25b02e94c2e538",
+          "excerpt": "On November 3, Tuxedo Labs released a free update introducing native support for NVIDIA DLSS Super Resolution and AMD FSR Upscaling, modernizing the game's temporal image reconstruction capabilities more than four years after its official release.",
+          "sentence_hash": "37896e9232bca230f7d08f269f92b1efe8f81e8e4f93839e94ab2cd2474bd8ae",
+          "anchors": [
+            "November 3",
+            "its",
+            "rt"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Courtesy of Tuxedo Labs, who provided us with a Steam review key, we've had the opportunity to take a closer look at the game's underlying rendering technology, its newly implemented temporal upscalers, and how well it runs on relatively modest PC hardware.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.126595+08:00",
+          "content_sha256": "00138d19aac174e51698992c26754a4d9820c454073609e4ff25b02e94c2e538",
+          "excerpt": "Courtesy of Tuxedo Labs, who provided us with a Steam review key, we've had the opportunity to take a closer look at the game's underlying rendering technology, its newly implemented temporal upscalers, and how well it runs on relatively modest PC hardware.",
+          "sentence_hash": "54dbff5bd059a396481d770a1362bfb42438ac2404742f1ef13390d37f9c880b",
+          "anchors": [
+            "its",
+            "rt"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Unlike our traditional PC performance analysis & tuning guides, this article will primarily focus on the game's technical makeup, accompanied by some light performance and image quality testing.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.126617+08:00",
+          "content_sha256": "00138d19aac174e51698992c26754a4d9820c454073609e4ff25b02e94c2e538",
+          "excerpt": "Unlike our traditional PC performance analysis & tuning guides, this article will primarily focus on the game's technical makeup, accompanied by some light performance and image quality testing.",
+          "sentence_hash": "d923ef986e051bce61ed69d19f52ba546ccb9c16d1b9a684bb1d1e7810c5cc8a",
+          "anchors": [
+            "rt"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Teardown's Unconventional Voxel-Based Ray Tracing Engine Delivers Surprisingly Charming Visuals Despite its exceedingly simplistic geometry and deliberately low-resolution aesthetic, Teardown can be a surprisingly gorgeous-looking game.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.126640+08:00",
+          "content_sha256": "00138d19aac174e51698992c26754a4d9820c454073609e4ff25b02e94c2e538",
+          "excerpt": "Teardown's Unconventional Voxel-Based Ray Tracing Engine Delivers Surprisingly Charming Visuals Despite its exceedingly simplistic geometry and deliberately low-resolution aesthetic, Teardown can be a surprisingly gorgeous-looking game.",
+          "sentence_hash": "a5a743db848311ecab31d7e57c0947ab64028d8530c66082a16d785020cffd1a",
+          "anchors": [
+            "its"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Much of that can be attributed to its proprietary voxel-based rendering engine, which employs real-time ray tracing to simulate various lighting-related phenomena.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.126660+08:00",
+          "content_sha256": "00138d19aac174e51698992c26754a4d9820c454073609e4ff25b02e94c2e538",
+          "excerpt": "Much of that can be attributed to its proprietary voxel-based rendering engine, which employs real-time ray tracing to simulate various lighting-related phenomena.",
+          "sentence_hash": "a2f446c8cb258ccb8c94d3c02dbf633b39839c4f865e3e1028b971c2e0612e57",
+          "anchors": [
+            "its"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Its soft shadows, reflections, ambient occlusion, and atmospheric effects lend an impressive sense of depth and cohesion to its otherwise blocky environments.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.126679+08:00",
+          "content_sha256": "00138d19aac174e51698992c26754a4d9820c454073609e4ff25b02e94c2e538",
+          "excerpt": "Its soft shadows, reflections, ambient occlusion, and atmospheric effects lend an impressive sense of depth and cohesion to its otherwise blocky environments.",
+          "sentence_hash": "f9eeb90bf820fe885f50a75b4a1ceb71f4d08c514303c0c6510fe3b60cdb35a2",
+          "anchors": [
+            "its"
+          ]
+        }
+      ],
+      "entities": [
+        "dennis gustafsson",
+        "bring",
+        "dlss",
+        "developed",
+        "pc",
+        "consequently",
+        "level",
+        "upscaling",
+        "teardown",
+        "unlike",
+        "interestingly",
+        "courtesy",
+        "fsr",
+        "tuxedo labs",
+        "steam",
+        "much",
+        "nvidia",
+        "its",
+        "super resolution",
+        "unconventional voxel",
+        "rays",
+        "while",
+        "gpu",
+        "amd",
+        "rt",
+        "on november",
+        "based ray tracing engine delivers surprisingly charming visuals\ndespite"
+      ],
+      "numbers": [],
+      "dates": [
+        "November 3"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 28
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_2d02dca865816f722f40eb27",
+      "title": "AMD’s rebadged Steam Deck chip begins to appear in budget Chinese laptops",
+      "url": "https://www.tomshardware.com/laptops/amds-rebadged-steam-deck-chip-begins-to-appear-in-budget-chinese-laptops-processor-resurfaces-as-ryzen-5-7525u-cpu-for-the-budget-market",
+      "publisher": "Tom's Hardware",
+      "summary": "As Valve struggles to stock its Steam Deck due to ongoing supply chain problems, AMD has rereleased its APU as the Ryzen 5 7525U for budget laptops.",
+      "category": "科技",
+      "published_at": "2026-12-04T14:45:00+00:00",
+      "why_relevant": "Steam Deck芯片流入国产笔记本",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "AMD’s rebadged Steam Deck chip begins to appear in budget Chinese laptops — processor resurfaces as Ryzen 5 7525U CPU for the budget market With the Steam Deck massively out of stock, AMD appears to have rebadged and rereleased the processor as the Ryzen 5 7525U An AMD chip very ",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.128457+08:00",
+          "content_sha256": "8788e0c094df175a9f6bf1722cbe36b03e4ef58e73d2438ed7a9b61ca184dece",
+          "excerpt": "AMD’s rebadged Steam Deck chip begins to appear in budget Chinese laptops — processor resurfaces as Ryzen 5 7525U CPU for the budget market With the Steam Deck massively out of stock, AMD appears to have rebadged and rereleased the processor as the Ryzen 5 7525U An AMD chip very ",
+          "sentence_hash": "ab41702653640e663dbcab502bcfabd73ae34873b66852029f128ed18e608778",
+          "anchors": [
+            "zen"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Reports about the budget laptop from Notebook Check uncovered it on Chinese retailer JD.com, and it is spec'd out with a Ryzen 5 7525U, which AMD details as having launched in the third quarter of 2026.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.128490+08:00",
+          "content_sha256": "8788e0c094df175a9f6bf1722cbe36b03e4ef58e73d2438ed7a9b61ca184dece",
+          "excerpt": "Reports about the budget laptop from Notebook Check uncovered it on Chinese retailer JD.com, and it is spec'd out with a Ryzen 5 7525U, which AMD details as having launched in the third quarter of 2026.",
+          "sentence_hash": "1fa01e88b1717d6e7d9086f5bf9bc8b7786df9cd57a78f21e8ead0d9af168085",
+          "anchors": [
+            "zen",
+            "with"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "When digging under the hood, the chip appears to be a repurposed Steam Deck processor, as the specs line up with the hardware onboard Valve's PC handheld.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.128513+08:00",
+          "content_sha256": "8788e0c094df175a9f6bf1722cbe36b03e4ef58e73d2438ed7a9b61ca184dece",
+          "excerpt": "When digging under the hood, the chip appears to be a repurposed Steam Deck processor, as the specs line up with the hardware onboard Valve's PC handheld.",
+          "sentence_hash": "7185923b65f3cdcfe84bd363d0f673e30d424350999af4fadbeef3ca5bf1954a",
+          "anchors": [
+            "with",
+            "onboard"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Firebat is mostly a maker of low-end devices, including mini PCs and laptops, with the newest entry still in that same vein.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.128532+08:00",
+          "content_sha256": "8788e0c094df175a9f6bf1722cbe36b03e4ef58e73d2438ed7a9b61ca184dece",
+          "excerpt": "Firebat is mostly a maker of low-end devices, including mini PCs and laptops, with the newest entry still in that same vein.",
+          "sentence_hash": "cc7ab1722d4b2b49be07bbc5141a2413c239fb3f9d096cf17cff5ac66c81b225",
+          "anchors": [
+            "west",
+            "with"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Priced around $400 (2,699 yuan), it sports up to 512GB of storage and 16GB of RAM.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.128548+08:00",
+          "content_sha256": "8788e0c094df175a9f6bf1722cbe36b03e4ef58e73d2438ed7a9b61ca184dece",
+          "excerpt": "Priced around $400 (2,699 yuan), it sports up to 512GB of storage and 16GB of RAM.",
+          "sentence_hash": "199f524be337eab7f6c4c6cb7b0dc915fb2bb55c1e3d6497e4a5c45ecb2426ec",
+          "anchors": [
+            "$400 "
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Similarities to the AMD Ryzen 5 7525U are mostly on paper at this point, as it doesn't appear that there's much in the way of real-world testing.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.128574+08:00",
+          "content_sha256": "8788e0c094df175a9f6bf1722cbe36b03e4ef58e73d2438ed7a9b61ca184dece",
+          "excerpt": "Similarities to the AMD Ryzen 5 7525U are mostly on paper at this point, as it doesn't appear that there's much in the way of real-world testing.",
+          "sentence_hash": "405df4a49f89a72f426c7981f82657b4818ae400b32c536deef7ec6b12132438",
+          "anchors": [
+            "zen"
+          ]
+        }
+      ],
+      "entities": [
+        "west",
+        "notebook check",
+        "jd",
+        "cpu",
+        "zen",
+        "chinese",
+        "vii",
+        "extreme",
+        "onboard",
+        "tdp",
+        "accelerated processing unit",
+        "ryzen",
+        "firebat",
+        "clock",
+        "with",
+        "deck",
+        "geekbench",
+        "our",
+        "while",
+        "amd",
+        "thermal design power",
+        "apu",
+        "these",
+        "one",
+        "reports",
+        "steam deck",
+        "final fantasy",
+        "ram",
+        "pc",
+        "however",
+        "similarities",
+        "valve",
+        "priced",
+        "van gogh",
+        "the steam deck",
+        "xbox ally",
+        "rdna",
+        "initial",
+        "aerith"
+      ],
+      "numbers": [
+        "$400 "
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 40
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_09949a6cefd56445a9affe80",
+      "title": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off",
+      "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+      "publisher": "CNBC",
+      "summary": "The S&P 500 fell on Friday as pressure grew on artificial intelligence stocks.",
+      "category": "财经",
+      "published_at": "2026-12-04T21:25:21+00:00",
+      "why_relevant": "AI股抛售，科技股行情风向标",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "The S&P 500 fell 1.47% to end at 7,297.07, while the Nasdaq Composite dropped 2.37% to 24,186.78.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.130569+08:00",
+          "content_sha256": "2b9c75e2abb883ae1b622a55638c7d784aecf5a4c77fca881e4922b1df93137b",
+          "excerpt": "The S&P 500 fell 1.47% to end at 7,297.07, while the Nasdaq Composite dropped 2.37% to 24,186.78.",
+          "sentence_hash": "f8c9042e263ce10dd8e6c381083e07a60c1faf01bd9c206602a456e03114a15d",
+          "anchors": [
+            "1.47%",
+            "2.37%"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The Dow Jones Industrial Average shed 396.08 points, or 0.77%, to close at 50,760.79.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.130594+08:00",
+          "content_sha256": "2b9c75e2abb883ae1b622a55638c7d784aecf5a4c77fca881e4922b1df93137b",
+          "excerpt": "The Dow Jones Industrial Average shed 396.08 points, or 0.77%, to close at 50,760.79.",
+          "sentence_hash": "35d31154900cb87024e14bf2f85d758c6b7dbba6e3fbdb2faf7c97e9eda7e225",
+          "anchors": [
+            "0.77%"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Nvidia shares dropped nearly 8% after Semafor reported, citing sources, that the chipmaker is expected to delay its 10-Q filing.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.130615+08:00",
+          "content_sha256": "2b9c75e2abb883ae1b622a55638c7d784aecf5a4c77fca881e4922b1df93137b",
+          "excerpt": "Nvidia shares dropped nearly 8% after Semafor reported, citing sources, that the chipmaker is expected to delay its 10-Q filing.",
+          "sentence_hash": "30e3aaab1af1639301d4207b6947851fc84203a3dbc5cd40c62a3f26cd07d8a2",
+          "anchors": [
+            "8%"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "\"The more we understand about the saga in Nvidia, the more it seems like it's going to take a lot more for the stock to work through this news cycle,\" said Keith Buchanan, senior portfolio manager at Globalt Investments.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.130661+08:00",
+          "content_sha256": "2b9c75e2abb883ae1b622a55638c7d784aecf5a4c77fca881e4922b1df93137b",
+          "excerpt": "\"The more we understand about the saga in Nvidia, the more it seems like it's going to take a lot more for the stock to work through this news cycle,\" said Keith Buchanan, senior portfolio manager at Globalt Investments.",
+          "sentence_hash": "b5edee7150fb217239b5b3ce79b132cc43264f194007ac58d6dc21e7d5fa54ae",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Fellow chipmakers Broadcom and Advanced Micro Devices pulled back around 8% each, while Micron Technology slid 4%.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.130696+08:00",
+          "content_sha256": "2b9c75e2abb883ae1b622a55638c7d784aecf5a4c77fca881e4922b1df93137b",
+          "excerpt": "Fellow chipmakers Broadcom and Advanced Micro Devices pulled back around 8% each, while Micron Technology slid 4%.",
+          "sentence_hash": "0270757597ca877c7a4bc81e549e9530ed5480942a294b2931adfa49eedafda0",
+          "anchors": [
+            "8%",
+            "4%"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The iShares Semiconductor ETF (SOXX) was 6% lower.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.130710+08:00",
+          "content_sha256": "2b9c75e2abb883ae1b622a55638c7d784aecf5a4c77fca881e4922b1df93137b",
+          "excerpt": "The iShares Semiconductor ETF (SOXX) was 6% lower.",
+          "sentence_hash": "f56eeecab9a68f26d50567f342722d33b4c53ee2637a5d93dd12da0b8d3a7d54",
+          "anchors": [
+            "6%"
+          ]
+        }
+      ],
+      "entities": [
+        "fellow",
+        "semafor",
+        "ipo",
+        "advanced micro devices",
+        "keith buchanan",
+        "shares semiconductor",
+        "buchanan",
+        "november",
+        "wednesday",
+        "dow jones",
+        "the dow jones industrial average",
+        "open",
+        "neocloud",
+        "globalt investments",
+        "thursday",
+        "micron technology",
+        "nasdaq composite",
+        "december",
+        "soxx",
+        "economists",
+        "securities",
+        "janus henderson investors",
+        "watch",
+        "exchange commission",
+        "core",
+        "broadcom",
+        "friday",
+        "cme",
+        "however",
+        "federal reserve",
+        "weave",
+        "now",
+        "the wall street journal",
+        "nvidia",
+        "fed",
+        "michael contopoulos",
+        "ai",
+        "etf",
+        "traders"
+      ],
+      "numbers": [
+        "0.77%",
+        "6%",
+        "94%",
+        "12%",
+        "86,000 jobs",
+        "1.47%",
+        "3.75%",
+        "4.1%",
+        "2.37%",
+        "4%",
+        "8%"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 50
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_12d639d4ee1bfcec433b0535",
+      "title": "US loses 6,000 jobs but unemployment falls as retirements, immigration crackdown reshape job market",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVFJfU2JkaDFtV1VCdnFSNjdKTDYya2VhNzRWN1VWYUdoNGpZYVJ2Vmcwc08wNDFrQWl5MFdPQlQ0b0NKNHNLdjQ2ZTRHdGIzbkp1a0Mycl9OT1dvdElOTVUtWV9WYlF6RVU1dkJ4d09IaU4zNnpXUnp4WVF3T09VSW5oSEZuN3d2Y19UdXphUml4dVpqMXBxdmVyMFN4T1NjWXJwY2k5UGtPZjRqbTdxRGdQckpMMkdY?oc=5",
+      "publisher": "AP",
+      "summary": "US loses 6,000 jobs but unemployment falls as retirements, immigration crackdown reshape job market&nbsp;&nbsp;AP News",
+      "category": "国际",
+      "published_at": "2026-12-04T22:41:00+00:00",
+      "why_relevant": "美就业意外负增长，宏观关键",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "US loses 6,000 jobs but unemployment falls as retirements, immigration crackdown reshape job market&nbsp;&nbsp;AP News",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.130928+08:00",
+          "content_sha256": "74a06179073f852522a53a88a97cb9864ffb17ea70ab44d1e9a8886daec757fa",
+          "excerpt": "US loses 6,000 jobs but unemployment falls as retirements, immigration crackdown reshape job market&nbsp;&nbsp;AP News",
+          "sentence_hash": "a7a18b011af11c2f3333561acb7a1f89fb3914c8ccbcaea730d26743a4974421",
+          "anchors": [
+            "6,000 jobs",
+            "ap"
+          ]
+        }
+      ],
+      "entities": [
+        "us",
+        "ap"
+      ],
+      "numbers": [
+        "6,000 jobs"
+      ],
+      "dates": [],
+      "unknowns": [
+        "正文未抓到",
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": false,
+        "has_multiple_sources": true,
+        "fact_count": 1,
+        "anchor_count": 3
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_362bf56f2494852f944e8670",
+      "title": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "publisher": "GitHub Trending",
+      "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/https://clianything.cc/&nbsp; CLI-Anything: Making ALL Software Agent-Native \n \n \n  \n   \n   \n   \n   \n  \n \n  \n   \n   \n   \n   \n \n Today's Software Serves Humans👨‍💻. Tomorrow's Users will be Agents🤖. CLI-Anything: Bridging the Gap Between AI Agents and the World's Software  \n🌐 CLI-Hub: pip install cli-anything-hub then cli-hub install <name> — browse, install, and manage all community-built CLIs. Want to add your ow",
+      "category": "科技",
+      "published_at": "",
+      "why_relevant": "让软件agent原生化，契合MCP潮流",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "CLI-Anything: Bridging the Gap Between AI Agents and the World's Software 🌐 CLI-Hub: pip install cli-anything-hub then cli-hub install <name> — browse, install, and manage all community-built CLIs.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.132802+08:00",
+          "content_sha256": "46ccaac68caed88b33ca4945b2b00962ca8b731f44698b9a72182242d7fe4b1c",
+          "excerpt": "CLI-Anything: Bridging the Gap Between AI Agents and the World's Software 🌐 CLI-Hub: pip install cli-anything-hub then cli-hub install <name> — browse, install, and manage all community-built CLIs.",
+          "sentence_hash": "7fac94c501d205de1343f15d4cccbe488c3056d99e6f66272b0c5b1eb058b570",
+          "anchors": [
+            "anything",
+            "hub",
+            "cli"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Open a PR — the hub updates instantly.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.132831+08:00",
+          "content_sha256": "46ccaac68caed88b33ca4945b2b00962ca8b731f44698b9a72182242d7fe4b1c",
+          "excerpt": "Open a PR — the hub updates instantly.",
+          "sentence_hash": "e012d0056b7eb240c77007e040898c6cd7dbf859319cdde5ed7de4f1a22ab872",
+          "anchors": [
+            "hub"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "🎬 See Demos: Watch AI agents use generated CLIs plus preview, live preview, and trajectory loops to produce real artifacts — CAD builds, 3D scenes, diagrams, gameplay, subtitles, and more.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.132864+08:00",
+          "content_sha256": "46ccaac68caed88b33ca4945b2b00962ca8b731f44698b9a72182242d7fe4b1c",
+          "excerpt": "🎬 See Demos: Watch AI agents use generated CLIs plus preview, live preview, and trajectory loops to produce real artifacts — CAD builds, 3D scenes, diagrams, gameplay, subtitles, and more.",
+          "sentence_hash": "6a56f98c4e00d9ebb57f3d7bda20d10d28448730c565a57528aafc228c2d69f3",
+          "anchors": [
+            "pr",
+            "more",
+            "agents",
+            "pro"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Sign up to build a new CLI harness — once reviewed and merged, you'll gain access as one of our community contributors!",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.132899+08:00",
+          "content_sha256": "46ccaac68caed88b33ca4945b2b00962ca8b731f44698b9a72182242d7fe4b1c",
+          "excerpt": "Sign up to build a new CLI harness — once reviewed and merged, you'll gain access as one of our community contributors!",
+          "sentence_hash": "68a62dff59b27b9f8f9070de4e58553434e1c6a3aeb35cfed1699b198cff14e7",
+          "anchors": [
+            "ai",
+            "contributor"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Wish CLI-Anything supported a specific software or service?",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.132915+08:00",
+          "content_sha256": "46ccaac68caed88b33ca4945b2b00962ca8b731f44698b9a72182242d7fe4b1c",
+          "excerpt": "Wish CLI-Anything supported a specific software or service?",
+          "sentence_hash": "9cfad33e6a9a525290c542a7009eb9066492e82a7936ecbbb4075cca8639e887",
+          "anchors": [
+            "software"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Submit a wishlist request!",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.132928+08:00",
+          "content_sha256": "46ccaac68caed88b33ca4945b2b00962ca8b731f44698b9a72182242d7fe4b1c",
+          "excerpt": "Submit a wishlist request!",
+          "sentence_hash": "b6198e9c0b8b96adea33692b46dc2c46b68e96c2f06c91e408b22a60985d1bba",
+          "anchors": [
+            "request",
+            "wish"
+          ]
+        }
+      ],
+      "entities": [
+        "make",
+        "hub",
+        "windows",
+        "contributor",
+        "python",
+        "existing",
+        "zoom",
+        "request",
+        "atelier",
+        "arc",
+        "deutsch\nthanks",
+        "tts",
+        "json",
+        "bridging",
+        "anything",
+        "local",
+        "cad",
+        "open",
+        "see demos",
+        "joplin",
+        "max",
+        "日本語",
+        "want",
+        "join",
+        "software",
+        "claw",
+        "more",
+        "become",
+        "obsidian",
+        "watch",
+        "rest",
+        "claude code",
+        "repl",
+        "today",
+        "obsidian agent",
+        "pro",
+        "mcp",
+        "gap between",
+        "software serves humans",
+        "one command line",
+        "unreal editor",
+        "cli",
+        "cursor",
+        "cipher",
+        "pr",
+        "hermes",
+        "rekordbox",
+        "submit",
+        "sketch",
+        "wish",
+        "sign",
+        "agents",
+        "tomorrow",
+        "中文文档",
+        "users",
+        "api",
+        "ai",
+        "calibre",
+        "mini"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 59
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_36ea3521015c5bc56fb8473a",
+      "title": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "publisher": "GitHub Trending",
+      "summary": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.https://diagramdesign.dev \n  \n   \n    \n    \n    \n An agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand.54 diagram types. No shadows. No Mermaid slop. \n      \n  \n Website · Gallery · Changelog \n Install · What it makes · Quickstart · Match your brand · Import · Export · Contributing \n npx ",
+      "category": "科技",
+      "published_at": "",
+      "why_relevant": "Claude Code等图表工作流实用",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "An agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.134554+08:00",
+          "content_sha256": "698ee1a21c0d5d462e61ffaab2eb324eb7b27cce009292f46d8ef04ccaf3569a",
+          "excerpt": "An agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand.",
+          "sentence_hash": "68b8454c33a372f7b1c66ba70b727ecb46231bcf6af3df053d7a3175fc23872f",
+          "anchors": [
+            "skill"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Install · What it makes · Quickstart · Match your brand · Import · Export · Contributing npx skills add cathrynlavery/diagram-design Ask your agent in plain words: - \"Make me an architecture diagram of my app: frontend, backend, database, Redis cache.\" - \"I need a quadrant showin",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.134613+08:00",
+          "content_sha256": "698ee1a21c0d5d462e61ffaab2eb324eb7b27cce009292f46d8ef04ccaf3569a",
+          "excerpt": "Install · What it makes · Quickstart · Match your brand · Import · Export · Contributing npx skills add cathrynlavery/diagram-design Ask your agent in plain words: - \"Make me an architecture diagram of my app: frontend, backend, database, Redis cache.\" - \"I need a quadrant showin",
+          "sentence_hash": "108e25b387c6628786ce91d4259e7e270fa91929195fb04ddb77baaff71f5226",
+          "anchors": [
+            "skill",
+            "make",
+            "skills",
+            "cli",
+            "match",
+            "after",
+            "html"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Works with any host that reads Agent Skills, including Cursor, Claude Code, Codex, Qoder, GitHub Copilot, Gemini CLI, Cline, Windsurf and Amp: npx skills add cathrynlavery/diagram-design In Claude Code, the plugin marketplace gets you updates and the slash commands: /plugin marke",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.134653+08:00",
+          "content_sha256": "698ee1a21c0d5d462e61ffaab2eb324eb7b27cce009292f46d8ef04ccaf3569a",
+          "excerpt": "Works with any host that reads Agent Skills, including Cursor, Claude Code, Codex, Qoder, GitHub Copilot, Gemini CLI, Cline, Windsurf and Amp: npx skills add cathrynlavery/diagram-design In Claude Code, the plugin marketplace gets you updates and the slash commands: /plugin marke",
+          "sentence_hash": "4f515e87037dae46b1eb4e591a879aa95bcd84a9b3297196bd01bb71c9b0e0f0",
+          "anchors": [
+            "skill",
+            "from",
+            "install",
+            "skills",
+            "ci"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "LittleMight, Cathryn Lavery's company, publishes the plugin directory listings; a listing under any other name is an unofficial copy.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.134674+08:00",
+          "content_sha256": "698ee1a21c0d5d462e61ffaab2eb324eb7b27cce009292f46d8ef04ccaf3569a",
+          "excerpt": "LittleMight, Cathryn Lavery's company, publishes the plugin directory listings; a listing under any other name is an unofficial copy.",
+          "sentence_hash": "d46e890b34df81169132ab1873eb66e8fd2969c0103861475204d4c403dac2f4",
+          "anchors": [
+            "official",
+            "ci"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "PRIVACY.md lists what the skill sends over the network.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.134689+08:00",
+          "content_sha256": "698ee1a21c0d5d462e61ffaab2eb324eb7b27cce009292f46d8ef04ccaf3569a",
+          "excerpt": "PRIVACY.md lists what the skill sends over the network.",
+          "sentence_hash": "cb6f3b851710fe0996f69273fbfd2bc55203b58eeadd367f30aae74ea8cd75c0",
+          "anchors": [
+            "skill"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Claude Code: turn on auto-update After installing, run /plugin, open Marketplaces, select diagram-design, and choose Enable auto-update.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.134708+08:00",
+          "content_sha256": "698ee1a21c0d5d462e61ffaab2eb324eb7b27cce009292f46d8ef04ccaf3569a",
+          "excerpt": "Claude Code: turn on auto-update After installing, run /plugin, open Marketplaces, select diagram-design, and choose Enable auto-update.",
+          "sentence_hash": "f18639b31a0c9a34ad0eaf61379da1247c7cbf46c691cf325a1dc6d81b422f85",
+          "anchors": [
+            "install",
+            "run"
+          ]
+        }
+      ],
+      "entities": [
+        "import",
+        "make",
+        "rebuild",
+        "git",
+        "hub",
+        "gemini",
+        "marketplaces",
+        "ci",
+        "claude desktop\nclaude desktop",
+        "onboard",
+        "redis",
+        "cline",
+        "skill",
+        "from",
+        "qoder",
+        "windsurf",
+        "no mermaid",
+        "might",
+        "skills",
+        "amp",
+        "quickstart",
+        "official",
+        "zed",
+        "hub copilot",
+        "claude code",
+        "in claude desktop",
+        "ask",
+        "install",
+        "cathryn lavery",
+        "cli",
+        "cursor",
+        "codex",
+        "svg",
+        "html",
+        "upload",
+        "roo",
+        "contributing",
+        "little",
+        "run",
+        "zip",
+        "give",
+        "works",
+        "export",
+        "enable",
+        "agent skills",
+        "match",
+        "kilo",
+        "after",
+        "in claude code",
+        "customize",
+        "warp"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 51
+      },
+      "evidence_complete": true
+    }
+  ]
+}

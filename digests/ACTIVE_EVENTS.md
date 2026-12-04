@@ -1,6 +1,79 @@
 # 活跃事件总览
 
-> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-04 07:34。
+> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-05 07:33。
+
+## cathrynlavery/diagram-design
+- 状态：更新中；首见 2026-09-12；最近更新 2026-12-05
+- 最新事实：An agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20260912_c62448e8cea7`
+
+## HKUDS/CLI-Anything
+- 状态：更新中；首见 2026-11-24；最近更新 2026-12-05
+- 最新事实：CLI-Anything: Bridging the Gap Between AI Agents and the World's Software 🌐 CLI-Hub: pip install cli-anything-hub then cli-hub install <name> — browse, install, and manage all community-built CLIs.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261124_4d4056f270c2`
+
+## Trump touts US lead in AI race with China as TSMC pledges another US$100 billion
+- 状态：更新中；首见 2026-12-05；最近更新 2026-12-05
+- 最新事实：Advertisement Trump touts US lead in AI race with China as TSMC pledges another US$100 billion Taiwanese semiconductor giant breaks ground on latest Arizona plant as Washington seeks to bolster domestic chip production 2-MIN READ2-MIN 3 Listen Nayan Sethin Washington Taiwan Semic
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261205_8487617ec063`
+
+## Bitcoin plunges below $50,000 on fears AI could crack its security
+- 状态：更新中；首见 2026-12-05；最近更新 2026-12-05
+- 最新事实：Bitcoin fell below $50,000 for the first time in two years on Friday on fears artificial intelligence would one day crack its encryption.
+- 事件 ID：`evt_20261205_b66a6ea3956f`
+
+## Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer
+- 状态：更新中；首见 2026-12-05；最近更新 2026-12-05
+- 最新事实：Nvidia said on Friday that it will miss the deadline for submitting its quarterly earnings filing, as the chipmaker continues to deal with the fallout of the Jensen Huang saga.
+- 事件 ID：`evt_20261205_b22a191209b7`
+
+## Ex-Trump adviser John Bolton jailed for mishandling classified material
+- 状态：更新中；首见 2026-12-05；最近更新 2026-12-05
+- 最新事实：Bolton, 78, who served as national security adviser during President Donald Trump's first presidential term but was fired in 2019, pleaded guilty in June as part of an agreement with prosecutors.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261205_4a40752c93d2`
+
+## A misread paper, a market panic and the real question: is encryption still safe?
+- 状态：更新中；首见 2026-12-05；最近更新 2026-12-05
+- 最新事实：Anthropic’s AI-assisted cryptography research raises questions about long-term digital security and possible parallels with Chinese findings 5-MIN READ5-MIN 1 Listen Zhang Tongin Washington A misinterpretation of cryptography research and the speculation that followed helped wipe
+- 事件 ID：`evt_20261205_ee4334af677b`
+
+## China-linked hackers used AI to breach US agencies, NYT reports
+- 状态：更新中；首见 2026-12-05；最近更新 2026-12-05
+- 最新事实：China-linked hackers used AI to breach US agencies, NYT reports&nbsp;&nbsp;Reuters
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261205_7a1de1ae1e76`
+
+## EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say
+- 状态：更新中；首见 2026-12-05；最近更新 2026-12-05
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261205_1f1ca989b6fa`
+
+## Teardown PC Technical Analysis – Voxel Ray Tracing Meets NVIDIA DLSS 4.5 & AMD FSR 4.1
+- 状态：更新中；首见 2026-12-05；最近更新 2026-12-05
+- 最新事实：On November 3, Tuxedo Labs released a free update introducing native support for NVIDIA DLSS Super Resolution and AMD FSR Upscaling, modernizing the game's temporal image reconstruction capabilities more than four years after its official release.
+- 事件 ID：`evt_20261205_942c00709d50`
+
+## AMD’s rebadged Steam Deck chip begins to appear in budget Chinese laptops
+- 状态：更新中；首见 2026-12-05；最近更新 2026-12-05
+- 最新事实：AMD’s rebadged Steam Deck chip begins to appear in budget Chinese laptops — processor resurfaces as Ryzen 5 7525U CPU for the budget market With the Steam Deck massively out of stock, AMD appears to have rebadged and rereleased the processor as the Ryzen 5 7525U An AMD chip very 
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261205_88049b9b29ed`
+
+## Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off
+- 状态：更新中；首见 2026-12-05；最近更新 2026-12-05
+- 最新事实：The S&P 500 fell 1.47% to end at 7,297.07, while the Nasdaq Composite dropped 2.37% to 24,186.78.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261205_0982fbf7ea02`
+
+## US loses 6,000 jobs but unemployment falls as retirements, immigration crackdown reshape job market
+- 状态：更新中；首见 2026-12-05；最近更新 2026-12-05
+- 最新事实：US loses 6,000 jobs but unemployment falls as retirements, immigration crackdown reshape job market&nbsp;&nbsp;AP News
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261205_ea9ccf1c73f7`
 
 ## obra/superpowers
 - 状态：更新中；首见 2026-09-10；最近更新 2026-12-04
@@ -633,12 +706,6 @@
 - 仍待观察：缺少明确时间
 - 事件 ID：`evt_20261126_6b1971e91c39`
 
-## cathrynlavery/diagram-design
-- 状态：更新中；首见 2026-09-12；最近更新 2026-11-25
-- 最新事实：An agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20260912_c62448e8cea7`
-
 ## Three LLM inflection points in twelve months
 - 状态：更新中；首见 2026-11-25；最近更新 2026-11-25
 - 最新事实：Three LLM inflection points in twelve months 24th November 2026 I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelv
@@ -742,12 +809,6 @@
 - 最新事实：What began with US media reports of his alleged affair with Alice Huang, a former executive at Singapore-based Megaspeed, quickly morphed into a wider saga involving spying allegations, suspected AI chip smuggling to China, tighter export controls...
 - 仍待观察：正文未抓到；缺少明确时间
 - 事件 ID：`evt_20261124_37a2fa01db5d`
-
-## HKUDS/CLI-Anything
-- 状态：更新中；首见 2026-11-24；最近更新 2026-11-24
-- 最新事实：CLI-Anything: Bridging the Gap Between AI Agents and the World's Software 🌐 CLI-Hub: pip install cli-anything-hub then cli-hub install <name> — browse, install, and manage all community-built CLIs.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261124_4d4056f270c2`
 
 ## Supertake raises $20M to let AI agents turn your market predictions into stock portfolios
 - 状态：更新中；首见 2026-11-24；最近更新 2026-11-24
@@ -2010,77 +2071,4 @@
 - 最新事实：Herzog told party leaders that "not every commitment and promise can be fulfilled" if they want to avoid a new election.
 - 仍待观察：缺少明确时间
 - 事件 ID：`evt_20261105_0044ca41c478`
-
-## JustVugg/colibri
-- 状态：更新中；首见 2026-09-15；最近更新 2026-11-04
-- 最新事实：Website · Discord · English · 简体中文 · 繁體中文 · Italiano · 日本語 · Bahasa Indonesia · Português (Brasil) Tiny engine, immense model.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20260915_65851864405e`
-
-## China’s new nightmare: a Japanese containment arc in the Indo-Pacific
-- 状态：更新中；首见 2026-11-04；最近更新 2026-11-04
-- 最新事实：Advertisement Opinion China’s new nightmare: a Japanese containment arc in the Indo-Pacific A Japan motivated to act in its own defence by an unreliable US is creating a regional security framework that must worry China 3-MIN READ3-MIN 1 Listen Wenran Jiang, the founding director
-- 事件 ID：`evt_20261104_77c3a54be41a`
-
-## Binance says fake job interviews used as part of $6.3bn crypto hack
-- 状态：更新中；首见 2026-11-04；最近更新 2026-11-04
-- 最新事实：Binance says fake job interviews used as part of $6.3bn crypto hack - Published Hackers who stole a record $6.3bn (Â£4.7bn) from Binance used fake job interviews and a compromised internal AI tool, the firm has revealed.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261104_42524afbec5c`
-
-## Valve is making changes to deal with a ‘significant increase’ in Steam game submissions
-- 状态：更新中；首见 2026-11-04；最近更新 2026-11-04
-- 最新事实：“This means that even if a game runs smoothly when a dev launches their executable directly, they might have missed basic steps that would impact a user installing and playing via Steam.” Other requirements include making sure that achievements are ready and confirming any requir
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261104_933b17703d22`
-
-## China Going For Domestic Full-Stack AI Dominance: DeepSeek Will Train Its Upcoming V5 Model From Scratch On Huawei’s Ascend 950DT-Based Atlas SuperPoDs
-- 状态：更新中；首见 2026-11-04；最近更新 2026-11-04
-- 最新事实：DeepSeek is systematically culling its dependence on NVIDIA hardware, which remains a significant source of consternation for China's AI labs due to the wild gyrations in its mass availability.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261104_bd775dc7969b`
-
-## Binance says hackers used fake job interviews and an internal AI tool to pull off the $6.3 billion heist
-- 状态：更新中；首见 2026-11-04；最近更新 2026-11-04
-- 最新事实：A postmortem from the company says the process started in June with one developer downloading a tampered installer apparently spread by a malicious Google ad, exposing details about the engineers and how they work.
-- 事件 ID：`evt_20261104_2a80d5268072`
-
-## US midterm election results live: Polls start closing in some states
-- 状态：更新中；首见 2026-11-04；最近更新 2026-11-04
-- 最新事实：Live updatesLive updates, US midterm election results live: Polls start closing in some states Polls to start closing in waves across the country, with the earliest closures at 23:00 GMT in Indiana and Kentucky.
-- 事件 ID：`evt_20261104_5967552cebb1`
-
-## Trump says US close to trade deal with Canada, Carney says work remains
-- 状态：更新中；首见 2026-11-04；最近更新 2026-11-04
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261104_c1e2dc70b2e8`
-
-## US midterms: what happened while Asia slept, and when to expect results
-- 状态：更新中；首见 2026-11-04；最近更新 2026-11-04
-- 最新事实：US midterms: what happened while Asia slept, and when to expect results Apart from tech issues at some polling stations, voting went smoothly despite Trump’s claims of fraud and an ICE warning to illegal voters The first polls closed at 6pm Eastern Time (7am Hong Kong time), with
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261104_25015d189774`
-
-## Could the AI boom make borrowing more expensive in Europe?
-- 状态：更新中；首见 2026-11-04；最近更新 2026-11-04
-- 最新事实：Could the AI boom make borrowing more expensive in Europe?
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261104_b0215fbdee39`
-
-## Apple warns of risks related to AI agents behaving in 'unintended or unpredictable' ways
-- 状态：更新中；首见 2026-11-04；最近更新 2026-11-04
-- 最新事实：Apple said in its annual financial filing on Tuesday that AI agents that can act in "unintended or unpredictable ways" could represent a threat to its business by opening the company up to lawsuits or hurting its reputation.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261104_bff0e5698f49`
-
-## US has no immediate plan to strike Iran, Trump tells FT
-- 状态：更新中；首见 2026-11-04；最近更新 2026-11-04
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261104_c7a065b1738a`
-
-## S&P 500 futures gain slightly on AMD's strong earnings as traders await election results: Live updates
-- 状态：更新中；首见 2026-11-04；最近更新 2026-11-04
-- 最新事实：Stock futures gained Tuesday evening as strong results from chipmaker Advanced Micro Devices boosted sentiment and traders largely anticipated Democrats to win the House of Representatives — and possibly squeak out a majority in the Senate — as results of 2026 U.S.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261104_024cf529c40b`
 
