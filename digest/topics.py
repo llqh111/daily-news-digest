@@ -43,7 +43,9 @@ def _build_topics_user_prompt(articles: list[dict], gaps: list[dict]) -> str:
 
 
 TOPICS_HEADING = "## 🎬 今日自媒体选题"
-_TOPIC_CARD_RE = re.compile(r"^\d+[.、]\s+(\*\*[^*\n]+\*\*\s*—\s*.+（依据：[^）]+）)$")
+_TOPIC_CARD_RE = re.compile(
+    r"^\d+[.、]\s+(\*\*[^*\n]+\*\*)\s*(?:——|—|–|-|[：:])\s*(.+?)\s*[（(]依据[：:]\s*([^）)]+)[）)]$"
+)
 _TOPICS_SYSTEM = """你是一位短视频/公众号内容策划专家。基于今日真实新闻，生成 3 个自媒体选题。
 
 【平台口吻】{platform}
@@ -73,8 +75,11 @@ def generate_topics(articles: list[dict], gaps: list[dict]) -> str:
         cards = []
         for line in content.splitlines():
             match = _TOPIC_CARD_RE.fullmatch(line.strip())
-            if match and "原文链接" not in match.group(1):
-                cards.append(match.group(1))
+            if match:
+                title, angle, basis = (part.strip() for part in match.groups())
+                card = f"{title} — {angle}（依据：{basis}）"
+                if angle and basis and "原文链接" not in card:
+                    cards.append(card)
         if len(cards) != 3 or len(set(cards)) != 3:
             log.warning("自媒体选题未返回 3 条有效卡片，已跳过")
             return ""

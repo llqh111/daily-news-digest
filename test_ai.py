@@ -175,3 +175,14 @@ def test_empty_non_thinking_stream_raises(monkeypatch):
 
     with pytest.raises(RuntimeError, match="空的最终正文"):
         ai._call_deepseek_once("system", "user", thinking_enabled=False)
+
+
+def test_split_editorial_truncates_long_note_without_chinese_period():
+    long_note = "持续关注能源与科技供应链波动，以及主要央行利率路径变化，" * 10
+    _, _, editorial = ai._split_editorial(
+        f"{ai.OVERVIEW_HEADING}\n\n今天主线清晰。\n\n🟡 谨慎观望\n\n{ai.EDITORIAL_HEADING}\n\n{long_note}"
+    )
+    assert editorial.startswith(ai.EDITORIAL_HEADING)
+    body = editorial.removeprefix(ai.EDITORIAL_HEADING).strip()
+    assert len(body) == 150
+    assert body.endswith("…")

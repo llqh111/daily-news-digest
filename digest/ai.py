@@ -163,7 +163,7 @@ def _split_editorial(raw_text: str) -> tuple[str, str, str]:
     note = PLACEHOLDER_URL_RE.sub("", note)
     if len(note) > 150:
         boundary = max(note.rfind(mark, 0, 150) for mark in "。！？")
-        note = note[:boundary + 1]
+        note = note[:boundary + 1] if boundary != -1 else note[:149].rstrip() + "…"
     editorial = f"{EDITORIAL_HEADING}\n\n{note}" if note else ""
     return PLACEHOLDER_URL_RE.sub("", overview), intro, editorial
 

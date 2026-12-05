@@ -763,6 +763,25 @@ def test_topics_render_three_compact_cards(monkeypatch):
     assert "多余大纲" not in section
 
 
+def test_topics_normalize_variant_punctuation(monkeypatch):
+    from digest import topics
+
+    def fake_call(system, user, **kwargs):
+        content = (
+            "## 🎬 今日自媒体选题\n"
+            "1. **为什么突然关停？** —— 从许可证变更切入 (依据: 服务停运)\n"
+            "2、 **价格谁来买单？** - 对比续订前后的成本（依据: 价格调整）\n"
+            "3. **升级真省钱吗？**：算清维修费用(依据：硬件更新)\n"
+        )
+        return {"choices": [{"message": {"content": content}}]}
+
+    monkeypatch.setattr(topics, "_call_deepseek_once", fake_call)
+    section = topics.generate_topics([{"title": "今日新闻"}], [])
+    assert "1. **为什么突然关停？** — 从许可证变更切入（依据：服务停运）" in section
+    assert "2. **价格谁来买单？** — 对比续订前后的成本（依据：价格调整）" in section
+    assert "3. **升级真省钱吗？** — 算清维修费用（依据：硬件更新）" in section
+
+
 def test_push_volume_estimates_channel_chunks(caplog):
     import logging
     from digest.push import log_push_volume
