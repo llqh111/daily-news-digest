@@ -96,6 +96,40 @@ def replace_main_items(markdown_content: str, replacements: dict[str, str]) -> s
 
 
 
+_BRIEF_TITLE_RE = re.compile(
+    r"(?m)^\*\*📡 (?:原始来源快讯|来源快讯（仅标题或摘要）)：(.+?)\*\*[ \t]*$"
+)
+_BRIEF_SOURCE_RE = re.compile(
+    r"(?m)^>\s*📰\s*来源[：:][ \t]*([^\n]+?)（(https?://[^\s]+)）[ \t]*$"
+)
+
+
+def compact_source_briefs(markdown_content: str, articles: list[dict]) -> str:
+    """Render only marked source briefs more compactly after layout/evidence checks."""
+    brief_articles = {
+        article["article_id"]: article
+        for article in articles
+        if article.get("summary_mode") in ("source_only", "evidence_brief")
+    }
+    replacements = {}
+    for item in parse_main_items(markdown_content):
+        aid = item["article_id"]
+        article = brief_articles.get(aid)
+        if article is None:
+            continue
+        title = _BRIEF_TITLE_RE.search(item["content"])
+        source = _BRIEF_SOURCE_RE.search(item["content"])
+        if not title or not source:
+            continue  # Keep the validated block if its citation cannot be preserved.
+        has_fulltext = (article.get("evidence_card") or {}).get("coverage", {}).get("has_fulltext")
+        note = "未取得正文" if has_fulltext is False or article["summary_mode"] == "evidence_brief" else "仅据标题"
+        replacements[aid] = (
+            f"<!-- article_id:{aid} -->\n"
+            f"- 📡 {title[1]}（{note}） · 来源：{source[1]} {source[2]}"
+        )
+    return replace_main_items(markdown_content, replacements)
+
+
 def strip_internal_article_ids(markdown_content: str) -> str:
     """Remove internal article IDs before delivery."""
     return _ARTICLE_ID_COMMENT_RE.sub("", markdown_content)

@@ -110,7 +110,8 @@ from digest.topics import generate_topics  # noqa: E402
 from digest.evidence import build_evidence_cards, evidence_notice  # noqa: E402
 from digest.events import save_active_events_overview, save_event_archive, update_event_archive  # noqa: E402
 from digest.weekly import build_weekly_review, save_weekly_review  # noqa: E402
-from digest.quality import strip_internal_article_ids, validate_digest_layout, validate_main_digest_evidence  # noqa: E402
+from digest.quality import (compact_source_briefs, strip_internal_article_ids,  # noqa: E402
+                            validate_digest_layout, validate_main_digest_evidence)
 from digest.storage import (  # noqa: E402
     save_evidence_sidecar,
     save_quality_report,
@@ -167,7 +168,10 @@ def _prepend_selection_table(summary: str, articles: list[dict]) -> str:
 
 def _prepend_one_minute(summary: str, articles: list[dict]) -> str:
     """Put the three most important changes before the long-form digest."""
-    ranked = sorted(articles, key=lambda article: article.get("ai_score", article.get("score", 0)), reverse=True)
+    ranked = sorted(
+        (a for a in articles if a.get("summary_mode") not in ("source_only", "evidence_brief")),
+        key=lambda article: article.get("ai_score", article.get("score", 0)), reverse=True,
+    )
     picked = []
     for category in ("国际", "科技", "财经"):
         candidate = next((article for article in ranked if article.get("category") == category), None)
@@ -482,7 +486,7 @@ def main() -> None:
         final_quality_report["rewrite"] = rewrite_status
 
         # article_id is an internal validation marker and must never reach readers.
-        summary = strip_internal_article_ids(summary)
+        summary = strip_internal_article_ids(compact_source_briefs(summary, articles))
 
         # ── 多渠道推送 ──────────────────────────────────
         # Server酱（国内 → 微信）：GitHub Actions 海外 runner 可能被墙
