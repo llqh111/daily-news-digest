@@ -15,6 +15,53 @@ def test_real_news_text_is_not_treated_as_placeholder():
     assert not _is_empty_section_placeholder("国际要闻：一项新协议今日生效")
 
 
+def test_normalize_generated_items_uses_primary_links_and_article_metadata():
+    articles = [
+        {"article_id": "one", "tier": "headline", "title": "Steam update", "progress_of": {"date": "2026-12-01"},
+         "source": "CNBC", "link": "https://example.com/cnbc"},
+        {"article_id": "two", "tier": "brief", "progress_of": {"date": "2026-12-01"}, "source": "Fallback",
+         "evidence_card": {"sources": [
+             {"role": "context", "publisher": "Context", "url": "https://example.com/context"},
+             {"role": "primary", "publisher": "Primary", "url": "https://example.com/primary"},
+         ]}},
+        {"article_id": "unlinked", "tier": "brief", "source": "Newswire"},
+    ]
+    raw = (
+        "<!-- article_id:one -->\n**🔥⭐⭐⭐🎯📈 工具更新**\n事实。影响。\n"
+        "> 📰 来源：CNBC（原文链接）\n"
+        "<!-- article_id:two -->\n**🔥⭐🎯 港口复运**\n消息。影响。\n"
+        "<!-- article_id:unlinked -->\n**无链接报道**\n事实。影响。"
+    )
+    items = ai._normalize_generated_items([raw], articles)
+    assert "**🔥🎯 工具更新**" in items["one"]
+    assert items["one"].endswith("> 📰 来源：CNBC（https://example.com/cnbc）")
+    assert "**•📈 港口复运**" in items["two"]
+    assert items["two"].endswith("> 📰 来源：Primary（https://example.com/primary）")
+    assert items["unlinked"].endswith("> 📰 来源：Newswire")
+
+
+def test_assemble_pyramid_uses_input_ordering_and_category_across_batches(caplog):
+    articles = [
+        {"article_id": "world", "category": "国际", "tier": "headline", "ai_score": 8},
+        {"article_id": "tech", "category": "科技", "tier": "headline", "ai_score": 9},
+        {"article_id": "brief", "category": "科技", "tier": "brief"},
+        {"article_id": "missing", "category": "财经", "tier": "brief"},
+    ]
+    raw = [
+        "## 💰 财经市场\n无\n<!-- article_id:world -->\n**地缘新闻**\n世界要闻。\n"
+        "## 💰 财经市场\n暂无\n**漏了 ID 的新闻**\n这条不能归到地缘新闻。",
+        "<!-- article_id:brief -->\n**科技快讯**\n简短内容。\n## 不相关标题\n本批暂无符合该板块的候选新闻\n"
+        "<!-- article_id:tech -->\n**科技头牌**\n科技要闻。",
+    ]
+    result = ai._assemble_pyramid_sections(ai._normalize_generated_items(raw, articles), articles)
+    assert result.index("科技头牌") < result.index("地缘新闻") < result.index("## 💻 科技与 AI 速览")
+    assert [line for line in result.splitlines() if line.startswith("## ")] == [
+        "## 🔥 今日头牌", "## 💻 科技与 AI 速览",
+    ]
+    assert "漏了 ID" not in result and "暂无" not in result and "\n无\n" not in result
+    assert "missing" in caplog.text
+
+
 def test_streaming_is_requested_from_deepseek_api(monkeypatch):
     """客户端流式读取不能代替 API 请求体中的 stream 字段。"""
     def fake_post(*args, **kwargs):

@@ -16,9 +16,10 @@ import json
 import logging
 import re
 
-from .ai import _call_deepseek_once
+from .ai import BRIEF_HEADINGS, HEADLINE_HEADING, _call_deepseek_once
 from .config import CRITIQUE_MODEL, EVIDENCE_GUIDED_REWRITE_ENABLED, REWRITE_THRESHOLD, SELF_CRITIQUE_ENABLED
 from .factcheck import sanity_check_output
+from .quality import ARTICLE_ID_RE, PLACEHOLDER_URL_RE, SECTION_RE, SOURCE_LINE_RE, parse_main_items
 
 log = logging.getLogger(__name__)
 
@@ -40,6 +41,12 @@ def _article_id_count(text: str) -> int:
 def _article_ids(text: str) -> list[str]:
     """按出现顺序返回全部 article_id，用于防止重写替换或调换条目。"""
     return re.findall(r"<!--\s*article_id:([^>\s]+)\s*-->", text)
+
+
+def _item_layout(text: str) -> list[tuple[str, list[str]]]:
+    """保留各板块的条目归属与来源，避免重写把链接移给别的条目。"""
+    sections = SECTION_RE.split(text)
+    return [(heading.strip(), ARTICLE_ID_RE.findall(body)) for heading, body in zip(sections[1::2], sections[2::2])]
 
 
 def _parse_judge_report(content: str) -> dict | None:
@@ -87,7 +94,8 @@ def evaluate_digest(summary: str, call=None) -> dict:
         "你是一位严格的中文新闻主编质检员，审阅一份已成稿的深度晨报。\n"
         "按以下维度找问题（不是夸奖，是挑刺）：\n"
         "1. 信息密度：有没有空话/正确的废话，是否落到具体事实、数据、因果；\n"
-        "2. 三段式：【核心事实】【深层逻辑】【后市/影响】是否齐全、各司其职；\n"
+        "2. 今日头牌必须保留【核心事实】【深层逻辑】【后市/影响】三段式，正文 200–260 字；"
+        "分领域速览只写事实和影响两句话，约 80–110 字，不能因快讯简短而扣分；\n"
         "3. 本土化与个人雷达：对中国/读者的影响是否具体（非泛泛「利好行业」）；\n"
         "4. 重复：是否有两条在讲同一件事；\n"
         "5. 来源：每条是否带「📰 来源」。\n"
@@ -126,7 +134,9 @@ def revise_digest(summary: str, issues: list[str], call=None) -> str:
         "【铁律】\n"
         "· 逐条保留每则新闻末尾的「> 📰 来源：…」行，一字不改，绝不删除或合并；\n"
         "· 逐条保留每则新闻开头的「<!-- article_id:... -->」HTML 注释，绝对不要删改；\n"
-        "· 保持三大板块标题（## 🌍 国际要闻 / ## 💻 科技与 AI / ## 💰 财经市场）与条目数量不变；\n"
+        f"· 保留总览和原稿已有板块标题（{HEADLINE_HEADING} / {' / '.join(BRIEF_HEADINGS.values())}），"
+        "条目顺序和分组不变；\n"
+        "· 头牌保持三段式（200–260 字），速览保持事实和影响两句（80–110 字），保留真实 URL；\n"
         "· 不准引入原稿/素材里没有的数字、人名、引语——修订是打磨表达与观点，不是再创作；\n"
         "· 只改进点评文字，让其更扎实、更有信息增量、更落到本土化与读者影响。\n"
         "直接输出修订后的完整晨报全文，不要任何额外说明。"
@@ -194,6 +204,14 @@ def refine_digest(summary: str, *, quality_report: dict | None = None,
     if _article_ids(rewritten) != _article_ids(summary):
         log.warning("重写后 article_id 标记发生变化 → 回退原稿")
         return summary
+    if PLACEHOLDER_URL_RE.search(rewritten) or _item_layout(rewritten) != _item_layout(summary):
+        log.warning("重写后出现链接占位或板块归属变化 → 回退原稿")
+        return summary
+    old_sources = [SOURCE_LINE_RE.findall(item["content"]) for item in parse_main_items(summary)]
+    new_sources = [SOURCE_LINE_RE.findall(item["content"]) for item in parse_main_items(rewritten)]
+    if SOURCE_LINE_RE.findall(rewritten) != SOURCE_LINE_RE.findall(summary) or old_sources != new_sources:
+        log.warning("重写后真实来源或条目来源归属变化 → 回退原稿")
+        return summary
     if len(rewritten) < len(summary) * _REWRITE_MIN_LEN_RATIO:
         log.warning("重写后长度暴跌（<70%）→ 回退原稿")
         return summary
@@ -208,7 +226,7 @@ def refine_digest(summary: str, *, quality_report: dict | None = None,
             log.warning(f"重写后无支撑数字反而增多 (旧 {old_unsupported} -> 新 {new_unsupported}) → 回退原稿")
             return summary
 
-    for w in sanity_check_output(rewritten):
+    for w in sanity_check_output(rewritten, require_audit=False):
         log.warning(f"重写稿 sanity 提示：{w}")
     log.info("✅ 重写稿通过保全校验，采用")
     return rewritten

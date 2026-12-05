@@ -22,6 +22,15 @@ from .factcheck import extract_numerical_claims
 log = logging.getLogger(__name__)
 
 
+def article_primary_source(article: dict) -> tuple[str, str]:
+    """Resolve the original source, including articles without an evidence card."""
+    sources = (article.get("evidence_card") or {}).get("sources") or []
+    primary = next((source for source in sources if source.get("role") == "primary"), {})
+    publisher = primary.get("publisher") or article.get("source") or "未知来源"
+    url = primary.get("url") or article.get("link") or ""
+    return " ".join(publisher.split()), url.strip()
+
+
 def _sha256(text: str) -> str:
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
 

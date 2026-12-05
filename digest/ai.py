@@ -1,9 +1,4 @@
-"""AI 层：prompt 构建 + DeepSeek 流式调用 + 分批合并。
-
-为什么分批：单批喂太多条 → prompt 大 → 服务端流式超时掐断。
-分批策略：每批独立写"新闻条目"（不含导语/编辑手记），最后合并阶段
-让 AI 只写导语+结语+审计块，新闻正文用代码拼接（避免 AI 漏抄）。
-"""
+"""生成新闻条目，并按稿件 ID 确定性组装晨报。"""
 
 from __future__ import annotations
 
@@ -17,7 +12,15 @@ from datetime import datetime
 import requests
 
 from .config import TZ, BATCH_SIZE, _PERSONAL_RE
+from .evidence import article_primary_source, build_article_id
 from .factcheck import build_factcheck_notes, sanity_check_output
+from .quality import (
+    ARTICLE_ID_RE,
+    PLACEHOLDER_URL_RE,
+    SECTION_RE,
+    is_empty_section_placeholder as _is_empty_section_placeholder,
+    is_http_url,
+)
 from .storage import load_recent_digests
 
 log = logging.getLogger(__name__)
@@ -26,91 +29,148 @@ log = logging.getLogger(__name__)
 DEEPSEEK_API_KEY = os.getenv("DEEPSEEK_API_KEY")
 
 
-def _is_empty_section_placeholder(line: str) -> bool:
-    """Discard model filler such as 'this batch has no candidate' before merging sections."""
-    normalized = re.sub(r"[\s（）()。.!！]", "", line)
-    return "本批暂无符合该板块的候选新闻" in normalized
+OVERVIEW_HEADING = "## ⏱️ 1 分钟看懂今天"
+EDITORIAL_HEADING = "## 编辑手记 / 今日看点"
+HEADLINE_HEADING = "## 🔥 今日头牌"
+BRIEF_HEADINGS = {"国际": "## 🌍 国际速览", "科技": "## 💻 科技与 AI 速览", "财经": "## 💰 财经速览"}
+MOODS = ("🟢 风险偏好", "🟡 谨慎观望", "🔴 避险为主")
+
+_TITLE_RE = re.compile(r"^\*\*(.+?)\*\*$")
+_TITLE_PREFIX_RE = re.compile(r"^[\s•·*#\-★☆⭐\u200d\ufe0e\ufe0f\u2300-\u27bf\U0001f000-\U0001faff]+")
+_MODEL_SOURCE_RE = re.compile(r"^(?:>\s*)?(?:📰\s*)?来源\s*[：:]")
+_EDITORIAL_RE = re.compile(r"(?m)^[ \t]*(?:##[ \t]+编辑手记[^\n]*|『编辑手记[^』\n]*』)[ \t]*$")
+_OVERVIEW_RE = re.compile(rf"(?m)^[ \t]*{re.escape(OVERVIEW_HEADING)}[ \t]*$")
+
+
+def _resolve_article_source_line(article: dict) -> str:
+    publisher, url = article_primary_source(article)
+    return f"> 📰 来源：{publisher}（{url}）" if is_http_url(url) else f"> 📰 来源：{publisher}"
+
+
+def _normalize_generated_items(raw_texts: list[str], articles: list[dict]) -> dict[str, str]:
+    """只保留可追溯到选稿 ID 的文本，来源始终取自输入。"""
+    by_id = {article["article_id"]: article for article in articles if article.get("article_id")}
+    items = {}
+    for raw_text in raw_texts:
+        parts = ARTICLE_ID_RE.split(strip_audit_block(raw_text))
+        for article_id, body in zip(parts[1::2], parts[2::2]):
+            article = by_id.get(article_id)
+            if article is None or article_id in items:
+                continue
+            lines: list[str] = []
+            title = ""
+            for raw_line in body.splitlines():
+                line = PLACEHOLDER_URL_RE.sub("", raw_line.strip())
+                if _MODEL_SOURCE_RE.match(line) and title and lines:
+                    break
+                if (
+                    SECTION_RE.match(line) or _MODEL_SOURCE_RE.match(line)
+                    or _is_empty_section_placeholder(line)
+                    or line.startswith(("> ⚠️ 证据提示", "📖 深度", "📡 快讯", "```"))
+                ):
+                    continue
+                heading = _TITLE_RE.fullmatch(line)
+                if heading:
+                    if title:  # 下一条漏了 ID，不能把它归给上一条。
+                        break
+                    title = _TITLE_PREFIX_RE.sub("", heading.group(1))
+                elif title and line:
+                    lines.append(line)
+            if not title or not lines:
+                continue
+            marker = "🔥" if article.get("tier") == "headline" else "•"
+            if _PERSONAL_RE.search(f"{article.get('title', '')} {article.get('summary', '')}"):
+                marker += "🎯"
+            elif article.get("progress_of") or (article.get("event") or {}).get("is_update"):
+                marker += "📈"
+            items[article_id] = "\n".join([
+                f"<!-- article_id:{article_id} -->", f"**{marker} {title}**",
+                *lines, _resolve_article_source_line(article),
+            ])
+    missing = by_id.keys() - items.keys()
+    if missing:
+        log.warning("跳过缺少有效 ID 或正文的 %d 条成稿：%s", len(missing), ", ".join(sorted(missing)))
+    return items
+
+
+def _assemble_pyramid_sections(item_map: dict[str, str], articles: list[dict]) -> str:
+    sections: dict[str, list[str]] = {heading: [] for heading in (HEADLINE_HEADING, *BRIEF_HEADINGS.values())}
+    ranked = sorted(articles, key=lambda article: article.get("ai_score", article.get("score", 0)), reverse=True)
+    for article in ranked:
+        item = item_map.get(article.get("article_id"))
+        heading = HEADLINE_HEADING if article.get("tier") == "headline" else BRIEF_HEADINGS.get(article.get("category"))
+        if item and heading:
+            sections[heading].append(item)
+    return "\n\n".join("\n\n".join([heading, *items]) for heading, items in sections.items() if items)
 
 
 def _build_system_prompt(is_batch: bool = False) -> str:
-    """构建系统提示词。is_batch=True 时省略「导语」和「编辑手记」——仅写新闻条目。"""
+    """条目由模型撰写，板块由程序根据选稿分配。"""
     base = (
-        "你是一位资深的中文财经科技新闻主编，每天为一位高知读者撰写深度『晨报』。\n"
-        "你的风格像《财新》《FT中文网》：冷静专业，敢下判断、点出影响与看点，绝不做无观点的复述。\n"
-        "\n"
-        "【读者画像——决定什么对他重要、影响该往哪落】\n"
-        "· 硬核 PC 游戏 / MOD 玩家：关注 Steam 与 Valve 动向、游戏引擎（Unreal/Unity）、显卡（RTX/Radeon/DLSS）与硬件价格。\n"
-        "· 正在学 AI 编程：关注大模型发布、开源模型、AI 编程工具（Claude Code/Cursor/Copilot）、API 价格与本地部署。\n"
-        "· 身处中国：所有国际/科技/财经事件都要主动评估「对中国市场、出海企业、国内供应链、本地玩家/开发者」的具体影响。\n"
-        "\n"
-        "【深度思考要求（在正式输出前的内部推理中完成）】\n"
-        "1. 交叉比对：核对各篇素材之间的数据是否冲突，冲突时取多数或最权威来源并注明。\n"
-        "2. 过滤降噪：剔除洋八卦、标题党、纯软文，宁缺毋滥。\n"
-        "3. 连续性判断：对照我附上的「近期已报道事件清单」，判断今天哪些是旧事件的新进展。\n"
-        "4. 本土化与个人相关性：评估每条对「中国」和「上述读者画像」的具体意义。\n"
-        "\n"
-        "【怎么用素材——这条最重要】\n"
-        "· “核心事实”只能来自 `confirmed_facts` 和对应来源。\n"
-        "· “深层逻辑”允许推断，但必须使用分析性措辞，不得伪装成来源结论。\n"
-        "· `材料未说明` (unknowns) 中的内容不得自行补齐。\n"
-        "· 同题补充来源只能作为背景，不得冒充原始来源。\n"
-        "· 无全文条目必须收缩表述，不得输出精确引语或材料中不存在的细节。\n"
-        "· 看到「各家标题」列出多家媒体对同一事件的不同标题时：若措辞/归因/立场明显不同，在【深层逻辑】里点出\"谁在怎么说\"。\n"
-        "· 看到「近期已报道」清单中出现过的事件：以「📈 进展」开头，一句话交代\"此前→现在→变化意味着什么\"，不要当新事件从头讲。仅当确为同一事件时才这样做，不确定就当新事件。\n"
-        "· 看到「🎯 个人雷达命中」标记的条目：【后市/影响】必须落到对上述读者画像的具体影响（显卡价格、工具链变化、可上手的新东西、出海/合规影响），不许写泛泛的\"利好行业\"。\n"
-        "\n"
-        "【每条新闻的标记与格式】\n"
-        "标题行（必须包含隐藏的 article_id 注释）：\n"
-        "<!-- article_id:a1_0123456789abcdef01234567 -->\n"
-        "**{重要性标记} {中文标题}**\n"
-        "　重要性标记规则（可叠加）：🔥=被3+家媒体报道或极高重要性；⭐⭐⭐=必读 / ⭐⭐=值得看 / ⭐=速览；\n"
-        "　　若命中个人雷达，标题再加 🎯；若是旧事件进展，标题再加 📈。\n"
-        "正文三段（严格保留小标题，每条新闻的总字数严格控制在 200~300 字以内，务必精炼）：\n"
-        "- **【核心事实】**：1-2 句概括\"发生了什么\"及核心数据（50字内）。\n"
-        "- **【深层逻辑】**：一针见血指出事件背后的动机/商业逻辑/争议点；多家框架不同处点出立场差异（100字内）。\n"
-        "- **【后市/影响】**：主编判断。结合本土化视角与读者画像，点明对国内市场/出海产业/宏观/该读者的潜在影响（100字内）。\n"
-        "信息密度标签：📖 深度（有完整正文）或 📡 快讯（仅摘要/参考源）。\n"
-        "末行来源（不可省略）：> 📰 来源：媒体名（原文链接）\n"
-        "\n"
-        "【硬性要求】\n"
-        "· 全程中文，专有名词首次出现可附英文原名。\n"
-        "· 三段式结构严格保持，点评要有信息增量和观点。\n"
-        "· 每条「📰 来源」必须写明媒体名和原文链接，一条都不能省。\n"
-        "· 仅单一来源的独家报道，在点评末尾注明「⚠️ 单一信源」。\n"
+        "你是一位中文国际、科技与财经新闻主编，编写适合手机阅读的每日晨报。"
+        "素材来自海外信源，面向身处中国、关注出海供应链、PC 游戏/硬件和 AI 编程的读者。\n"
+        "核心事实只来自已确认事实及对应原始来源；材料不足时仅依据标题和摘要谨慎表述，不补写未知细节。"
+        "背景来源不能冒充原始来源。着重说明具体影响，分析和预测须标明判断属性。"
+        "仅当事件确实相同才写旧事进展，交代此前、当前变化和意义。\n"
+        "每条按输入标注的写法撰写。第一行原样复制 article_id 注释，第二行用 **中文标题**，不加星级或 emoji。"
+        "末行用 > 📰 来源： 格式，使用本条素材给出的真实来源 URL；程序会校验并补全来源。没有 URL 就只写媒体名。\n"
+        "【深度头牌】正文 200–260 字，用三段 Markdown 列表：\n"
+        "- **【核心事实】**：1–2 句，最多 60 字。\n"
+        "- **【深层逻辑】**：动机、博弈或多方立场差异，最多 100 字。\n"
+        "- **【后市/影响】**：对中国市场或上述读者的具体影响，最多 100 字。\n"
+        "【两句话快讯】正文只写两句，事实一句、直接影响或下一步看点一句，合计 80–110 字，不加小标题。\n"
+        "逐条写全，按给定档位写。条目之间空一行，不输出分组标题、空板块、信息密度标签或额外证据提示。"
+        "写完后在内部核对事实、进展和个人相关性，不输出审计过程。"
+    )
+    if is_batch:
+        return base + "\n本批只写新闻条目，不写开头总览和结尾。"
+    return base + "\n" + _editorial_instructions("将新闻条目放在总览和编辑手记之间。")
+
+
+def _editorial_instructions(middle: str) -> str:
+    return (
+        f"以 {OVERVIEW_HEADING} 为首行，用 3–5 句讲明当天主线，最后另起一行市场情绪温度计，"
+        f"从 {' / '.join(MOODS)} 中选一项原样输出。\n"
+        f"{middle}\n"
+        f"以 {EDITORIAL_HEADING} 引出最后 2–3 句前瞻（最多 150 字），写明接下来可验证的看点。"
+        "总览和手记均不重复单条新闻原文，不添加链接、额外标题或诊断信息。"
     )
 
-    if is_batch:
-        return (
-            base
-            + "\n【输出结构】用 Markdown 严格按以下三大板块分类输出新闻（即使某板块只有 1 条也**必须**写出该板块标题，三大标题缺一不可——它们是后端代码解析板块归属的唯一锚点）：\n"
-              "## 🌍 国际要闻\n"
-              "## 💻 科技与 AI\n"
-              "## 💰 财经市场\n"
-              "\n"
-              "【任务】我会给你一批候选新闻。请将它们按格式写成简报，并分类到上述三个板块下。绝对不要输出今日导语、编辑手记等其他内容！除非是纯软文或毫无信息量的凑数内容，否则尽量保留，不要过度删减。\n"
-        )
+
+def _split_editorial(raw_text: str) -> tuple[str, str, str]:
+    """截取模型的总览与手记，忽略夹带的其他板块和重复内容。"""
+    text = strip_audit_block(raw_text)
+    note_heading = _EDITORIAL_RE.search(text)
+    if note_heading:
+        intro, end = text[:note_heading.start()], text[note_heading.end():]
     else:
-        return (
-            base
-            + "\n【输出结构】用 Markdown：\n"
-              "1. 顶部『今日导语』（3-4 句）概括今天全球主线与基调，末尾加一行市场情绪温度计：🟢 风险偏好 / 🟡 谨慎观望 / 🔴 避险为主（三选一）。\n"
-              "2. 分三组（哪组没料就省略）：## 🌍 国际要闻 / ## 💻 科技与 AI / ## 💰 财经市场\n"
-              "3. 每条严格按【核心事实】【深层逻辑】【后市/影响】三段写。\n"
-              "4. 结尾『编辑手记 / 今日看点』（3-5 句）串联脉络，给出前瞻或提醒。\n"
-              "5. 最末加『自我审计』代码块，逐条回答：\n"
-              "   - 有无编造未在素材中出现的数字/人名/引语？（应为\"无\"）\n"
-              "   - 标 📈 进展的条目，是否确与「近期已报道」清单中同一事件？\n"
-              "   - 标 🎯 个人雷达的条目，影响是否落到了读者画像的具体层面？\n"
-              "\n"
-              "【任务】我会给你一批已初筛的候选新闻（已按重要性排序），请先在内部完成推理与事实审计，然后编成今天的深度晨报。除非是纯软文或毫无信息量的凑数内容，否则尽量保留，确保国际、科技、财经三大类均有涉及，不要过度删减。\n"
-        )
+        intro, end = text, ""
+    overview_heading = _OVERVIEW_RE.search(intro)
+    overview = ""
+    if overview_heading:
+        prose = intro[overview_heading.end():].split("{{NEWS}}", 1)[0]
+        prose = ARTICLE_ID_RE.split(prose, maxsplit=1)[0]
+        prose = SECTION_RE.split(prose, maxsplit=1)[0].strip()
+        lines = [line.strip() for line in prose.splitlines() if line.strip()]
+        mood = next((mood for mood in MOODS if lines and mood in lines[-1]), "")
+        if mood and len(lines) > 1:
+            overview = f"{OVERVIEW_HEADING}\n\n" + "\n".join(lines[:-1]) + f"\n\n{mood}"
+    note = SECTION_RE.split(ARTICLE_ID_RE.split(end, maxsplit=1)[0], maxsplit=1)[0].strip()
+    note = PLACEHOLDER_URL_RE.sub("", note)
+    if len(note) > 150:
+        boundary = max(note.rfind(mark, 0, 150) for mark in "。！？")
+        note = note[:boundary + 1]
+    editorial = f"{EDITORIAL_HEADING}\n\n{note}" if note else ""
+    return PLACEHOLDER_URL_RE.sub("", overview), intro, editorial
 
 
 def _articles_to_text(articles: list[dict]) -> str:
     """把文章列表转成发给 AI 的文本块。优先渲染 evidence_card。"""
     parts = []
     for i, art in enumerate(articles, 1):
-        p = [f"{i}. [{art['category']}] {art['title']}"]
+        tier_label = "深度头牌" if art.get("tier") == "headline" else "两句话快讯"
+        p = [f"{i}. [{tier_label}] [{art['category']}] {art['title']}"]
+        p.append(f"   应使用的来源行: {_resolve_article_source_line(art)}")
 
         # Article ID 必须作为注释让 AI 原样输出
         if "article_id" in art:
@@ -179,10 +239,6 @@ def _articles_to_text(articles: list[dict]) -> str:
             unknowns = card.get("unknowns", [])
             if unknowns:
                 p.append(f"   材料未说明 (unknowns)：{' / '.join(unknowns)}")
-            notice = art.get("evidence_notice")
-            if notice:
-                p.append(f"   读者证据提示（必须原样保留）：⚠️ {notice}")
-
         else:
             # 兼容模式
             fulltext = art.get("fulltext", "")
@@ -333,7 +389,7 @@ def _retry_empty_final_content(system_prompt: str, user_prompt: str,
 
 def _log_sanity(content: str) -> None:
     """输出端轻量扫描：检测常见幻觉模式，在日志中提醒。"""
-    warnings = sanity_check_output(content)
+    warnings = sanity_check_output(content, require_audit=False)
     if warnings:
         log.warning(f"⚠️ 幻觉风险提示（{len(warnings)} 项）:")
         for w in warnings:
@@ -341,155 +397,49 @@ def _log_sanity(content: str) -> None:
 
 
 def summarize_with_deepseek(articles: list[dict]) -> str:
-    """把新闻列表发给 DeepSeek，让它用中文总结成每日简报。
-    超过 BATCH_SIZE 条时自动拆批，每批独立写，最后拼成完整晨报。"""
+    """单批和分批共用条目清洗和确定性板块组装。"""
     if not DEEPSEEK_API_KEY:
         raise RuntimeError("❌ 没有设置 DEEPSEEK_API_KEY，请检查 .env 文件")
+    if not articles:
+        return ""
 
-    n = len(articles)
     today_str = datetime.now(TZ).strftime("%Y年%m月%d日 %A")
+    recent_digests = load_recent_digests()
+    for article in articles:
+        if not article.get("article_id"):
+            article["article_id"] = build_article_id(article)
 
-    # ── 不分批：直接一次调用 ──
-    if n <= BATCH_SIZE:
-        log.info(f"发送 {n} 条候选到 DeepSeek（单批）...")
-        system_prompt = _build_system_prompt(is_batch=False)
-        articles_text = _articles_to_text(articles)
+    batches = [articles[i:i + BATCH_SIZE] for i in range(0, len(articles), BATCH_SIZE)]
+    is_batch = len(batches) > 1
+    log.info("发送 %d 条候选到 DeepSeek（%d 批）", len(articles), len(batches))
+    item_map = {}
+    overview = editorial = ""
+    for index, batch in enumerate(batches, 1):
+        factcheck_notes = build_factcheck_notes(batch)
+        user_prompt = "\n\n".join(filter(None, [
+            f"今天是 {today_str}。第 {index}/{len(batches)} 批，共 {len(batch)} 条。",
+            recent_digests, _articles_to_text(batch), factcheck_notes,
+        ]))
+        data = _call_deepseek_once(_build_system_prompt(is_batch), user_prompt)
+        raw_text = data["choices"][0]["message"]["content"]
+        log.info("DeepSeek 第 %d 批返回 %d 字", index, len(raw_text))
+        if not is_batch:
+            overview, raw_text, editorial = _split_editorial(raw_text)
+        item_map.update(_normalize_generated_items([raw_text], batch))
 
-        recent_digests = load_recent_digests()
+    all_news = _assemble_pyramid_sections(item_map, articles)
+    if not all_news:
+        raise RuntimeError("DeepSeek 成稿没有可追溯到选稿 ID 的主新闻")
 
-        factcheck_notes = build_factcheck_notes(articles)
-        if factcheck_notes:
-            articles_text = articles_text + "\n\n---\n\n" + factcheck_notes
+    if is_batch:
+        merge_prompt = _editorial_instructions("总览后单独输出 {{NEWS}}，由程序插入新闻正文。")
+        try:
+            data = _call_deepseek_once(merge_prompt, all_news)
+            overview, _, editorial = _split_editorial(data["choices"][0]["message"]["content"])
+        except Exception as exc:
+            log.warning("生成总览与手记失败，将沿用已排好的正文：%s", exc)
 
-        user_prompt = (
-            f"今天是 {today_str}。以下是已初筛的候选新闻（共 {n} 条），"
-            f"请按要求精选并编成今天的深度晨报。"
-            f"每条新闻末尾务必附上「📰 来源：媒体名（原文链接）」。\n"
-        )
-        if recent_digests:
-            user_prompt += f"\n{recent_digests}\n"
-        user_prompt += f"\n{articles_text}"
-
-        data = _call_deepseek_once(system_prompt, user_prompt)
-        content = data["choices"][0]["message"]["content"]
-        log.info(f"DeepSeek 返回 {len(content)} 字")
-        _log_sanity(content)
-        return content
-
-    # ── 分批模式：拆成多批，每批独立写新闻条目，最后拼起来 ──
-    batches = [articles[i:i + BATCH_SIZE] for i in range(0, n, BATCH_SIZE)]
-    log.info(f"候选 {n} 条 → 分 {len(batches)} 批发送（每批 ≤{BATCH_SIZE} 条）")
-
-    batch_outputs: list[str] = []
-    for bi, batch in enumerate(batches, 1):
-        log.info(f"  发送第 {bi}/{len(batches)} 批（{len(batch)} 条）...")
-        system_prompt = _build_system_prompt(is_batch=True)
-        articles_text = _articles_to_text(batch)
-
-        user_prompt = (
-            f"今天是 {today_str}。以下是今天新闻的第 {bi} 批（共 {len(batch)} 条）。\n"
-            f"请仔细阅读并将其分类输出（必须且只能放入 🌍 国际要闻、💻 科技与 AI、💰 财经市场 这三个标题下）。"
-            f"不要输出导语和编辑手记。每条末尾附「📰 来源：媒体名（原文链接）」。\n"
-        )
-
-        recent_digests = load_recent_digests()
-        if recent_digests:
-            user_prompt += f"\n{recent_digests}\n"
-        user_prompt += f"\n{articles_text}"
-
-        data = _call_deepseek_once(system_prompt, user_prompt, max_tokens=8000)
-        text = data["choices"][0]["message"]["content"]
-        log.info(f"  第 {bi} 批返回 {len(text)} 字")
-        batch_outputs.append(text)
-
-    # ── 拼合：用代码将各批次按板块归类 ──
-    sections_data: dict[str, list[str]] = {"🌍 国际要闻": [], "💻 科技与 AI": [], "💰 财经市场": [], "未分类": []}
-    for text in batch_outputs:
-        current_sec = "未分类"
-        for line in text.split('\n'):
-            line_s = line.strip()
-            if _is_empty_section_placeholder(line_s):
-                continue
-            if "🌍 国际要闻" in line_s and line_s.startswith("##"):
-                current_sec = "🌍 国际要闻"
-            elif "💻 科技与 AI" in line_s and line_s.startswith("##"):
-                current_sec = "💻 科技与 AI"
-            elif "💰 财经市场" in line_s and line_s.startswith("##"):
-                current_sec = "💰 财经市场"
-            else:
-                sections_data[current_sec].append(line)
-
-    grouped_parts = []
-    for sec in ["🌍 国际要闻", "💻 科技与 AI", "💰 财经市场", "未分类"]:
-        content = "\n".join(sections_data[sec]).strip()
-        if content:
-            if sec != "未分类":
-                grouped_parts.append(f"## {sec}\n{content}")
-            else:
-                grouped_parts.append(content)
-
-    all_news = "\n\n".join(grouped_parts)
-
-    # ── 安全网：AI 分批时漏写了板块标题（通常是 🌍 国际要闻），未分类桶里有实料就自动补标题 ──
-    uncategorized = "\n".join(sections_data["未分类"]).strip()
-    if uncategorized:
-        missing_secs: list[str] = []
-        for sec in ["🌍 国际要闻", "💻 科技与 AI", "💰 财经市场"]:
-            if not sections_data[sec] or not "\n".join(sections_data[sec]).strip():
-                missing_secs.append(sec)
-        if missing_secs:
-            # 「未分类」最常漏的是国际新闻（科技/财经通常有明确标签，AI 不会忘）
-            # 优先补给第一个缺失的板块
-            promoted_sec = missing_secs[0]
-            log.warning(f"分批合并：检测到未分类桶有 {len(uncategorized)} 字内容，自动补为「{promoted_sec}」标题")
-            all_news = all_news.replace(uncategorized, f"## {promoted_sec}\n{uncategorized}")
-
-    log.info(f"各批合计 {sum(len(o) for o in batch_outputs)} 字，已通过代码完成板块归类合并。准备补导语...")
-
-    merge_prompt = (
-        "你是一位资深中文新闻主编。以下是我已经通过程序排版好的今天的新闻简报正文。\n"
-        "【任务】：请你仔细阅读这些新闻内容，然后专门为它写一段『今日导语』和一段『编辑手记 / 今日看点』，最后附上审计块。\n"
-        "【特别警告】：绝对不要重写、复述或包含任何新闻条目的正文内容！新闻正文我会在程序里自己插入。\n"
-        "\n"
-        "阅读材料：\n\n"
-        f"{all_news}\n\n"
-        "请按以下精确格式输出（其中 {{NEWS}} 是占位符，你必须原样输出这几个英文字母，不要替换成新闻内容！）：\n\n"
-        "『今日导语』\n"
-        "（3-4 句概括今天全球主线，末尾加市场情绪温度计）\n\n"
-        "{{NEWS}}\n\n"
-        "『编辑手记 / 今日看点』\n"
-        "（3-5 句串联脉络+前瞻）\n\n"
-        "```自我审计\n"
-        "（逐条回答审计问题）\n"
-        "```\n"
-    )
-
-    # 事实核查笔记也在合并阶段注入
-    factcheck_notes = build_factcheck_notes(articles)
-    if factcheck_notes:
-        merge_prompt = merge_prompt + "\n\n---\n\n⚠️ 事前核查提醒，供参考撰写编辑手记：\n" + factcheck_notes
-
-    log.info("  发送合并请求...")
-    data = _call_deepseek_once(
-        "你是资深新闻主编，只需输出导语和结语。不要输出新闻正文，必须用 {{NEWS}} 占位符原样替代！",
-        merge_prompt,
-        max_tokens=8000,
-    )
-    final_output = data["choices"][0]["message"]["content"]
-
-    # 用 Python 替换占位符，拼接最终内容
-    if "{{NEWS}}" in final_output:
-        final = final_output.replace("{{NEWS}}", all_news)
-    else:
-        # 如果 AI 漏写了占位符，做 fallback 追加在中间
-        log.warning("AI 合并输出漏写了占位符，采用后备方案拼接。")
-        parts = final_output.split("『编辑手记", 1)
-        if len(parts) == 2:
-            final = parts[0] + "\n\n" + all_news + "\n\n『编辑手记" + parts[1]
-        else:
-            final = final_output + "\n\n" + all_news
-
-    log.info(f"合并后最终成文 {len(final)} 字")
+    final = "\n\n".join(filter(None, (overview, all_news, editorial)))
     _log_sanity(final)
     return final
 

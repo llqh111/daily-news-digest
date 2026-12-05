@@ -4,7 +4,7 @@
 · 入参层：build_factcheck_notes 把跨文章数字冲突注入 prompt
 · 输出层：sanity_check_output 对 AI 生成稿做轻量事后扫描
 
-（生成层的"自我审计"在 ai.py 的 prompt 里强制要求 AI 写。）
+（晨报生成要求模型在内部完成事实核对。）
 """
 
 from __future__ import annotations
@@ -121,7 +121,7 @@ def build_factcheck_notes(articles: list[dict]) -> str:
     return "## ⚠️ 数字冲突提醒（以下来源之间关键数字差异>50%，写作时取多数或最权威来源并注明「数据有出入」）\n" + "\n".join(conflicts[:10])
 
 
-def sanity_check_output(content: str) -> list[str]:
+def sanity_check_output(content: str, *, require_audit: bool = True) -> list[str]:
     """对 AI 生成的晨报做轻量事后扫描，检测常见幻觉模式。
     返回警告列表（仅记录日志，不自动修改——人工看日志判断）。"""
     warnings: list[str] = []
@@ -155,7 +155,7 @@ def sanity_check_output(content: str) -> list[str]:
             warnings.append(f"{desc}（出现 {len(matches)} 次）")
 
     # 4. 检测是否遗漏了自我审计段
-    if '自我审计' not in content:
+    if require_audit and '自我审计' not in content:
         warnings.append("缺少「自我审计」段——AI 可能跳过了事实核查步骤")
 
     # 5. 检查是否有来源链接被省略（格式为 📰 来源：）

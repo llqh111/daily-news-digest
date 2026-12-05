@@ -5,6 +5,8 @@
 
 from __future__ import annotations
 
+import pytest
+
 from digest.critique import evaluate_digest, refine_digest
 
 
@@ -99,6 +101,18 @@ class TestRefineDigest:
         out = refine_digest(_DIGEST, enabled=True,
                             evaluate=lambda s: {"overall": 3, "issues": ["x"]},
                             revise=lambda s, i: tiny)
+        assert out == _DIGEST
+
+    @pytest.mark.parametrize("before,after", [
+        ("http://a", "原文链接"),
+        ("http://a", "https://different.example"),
+        ("## 🌍 国际要闻", "## 🌍 另一板块"),
+    ])
+    def test_rejects_rewrites_that_change_links_or_headers(self, before, after):
+        out = refine_digest(
+            _DIGEST, enabled=True, evaluate=lambda _: {"overall": 3, "issues": ["x"]},
+            revise=lambda summary, _: summary.replace(before, after),
+        )
         assert out == _DIGEST
 
     def test_revise_exception_falls_back(self):

@@ -5,6 +5,7 @@ from __future__ import annotations
 import logging
 import re
 from typing import Any
+from urllib.parse import urlsplit
 
 from .config import (
     EVIDENCE_VALIDATION_ENABLED,
@@ -12,11 +13,27 @@ from .config import (
     UNSUPPORTED_NUMBER_THRESHOLD,
 )
 from .factcheck import extract_numerical_claims
+from .evidence import article_primary_source
 
 log = logging.getLogger(__name__)
 
-_ARTICLE_ID_COMMENT_RE = re.compile(r"^[ \t]*<!--\s*article_id:[^>]+-->\s*\r?\n?", re.MULTILINE)
-_MAIN_ITEM_END_RE = re.compile(r"(?m)^##\s")
+ARTICLE_ID_RE = re.compile(r"(?m)^[ \t]*<!--\s*article_id:([^>\s]+)\s*-->[ \t]*\r?$")
+SECTION_RE = re.compile(r"(?m)^[ \t]*##[ \t]+([^\r\n]+)")
+SOURCE_LINE_RE = re.compile(r"(?m)^[ \t]*>[ \t]*📰[ \t]*来源[：:][^\r\n]*")
+PLACEHOLDER_URL_RE = re.compile(r"[（(]\s*原文链接\s*[）)]")
+
+
+def is_empty_section_placeholder(line: str) -> bool:
+    normalized = re.sub(r"[\s*（）()。.!！]", "", line).removeprefix("-")
+    return normalized in {"无", "暂无"} or normalized.startswith("本批暂无")
+
+
+def is_http_url(url: str) -> bool:
+    try:
+        parts = urlsplit(url)
+        return parts.scheme in {"http", "https"} and bool(parts.hostname) and not re.search(r"\s", url)
+    except ValueError:
+        return False
 
 
 def parse_main_items(markdown_content: str) -> list[dict]:
@@ -24,44 +41,57 @@ def parse_main_items(markdown_content: str) -> list[dict]:
     从主新闻 Markdown 中提取每条新闻的 article_id 和正文内容。
     返回列表，每个元素形如 {"article_id": "...", "content": "..."}
     """
-    items = []
-    # 假设新闻条目是以标题行开头的段落，标题行中可能包含注释
-    # 例如：
-    # <!-- article_id:a1_xxx -->
-    # **🔥 标题**
-    # 正文内容...
-
-    # 我们按 <!-- article_id: 拆分
-    parts = markdown_content.split("<!-- article_id:")
-    for part in parts[1:]:
-        # 提取 ID
-        idx = part.find("-->")
-        if idx == -1:
-            continue
-        article_id = part[:idx].strip()
-
-        # 提取接下来的文本（直到下一个条目或者结束）
-        # 这里用一种简单方式：直接拿这部分的全部文字去测，因为已经是分离的块了。
-        content = part[idx+3:].strip()
-        # split ????? article_id ???????????????????
-        # ??????????????????????????
-        end_match = _MAIN_ITEM_END_RE.search(content)
-        if end_match:
-            content = content[:end_match.start()].rstrip()
-
-
-        items.append({
-            "article_id": article_id,
-            "content": content
-        })
-
-    return items
+    parts = ARTICLE_ID_RE.split(markdown_content)
+    return [
+        {"article_id": article_id, "content": SECTION_RE.split(content, maxsplit=1)[0].strip()}
+        for article_id, content in zip(parts[1::2], parts[2::2])
+    ]
 
 
 
 def strip_internal_article_ids(markdown_content: str) -> str:
-    """????????? article_id ????????????????"""
-    return _ARTICLE_ID_COMMENT_RE.sub("", markdown_content)
+    """Remove hidden IDs from the delivery text."""
+    return re.sub(ARTICLE_ID_RE.pattern + r"\n?", "", markdown_content)
+
+
+def validate_digest_layout_contract(markdown_content: str, articles: list[dict]) -> dict:
+    """Check the draft with its article IDs and measure the actual delivery text."""
+    expected_urls = {article.get("article_id"): article_primary_source(article)[1] for article in articles}
+    items = parse_main_items(markdown_content)
+    missing_sources = []
+    for item in items:
+        article_id = item["article_id"]
+        url = expected_urls.get(article_id)
+        sources = SOURCE_LINE_RE.findall(item["content"])
+        if len(sources) != 1 or (
+            url and (not is_http_url(url) or not sources[0].rstrip().endswith((f"（{url}）", f"({url})")))
+        ):
+            missing_sources.append(article_id)
+
+    sections = list(SECTION_RE.finditer(markdown_content))
+    headers = [section.group(1).strip() for section in sections]
+    empty_sections = []
+    for index, section in enumerate(sections):
+        end = sections[index + 1].start() if index + 1 < len(sections) else len(markdown_content)
+        body = strip_internal_article_ids(markdown_content[section.end():end]).strip()
+        if not body or is_empty_section_placeholder(body.splitlines()[0]):
+            empty_sections.append(headers[index])
+
+    delivery = strip_internal_article_ids(markdown_content)
+    utf8_bytes = len(delivery.encode("utf-8"))
+    return {
+        "no_placeholder_url": not PLACEHOLDER_URL_RE.search(delivery),
+        "all_sources_have_http_url": not missing_sources,
+        "invalid_source_article_ids": missing_sources,
+        "no_empty_section_filler": not empty_sections,
+        "no_duplicate_section_headers": len(headers) == len(set(headers)),
+        "chars": len(delivery),
+        "chinese_chars": len(re.findall(r"[\u3400-\u9fff]", delivery)),
+        "utf8_bytes": utf8_bytes,
+        "within_serverchan_single_chunk": utf8_bytes <= 31000,
+        "within_target_budget": utf8_bytes <= 18000,
+        "within_mobile_goal": utf8_bytes <= 16_000,
+    }
 
 
 def extract_and_normalize_numbers(text: str) -> list[float]:

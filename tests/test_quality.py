@@ -2,6 +2,7 @@ from digest.quality import (
     extract_and_normalize_numbers,
     parse_main_items,
     strip_internal_article_ids,
+    validate_digest_layout_contract,
     validate_main_digest_evidence,
 )
 
@@ -82,3 +83,32 @@ Body
 """
 
     assert strip_internal_article_ids(markdown) == "**Title**\nBody\n"
+
+
+def test_layout_contract_detects_placeholders_duplicate_headers_and_byte_budget():
+    markdown = (
+        "## 🔥 今日头牌\n\n<!-- article_id:a1 -->\n**标题**\n> 📰 来源：CNBC（原文链接）\n\n"
+        "## 💰 财经速览\n\n无\n\n## 💰 财经速览\n\n本批暂无\n"
+    )
+    report = validate_digest_layout_contract(markdown, [{"article_id": "a1", "link": "https://example.com/a"}])
+    assert not report["no_placeholder_url"]
+    assert not report["all_sources_have_http_url"]
+    assert not report["no_empty_section_filler"]
+    assert not report["no_duplicate_section_headers"]
+    assert report["utf8_bytes"] == len(strip_internal_article_ids(markdown).encode("utf-8"))
+    assert report["within_target_budget"]
+    assert report["within_serverchan_single_chunk"]
+    over_budget = validate_digest_layout_contract("字" * 6001, [])
+    assert not over_budget["within_target_budget"]
+    assert over_budget["within_serverchan_single_chunk"]
+
+
+def test_layout_contract_validates_source_urls_against_selected_articles():
+    markdown = (
+        "## 🔥 今日头牌\n\n<!-- article_id:a1 -->\n**标题**\n> 📰 来源：CNBC（https://example.com/a）\n\n"
+        "<!-- article_id:a2 -->\n**标题二**\n> 📰 来源：CNBC\n"
+    )
+    articles = [{"article_id": "a1", "link": "https://example.com/a"}, {"article_id": "a2"}]
+    assert validate_digest_layout_contract(markdown, articles)["all_sources_have_http_url"]
+    wrong_url = markdown.replace("https://example.com/a", "https://example.com/b")
+    assert validate_digest_layout_contract(wrong_url, articles)["invalid_source_article_ids"] == ["a1"]
