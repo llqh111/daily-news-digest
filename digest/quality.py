@@ -79,6 +79,7 @@ def validate_digest_layout_contract(markdown_content: str, articles: list[dict])
 
     delivery = strip_internal_article_ids(markdown_content)
     utf8_bytes = len(delivery.encode("utf-8"))
+    chinese_chars = len(re.findall(r"[\u3400-\u9fff]", delivery))
     return {
         "no_placeholder_url": not PLACEHOLDER_URL_RE.search(delivery),
         "all_sources_have_http_url": not missing_sources,
@@ -86,8 +87,9 @@ def validate_digest_layout_contract(markdown_content: str, articles: list[dict])
         "no_empty_section_filler": not empty_sections,
         "no_duplicate_section_headers": len(headers) == len(set(headers)),
         "chars": len(delivery),
-        "chinese_chars": len(re.findall(r"[\u3400-\u9fff]", delivery)),
+        "chinese_chars": chinese_chars,
         "utf8_bytes": utf8_bytes,
+        "within_chinese_char_goal": 3500 <= chinese_chars <= 4500,
         "within_serverchan_single_chunk": utf8_bytes <= 31000,
         "within_target_budget": utf8_bytes <= 18000,
         "within_mobile_goal": utf8_bytes <= 16_000,

@@ -763,6 +763,16 @@ def test_topics_render_three_compact_cards(monkeypatch):
     assert "多余大纲" not in section
 
 
+def test_push_volume_estimates_channel_chunks(caplog):
+    import logging
+    from digest.push import log_push_volume
+
+    content = "晨报" * 1750 + "\n\n" + "速览" * 250
+    with caplog.at_level(logging.INFO):
+        log_push_volume(content)
+    assert "4002 字 / 12002 字节（Server酱预计 1 段，Telegram 预计 2 段）" in caplog.text
+
+
 class TestSearchRepos:
     """_search_repos 异常安全测试——mock requests.get。"""
 

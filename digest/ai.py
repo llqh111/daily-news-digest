@@ -83,8 +83,11 @@ def _normalize_generated_items(raw_texts: list[str], articles: list[dict]) -> di
                 marker += "🎯"
             elif article.get("progress_of") or (article.get("event") or {}).get("is_update"):
                 marker += "📈"
+            title_line = f"**{marker} {title}**"
+            if article.get("tier") != "headline":
+                title_line += "  "  # Markdown 强制换行，使快讯标题和正文各占一行。
             items[article_id] = "\n".join([
-                f"<!-- article_id:{article_id} -->", f"**{marker} {title}**",
+                f"<!-- article_id:{article_id} -->", title_line,
                 *lines, _resolve_article_source_line(article),
             ])
     missing = by_id.keys() - items.keys()
@@ -101,7 +104,7 @@ def _assemble_pyramid_sections(item_map: dict[str, str], articles: list[dict]) -
         heading = HEADLINE_HEADING if article.get("tier") == "headline" else BRIEF_HEADINGS.get(article.get("category"))
         if item and heading:
             sections[heading].append(item)
-    return "\n\n".join("\n\n".join([heading, *items]) for heading, items in sections.items() if items)
+    return "\n\n".join(heading + "\n" + "\n\n".join(items) for heading, items in sections.items() if items)
 
 
 def _build_system_prompt(is_batch: bool = False) -> str:
@@ -114,11 +117,12 @@ def _build_system_prompt(is_batch: bool = False) -> str:
         "仅当事件确实相同才写旧事进展，交代此前、当前变化和意义。\n"
         "每条按输入标注的写法撰写。第一行原样复制 article_id 注释，第二行用 **中文标题**，不加星级或 emoji。"
         "末行用 > 📰 来源： 格式，使用本条素材给出的真实来源 URL；程序会校验并补全来源。没有 URL 就只写媒体名。\n"
-        "【深度头牌】正文 200–260 字，用三段 Markdown 列表：\n"
+        "【深度头牌】正文 200–260 字，证据充足时力争 240–260 字，用三段 Markdown 列表：\n"
         "- **【核心事实】**：1–2 句，最多 60 字。\n"
         "- **【深层逻辑】**：动机、博弈或多方立场差异，最多 100 字。\n"
         "- **【后市/影响】**：对中国市场或上述读者的具体影响，最多 100 字。\n"
-        "【两句话快讯】正文只写两句，事实一句、直接影响或下一步看点一句，合计 80–110 字，不加小标题。\n"
+        "【两句话快讯】正文只写两句，事实一句、直接影响或下一步看点一句，合计 80–110 字，"
+        "证据充足时力争 100–110 字，不加小标题。\n"
         "逐条写全，按给定档位写。条目之间空一行，不输出分组标题、空板块、信息密度标签或额外证据提示。"
         "写完后在内部核对事实、进展和个人相关性，不输出审计过程。"
     )
@@ -129,7 +133,7 @@ def _build_system_prompt(is_batch: bool = False) -> str:
 
 def _editorial_instructions(middle: str) -> str:
     return (
-        f"以 {OVERVIEW_HEADING} 为首行，用 3–5 句讲明当天主线，最后另起一行市场情绪温度计，"
+        f"以 {OVERVIEW_HEADING} 为首行，用 3–5 句讲明当天主线（约 260–320 字），最后另起一行市场情绪温度计，"
         f"从 {' / '.join(MOODS)} 中选一项原样输出。\n"
         f"{middle}\n"
         f"以 {EDITORIAL_HEADING} 引出最后 2–3 句前瞻（最多 150 字），写明接下来可验证的看点。"

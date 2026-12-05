@@ -62,6 +62,35 @@ def test_assemble_pyramid_uses_input_ordering_and_category_across_batches(caplog
     assert "missing" in caplog.text
 
 
+@pytest.mark.parametrize("batch_size", [7, 1])
+def test_summarize_normalizes_both_model_paths(monkeypatch, batch_size):
+    articles = [
+        {"article_id": "one", "category": "科技", "tier": "headline", "title": "工具",
+         "source": "The Verge", "link": "https://example.com/tool"},
+        {"article_id": "two", "category": "财经", "tier": "brief", "title": "市场",
+         "source": "CNBC", "link": "https://example.com/market"},
+    ]
+    intro = f"{ai.OVERVIEW_HEADING}\n\n第一句。第二句。第三句。\n\n🟡 谨慎观望"
+    note = f"{ai.EDITORIAL_HEADING}\n\n看供应商的后续公告。再看交易量是否持续。"
+    first = "## 错分组\n<!-- article_id:one -->\n**⭐ 工具**\n核心内容。\n> 📰 来源：媒体（原文链接）"
+    second = "## 错分组\n无\n<!-- article_id:two -->\n**市场**\n事实。影响。"
+    if batch_size == 1:
+        outputs = iter([first, second, f"{intro}\n\n{note}"])
+    else:
+        outputs = iter([f"{intro}\n\n{first}\n\n{second}\n\n{note}"])
+    monkeypatch.setattr(ai, "BATCH_SIZE", batch_size)
+    monkeypatch.setattr(ai, "DEEPSEEK_API_KEY", "test")
+    monkeypatch.setattr(ai, "load_recent_digests", lambda: "")
+    monkeypatch.setattr(ai, "_call_deepseek_once", lambda *_: {"choices": [{"message": {"content": next(outputs)}}]})
+
+    result = ai.summarize_with_deepseek(articles)
+    assert result.startswith(intro)
+    assert result.endswith(note)
+    assert "## 🔥 今日头牌" in result and "## 💰 财经速览" in result
+    assert "https://example.com/tool" in result and "https://example.com/market" in result
+    assert "错分组" not in result and "原文链接" not in result
+
+
 def test_streaming_is_requested_from_deepseek_api(monkeypatch):
     """客户端流式读取不能代替 API 请求体中的 stream 字段。"""
     def fake_post(*args, **kwargs):

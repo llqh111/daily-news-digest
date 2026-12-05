@@ -170,7 +170,7 @@ def load_recent_digests() -> str:
         date_str = fname[:10]
         with open(os.path.join("digests", fname), "r", encoding="utf-8") as f:
             content = f.read()
-        titles = re.findall(r'\*\*[🔥⭐🎯📈].*?\*\*', content)
+        titles = re.findall(r'\*\*[🔥⭐🎯📈•].*?\*\*', content)
         for t in titles:
             events.append(f"- [{date_str}] {t.replace('**', '').strip()}")
 

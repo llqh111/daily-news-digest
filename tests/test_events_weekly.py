@@ -93,8 +93,9 @@ def test_daily_fallback_renders_three_facts_and_matched_notice():
     assert "🟡 谨慎观望" in intro
     assert _prepend_one_minute(layered, articles) == layered
     articles[0]["evidence_notice"] = "材料不足"
-    rendered = _insert_evidence_notices("<!-- article_id:a0 -->\n**新闻**", articles)
-    assert "> ⚠️ 证据提示：材料不足" in rendered
+    source = "> 📰 来源：Example（https://example.com/a）"
+    rendered = _insert_evidence_notices(f"<!-- article_id:a0 -->\n**新闻**\n正文。\n{source}", articles)
+    assert rendered == f"<!-- article_id:a0 -->\n**新闻**\n正文。\n> ⚠️ 证据提示：材料不足  \n{source}"
 
 
 def test_selection_decisions_are_logged_without_entering_body(caplog):

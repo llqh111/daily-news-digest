@@ -35,6 +35,7 @@ TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID")
 # emoji 4 字节，整包超限时网关会在上传途中重置 TCP 连接，表现为
 # ConnectionResetError(104)。留约 1.7KB 余量给分段头与 markdown 转义。
 SERVERCHAN_MAX_BYTES = 31000
+TELEGRAM_MAX_CHUNK = 3500
 
 
 def _utf8_len(s: str) -> int:
@@ -192,6 +193,39 @@ def push_to_wechat(content: str, sendkeys: list[str]) -> int:
     return success_count
 
 
+def _split_for_telegram(content: str) -> list[str]:
+    # 按双换行（段落边界）切分
+    paragraphs = content.split("\n\n")
+    chunks: list[str] = []
+    current = ""
+    for p in paragraphs:
+        if len(current) + len(p) + 2 <= TELEGRAM_MAX_CHUNK:
+            current = (current + "\n\n" + p) if current else p
+        else:
+            if current:
+                chunks.append(current)
+            # 单个段落超限则硬切
+            if len(p) > TELEGRAM_MAX_CHUNK:
+                for j in range(0, len(p), TELEGRAM_MAX_CHUNK):
+                    chunks.append(p[j:j + TELEGRAM_MAX_CHUNK])
+                current = ""
+            else:
+                current = p
+    if current:
+        chunks.append(current)
+    return chunks
+
+
+def log_push_volume(content: str) -> None:
+    """用发送时的同一套规则预估各渠道分段数。"""
+    log.info(
+        "推送体量：%d 字 / %d 字节（Server酱预计 %d 段，Telegram 预计 %d 段）",
+        len(content), _utf8_len(content),
+        len(_split_by_bytes(content, SERVERCHAN_MAX_BYTES)),
+        len(_split_for_telegram(content)),
+    )
+
+
 def push_to_telegram(content: str) -> bool | None:
     """通过 Telegram Bot 推送简报。返回 True=全部成功 / False=有段失败 / None=未配置。
 
@@ -203,7 +237,6 @@ def push_to_telegram(content: str) -> bool | None:
         log.info("📱 Telegram 未配置，跳过")
         return None  # None = 跳过（未配置），区别于 False = 配置了但发送失败
 
-    MAX_CHUNK = 3500  # 留余量给标题行和分段标记
     TG_RETRYABLE = (
         requests.exceptions.ConnectionError,
         requests.exceptions.Timeout,
@@ -211,26 +244,7 @@ def push_to_telegram(content: str) -> bool | None:
     )
     TG_MAX_RETRIES = 3
 
-    # 按双换行（段落边界）切分
-    paragraphs = content.split("\n\n")
-    chunks: list[str] = []
-    current = ""
-    for p in paragraphs:
-        if len(current) + len(p) + 2 <= MAX_CHUNK:
-            current = (current + "\n\n" + p) if current else p
-        else:
-            if current:
-                chunks.append(current)
-            # 单个段落超限则硬切
-            if len(p) > MAX_CHUNK:
-                for j in range(0, len(p), MAX_CHUNK):
-                    chunks.append(p[j:j + MAX_CHUNK])
-                current = ""
-            else:
-                current = p
-    if current:
-        chunks.append(current)
-
+    chunks = _split_for_telegram(content)
     total = len(chunks)
     log.info(f"📱 Telegram 推送（共 {total} 段）...")
 

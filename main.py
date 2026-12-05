@@ -114,6 +114,7 @@ from digest.evidence import build_evidence_cards, evidence_notice  # noqa: E402
 from digest.events import save_active_events_overview, save_event_archive, update_event_archive  # noqa: E402
 from digest.weekly import build_weekly_review, save_weekly_review  # noqa: E402
 from digest.quality import (  # noqa: E402
+    SOURCE_LINE_RE,
     parse_main_items,
     strip_internal_article_ids,
     validate_digest_layout_contract,
@@ -131,6 +132,7 @@ from digest.push import (  # noqa: E402
     SERVERCHAN_SENDKEY,
     TELEGRAM_BOT_TOKEN,
     TELEGRAM_CHAT_ID,
+    log_push_volume,
     push_to_wechat,
     push_to_telegram,
     send_failure_alert,
@@ -187,7 +189,7 @@ def _prepend_one_minute(summary: str, articles: list[dict]) -> str:
         item = by_id.get(article.get("article_id"), "")
         if not item:
             continue
-        title = re.search(r"(?m)^\*\*(.+?)\*\*$", item)
+        title = re.search(r"(?m)^\*\*(.+?)\*\*[ \t]*$", item)
         fact = re.search(r"(?m)^- \*\*【核心事实】\*\*[：:]\s*(.+)$", item)
         brief = item[title.end():].strip().split("\n", 1)[0] if title else ""
         text = fact.group(1) if fact else brief
@@ -202,11 +204,21 @@ def _prepend_one_minute(summary: str, articles: list[dict]) -> str:
 
 
 def _insert_evidence_notices(summary: str, articles: list[dict]) -> str:
-    """Add notices beside the matching hidden article marker, before it is stripped."""
-    notices = {article.get("article_id"): article.get("evidence_notice") for article in articles if article.get("evidence_notice")}
-    for article_id, notice in notices.items():
-        marker = f"<!-- article_id:{article_id} -->"
-        summary = summary.replace(marker, f"{marker}\n> ⚠️ 证据提示：{notice}", 1)
+    """把证据提示放在对应来源旁，避免新闻标题落入 Markdown 引用块。"""
+    notices = {article.get("article_id"): article.get("evidence_notice") for article in articles}
+    for item in parse_main_items(summary):
+        notice = notices.get(item["article_id"])
+        if not notice:
+            continue
+        marker = f"<!-- article_id:{item['article_id']} -->"
+        body = item["content"]
+        source = SOURCE_LINE_RE.search(body)
+        warning = f"> ⚠️ 证据提示：{notice}"
+        if source:
+            updated = body[:source.start()] + warning + "  \n" + body[source.start():]
+            summary = summary.replace(f"{marker}\n{body}", f"{marker}\n{updated}", 1)
+        else:
+            summary = summary.replace(marker, f"{marker}\n{warning}\n", 1)
     return summary
 
 
@@ -233,11 +245,13 @@ def run_weekly() -> None:
 def _insert_before_editorial(summary: str, section: str) -> str:
     if not section:
         return summary
+    # Keep a section title with the first card at Telegram's paragraph boundaries.
+    section = section.strip().replace("\n\n", "\n", 1)
     for marker in (EDITORIAL_HEADING, "『编辑手记", "```自我审计", "## 编辑手记"):
         index = summary.find(marker)
         if index != -1:
-            return f"{summary[:index].rstrip()}\n\n{section.strip()}\n\n{summary[index:]}"
-    return f"{summary.rstrip()}\n\n{section.strip()}"
+            return f"{summary[:index].rstrip()}\n\n{section}\n\n{summary[index:]}"
+    return f"{summary.rstrip()}\n\n{section}"
 
 
 def _card_line(text: str | None) -> str:
@@ -418,7 +432,7 @@ def main() -> None:
         checks = (
             "no_placeholder_url", "all_sources_have_http_url", "no_empty_section_filler",
             "no_duplicate_section_headers", "within_serverchan_single_chunk", "within_target_budget",
-            "within_mobile_goal",
+            "within_mobile_goal", "within_chinese_char_goal",
         )
         warnings = [check for check in checks if not layout[check]]
         log.info("成稿版式：%d 字（汉字 %d） / %d UTF-8 字节，契约告警：%s",
@@ -427,6 +441,7 @@ def main() -> None:
 
         # article_id is an internal validation marker and must never reach readers.
         summary = strip_internal_article_ids(summary)
+        log_push_volume(summary)
 
         # ── 多渠道推送 ──────────────────────────────────
         # Server酱（国内 → 微信）：GitHub Actions 海外 runner 可能被墙

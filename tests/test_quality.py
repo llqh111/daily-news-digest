@@ -98,6 +98,8 @@ def test_layout_contract_detects_placeholders_duplicate_headers_and_byte_budget(
     assert report["utf8_bytes"] == len(strip_internal_article_ids(markdown).encode("utf-8"))
     assert report["within_target_budget"]
     assert report["within_serverchan_single_chunk"]
+    assert not report["within_chinese_char_goal"]
+    assert validate_digest_layout_contract("字" * 3500, [])["within_chinese_char_goal"]
     over_budget = validate_digest_layout_contract("字" * 6001, [])
     assert not over_budget["within_target_budget"]
     assert over_budget["within_serverchan_single_chunk"]
