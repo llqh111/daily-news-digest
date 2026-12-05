@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T23:33:47.638534+00:00",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T23:33:25.951920+00:00",
   "sources": {
     "daily_news_digest": {
       "status": "present",
-      "path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-04-AM.json",
+      "path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-05-AM.json",
       "count": "13"
     },
     "youtube_digest": {
       "status": "missing",
-      "path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-04.json",
+      "path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-05.json",
       "previous_night_status": "missing",
-      "previous_night_path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-03.json"
+      "previous_night_path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-04.json"
     },
     "llm_wiki": {
       "status": "missing",
@@ -23,463 +23,64 @@
   },
   "items": [
     {
-      "article_id": "a1_66fd7174b284098fb9017d98",
-      "title": "China’s DeepSeek Doubles Down On Domestic AI Hardware With Massive 160,000 Huawei Ascend Chip Cluster For Gigawatt Computing Center, Leaving NVIDIA In The Dust",
-      "url": "https://wccftech.com/deepseek-160000-huawei-ascend-chip-cluster-gigawatt-computing-center/",
-      "publisher": "Wccftech",
-      "summary": "AI startup DeepSeek is making its most aggressive infrastructure play yet, as it is reportedly committing to a gigawatt-scale intelligent computing center in Ulanqab, Inner Mongolia, powered by more than 160,000 Huawei Ascend AI accelerators. The location is ideal for this ambitious deployment since it’s situated along the northern foothills of the Yinshan Mountains, making the surrounding area abundant in wind and solar power, with average annual temperatures near 4.3 degrees Celsius. Also, wit",
-      "category": "科技",
-      "published_at": "2026-12-03T18:02:21+00:00",
-      "why_relevant": "DeepSeek十六万昇腾芯片千兆瓦集群",
+      "article_id": "a1_a446bb9b2ad6fc30ad549a51",
+      "title": "Trump touts US lead in AI race with China as TSMC pledges another US$100 billion",
+      "url": "https://www.scmp.com/news/us/article/3376941/trump-touts-us-lead-ai-race-china-tsmc-pledges-another-us100-billion",
+      "publisher": "SCMP",
+      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC), the world’s biggest artificial intelligence chipmaker, announced an additional US$100 billion investment in the US on Friday as Washington seeks to onshore chipmaking, the technology underpinning its AI race with China.\n“Whoever wins the superintelligence wins, and we have a good lead,” US President Donald Trump said while attending a groundbreaking ceremony in Phoenix, Arizona, marking the latest expansion of TSMC’s US operations.\nTrump...",
+      "category": "国际",
+      "published_at": "2026-12-04T21:52:05+00:00",
+      "why_relevant": "台积电追加千亿，芯片地缘核心",
       "relevance_score": 9.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "The location is ideal for this ambitious deployment since it’s situated along the northern foothills of the Yinshan Mountains, making the surrounding area abundant in wind and solar power, with average annual temperatures near 4.3 degrees Celsius.",
+          "text": "Advertisement Trump touts US lead in AI race with China as TSMC pledges another US$100 billion Taiwanese semiconductor giant breaks ground on latest Arizona plant as Washington seeks to bolster domestic chip production 2-MIN READ2-MIN 3 Listen Nayan Sethin Washington Taiwan Semic",
           "source_id": "source:primary",
-          "captured_at": "2026-12-04T07:31:57.621742+08:00",
-          "content_sha256": "5198749f8e015ecee34f3c6e855fa0850ecf6ddd7fc023f77536363a8e265627",
-          "excerpt": "The location is ideal for this ambitious deployment since it’s situated along the northern foothills of the Yinshan Mountains, making the surrounding area abundant in wind and solar power, with average annual temperatures near 4.3 degrees Celsius.",
-          "sentence_hash": "4e792aa2ce5ba3e8dda364cc0786de678f7a9f57450cbac550825b613fa541f7",
+          "captured_at": "2026-12-05T07:31:58.117827+08:00",
+          "content_sha256": "e5b3727cfb2238a10469b69509552491b014f7a6b8de56f06d613d0c6d84cb53",
+          "excerpt": "Advertisement Trump touts US lead in AI race with China as TSMC pledges another US$100 billion Taiwanese semiconductor giant breaks ground on latest Arizona plant as Washington seeks to bolster domestic chip production 2-MIN READ2-MIN 3 Listen Nayan Sethin Washington Taiwan Semic",
+          "sentence_hash": "d47fc991429c0bf36f11bbb70b71147c5b1e1d2d15cff50b6769932631c616f4",
           "anchors": [
+            "$100 billion",
             "ai",
-            "for"
+            "100 billion"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "Also, with DeepSeek securing more than $7.4 billion in funding that was raised earlier this year, its goals can be realized without requiring NVIDIA’s AI accelerators to complete the project.",
+          "text": "“Whoever wins the superintelligence wins, and we have a good lead,” US President Donald Trump said while attending a groundbreaking ceremony in Phoenix, Arizona, marking the latest expansion of TSMC’s US operations.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-04T07:31:57.621785+08:00",
-          "content_sha256": "5198749f8e015ecee34f3c6e855fa0850ecf6ddd7fc023f77536363a8e265627",
-          "excerpt": "Also, with DeepSeek securing more than $7.4 billion in funding that was raised earlier this year, its goals can be realized without requiring NVIDIA’s AI accelerators to complete the project.",
-          "sentence_hash": "79c623ad29c86097098fc24e58dda2b27139bbf2791de31a0478d1efa951c13e",
-          "anchors": [
-            "ai",
-            "$7.4 billion",
-            "7.4 billion"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "DeepSeek’s shift towards utilizing Huawei’s AI accelerators will steeply reduce NVIDIA’s market share in China Worldwide, DeepSeek’s mega-cluster represents a turning point in the geopolitical race for AI compute.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-04T07:31:57.621831+08:00",
-          "content_sha256": "5198749f8e015ecee34f3c6e855fa0850ecf6ddd7fc023f77536363a8e265627",
-          "excerpt": "DeepSeek’s shift towards utilizing Huawei’s AI accelerators will steeply reduce NVIDIA’s market share in China Worldwide, DeepSeek’s mega-cluster represents a turning point in the geopolitical race for AI compute.",
-          "sentence_hash": "d96a4bbfff68a7aa1ae0cdb7325f1c1d1914615f20bb260e8f88dc386a6b7943",
-          "anchors": [
-            "for",
-            "market"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "For the past several years, Western export controls were designed to keep frontier Chinese AI developers tethered to downgraded NVIDIA accelerators like the H200, effectively capping their cluster scale and training velocity.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-04T07:31:57.621866+08:00",
-          "content_sha256": "5198749f8e015ecee34f3c6e855fa0850ecf6ddd7fc023f77536363a8e265627",
-          "excerpt": "For the past several years, Western export controls were designed to keep frontier Chinese AI developers tethered to downgraded NVIDIA accelerators like the H200, effectively capping their cluster scale and training velocity.",
-          "sentence_hash": "cf64b71458a1e6338b8fbf5c47829ea8196d8bcf649b548282266801f3d47c09",
+          "captured_at": "2026-12-05T07:31:58.117862+08:00",
+          "content_sha256": "e5b3727cfb2238a10469b69509552491b014f7a6b8de56f06d613d0c6d84cb53",
+          "excerpt": "“Whoever wins the superintelligence wins, and we have a good lead,” US President Donald Trump said while attending a groundbreaking ceremony in Phoenix, Arizona, marking the latest expansion of TSMC’s US operations.",
+          "sentence_hash": "2ad3fb373d37e8aa2e1f361e4d48e69c83e18bcb8e4a596d6448cb8d078d0d31",
           "anchors": [
             "ai"
           ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "As reported on Weibo, by ordering 160,000 domestic processors for a single gigawatt campus, DeepSeek is signaling that China’s leading AI labs are transitioning from emergency workarounds to full-scale domestic infrastructure independence.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-04T07:31:57.621901+08:00",
-          "content_sha256": "5198749f8e015ecee34f3c6e855fa0850ecf6ddd7fc023f77536363a8e265627",
-          "excerpt": "As reported on Weibo, by ordering 160,000 domestic processors for a single gigawatt campus, DeepSeek is signaling that China’s leading AI labs are transitioning from emergency workarounds to full-scale domestic infrastructure independence.",
-          "sentence_hash": "2a6778bc54079694350b8c870c21d9509761caeccede4459a061bdacaf9b1a38",
-          "anchors": [
-            "for"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "Market analysts at Bernstein have already projected that NVIDIA’s share of China’s AI accelerator market will plunge from roughly 40 percent down to around 8 percent by the end of 2026 as Huawei captures nearly half of domestic demand.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-04T07:31:57.621938+08:00",
-          "content_sha256": "5198749f8e015ecee34f3c6e855fa0850ecf6ddd7fc023f77536363a8e265627",
-          "excerpt": "Market analysts at Bernstein have already projected that NVIDIA’s share of China’s AI accelerator market will plunge from roughly 40 percent down to around 8 percent by the end of 2026 as Huawei captures nearly half of domestic demand.",
-          "sentence_hash": "fa6d68824cdf9c7941b725b9aaaa85269f69b045618113cf6359431e687e556c",
-          "anchors": [
-            "market"
-          ]
         }
       ],
       "entities": [
-        "china",
-        "also",
-        "inner mongolia",
-        "ai",
-        "liang wenfeng",
-        "huawei ascend",
-        "dram",
-        "western",
-        "bernstein",
-        "smic",
-        "seek",
-        "after",
-        "instead",
-        "even",
-        "gpu",
-        "celsius",
-        "yinshan mountains",
-        "market",
-        "nvidia",
-        "hbm",
-        "deep",
-        "ascend",
-        "ulanqab",
-        "unfortunately",
-        "weibo",
-        "for",
-        "china\nworldwide",
-        "chinese",
-        "huawei"
-      ],
-      "numbers": [
-        "$7.4 billion",
-        "7.4 billion"
-      ],
-      "dates": [],
-      "unknowns": [
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": true,
-        "fact_count": 6,
-        "anchor_count": 31
-      },
-      "evidence_complete": true,
-      "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-04-AM.json",
-      "source_artifact_date": "2026-12-04",
-      "freshness_label": "today"
-    },
-    {
-      "article_id": "a1_ece1c1d31e41e9fd0907c77e",
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC World",
-      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.",
-      "category": "国际",
-      "published_at": "2026-12-03T23:02:31+00:00",
-      "why_relevant": "黄仁勋国会作证：芯片走私与安全",
-      "relevance_score": 8.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing - Published Nvidia boss Jensen Huang has told US senators he believes the firm's AI chips were smuggled into China, during a fierce three-hour grilling on Capitol Hill.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-04T07:31:57.623554+08:00",
-          "content_sha256": "89cc002128bd7f96cb9486af2510ba0c3710d913276d1ccc27c8ae9303e89461",
-          "excerpt": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing - Published Nvidia boss Jensen Huang has told US senators he believes the firm's AI chips were smuggled into China, during a fierce three-hour grilling on Capitol Hill.",
-          "sentence_hash": "6a74031a4f61ba77cfcbcfc753ee150265165155af3cb3257c8972b558d74dc8",
-          "anchors": [
-            "senators"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "In his first public questioning since he admitted having an affair with a woman suspected of being a Chinese spy, the tech billionaire was accused by lawmakers of lying, corruption and endangering national security.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-04T07:31:57.623588+08:00",
-          "content_sha256": "89cc002128bd7f96cb9486af2510ba0c3710d913276d1ccc27c8ae9303e89461",
-          "excerpt": "In his first public questioning since he admitted having an affair with a woman suspected of being a Chinese spy, the tech billionaire was accused by lawmakers of lying, corruption and endangering national security.",
-          "sentence_hash": "abd1d1557bc87d063d4380f42ec18d56b575706ca99810e9b323a2df1b362f47",
-          "anchors": [
-            "ai",
-            "us"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "Huang told the hearing that \"regretfully, I do believe that computers are being smuggled with our chips in it\", but argued such activity did not stem directly from the company, but from customers.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-04T07:31:57.623616+08:00",
-          "content_sha256": "89cc002128bd7f96cb9486af2510ba0c3710d913276d1ccc27c8ae9303e89461",
-          "excerpt": "Huang told the hearing that \"regretfully, I do believe that computers are being smuggled with our chips in it\", but argued such activity did not stem directly from the company, but from customers.",
-          "sentence_hash": "63b973fd0080da4fe693fe63cbbb6307e0987a291071705b8be72569c8aa8b94",
-          "anchors": [
-            "us"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "Held just over a week after Nvidia's board reinstated Huang as its CEO at the urging of President Donald Trump, the hearing at times appeared deeply emotional and damaging for the Nvidia boss.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-04T07:31:57.623644+08:00",
-          "content_sha256": "89cc002128bd7f96cb9486af2510ba0c3710d913276d1ccc27c8ae9303e89461",
-          "excerpt": "Held just over a week after Nvidia's board reinstated Huang as its CEO at the urging of President Donald Trump, the hearing at times appeared deeply emotional and damaging for the Nvidia boss.",
-          "sentence_hash": "52f7f94b3d0cbd05405fb10715f3539538813ffb1f091a523d73c29cb81a92d5",
-          "anchors": [
-            "us"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "Senators asked repeatedly about Alice Huang, with whom he had an extramarital affair and who US officials have accused of having links to Chinese intelligence.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-04T07:31:57.623674+08:00",
-          "content_sha256": "89cc002128bd7f96cb9486af2510ba0c3710d913276d1ccc27c8ae9303e89461",
-          "excerpt": "Senators asked repeatedly about Alice Huang, with whom he had an extramarital affair and who US officials have accused of having links to Chinese intelligence.",
-          "sentence_hash": "85eb3583cc2bf1c161c6aac93f2be34526f9264717887bff900e3a9e5100acf2",
-          "anchors": [
-            "ai",
-            "asked",
-            "us"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "Huang had stepped down from his job as CEO when his affairs came to light, but was reinstated to the top job just 11 days after leaving.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-04T07:31:57.623700+08:00",
-          "content_sha256": "89cc002128bd7f96cb9486af2510ba0c3710d913276d1ccc27c8ae9303e89461",
-          "excerpt": "Huang had stepped down from his job as CEO when his affairs came to light, but was reinstated to the top job just 11 days after leaving.",
-          "sentence_hash": "dd1f44727389281abd9f743d8b0005b83eccf7663d3bc0cea761eff7519a773e",
-          "anchors": [
-            "ai",
-            "us"
-          ]
-        }
-      ],
-      "entities": [
-        "china",
-        "new york times",
-        "south east asia",
-        "held",
+        "advertisement\ntrump",
+        "whoever",
         "trump",
-        "ai",
-        "asked",
-        "senator catherine cortez masto",
-        "published\nnvidia",
-        "senate",
-        "huang",
-        "based",
-        "capitol hill",
-        "acknowledging",
-        "ceo",
-        "alice huang",
-        "malaysia",
-        "megaspeed",
-        "june",
-        "nvidia",
-        "one",
-        "tim teter",
-        "senators",
-        "jensen huang",
-        "president donald trump",
-        "chinese",
-        "however huang",
-        "alice",
-        "us"
-      ],
-      "numbers": [],
-      "dates": [
-        "June 20"
-      ],
-      "unknowns": [],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": true,
-        "fact_count": 6,
-        "anchor_count": 30
-      },
-      "evidence_complete": true,
-      "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-04-AM.json",
-      "source_artifact_date": "2026-12-04",
-      "freshness_label": "today"
-    },
-    {
-      "article_id": "a1_77f99723ffe8c40eac9b5483",
-      "title": "China proposes ‘emotions kill switch’ for robot companions",
-      "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
-      "publisher": "The Guardian",
-      "summary": "Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependentChina has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing a kill switch for robots’ “emotional mode” when acting as a companion.The government has poured large resources into the country’s robotics sector, which it sees not just as a future engine of economic growth but as a po",
-      "category": "国际",
-      "published_at": "2026-12-03T15:37:09+00:00",
-      "why_relevant": "中国拟机器人情感终止开关，监管新范式",
-      "relevance_score": 8.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "China has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing a kill switch for robots’ “emotional mode” when acting as a companion.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-04T07:31:57.625511+08:00",
-          "content_sha256": "86d3bc16cf71296fed87adc886c3100a9a375f318e68ca847621dd37451ec4ac",
-          "excerpt": "China has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing a kill switch for robots’ “emotional mode” when acting as a companion.",
-          "sentence_hash": "ad11b9f9b8d088396a2bcaa301d7a1b9c5a305ea1191751d1ff3e5c57ff66fb2",
-          "anchors": [
-            "humanoid",
-            "ai"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "On Thursday, it showcased another interest, releasing a promotional video of a prototype humanoid soldier clad in camouflage, drumming up excitement before a major airshow.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-04T07:31:57.625550+08:00",
-          "content_sha256": "86d3bc16cf71296fed87adc886c3100a9a375f318e68ca847621dd37451ec4ac",
-          "excerpt": "On Thursday, it showcased another interest, releasing a promotional video of a prototype humanoid soldier clad in camouflage, drumming up excitement before a major airshow.",
-          "sentence_hash": "77a210e2ebc71f58d549e9f059bd0b24adbcc14a7e41787e697e77ae18ad199a",
-          "anchors": [
-            "humanoid",
-            "ai",
-            "another"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "Humanoid robots are a fairly regular sight in major Chinese cities, though usually only for exhibition purposes or basic customer service.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-04T07:31:57.625572+08:00",
-          "content_sha256": "86d3bc16cf71296fed87adc886c3100a9a375f318e68ca847621dd37451ec4ac",
-          "excerpt": "Humanoid robots are a fairly regular sight in major Chinese cities, though usually only for exhibition purposes or basic customer service.",
-          "sentence_hash": "18e811e10dc2f319d1d9462c199b5e2e4fb01623b7f49b5c3445865f3cab76c9",
-          "anchors": [
-            "ai"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "Morgan Stanley has estimated the country’s humanoid market will reach $2bn (£1.5bn) this year.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-04T07:31:57.625592+08:00",
-          "content_sha256": "86d3bc16cf71296fed87adc886c3100a9a375f318e68ca847621dd37451ec4ac",
-          "excerpt": "Morgan Stanley has estimated the country’s humanoid market will reach $2bn (£1.5bn) this year.",
-          "sentence_hash": "6caf0b1d4109484666a07730d4b4772ee69be9b32320f021b79a931bd095b5e4",
-          "anchors": [
-            "humanoid",
-            "$2"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "They will require robots to obtain active consent from their human users before “intimate physical interactions”, repeatedly remind users that they are robots, and generally limit “excessive emotional companionship” and prevent dependence.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-04T07:31:57.625629+08:00",
-          "content_sha256": "86d3bc16cf71296fed87adc886c3100a9a375f318e68ca847621dd37451ec4ac",
-          "excerpt": "They will require robots to obtain active consent from their human users before “intimate physical interactions”, repeatedly remind users that they are robots, and generally limit “excessive emotional companionship” and prevent dependence.",
-          "sentence_hash": "d61e02509ef2181beb7c10eee6926238d9a43d07216dc368eded9f38dc785c21",
-          "anchors": [
-            "ai",
-            "they"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "AI uptake has been widespread in China, where daily life is highly digitised and smartphone functions can replace almost any real-world interaction.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-04T07:31:57.625660+08:00",
-          "content_sha256": "86d3bc16cf71296fed87adc886c3100a9a375f318e68ca847621dd37451ec4ac",
-          "excerpt": "AI uptake has been widespread in China, where daily life is highly digitised and smartphone functions can replace almost any real-world interaction.",
-          "sentence_hash": "6ff50dd2e2ddf52ea5c780dc6bb9d04e29c49fcd437e3604734445af733804de",
-          "anchors": [
-            "ai"
-          ]
-        }
-      ],
-      "entities": [
+        "phoenix",
+        "taiwanese",
+        "tsmc",
+        "friday",
         "china",
-        "humanoid",
-        "wednesday",
-        "they",
-        "ai",
-        "march",
-        "however",
-        "xinhua",
-        "morgan stanley",
-        "counterpoint research",
-        "another",
-        "tencent",
-        "humanoids",
-        "chinese",
-        "on thursday",
-        "advances"
+        "listen\nnayan sethin washington\ntaiwan semiconductor manufacturing company",
+        "president donald trump",
+        "min",
+        "us",
+        "arizona",
+        "washington",
+        "ai"
       ],
       "numbers": [
-        "90%",
-        "$2",
-        "98%"
+        "$100 billion",
+        "100 billion"
       ],
-      "dates": [],
-      "unknowns": [
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": true,
-        "fact_count": 6,
-        "anchor_count": 19
-      },
-      "evidence_complete": true,
-      "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-04-AM.json",
-      "source_artifact_date": "2026-12-04",
-      "freshness_label": "today"
-    },
-    {
-      "article_id": "a1_e4d669ae9aea53d5114b0909",
-      "title": "China vows to engage both US parties in Congress as chip curbs loom",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3376787/china-vows-engage-both-us-parties-congress-chip-curbs-loom",
-      "publisher": "SCMP",
-      "summary": "A senior Chinese diplomat said on Thursday that Beijing will reach out to both major political parties in the US Congress to “explain the logic” of better ties between the two countries, even as lawmakers plan to pass multiple China-related bills this month.\n“We will go to the Capitol Hill, and we will talk to the newly elected congressmen, congresswomen and senators to explain the logic of our two countries, why we should get along with each other,” said Qiu Wenxing, the deputy chief of mission",
-      "category": "国际",
-      "published_at": "2026-12-03T22:55:32+00:00",
-      "why_relevant": "中国承诺接触两党，芯片管制临近",
-      "relevance_score": 8.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "China vows to engage both US parties in Congress as chip curbs loom Senior Chinese diplomat calls for better ties as US lawmakers push legislation targeting Beijing’s semiconductor and car industries A senior Chinese diplomat said on Thursday that Beijing will reach out to both m",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-04T07:31:57.626493+08:00",
-          "content_sha256": "00837eaba2925304470f48fa76b76bfa7bdd7a8cfd8f2f8809391262ecb7a0a2",
-          "excerpt": "China vows to engage both US parties in Congress as chip curbs loom Senior Chinese diplomat calls for better ties as US lawmakers push legislation targeting Beijing’s semiconductor and car industries A senior Chinese diplomat said on Thursday that Beijing will reach out to both m",
-          "sentence_hash": "57ecfca6c4ca894db0aa70b922e35c778e7f10c072f9a933e04e21a1b7452e97",
-          "anchors": [
-            "us"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "“We will go to the Capitol Hill, and we will talk to the newly elected congressmen, congresswomen and senators to explain the logic of our two countries, why we should get along with each other,” said Qiu Wenxing, the deputy chief of mission at the Chinese embassy in Washington, ",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-04T07:31:57.626535+08:00",
-          "content_sha256": "00837eaba2925304470f48fa76b76bfa7bdd7a8cfd8f2f8809391262ecb7a0a2",
-          "excerpt": "“We will go to the Capitol Hill, and we will talk to the newly elected congressmen, congresswomen and senators to explain the logic of our two countries, why we should get along with each other,” said Qiu Wenxing, the deputy chief of mission at the Chinese embassy in Washington, ",
-          "sentence_hash": "157f0a8d76fedae95ba04d27f615d4900f7337f022763dc42f1bf87d11eeeca4",
-          "anchors": [
-            "congress",
-            "us"
-          ]
-        }
-      ],
-      "entities": [
-        "china",
-        "senior chinese",
-        "washington",
-        "icas",
-        "congress",
-        "america studies",
-        "american",
-        "thursday",
-        "qiu wenxing",
-        "qiu",
-        "beijing",
-        "capitol hill",
-        "chinese",
-        "institute",
-        "us"
-      ],
-      "numbers": [],
       "dates": [],
       "unknowns": [
         "缺少明确时间"
@@ -488,104 +89,512 @@
         "has_fulltext": true,
         "has_multiple_sources": true,
         "fact_count": 2,
-        "anchor_count": 15
+        "anchor_count": 17
       },
       "evidence_complete": true,
       "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-04-AM.json",
-      "source_artifact_date": "2026-12-04",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-05-AM.json",
+      "source_artifact_date": "2026-12-05",
       "freshness_label": "today"
     },
     {
-      "article_id": "a1_ade7ce1f25b038ef13b926b8",
-      "title": "Quoting Matthew Prince",
-      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-      "publisher": "Simon Willison",
-      "summary": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.\n&mdash; Matthew Prince, Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography\n\n    Tags: apple, anthropic, encryption, openai, oracle,",
-      "category": "科技",
-      "published_at": "2026-12-03T05:06:41+00:00",
-      "why_relevant": "Cloudflare CEO警告后量子迁移紧迫",
-      "relevance_score": 8.0,
+      "article_id": "a1_dc3c712a83eee8be9a470302",
+      "title": "Bitcoin plunges below $50,000 on fears AI could crack its security",
+      "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+      "publisher": "FT",
+      "summary": "World’s largest crypto token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
+      "category": "财经",
+      "published_at": "2026-12-04T21:38:03+00:00",
+      "why_relevant": "比特币破5万，币圈重磅信号",
+      "relevance_score": 9.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "3rd December 2026 Do not ignore this.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-04T07:31:57.627266+08:00",
-          "content_sha256": "3e2fb31b01a267a938df641b22ef1fecb0a7a4ca55624fefd77dddb6da9b5990",
-          "excerpt": "3rd December 2026 Do not ignore this.",
-          "sentence_hash": "0cd824c8da59f968713e3c21057aa0d61572bcfc512f75cea24bd3cb8d7014dc",
+          "text": "Bitcoin fell below $50,000 for the first time in two years on Friday on fears artificial intelligence would one day crack its encryption.",
+          "source_id": "source:backfill",
+          "captured_at": "2026-12-05T07:31:58.120040+08:00",
+          "content_sha256": "2ddc03e5cb909f3e64bd7b4891ac2b07c8a49c885f7309d953157c21b0b0a4d7",
+          "excerpt": "Bitcoin fell below $50,000 for the first time in two years on Friday on fears artificial intelligence would one day crack its encryption.",
+          "sentence_hash": "90427d7e33c6282c4e72b81fbb0d93770889f7f30f17b98c45bd7ca5ca6781e4",
           "anchors": [
-            "December 20"
+            "coin",
+            "$50,000 "
           ]
         },
         {
           "fact_id": "f2",
-          "text": "No, we can’t give you all the details yet.",
+          "text": "The world's largest cryptocurrency was last trading lower by 7% at $48,256.48, according to CoinMetrics.",
+          "source_id": "source:backfill",
+          "captured_at": "2026-12-05T07:31:58.120215+08:00",
+          "content_sha256": "2ddc03e5cb909f3e64bd7b4891ac2b07c8a49c885f7309d953157c21b0b0a4d7",
+          "excerpt": "The world's largest cryptocurrency was last trading lower by 7% at $48,256.48, according to CoinMetrics.",
+          "sentence_hash": "53b9c3fb4241b4615bf3525c630beaa2beae25315965f9438ea9f72179025590",
+          "anchors": [
+            "$48,256.48",
+            "7%",
+            "large"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Earlier, it fell as low as $47,468.29.",
+          "source_id": "source:backfill",
+          "captured_at": "2026-12-05T07:31:58.120374+08:00",
+          "content_sha256": "2ddc03e5cb909f3e64bd7b4891ac2b07c8a49c885f7309d953157c21b0b0a4d7",
+          "excerpt": "Earlier, it fell as low as $47,468.29.",
+          "sentence_hash": "1842aef8434098cc210a996a299c565227b1ef27a4393e3b73a4ca0cc368c183",
+          "anchors": [
+            "$47,468.29"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Bitcoin plunged on Thursday after intelligence agencies and tech giants urged an upgrade of security infrastructure to so-called post-quantum cryptography — standards designed to withstand future attacks from quantum computers and other emerging technologies.",
+          "source_id": "source:backfill",
+          "captured_at": "2026-12-05T07:31:58.120554+08:00",
+          "content_sha256": "2ddc03e5cb909f3e64bd7b4891ac2b07c8a49c885f7309d953157c21b0b0a4d7",
+          "excerpt": "Bitcoin plunged on Thursday after intelligence agencies and tech giants urged an upgrade of security infrastructure to so-called post-quantum cryptography — standards designed to withstand future attacks from quantum computers and other emerging technologies.",
+          "sentence_hash": "ecfb4457dd7e371a4205e7c2d18e281e09c938bc5d6be78a7f6cc299530ffb91",
+          "anchors": [
+            "coin"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "The NSA and other government bodies said recent AI advances do not pose an \"immediate and widespread threat\" to cryptography currently in use.",
+          "source_id": "source:backfill",
+          "captured_at": "2026-12-05T07:31:58.120737+08:00",
+          "content_sha256": "2ddc03e5cb909f3e64bd7b4891ac2b07c8a49c885f7309d953157c21b0b0a4d7",
+          "excerpt": "The NSA and other government bodies said recent AI advances do not pose an \"immediate and widespread threat\" to cryptography currently in use.",
+          "sentence_hash": "a976b00a922c6ab45c6eaa104e592b946bfebbe8f4b84d0d1bc536cc3272901d",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Bitcoin saw its \"largest capitulation day ever\" on Thursday, according to data platform Glassnode.",
+          "source_id": "source:backfill",
+          "captured_at": "2026-12-05T07:31:58.120903+08:00",
+          "content_sha256": "2ddc03e5cb909f3e64bd7b4891ac2b07c8a49c885f7309d953157c21b0b0a4d7",
+          "excerpt": "Bitcoin saw its \"largest capitulation day ever\" on Thursday, according to data platform Glassnode.",
+          "sentence_hash": "f2859cf7d1b1e038c9e7ed05617d760bf0419e382f13f90bacb8210c9515fa54",
+          "anchors": [
+            "coin",
+            "large"
+          ]
+        }
+      ],
+      "entities": [
+        "glassnode",
+        "nsa",
+        "coinglass",
+        "miller",
+        "friday",
+        "october",
+        "bitcoin",
+        "bill miller",
+        "cnbc",
+        "liquidations",
+        "the national security agency",
+        "june",
+        "bracket",
+        "miller value partners",
+        "wednesday",
+        "coin",
+        "higher federal reserve",
+        "until",
+        "but",
+        "thursday",
+        "you",
+        "there",
+        "think",
+        "kelly",
+        "earlier",
+        "power lunch",
+        "fed",
+        "large",
+        "metrics",
+        "ai",
+        "brian kelly"
+      ],
+      "numbers": [
+        "$126,000 ",
+        "4 billion",
+        "$4 billion",
+        "$2.7 billion",
+        "3.2 billion",
+        "$48,256.48",
+        "7%",
+        "60%",
+        "$50,000 ",
+        "$47,468.29",
+        "2.7 billion",
+        "$3.2 billion"
+      ],
+      "dates": [
+        "October 20",
+        "June 20"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 45
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-05-AM.json",
+      "source_artifact_date": "2026-12-05",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_3fe9bf2bedcef0ac6a1f34ca",
+      "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+      "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+      "publisher": "CNBC",
+      "summary": "Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC.",
+      "category": "财经",
+      "published_at": "2026-12-04T23:04:12+00:00",
+      "why_relevant": "英伟达迟报财报并查前销售主管",
+      "relevance_score": 9.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Nvidia said on Friday that it will miss the deadline for submitting its quarterly earnings filing, as the chipmaker continues to deal with the fallout of the Jensen Huang saga.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-04T07:31:57.627294+08:00",
-          "content_sha256": "3e2fb31b01a267a938df641b22ef1fecb0a7a4ca55624fefd77dddb6da9b5990",
-          "excerpt": "No, we can’t give you all the details yet.",
-          "sentence_hash": "7dfdc29f9924852a5573a4a21df1bdd5b2ca70597ac8f0a9d05bf96deece24c9",
+          "captured_at": "2026-12-05T07:31:58.122344+08:00",
+          "content_sha256": "b1538aef07045ed2deb4c23d4d1e351e9c4a95aced12313d435e6f1923cdf4f5",
+          "excerpt": "Nvidia said on Friday that it will miss the deadline for submitting its quarterly earnings filing, as the chipmaker continues to deal with the fallout of the Jensen Huang saga.",
+          "sentence_hash": "e0f2d7ea113e0c803f59db783f8e2555b063a7b4eb4a642d373ce64ff174374d",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The company said in a filing that the board commenced an investigation of Huang on Nov.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.122366+08:00",
+          "content_sha256": "b1538aef07045ed2deb4c23d4d1e351e9c4a95aced12313d435e6f1923cdf4f5",
+          "excerpt": "The company said in a filing that the board commenced an investigation of Huang on Nov.",
+          "sentence_hash": "d9f961b6e95bc2a03b65da62dbc0f011f511c17f3373d20359d35a4a3e230710",
           "anchors": [
             "ai"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "- 29th November 2026 - Code-driven AI illustrations are more useful than images from dedicated image models - 28th November 2026 - Three LLM inflection points in twelve months - 24th November 2026 - Ladybird's first alpha release - 23rd November 2026",
+          "text": "law or its policies, including its Code of Conduct and Conflict of Interest Policy.\" Nvidia' said it's also investigating relationships between Huang and employees, as well as between Ajay Puri, a former executive vice president, and a former sales leader at Super Micro Computer.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-04T07:31:57.627340+08:00",
-          "content_sha256": "3e2fb31b01a267a938df641b22ef1fecb0a7a4ca55624fefd77dddb6da9b5990",
-          "excerpt": "- 29th November 2026 - Code-driven AI illustrations are more useful than images from dedicated image models - 28th November 2026 - Three LLM inflection points in twelve months - 24th November 2026 - Ladybird's first alpha release - 23rd November 2026",
-          "sentence_hash": "3d570ed6365ee0b8c5b7e26d1254f7bac8ece1e89b10db9e465d2aafc3fb8730",
+          "captured_at": "2026-12-05T07:31:58.122405+08:00",
+          "content_sha256": "b1538aef07045ed2deb4c23d4d1e351e9c4a95aced12313d435e6f1923cdf4f5",
+          "excerpt": "law or its policies, including its Code of Conduct and Conflict of Interest Policy.\" Nvidia' said it's also investigating relationships between Huang and employees, as well as between Ajay Puri, a former executive vice president, and a former sales leader at Super Micro Computer.",
+          "sentence_hash": "46802f1325fa6254c0a713a109e976a78f2aee48596ff88cebba1aad20bae836",
           "anchors": [
-            "November 20"
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Chen left Super Micro, which manufacturers servers containing Nvidia chips, earlier this year.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.122427+08:00",
+          "content_sha256": "b1538aef07045ed2deb4c23d4d1e351e9c4a95aced12313d435e6f1923cdf4f5",
+          "excerpt": "Chen left Super Micro, which manufacturers servers containing Nvidia chips, earlier this year.",
+          "sentence_hash": "868c1a7f3626c9be5f55f92523aa4461951198923b0ecf8dac696b33fb5a97c9",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "\"In addition, the investigation is reviewing whether there have been violations of export control rules,\" the filing said.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.122445+08:00",
+          "content_sha256": "b1538aef07045ed2deb4c23d4d1e351e9c4a95aced12313d435e6f1923cdf4f5",
+          "excerpt": "\"In addition, the investigation is reviewing whether there have been violations of export control rules,\" the filing said.",
+          "sentence_hash": "cea6d4b4f1630cfb6fbe7ca25478c5c80a0ba85265740e67b31f4c84f43ead04",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "It's the first time Nvidia has failed to submit its quarterly filing on time since September 2006, when the board's audit committee and outside counsel were reviewing Nvidia's stock-option rules.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.122470+08:00",
+          "content_sha256": "b1538aef07045ed2deb4c23d4d1e351e9c4a95aced12313d435e6f1923cdf4f5",
+          "excerpt": "It's the first time Nvidia has failed to submit its quarterly filing on time since September 2006, when the board's audit committee and outside counsel were reviewing Nvidia's stock-option rules.",
+          "sentence_hash": "0132f3319414d828b73434bc4f9a332c4a13b16fd0745c21e56b94e47dab0df6",
+          "anchors": [
+            "ai",
+            "September 20"
           ]
         }
       ],
       "entities": [
-        "oracle",
-        "ai",
-        "anthropic",
-        "coding",
-        "code",
-        "but",
+        "congressional",
+        "chinese",
+        "nov",
+        "super micro",
+        "alice huang",
+        "interest policy",
+        "november",
+        "washington",
+        "wednesday",
+        "ajay puri",
         "ceo",
-        "joint",
-        "lenny",
-        "cloudflare",
-        "open",
-        "december",
-        "recent",
-        "google",
-        "matthew prince",
-        "amazon",
-        "yes",
-        "three",
-        "llm",
-        "podcast",
-        "ladybird",
-        "microsoft",
-        "apple",
-        "november"
+        "thursday",
+        "colette kress",
+        "cenly chen",
+        "ubs",
+        "in march",
+        "september",
+        "megaspeed",
+        "they",
+        "code",
+        "puri",
+        "nasdaq",
+        "singaporean",
+        "friday",
+        "taiwan",
+        "wall street journal",
+        "conflict",
+        "senate",
+        "huang",
+        "jensen huang",
+        "chen",
+        "conduct",
+        "tuesday",
+        "nvidia",
+        "super micro computer",
+        "ai",
+        "capitol hill"
+      ],
+      "numbers": [
+        "25%",
+        "1%",
+        "8%"
+      ],
+      "dates": [
+        "September 20"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 41
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-05-AM.json",
+      "source_artifact_date": "2026-12-05",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_82104e131f6a1131270a9d0b",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC World",
+      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "category": "国际",
+      "published_at": "2026-12-04T22:26:29+00:00",
+      "why_relevant": "博尔顿获刑，五家媒体头条",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Bolton, 78, who served as national security adviser during President Donald Trump's first presidential term but was fired in 2019, pleaded guilty in June as part of an agreement with prosecutors.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.123912+08:00",
+          "content_sha256": "e450fced4e19aca033cfbf6bec561bbc1e24cdd60391a9e88d7bcc9ebc26d176",
+          "excerpt": "Bolton, 78, who served as national security adviser during President Donald Trump's first presidential term but was fired in 2019, pleaded guilty in June as part of an agreement with prosecutors.",
+          "sentence_hash": "5bc94617a7407bf6379d6e4e3e62eaa1c5d3f559a560f479832240b29baa7d36",
+          "anchors": [
+            "prosecutors"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "This sentence is on top of a previously agreed $2.25m (Â£1.73m) fine.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.123929+08:00",
+          "content_sha256": "e450fced4e19aca033cfbf6bec561bbc1e24cdd60391a9e88d7bcc9ebc26d176",
+          "excerpt": "This sentence is on top of a previously agreed $2.25m (Â£1.73m) fine.",
+          "sentence_hash": "c71d4a46847c0dd070b696d63538e613626dc049eab36e1a732c30901afe61cf",
+          "anchors": [
+            "$2.25",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Bolton was accused of sending diary-style reflections of his time at the White House - which contained top-secret information - to his wife and daughter using non-governmental accounts.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.123950+08:00",
+          "content_sha256": "e450fced4e19aca033cfbf6bec561bbc1e24cdd60391a9e88d7bcc9ebc26d176",
+          "excerpt": "Bolton was accused of sending diary-style reflections of his time at the White House - which contained top-secret information - to his wife and daughter using non-governmental accounts.",
+          "sentence_hash": "3f238c442ce918cd9bb5ab43bc710c97d3da97ee3debf35f87c0c383e63aa67d",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Judge Chuang specifically noted that Bolton quickly used the classified information in a book after he left his role, calling it \"problematic\".",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.123975+08:00",
+          "content_sha256": "e450fced4e19aca033cfbf6bec561bbc1e24cdd60391a9e88d7bcc9ebc26d176",
+          "excerpt": "Judge Chuang specifically noted that Bolton quickly used the classified information in a book after he left his role, calling it \"problematic\".",
+          "sentence_hash": "326e34f3fb677cb030462aa1c7f733311340322c0e35b6107e5916db002b2147",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "He acknowledged Bolton's offence was not as serious as similar cases involving high ranking government officials who got lenient sentences.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.123992+08:00",
+          "content_sha256": "e450fced4e19aca033cfbf6bec561bbc1e24cdd60391a9e88d7bcc9ebc26d176",
+          "excerpt": "He acknowledged Bolton's offence was not as serious as similar cases involving high ranking government officials who got lenient sentences.",
+          "sentence_hash": "0538b8b40eb885a83db4d3d3386e1e9fcbe5a6896c9a8db31fcd29884aa08a63",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The judge said the sentence was for \"a serious mistake in the broader context of otherwise honourable service\" by Bolton.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.124028+08:00",
+          "content_sha256": "e450fced4e19aca033cfbf6bec561bbc1e24cdd60391a9e88d7bcc9ebc26d176",
+          "excerpt": "The judge said the sentence was for \"a serious mistake in the broader context of otherwise honourable service\" by Bolton.",
+          "sentence_hash": "68bf3c629d4b4ee09ffb39f7195474ff827a49ba3bd04fc97d16a91e2a9e6b21",
+          "anchors": [
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "dc",
+        "theodore chuang",
+        "hillary clinton",
+        "white house",
+        "bolton",
+        "president donald trump",
+        "prosecutors",
+        "middle east",
+        "june",
+        "washington",
+        "signal",
+        "defence secretary pete hegseth",
+        "trump",
+        "conversely",
+        "hypocrisy",
+        "us",
+        "john bolton",
+        "published\nformer trump",
+        "federal",
+        "judge chuang"
+      ],
+      "numbers": [
+        "$2.25"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 21
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-05-AM.json",
+      "source_artifact_date": "2026-12-05",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_ada34f56d8d87c6a2132fff4",
+      "title": "A misread paper, a market panic and the real question: is encryption still safe?",
+      "url": "https://www.scmp.com/news/us/science-technology/article/3376935/misread-paper-market-panic-and-real-question-encryption-still-safe",
+      "publisher": "SCMP",
+      "summary": "A misinterpretation of cryptography research and the speculation that followed helped wipe 10 per cent off the value of a major cryptocurrency and prompted a rare “migrate immediately” warning from the US National Security Agency.\nThe panic was built on a misunderstanding – but the technical claim underneath it deserves serious scrutiny.\nOn November 30, the US artificial intelligence company Anthropic published four theoretical papers on lattice cryptography – a branch of encryption designed to.",
+      "category": "国际",
+      "published_at": "2026-12-04T18:42:53+00:00",
+      "why_relevant": "误读密码学论文致市场恐慌",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Anthropic’s AI-assisted cryptography research raises questions about long-term digital security and possible parallels with Chinese findings 5-MIN READ5-MIN 1 Listen Zhang Tongin Washington A misinterpretation of cryptography research and the speculation that followed helped wipe",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.124681+08:00",
+          "content_sha256": "5ea505216208ef8efddd4fa0ef6b5599ea0a533b869d5efbc26b367c8a7695a6",
+          "excerpt": "Anthropic’s AI-assisted cryptography research raises questions about long-term digital security and possible parallels with Chinese findings 5-MIN READ5-MIN 1 Listen Zhang Tongin Washington A misinterpretation of cryptography research and the speculation that followed helped wipe",
+          "sentence_hash": "9249b09599041017bcdfbba1eb8480af0b209b66406b95e4a5be0f269b234607",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The panic was built on a misunderstanding – but the technical claim underneath it deserves serious scrutiny.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.124702+08:00",
+          "content_sha256": "5ea505216208ef8efddd4fa0ef6b5599ea0a533b869d5efbc26b367c8a7695a6",
+          "excerpt": "The panic was built on a misunderstanding – but the technical claim underneath it deserves serious scrutiny.",
+          "sentence_hash": "6e554b232d783ea65b7cc7244681380f381073fac00726500340b14b21e36803",
+          "anchors": [
+            "us",
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "On November 30, the US artificial intelligence company Anthropic published four theoretical papers on lattice cryptography – a branch of encryption designed to resist attacks by quantum computers.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-05T07:31:58.124723+08:00",
+          "content_sha256": "5ea505216208ef8efddd4fa0ef6b5599ea0a533b869d5efbc26b367c8a7695a6",
+          "excerpt": "On November 30, the US artificial intelligence company Anthropic published four theoretical papers on lattice cryptography – a branch of encryption designed to resist attacks by quantum computers.",
+          "sentence_hash": "1d5e6c3898dbd2dec61fbbfd779165ad07ad6b98c31922809c42e3938ec5bc61",
+          "anchors": [
+            "November 30"
+          ]
+        }
+      ],
+      "entities": [
+        "listen\nzhang tongin washington",
+        "chinese",
+        "anthropic",
+        "min",
+        "us",
+        "on november",
+        "national security agency",
+        "ai",
+        "advertisement"
       ],
       "numbers": [],
       "dates": [
-        "November 20",
-        "December 20"
+        "November 30"
       ],
       "unknowns": [],
       "coverage": {
         "has_fulltext": true,
         "has_multiple_sources": false,
         "fact_count": 3,
-        "anchor_count": 26
+        "anchor_count": 10
       },
       "evidence_complete": true,
       "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-04-AM.json",
-      "source_artifact_date": "2026-12-04",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-05-AM.json",
+      "source_artifact_date": "2026-12-05",
       "freshness_label": "today"
     }
   ]

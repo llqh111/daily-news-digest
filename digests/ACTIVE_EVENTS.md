@@ -1,6 +1,79 @@
 # 活跃事件总览
 
-> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-05 07:33。
+> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-06 07:33。
+
+## elementalsouls/Claude-BugHunter
+- 状态：更新中；首见 2026-11-17；最近更新 2026-12-06
+- 最新事实：A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns (633 now individually cited & auditable) across 24 core vulnerability classes · enterprise identity + infrastructure attack matrices · e
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261117_2f6de56d2658`
+
+## One Australian hostage killed by militants in Pakistan mine attack
+- 状态：更新中；首见 2026-12-06；最近更新 2026-12-06
+- 最新事实：“We condemn this appalling terrorist attack in the strongest terms,” she said.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261206_c1be773a6100`
+
+## Quoting Joint statement from OpenAI and Anthropic
+- 状态：更新中；首见 2026-12-06；最近更新 2026-12-06
+- 最新事实：5th December 2026 In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet.
+- 事件 ID：`evt_20261206_2adb7227b9fd`
+
+## US F-16 fighter jet goes down near Strait of Hormuz
+- 状态：更新中；首见 2026-12-06；最近更新 2026-12-06
+- 最新事实：US F-16 fighter jet goes down near Strait of Hormuz December 5, 2026 A US military F-16 fighter plane went down near the Strait of Hormuz on Friday, but the pilot was rescued, according to President Donald Trump.
+- 事件 ID：`evt_20261206_e0efc26402e2`
+
+## GeForce RTX 5090 Price Drops By Up To 14.9% In A Single Month While Radeon RX 9060 XT 16 GB Rose By 22.7%, Reveals Amazon Price Tracking
+- 状态：更新中；首见 2026-12-06；最近更新 2026-12-06
+- 最新事实：Amazon Records RTX 5090 Dropping From $8499 to $7299, While Radeon RX 9060 XT 16 GB Crosses $800 Mark We are witnessing an interesting trend in the GPU market.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261206_ff01381027ab`
+
+## Bitcoin trades below $41,000, cut in half in one month from AI encryption fears
+- 状态：更新中；首见 2026-12-06；最近更新 2026-12-06
+- 最新事实：It was last trading at $42,886.86.
+- 事件 ID：`evt_20261206_02fac3fa6ee1`
+
+## US firing squad executes Nidal Hasan at Fort Hood, where he killed 13 people
+- 状态：更新中；首见 2026-12-06；最近更新 2026-12-06
+- 最新事实：US firing squad executes Nidal Hasan at Fort Hood, where he killed 13 people The execution was witnessed by around 55 people including relatives of the victims and some of the 30 or so people wounded in the attack Former US Army major Nidal Malik Hasan was executed by firing squa
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261206_d7a829d83f74`
+
+## Old allies, new terms: why the Philippines is caught between Donald Trump and China
+- 状态：更新中；首见 2026-12-06；最近更新 2026-12-06
+- 最新事实：Advertisement Old allies, new terms: why the Philippines is caught between Donald Trump and China Rooted in a complex history, Manila’s alliance with Washington has gained urgency amid escalating South China Sea disputes with Beijing 7-MIN READ7-MIN Listen At the National Museum 
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261206_6b31d14aae02`
+
+## China’s electric vehicle price war is coming to Britain, Geely boss says
+- 状态：更新中；首见 2026-12-06；最近更新 2026-12-06
+- 最新事实：New Chinese entrants to the British car market could prompt manufacturers to drop prices, as they export their home country’s brutal electric vehicle price war, according to the UK boss of one brand.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261206_84367d0da53c`
+
+## 'Act now' on AI weapons threat, warns UK spy chief
+- 状态：更新中；首见 2026-12-06；最近更新 2026-12-06
+- 最新事实：'Act now' on AI weapons threat, warns UK spy chief December 5, 2026 The chief of the United Kingdom's foreign intelligence agency on Saturday urged the world to "act now" to confront the dangers of artificial intelligence (AI).
+- 事件 ID：`evt_20261206_675cf1165329`
+
+## Netflix’s GlowNet AI Turns Low-Quality 8-Bit Videos Into Stunning 16-Bit 4K HDR Footage
+- 状态：更新中；首见 2026-12-06；最近更新 2026-12-06
+- 最新事实：Netflix is taking AI-powered video upscaling and restoration to the next level with GlowNet, a machine learning model capable of transforming low-quality, compressed 8-bit footage into uncompressed 16-bit 4K HDR material suitable for professional movie and television production.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261206_7b4bce2936b6`
+
+## Wall St Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound
+- 状态：更新中；首见 2026-12-06；最近更新 2026-12-06
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261206_e3059951f3ec`
+
+## Jensen Huang’s drubbing in Washington has open-source AI developers on edge
+- 状态：更新中；首见 2026-12-06；最近更新 2026-12-06
+- 最新事实：As Nvidia CEO Jensen Huang endured hours in the Washington, D.C.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261206_b841fdc050c9`
 
 ## cathrynlavery/diagram-design
 - 状态：更新中；首见 2026-09-12；最近更新 2026-12-05
@@ -633,12 +706,6 @@
 - 状态：更新中；首见 2026-11-27；最近更新 2026-11-27
 - 仍待观察：正文未抓到；缺少明确时间
 - 事件 ID：`evt_20261127_1ca0ade20f67`
-
-## elementalsouls/Claude-BugHunter
-- 状态：更新中；首见 2026-11-17；最近更新 2026-11-26
-- 最新事实：A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns (433 now individually cited & auditable) across 24 core vulnerability classes · enterprise identity + infrastructure attack matrices · e
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261117_2f6de56d2658`
 
 ## US trading partners’ patience wears thin as Trump slaps on new tariffs
 - 状态：更新中；首见 2026-11-26；最近更新 2026-11-26
@@ -2000,75 +2067,4 @@
 - 状态：更新中；首见 2026-11-06；最近更新 2026-11-06
 - 最新事实：Stock futures fell Thursday evening after a punishing sell-off in artificial intelligence stocks that sent the Nasdaq into correction territory.
 - 事件 ID：`evt_20261106_8258566ec525`
-
-## NVIDIA’s New GeForce Game Ready Driver Is Optimized for World of Warcraft Forever and DLSS 5’s Hogwarts Legacy and War Thunder Patches
-- 状态：更新中；首见 2026-11-05；最近更新 2026-11-05
-- 最新事实：Last but not least, this GeForce Game Ready driver is already optimized for War Thunder's upcoming Eagle's Shadow update, which will add official DLSS 5 support to the game.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261105_cab2c69c1a53`
-
-## Live updates: Bitcoin rises above $80,000 as stocks gain following Blue Wave
-- 状态：更新中；首见 2026-11-05；最近更新 2026-11-05
-- 最新事实：Live updates: Bitcoin rises above $80,000 as stocks gain following Blue Wave
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261105_6fafeeb15c76`
-
-## US midterm election results live: Trump blames Iran war after losses
-- 状态：更新中；首见 2026-11-05；最近更新 2026-11-05
-- 最新事实：Live updatesLive updates, US midterm election results live: Trump blames Iran war after losses A Democratic romp in the midterms has rocked the US political landscape, but several closely contested races remain too close to call.
-- 事件 ID：`evt_20261105_d49cdf699d3e`
-
-## p-e-w/heretic
-- 状态：更新中；首见 2026-11-05；最近更新 2026-11-05
-- 最新事实：Remove censorship, suppress slop, reduce sycophancy, and more.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261105_69dd7f9cf12b`
-
-## Qwen 3.8 27B on my laptop can interpret model weights, too
-- 状态：更新中；首见 2026-11-05；最近更新 2026-11-05
-- 最新事实：Qwen 3.8 27B on my laptop can interpret model weights, too 3rd November 2026 Yesterday’s hot paper was Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights by Rikiya Takehi, Jayden Teoh, Alex Zhang, and Omar Khattab.
-- 事件 ID：`evt_20261105_d4e3e89be4fa`
-
-## China, US defence officials agree to improve ‘communication’ to reduce risks
-- 状态：更新中；首见 2026-11-05；最近更新 2026-11-05
-- 最新事实：Delegates also discussed “additional channels” to promote “effective” crisis management and ways to communicate “expediently and effectively”.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261105_7e41a06e9f9f`
-
-## Ukraine says bodycam video shows deadly Russian double-tap bombing
-- 状态：更新中；首见 2026-11-05；最近更新 2026-11-05
-- 最新事实：Ukraine says bodycam video shows deadly Russian double-tap bombing - Published A bodycam video has been released by Ukraine police which they say shows the moments between two powerful Russian bomb strikes that killed at least 40 people at an aid centre and a shelter.
-- 事件 ID：`evt_20261105_3c7ae8c04217`
-
-## Arm forecasts third-quarter revenue above estimates on AI spending boom
-- 状态：更新中；首见 2026-11-05；最近更新 2026-11-05
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261105_d55181d40fef`
-
-## MCPGuard: Finding Conformance Gaps in MCP SDKs via Dual-Track Analysis and Dynamic Adjudication
-- 状态：更新中；首见 2026-11-05；最近更新 2026-11-05
-- 最新事实：Computer Science > Artificial Intelligence [Submitted on 12 Aug 2026] Title:MCPGuard: Finding Conformance Gaps in MCP SDKs via Dual-Track Analysis and Dynamic Adjudication View PDF HTML (experimental) Abstract:The Model Context Protocol (MCP) connects large language model agents 
-- 事件 ID：`evt_20261105_3a2b1df27da8`
-
-## Tokenization and stablecoins may weather Democrats' sweep as broader crypto rules face uncertainty
-- 状态：更新中；首见 2026-11-05；最近更新 2026-11-05
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261105_2c9db0661ad3`
-
-## Wall Street rethinks AI data center boom as Texas election raises new risks
-- 状态：更新中；首见 2026-11-05；最近更新 2026-11-05
-- 最新事实：Wall Street rethinks AI data center boom as Texas election raises new risks
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261105_32487863f6ea`
-
-## Zelenskiy hopes US election outcome will generate more help for Ukraine
-- 状态：更新中；首见 2026-11-05；最近更新 2026-11-05
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261105_8763bf114b03`
-
-## Israel's president begins consultations with parties after election deadlock
-- 状态：更新中；首见 2026-11-05；最近更新 2026-11-05
-- 最新事实：Herzog told party leaders that "not every commitment and promise can be fulfilled" if they want to avoid a new election.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261105_0044ca41c478`
 
