@@ -83,10 +83,13 @@ def test_thin_article_is_shortened_without_changing_fulltext_article():
     validate_digest_layout(result, ["a1", "a2"])
 
 
-def test_selection_table_stays_before_first_section_when_no_lead():
+def test_selection_table_stays_before_first_section_when_no_lead(monkeypatch):
+    import main
     from main import _prepend_selection_table
     original = scaffold(block())
     value = {**article(), "ai_score": 9, "ai_reason": "重要"}
+    assert "今日选稿决策" not in _prepend_selection_table(original, [value])
+    monkeypatch.setattr(main, "SELECTION_TABLE_IN_BODY", True)
     result = _prepend_selection_table(original, [value])
     assert result.index("今日选稿决策") < result.index("🌍 国际要闻")
     validate_digest_layout(result, ["a1"])

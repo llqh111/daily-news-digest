@@ -258,6 +258,23 @@ def test_extract_clean_array():
     assert out == [{"id": 1, "keep": True, "score": 8, "reason": "x"}]
 
 
+def test_assign_article_tiers_balances_categories():
+    from digest.triage import assign_article_tiers
+
+    articles = [
+        {"title": "w1", "category": "国际", "ai_score": 10},
+        {"title": "w2", "category": "国际", "ai_score": 9.5},
+        {"title": "w3", "category": "国际", "ai_score": 9.0},
+        {"title": "t1", "category": "科技", "ai_score": 8.5},
+        {"title": "f1", "category": "财经", "ai_score": 8.0},
+    ]
+    assign_article_tiers(articles, headline_count=4, max_per_category=2)
+    headlines = [a["title"] for a in articles if a["tier"] == "headline"]
+    briefs = [a["title"] for a in articles if a["tier"] == "brief"]
+    assert headlines == ["w1", "w2", "t1", "f1"]
+    assert briefs == ["w3"]
+
+
 def test_extract_code_block_array():
     """```json 代码块包裹的数组应解析。"""
     out = _extract_decisions('```json\n[{"id":2,"keep":false,"score":3,"reason":"y"}]\n```')

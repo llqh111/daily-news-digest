@@ -7,6 +7,7 @@
 from __future__ import annotations
 
 import logging
+import re
 from datetime import datetime
 
 from .ai import _call_deepseek_once
@@ -41,27 +42,21 @@ def _build_topics_user_prompt(articles: list[dict], gaps: list[dict]) -> str:
     return "\n".join(lines)
 
 
+TOPICS_HEADING = "## 🎬 今日自媒体选题"
+_TOPIC_CARD_RE = re.compile(
+    r"^\d+[.、]\s+(\*\*[^*\n]+\*\*)\s*(?:——|—|–|-|[：:])\s*(.+?)\s*[（(]依据[：:]\s*([^）)]+)[）)]$"
+)
 _TOPICS_SYSTEM = """你是一位短视频/公众号内容策划专家。基于今日真实新闻，生成 3 个自媒体选题。
 
 【平台口吻】{platform}
 
-【每个选题必须包含以下格式，不可省略任何字段】：
-### 选题 N：[选题标题]
-🪝 **钩子/前3秒**：[让人必须继续看的开场，制造悬念/反常识/强利益点]
-⏰ **为什么是现在**：[基于今日新闻，点明时效性]
-🎯 **留客点**：[一个让观众看完的核心冲突/反转/干货]
-📋 **内容大纲**：
-  1. …
-  2. …
-  3. …
-  4. …
-📰 **事实依据**：[来自哪条新闻/发现，写清楚标题]
+按以下格式输出，总共约 250 字，每条一行，基于素材中的真实短标题标明依据。
+## 🎬 今日自媒体选题
+1. **[高冲突感标题]** — 一句话切入点（依据：对应今日新闻短标题）
+2. **[高冲突感标题]** — 一句话切入点（依据：对应今日新闻短标题）
+3. **[高冲突感标题]** — 一句话切入点（依据：对应今日新闻短标题）
 
-【硬性要求】
-· 恰好输出 3 个选题，不多不少
-· 所有选题必须有今日新闻的真实依据，禁止编造
-· 选题标题要有冲突感/好奇心/利益点，不允许平淡描述性标题
-· 输出以「## 🎬 今日自媒体选题」开头"""
+不要输出脚本大纲、额外说明、链接或代码块。标题需有冲突感、好奇心或利益点。"""
 
 
 def generate_topics(articles: list[dict], gaps: list[dict]) -> str:
@@ -74,19 +69,24 @@ def generate_topics(articles: list[dict], gaps: list[dict]) -> str:
         user_prompt = _build_topics_user_prompt(articles, gaps)
 
         data = _call_deepseek_once(system_prompt, user_prompt,
-                                   max_tokens=3000, model=TRIAGE_MODEL)
+                                   max_tokens=800, model=TRIAGE_MODEL, thinking_enabled=False)
         content = data["choices"][0]["message"]["content"].strip()
 
-        if not content:
-            log.warning("⚠️ 自媒体选题生成返回空内容")
+        cards = []
+        for line in content.splitlines():
+            match = _TOPIC_CARD_RE.fullmatch(line.strip())
+            if match:
+                title, angle, basis = (part.strip() for part in match.groups())
+                card = f"{title} — {angle}（依据：{basis}）"
+                if angle and basis and "原文链接" not in card:
+                    cards.append(card)
+        if len(cards) != 3 or len(set(cards)) != 3:
+            log.warning("自媒体选题未返回 3 条有效卡片，已跳过")
             return ""
 
-        # 确保以标准标题开头
-        if "## 🎬 今日自媒体选题" not in content:
-            content = "## 🎬 今日自媒体选题\n\n" + content
-
-        log.info(f"自媒体选题生成完成（{len(content)} 字）")
-        return "\n\n" + content
+        section = "\n".join(f"{index}. {card}" for index, card in enumerate(cards, 1))
+        log.info("自媒体选题生成完成（%d 字）", len(section))
+        return f"\n\n{TOPICS_HEADING}\n\n{section}"
 
     except Exception as e:
         log.warning(f"⚠️ 自媒体选题生成失败（{type(e).__name__}: {e}），已跳过")

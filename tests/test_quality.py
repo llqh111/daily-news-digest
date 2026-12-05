@@ -82,3 +82,20 @@ Body
 """
 
     assert strip_internal_article_ids(markdown) == "**Title**\nBody\n"
+
+
+def test_validate_digest_layout_contract_catches_placeholder_and_empty_section():
+    from digest.quality import validate_digest_layout_contract
+
+    articles = [{"article_id": "a1", "source": "Reuters", "link": "https://reuters.com/a1"}]
+    bad = (
+        "## 🔥 今日头牌\n"
+        "<!-- article_id:a1 -->\n"
+        "**标题**\n正文。\n> 📰 来源：Reuters（原文链接）\n\n"
+        "## 💰 财经速览\n无\n"
+    )
+    report = validate_digest_layout_contract(bad, articles)
+    assert report["no_placeholder_url"] is False
+    assert report["all_sources_have_http_url"] is False
+    assert report["no_empty_section_filler"] is False
+    assert report["within_serverchan_single_chunk"] is True

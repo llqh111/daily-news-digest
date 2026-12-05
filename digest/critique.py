@@ -88,7 +88,8 @@ def evaluate_digest(summary: str, call=None, *, model: str | None = None) -> dic
         "你是一位严格的中文新闻主编质检员，审阅一份已成稿的深度晨报。\n"
         "按以下维度找问题（不是夸奖，是挑刺）：\n"
         "1. 信息密度：有没有空话/正确的废话，是否落到具体事实、数据、因果；\n"
-        "2. 三段式：【核心事实】【深层逻辑】【后市/影响】是否齐全、各司其职；\n"
+        "2. 今日头牌必须保留【核心事实】【深层逻辑】【后市/影响】三段式，正文 200–260 字；"
+        "分领域速览只写事实和影响两句话，约 80–110 字，不能因快讯简短而扣分；\n"
         "3. 本土化与个人雷达：对中国/读者的影响是否具体（非泛泛「利好行业」）；\n"
         "4. 重复：是否有两条在讲同一件事；\n"
         "5. 来源：每条是否带「📰 来源」。\n"
@@ -166,7 +167,8 @@ def _repair_evidence_items(summary: str, quality_report: dict, cards: list[dict]
             if item.get("unsupported_list"):
                 repair_issues.append(f"移除或按证据修正无依据数字：{item['unsupported_list']}")
             rewritten = strip_audit_block(revise_item(original, card, repair_issues)).strip()
-            validate_digest_layout(scaffold + rewritten, [aid])
+            item_scaffold = scaffold if "【核心事实】" in original else "## 🌍 国际速览\n"
+            validate_digest_layout(item_scaffold + rewritten, [aid])
             if re.search(r"(?m)^##\s|^『", rewritten):
                 raise DigestLayoutError("单条修订包含额外板块")
             source_pattern = r"(?m)^>\s*📰\s*来源[^\n]*"

@@ -99,3 +99,47 @@ def test_empty_non_thinking_stream_raises(monkeypatch):
 
     with pytest.raises(RuntimeError, match="空的最终正文"):
         ai._call_deepseek_once("system", "user", thinking_enabled=False)
+
+
+def test_repair_batch_output_builds_pyramid_and_replaces_placeholder_url():
+    articles = [
+        {
+            "article_id": "a1", "title": "Headline", "category": "国际",
+            "tier": "headline", "ai_score": 10, "source": "Reuters",
+            "link": "https://reuters.com/world/a1",
+        },
+        {
+            "article_id": "a2", "title": "Steam Deck OLED", "category": "科技",
+            "tier": "brief", "ai_score": 8, "source": "The Verge",
+            "link": "https://theverge.com/a2",
+        },
+    ]
+    raw = (
+        "## 💰 财经市场\n无\n"
+        "<!-- article_id:a1 -->\n"
+        "**🔥⭐⭐⭐🎯📈 国际头牌**\n"
+        "- **【核心事实】**：事实一。\n"
+        "- **【深层逻辑】**：逻辑一。\n"
+        "- **【后市/影响】**：影响一。\n"
+        "> 📰 来源：Reuters（原文链接）\n\n"
+        "<!-- article_id:a2 -->\n"
+        "**⭐⭐⭐ Steam 新动向**\n"
+        "事实一句。影响一句。\n"
+        "> 📰 来源：The Verge（原文链接）\n"
+    )
+    rendered = ai._repair_batch_output(raw, articles)
+    assert "## 🔥 今日头牌" in rendered
+    assert "## 💻 科技与 AI 速览" in rendered
+    assert "## 💰 财经速览" not in rendered
+    assert "（原文链接）" not in rendered
+    assert "https://reuters.com/world/a1" in rendered
+    assert "https://theverge.com/a2" in rendered
+    assert "**🔥 国际头牌**" in rendered
+    assert "**•🎯 Steam 新动向**  " in rendered
+
+
+def test_truncate_editorial_handles_no_chinese_period():
+    long_note = "持续关注能源与科技供应链波动，以及主要央行利率路径变化，" * 10
+    truncated = ai._truncate_editorial(long_note)
+    assert len(truncated) == 150
+    assert truncated.endswith("…")

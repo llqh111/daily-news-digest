@@ -18,14 +18,66 @@ from datetime import datetime
 import requests
 
 from .config import TZ, BATCH_SIZE, DEEPSEEK_MODEL, _PERSONAL_RE
+from .evidence import article_primary_source
 from .factcheck import build_factcheck_notes, sanity_check_output
 from .storage import load_recent_digests
-from .quality import DigestLayoutError, parse_main_items, replace_main_items, validate_digest_layout
+from .quality import (
+    DigestLayoutError,
+    PLACEHOLDER_URL_RE,
+    is_http_url,
+    parse_main_items,
+    replace_main_items,
+    validate_digest_layout,
+)
 
 log = logging.getLogger(__name__)
 
 # 模块加载时一次性读取——保持与原 main.py 顶部行为一致
 DEEPSEEK_API_KEY = os.getenv("DEEPSEEK_API_KEY")
+
+OVERVIEW_HEADING = "## ⏱️ 1 分钟看懂今天"
+EDITORIAL_HEADING = "## 编辑手记 / 今日看点"
+HEADLINE_HEADING = "## 🔥 今日头牌"
+BRIEF_HEADINGS = {"国际": "## 🌍 国际速览", "科技": "## 💻 科技与 AI 速览", "财经": "## 💰 财经速览"}
+
+_TITLE_RE = re.compile(r"^\*\*(.+?)\*\*[ \t]*$")
+_TITLE_PREFIX_RE = re.compile(r"^[\s•·*#\-★☆⭐\u200d\ufe0e\ufe0f\u2300-\u27bf\U0001f000-\U0001faff]+")
+
+
+def _resolve_article_source_line(article: dict) -> str:
+    publisher, url = article_primary_source(article)
+    return f"> 📰 来源：{_plain_source_text(publisher)}（{url}）" if is_http_url(url) else f"> 📰 来源：{_plain_source_text(publisher)}"
+
+
+def _truncate_editorial(note: str, limit: int = 150) -> str:
+    note = PLACEHOLDER_URL_RE.sub("", note).strip()
+    if len(note) > limit:
+        boundary = max(note.rfind(mark, 0, limit) for mark in "。！？")
+        note = note[:boundary + 1] if boundary != -1 else note[:limit - 1].rstrip() + "…"
+    return note
+
+
+def _normalize_item_heading(content: str, article: dict) -> str:
+    """清理标题堆砌的 emoji 噪点，按档位统一为最多 2 枚标识。"""
+    if not article.get("tier"):
+        return content
+    lines = content.splitlines()
+    for idx, line in enumerate(lines):
+        match = _TITLE_RE.fullmatch(line.strip())
+        if match:
+            raw_title = match.group(1)
+            if raw_title.startswith("📡 "):
+                return content  # 保留原始来源快讯标题格式，供 compact_source_briefs 识别
+            clean_title = _TITLE_PREFIX_RE.sub("", raw_title).strip() or raw_title.strip()
+            marker = "🔥" if article.get("tier") == "headline" else "•"
+            if _PERSONAL_RE.search(f"{article.get('title', '')} {article.get('summary', '')}"):
+                marker += "🎯"
+            elif article.get("progress_of") or (article.get("event") or {}).get("is_update"):
+                marker += "📈"
+            suffix = "  " if article.get("tier") != "headline" else ""
+            lines[idx] = f"**{marker} {clean_title}**{suffix}"
+            break
+    return "\n".join(lines)
 
 
 class DeepSeekContentRejected(requests.exceptions.HTTPError):
@@ -68,15 +120,13 @@ def _build_system_prompt(is_batch: bool = False) -> str:
         "【每条新闻的标记与格式】\n"
         "标题行（必须包含隐藏的 article_id 注释）：\n"
         "<!-- article_id:a1_0123456789abcdef01234567 -->\n"
-        "**{重要性标记} {中文标题}**\n"
-        "　重要性标记规则（可叠加）：🔥=被3+家媒体报道或极高重要性；⭐⭐⭐=必读 / ⭐⭐=值得看 / ⭐=速览；\n"
-        "　　若命中个人雷达，标题再加 🎯；若是旧事件进展，标题再加 📈。\n"
-        "正文三段（严格保留小标题，每条新闻的总字数严格控制在 200~300 字以内，务必精炼）：\n"
-        "- **【核心事实】**：1-2 句概括\"发生了什么\"及核心数据（50字内）。\n"
+        "**中文标题**（不加星级或多余 emoji，标识由程序统一补齐）\n"
+        "若条目标注为【深度头牌】：严格保留三段小标题，总字数 200~260 字：\n"
+        "- **【核心事实】**：1-2 句概括\"发生了什么\"及核心数据（60字内）。\n"
         "- **【深层逻辑】**：一针见血指出事件背后的动机/商业逻辑/争议点；多家框架不同处点出立场差异（100字内）。\n"
         "- **【后市/影响】**：主编判断。结合本土化视角与读者画像，点明对国内市场/出海产业/宏观/该读者的潜在影响（100字内）。\n"
-        "信息密度标签：📖 深度（有完整正文）或 📡 快讯（仅摘要/参考源）。\n"
-        "末行来源（不可省略）：> 📰 来源：媒体名（原文链接）\n"
+        "若条目标注为【两句话快讯】：正文只写两句（一句核心事实 + 一句直接影响或看点），合计 80~110 字，不加三段小标题。\n"
+        "末行来源（不可省略）：按素材给出的「应使用的来源行」原样输出，严禁写字面量「原文链接」。\n"
         "\n"
         "【硬性要求】\n"
         "· 输入的每个内部 ID 必须原样输出且只出现一次；不得省略、替换或新增 ID。\n"
@@ -117,7 +167,13 @@ def _articles_to_text(articles: list[dict]) -> str:
     """把文章列表转成发给 AI 的文本块。优先渲染 evidence_card。"""
     parts = []
     for i, art in enumerate(articles, 1):
-        p = [f"{i}. [{art['category']}] {art['title']}"]
+        tier_prefix = ""
+        if art.get("tier") == "headline":
+            tier_prefix = "[深度头牌] "
+        elif art.get("tier") == "brief":
+            tier_prefix = "[两句话快讯] "
+        p = [f"{i}. {tier_prefix}[{art['category']}] {art['title']}"]
+        p.append(f"   应使用的来源行: {_resolve_article_source_line(art)}")
 
         # Article ID 必须作为注释让 AI 原样输出
         if "article_id" in art:
@@ -431,35 +487,51 @@ def _repair_batch_output(text: str, articles: list[dict]) -> str:
     grouped: dict[str, list[str]] = {}
     for item in parsed:
         grouped.setdefault(item["article_id"], []).append(item["content"])
+    is_pyramid = any(article.get("tier") for article in articles)
     sections = {"国际": "🌍 国际要闻", "科技": "💻 科技与 AI", "财经": "💰 财经市场"}
     rendered = {category: [] for category in sections}
+    pyramid_rendered: dict[str, list[str]] = {
+        heading: [] for heading in (HEADLINE_HEADING, *BRIEF_HEADINGS.values())
+    }
 
     def checked_block(article: dict, candidates: list[str]) -> str:
         aid = article["article_id"]
         if len(candidates) != 1:
             raise DigestLayoutError(f"条目 {aid} 缺失或重复")
-        content = re.split(r"(?m)^『(?:今日导语|编辑手记)[^\n]*』", candidates[0], maxsplit=1)[0].strip()
-        if article.get("source") and article.get("link"):
+        content = re.split(r"(?m)^(?:『(?:今日导语|编辑手记)[^\n]*』|##\s+编辑手记[^\n]*)", candidates[0], maxsplit=1)[0].strip()
+        content = PLACEHOLDER_URL_RE.sub("", content)
+        content = _normalize_item_heading(content, article)
+        source_line = _resolve_article_source_line(article)
+        if article.get("source") or article.get("link") or (article.get("evidence_card") or {}).get("sources"):
             # Citation provenance belongs to the selected article, never the model.
             content = re.sub(r"(?m)^>\s*📰\s*来源[^\n]*(?:\n|$)", "", content).rstrip()
-            content += f"\n> 📰 来源：{_plain_source_text(article['source'])}（{article['link']}）"
+            content += f"\n{source_line}"
         block = f"<!-- article_id:{aid} -->\n{content}"
-        # 校验函数要求三大标题；这里只验证当前条目的完整性。
-        scaffold = "\n\n".join(f"## {section}" for section in sections.values())
-        validate_digest_layout(scaffold + "\n" + block, [aid])
+        if is_pyramid:
+            sec_heading = HEADLINE_HEADING if article.get("tier") == "headline" else BRIEF_HEADINGS.get(article["category"], "## 🌍 国际速览")
+            validate_digest_layout(f"{sec_heading}\n{block}", [aid])
+        else:
+            scaffold = "\n\n".join(f"## {section}" for section in sections.values())
+            validate_digest_layout(scaffold + "\n" + block, [aid])
+        _, expected_url = article_primary_source(article)
         source_lines = re.findall(r"(?m)^>\s*📰\s*来源[^\n]*", block)
-        if not re.search(re.escape(article["link"]) + r"(?=[）)\s]|$)", "\n".join(source_lines)):
+        if expected_url and not re.search(re.escape(expected_url) + r"(?=[）)\s]|$)", "\n".join(source_lines)):
             raise DigestLayoutError(f"条目 {aid} 来源链接被替换")
         return block
 
-    for article in articles:
+    ranked = (
+        sorted(articles, key=lambda a: a.get("ai_score", a.get("score", 0)), reverse=True)
+        if is_pyramid else articles
+    )
+    for article in ranked:
         aid = article["article_id"]
         try:
             block = checked_block(article, grouped.get(aid, []))
         except DigestLayoutError as exc:
             log.warning("补写不完整条目 %s：%s", aid, exc)
+            tier_hint = "两句话快讯（事实+影响）" if article.get("tier") == "brief" else "三段正文"
             prompt = (
-                "只写以下这一条已入选新闻，保留内部 ID、三段正文及原始来源链接。"
+                f"只写以下这一条已入选新闻，保留内部 ID、{tier_hint}及原始来源链接。"
                 "不要筛选，不写导语或手记。\n" + _articles_to_text([article])
             )
             reply = _call_deepseek_once(
@@ -475,7 +547,18 @@ def _repair_batch_output(text: str, articles: list[dict]) -> str:
                 log.warning("条目 %s 补写仍不完整，改用原始来源快讯：%s", aid, repair_exc)
                 block = _render_source_item(article)
                 article["summary_mode"] = "source_only"
-        rendered[article["category"]].append(block)
+        if is_pyramid:
+            heading = HEADLINE_HEADING if article.get("tier") == "headline" else BRIEF_HEADINGS.get(article["category"])
+            if heading:
+                pyramid_rendered[heading].append(block)
+        else:
+            rendered[article["category"]].append(block)
+    if is_pyramid:
+        return "\n\n".join(
+            f"{heading}\n" + "\n\n".join(blocks)
+            for heading, blocks in pyramid_rendered.items()
+            if blocks
+        )
     return "\n\n".join(
         f"## {section}\n" + "\n\n".join(rendered[category])
         for category, section in sections.items()
@@ -556,52 +639,53 @@ def _summarize_with_deepseek(articles: list[dict]) -> str:
         batch_outputs.append(text)
 
     # ── 拼合：用代码将各批次按板块归类 ──
-    sections_data: dict[str, list[str]] = {"🌍 国际要闻": [], "💻 科技与 AI": [], "💰 财经市场": [], "未分类": []}
-    for text in batch_outputs:
-        current_sec = "未分类"
-        for line in text.split('\n'):
-            line_s = line.strip()
-            if _is_empty_section_placeholder(line_s):
-                continue
-            if "🌍 国际要闻" in line_s and line_s.startswith("##"):
-                current_sec = "🌍 国际要闻"
-            elif "💻 科技与 AI" in line_s and line_s.startswith("##"):
-                current_sec = "💻 科技与 AI"
-            elif "💰 财经市场" in line_s and line_s.startswith("##"):
-                current_sec = "💰 财经市场"
-            else:
-                sections_data[current_sec].append(line)
+    if any(article.get("tier") for article in articles):
+        all_news = _repair_batch_output("\n\n".join(batch_outputs), articles)
+    else:
+        sections_data: dict[str, list[str]] = {"🌍 国际要闻": [], "💻 科技与 AI": [], "💰 财经市场": [], "未分类": []}
+        for text in batch_outputs:
+            current_sec = "未分类"
+            for line in text.split('\n'):
+                line_s = line.strip()
+                if _is_empty_section_placeholder(line_s):
+                    continue
+                if "🌍 国际要闻" in line_s and line_s.startswith("##"):
+                    current_sec = "🌍 国际要闻"
+                elif "💻 科技与 AI" in line_s and line_s.startswith("##"):
+                    current_sec = "💻 科技与 AI"
+                elif "💰 财经市场" in line_s and line_s.startswith("##"):
+                    current_sec = "💰 财经市场"
+                else:
+                    sections_data[current_sec].append(line)
 
-    grouped_parts = []
-    for sec in ["🌍 国际要闻", "💻 科技与 AI", "💰 财经市场", "未分类"]:
-        content = "\n".join(sections_data[sec]).strip()
-        if content or sec != "未分类":
-            if sec != "未分类":
-                grouped_parts.append(f"## {sec}\n{content}")
-            else:
-                grouped_parts.append(content)
+        grouped_parts = []
+        for sec in ["🌍 国际要闻", "💻 科技与 AI", "💰 财经市场", "未分类"]:
+            content = "\n".join(sections_data[sec]).strip()
+            if content or sec != "未分类":
+                if sec != "未分类":
+                    grouped_parts.append(f"## {sec}\n{content}")
+                else:
+                    grouped_parts.append(content)
 
-    all_news = "\n\n".join(grouped_parts)
+        all_news = "\n\n".join(grouped_parts)
+
+        # ── 安全网：AI 分批时漏写了板块标题（通常是 🌍 国际要闻），未分类桶里有实料就自动补标题 ──
+        uncategorized = "\n".join(sections_data["未分类"]).strip()
+        if uncategorized:
+            missing_secs: list[str] = []
+            for sec in ["🌍 国际要闻", "💻 科技与 AI", "💰 财经市场"]:
+                if not sections_data[sec] or not "\n".join(sections_data[sec]).strip():
+                    missing_secs.append(sec)
+            if missing_secs:
+                promoted_sec = missing_secs[0]
+                log.warning(f"分批合并：检测到未分类桶有 {len(uncategorized)} 字内容，自动补为「{promoted_sec}」标题")
+                all_news = all_news.replace(uncategorized, f"## {promoted_sec}\n{uncategorized}")
 
     # A source-only item has no AI analysis to summarize; keep the validated
     # article body without asking the model to infer a lead from it.
     if any(article.get("summary_mode") == "source_only" for article in articles):
         log.warning("本期含原始来源快讯，跳过 AI 导语与编辑手记")
         return all_news
-
-    # ── 安全网：AI 分批时漏写了板块标题（通常是 🌍 国际要闻），未分类桶里有实料就自动补标题 ──
-    uncategorized = "\n".join(sections_data["未分类"]).strip()
-    if uncategorized:
-        missing_secs: list[str] = []
-        for sec in ["🌍 国际要闻", "💻 科技与 AI", "💰 财经市场"]:
-            if not sections_data[sec] or not "\n".join(sections_data[sec]).strip():
-                missing_secs.append(sec)
-        if missing_secs:
-            # 「未分类」最常漏的是国际新闻（科技/财经通常有明确标签，AI 不会忘）
-            # 优先补给第一个缺失的板块
-            promoted_sec = missing_secs[0]
-            log.warning(f"分批合并：检测到未分类桶有 {len(uncategorized)} 字内容，自动补为「{promoted_sec}」标题")
-            all_news = all_news.replace(uncategorized, f"## {promoted_sec}\n{uncategorized}")
 
     log.info(f"各批合计 {sum(len(o) for o in batch_outputs)} 字，已通过代码完成板块归类合并。准备补导语...")
 
@@ -651,7 +735,7 @@ def _compose_batch_digest(all_news: str, narrative: str) -> str:
     except (ValueError, KeyError, TypeError):
         log.warning("AI 导语/手记格式无效，保留完整新闻正文，不拼入模型的排版文本。")
         return all_news.strip()
-    return f"『今日导语』\n{lead.strip()}\n\n{all_news.strip()}\n\n『编辑手记 / 今日看点』\n{editorial.strip()}"
+    return f"{OVERVIEW_HEADING}\n\n{lead.strip()}\n\n{all_news.strip()}\n\n{EDITORIAL_HEADING}\n\n{_truncate_editorial(editorial)}"
 
 
 def strip_audit_block(text: str) -> str:

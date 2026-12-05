@@ -87,9 +87,10 @@ def test_daily_layers_render_three_cards_and_matched_notice():
         for index in range(4)
     )
     layered = _prepend_one_minute(body, articles)
-    assert layered.count("### ") == 3
+    assert layered.startswith("## ⏱️ 1 分钟看懂今天")
     assert "中文标题 0" in layered
     assert "中文新增事实 0" in layered
+    assert _prepend_one_minute(layered, articles) == layered
     articles[0]["evidence_notice"] = "材料不足"
     rendered = _insert_evidence_notices("<!-- article_id:a0 -->\n**新闻**", articles)
     assert "> ⚠️ 证据提示：材料不足" in rendered

@@ -5,6 +5,8 @@ from __future__ import annotations
 import logging
 import re
 from collections import Counter
+from urllib.parse import urlsplit
+from .evidence import article_primary_source
 from .numeric_evidence import card_number_evidence, numerical_claims, same_number
 from .config import (
     EVIDENCE_VALIDATION_ENABLED,
@@ -14,6 +16,24 @@ from .config import (
 
 log = logging.getLogger(__name__)
 
+ARTICLE_ID_RE = re.compile(r"(?m)^[ \t]*<!--\s*article_id:([^>\s]+)\s*-->[ \t]*\r?$")
+SECTION_RE = re.compile(r"(?m)^[ \t]*##[ \t]+([^\r\n]+)")
+SOURCE_LINE_RE = re.compile(r"(?m)^[ \t]*>[ \t]*📰[ \t]*来源[：:][^\r\n]*")
+PLACEHOLDER_URL_RE = re.compile(r"[（(]\s*原文链接\s*[）)]")
+
+
+def is_empty_section_placeholder(line: str) -> bool:
+    normalized = re.sub(r"[\s*（）()。.!！]", "", line).removeprefix("-")
+    return normalized in {"无", "暂无"} or normalized.startswith("本批暂无")
+
+
+def is_http_url(url: str) -> bool:
+    try:
+        parts = urlsplit(url)
+        return parts.scheme in {"http", "https"} and bool(parts.hostname) and not re.search(r"\s", url)
+    except ValueError:
+        return False
+
 
 class DigestLayoutError(ValueError):
     """成稿结构损坏时阻止发送。"""
@@ -22,11 +42,22 @@ class DigestLayoutError(ValueError):
 def validate_digest_layout(markdown_content: str, expected_article_ids: list[str] | None = None) -> None:
     """验证发送顺序和条目完整性；在移除内部 article_id 前运行。"""
     errors = []
-    ordered_sections = [
-        "⏱️ 1 分钟先读", "📊 今日选稿决策", "🌍 国际要闻", "💻 科技与 AI", "💰 财经市场",
-        "💡 信息差侦察", "🧬 生物前沿", "🔥 GitHub 热榜", "📡 信号监测",
-        "编辑手记", "🎬 今日自媒体选题",
-    ]
+    is_pyramid = bool(re.search(r"(?m)^##\s+(?:🔥 今日头牌|🌍 国际速览|💻 科技与 AI 速览|💰 财经速览)\b", markdown_content))
+    if is_pyramid:
+        ordered_sections = [
+            "⏱️ 1 分钟看懂今天", "📊 今日选稿决策", "🔥 今日头牌",
+            "🌍 国际速览", "💻 科技与 AI 速览", "💰 财经速览",
+            "💡 信息差侦察", "🧬 生物前沿", "🔥 GitHub 热榜", "📡 信号监测",
+            "🎬 今日自媒体选题", "编辑手记",
+        ]
+        required_sections: tuple[str, ...] = ()
+    else:
+        ordered_sections = [
+            "⏱️ 1 分钟先读", "📊 今日选稿决策", "🌍 国际要闻", "💻 科技与 AI", "💰 财经市场",
+            "💡 信息差侦察", "🧬 生物前沿", "🔥 GitHub 热榜", "📡 信号监测",
+            "编辑手记", "🎬 今日自媒体选题",
+        ]
+        required_sections = ("🌍 国际要闻", "💻 科技与 AI", "💰 财经市场")
     positions = []
     for name in ordered_sections:
         if name == "编辑手记":
@@ -35,7 +66,7 @@ def validate_digest_layout(markdown_content: str, expected_article_ids: list[str
             matches = list(re.finditer(rf"(?m)^##\s+{re.escape(name)}[^\n]*$", markdown_content))
         if len(matches) > 1:
             errors.append(f"重复板块：{name}")
-        if not matches and name in ("🌍 国际要闻", "💻 科技与 AI", "💰 财经市场"):
+        if not matches and name in required_sections:
             errors.append(f"缺少板块：{name}")
         if matches:
             positions.append(matches[0].start())
@@ -43,6 +74,8 @@ def validate_digest_layout(markdown_content: str, expected_article_ids: list[str
         errors.append("板块顺序错误")
     if re.search(r"自我审计|\{\{NEWS\}\}", markdown_content):
         errors.append("内部审计或占位符泄漏")
+    if PLACEHOLDER_URL_RE.search(markdown_content):
+        errors.append("存在未替换的原文链接占位符")
     if len(re.findall(r"(?m)^\s*```", markdown_content)) % 2:
         errors.append("代码围栏未闭合")
     in_code = False
@@ -57,14 +90,66 @@ def validate_digest_layout(markdown_content: str, expected_article_ids: list[str
         counts = Counter(item["article_id"] for item in items)
         if counts != Counter(expected_article_ids):
             errors.append("主新闻 article_id 缺失、重复或被替换")
-        for item in items:
+        # 确定每个条目的所属板块，金字塔速览条目不强制三段式。
+        section_starts = [(m.start(), m.group(1).strip()) for m in SECTION_RE.finditer(markdown_content)]
+        spans = main_item_spans(markdown_content)
+        for item, (_, start, _) in zip(items, spans):
             content = item["content"]
-            if not all(label in content for label in ("【核心事实】", "【深层逻辑】", "【后市/影响】")):
+            current_sec = ""
+            for sec_pos, sec_name in section_starts:
+                if sec_pos < start:
+                    current_sec = sec_name
+                else:
+                    break
+            is_brief_section = is_pyramid and current_sec != "🔥 今日头牌"
+            if not is_brief_section and not all(label in content for label in ("【核心事实】", "【深层逻辑】", "【后市/影响】")):
                 errors.append(f"新闻段落不完整：{item['article_id']}")
             if not re.search(r"(?m)^>\s*📰\s*来源[^\n]*https?://", content):
                 errors.append(f"新闻来源缺失：{item['article_id']}")
     if errors:
         raise DigestLayoutError("；".join(errors))
+
+
+def validate_digest_layout_contract(markdown_content: str, articles: list[dict]) -> dict:
+    """Check the draft with its article IDs and measure the actual delivery text."""
+    expected_urls = {article.get("article_id"): article_primary_source(article)[1] for article in articles}
+    items = parse_main_items(markdown_content)
+    missing_sources = []
+    for item in items:
+        article_id = item["article_id"]
+        url = expected_urls.get(article_id)
+        sources = SOURCE_LINE_RE.findall(item["content"])
+        if len(sources) != 1 or (
+            url and (not is_http_url(url) or not sources[0].rstrip().endswith((f"（{url}）", f"({url})")))
+        ):
+            missing_sources.append(article_id)
+
+    sections = list(SECTION_RE.finditer(markdown_content))
+    headers = [section.group(1).strip() for section in sections]
+    empty_sections = []
+    for index, section in enumerate(sections):
+        end = sections[index + 1].start() if index + 1 < len(sections) else len(markdown_content)
+        body = strip_internal_article_ids(markdown_content[section.end():end]).strip()
+        if not body or is_empty_section_placeholder(body.splitlines()[0]):
+            empty_sections.append(headers[index])
+
+    delivery = strip_internal_article_ids(markdown_content)
+    utf8_bytes = len(delivery.encode("utf-8"))
+    chinese_chars = len(re.findall(r"[\u3400-\u9fff]", delivery))
+    return {
+        "no_placeholder_url": not PLACEHOLDER_URL_RE.search(delivery),
+        "all_sources_have_http_url": not missing_sources,
+        "invalid_source_article_ids": missing_sources,
+        "no_empty_section_filler": not empty_sections,
+        "no_duplicate_section_headers": len(headers) == len(set(headers)),
+        "chars": len(delivery),
+        "chinese_chars": chinese_chars,
+        "utf8_bytes": utf8_bytes,
+        "within_chinese_char_goal": 3500 <= chinese_chars <= 4500,
+        "within_serverchan_single_chunk": utf8_bytes <= 31000,
+        "within_target_budget": utf8_bytes <= 18000,
+        "within_mobile_goal": utf8_bytes <= 16_000,
+    }
 
 _ARTICLE_ID_COMMENT_RE = re.compile(r"^[ \t]*<!--\s*article_id:[^>]+-->\s*\r?\n?", re.MULTILINE)
 
