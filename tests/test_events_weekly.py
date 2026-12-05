@@ -5,7 +5,7 @@ from digest.config import TZ
 from digest.events import active_events, update_event_archive
 from digest.evidence import evidence_notice
 from digest.weekly import collect_weekly_items, render_weekly_review
-from main import _insert_evidence_notices, _prepend_one_minute
+from main import _insert_evidence_notices, _prepend_one_minute, _prepend_selection_table
 
 
 def _article(title, article_id, *, progress_of=None):
@@ -78,7 +78,7 @@ def test_evidence_notice_is_limited_to_material_gaps():
     assert "标题或摘要" in evidence_notice(article)
 
 
-def test_daily_layers_render_three_cards_and_matched_notice():
+def test_daily_fallback_renders_three_facts_and_matched_notice():
     articles = [_article(f"Story {index}", f"a{index}") for index in range(4)]
     for index, article in enumerate(articles):
         article["ai_score"] = 10 - index
@@ -87,12 +87,25 @@ def test_daily_layers_render_three_cards_and_matched_notice():
         for index in range(4)
     )
     layered = _prepend_one_minute(body, articles)
-    assert layered.count("### ") == 3
-    assert "中文标题 0" in layered
-    assert "中文新增事实 0" in layered
+    intro = layered.split("<!-- article_id:", 1)[0]
+    assert intro.startswith("## ⏱️ 1 分钟看懂今天\n")
+    assert intro.count("中文新增事实") == 3
+    assert "🟡 谨慎观望" in intro
+    assert _prepend_one_minute(layered, articles) == layered
     articles[0]["evidence_notice"] = "材料不足"
     rendered = _insert_evidence_notices("<!-- article_id:a0 -->\n**新闻**", articles)
     assert "> ⚠️ 证据提示：材料不足" in rendered
+
+
+def test_selection_decisions_are_logged_without_entering_body(caplog):
+    import logging
+
+    summary = "## ⏱️ 1 分钟看懂今天\n\n新闻总览。\n\n## 🔥 今日头牌\n\n正文"
+    with caplog.at_level(logging.INFO):
+        rendered = _prepend_selection_table(summary, [{"title": "Story", "ai_score": 9, "ai_reason": "候选"}])
+    assert rendered == summary
+    assert "📊 今日选稿决策" in caplog.text
+    assert "| 1 | 9 | Story | 候选 |" in caplog.text
 
 
 def test_daily_save_preserves_delivery_history(tmp_path, monkeypatch):

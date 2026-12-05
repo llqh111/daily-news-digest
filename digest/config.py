@@ -60,6 +60,9 @@ SLOW_WINDOW_HOURS = 72
 # ═══════════════════════════════════════════════════
 
 FINAL_PICK = 13                          # triage 精选后最终保留条数
+HEADLINE_COUNT = 4                       # 今日头牌条数上限
+HEADLINE_MAX_PER_CATEGORY = 2            # 单个分类的头牌上限
+SELECTION_TABLE_IN_BODY = False          # 选稿决策默认只记运行日志
 MIN_MAIN_NEWS = 8                        # 低于此数不发送半成品晨报
 REQUIRED_MAIN_CATEGORIES = ("国际", "科技", "财经")
 TRIAGE_MODEL = "deepseek-v4-pro"         # 决策环节用 V4-Pro 思考模式（吃判断力）
@@ -67,7 +70,7 @@ SCOUT_MODEL = "deepseek-v4-flash"        # 侦察兵 ReAct 循环用 V4-Flash �
 SCOUT_ENABLED = True                     # 侦察兵总开关，想省钱临时关掉改 False
 SCOUT_MAX_ROUNDS = 6                     # ReAct 最多循环轮数
 SCOUT_MAX_TOOL_CALLS = 10               # 工具调用总次数上限
-SCOUT_FINDINGS = 3                       # 最终输出几条发现
+SCOUT_FINDINGS = 2                       # 最终输出几条发现
 SCOUT_SALVAGE = True                     # 保底挑选：finish 交空列表时放宽标准强补 1 条（防板块全空）
 SEARCH_MONTHLY_CAP = 800                 # 月搜索调用上限（留余量给 1000 免费额度）
 TOPIC_PLATFORM = "短视频/公众号通用"      # 自媒体选题平台口吻
@@ -446,7 +449,7 @@ TITLE_STOPWORDS = {
 # ═══════════════════════════════════════════════════
 GITHUB_ENABLED = True                          # 板块总开关
 GITHUB_MODEL = "deepseek-v4-flash"             # 中文一句话用 V4-Flash 思考模式
-GITHUB_QUOTA = {"rising": 3, "veteran": 2}     # 黑马/老牌配比，和 = 5
+GITHUB_QUOTA = {"rising": 2, "veteran": 1}      # 新晋/老牌配额
 GITHUB_RISING_DAYS = 7                          # 黑马：created 近 N 天
 GITHUB_VETERAN_DAYS = 30                        # 老牌：pushed 近 N 天
 GITHUB_RISING_MIN_STARS = 50                    # 黑马最低星

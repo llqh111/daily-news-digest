@@ -10,6 +10,7 @@ import pytest
 from digest.triage import (
     SelectionCoverageError,
     _extract_decisions,
+    assign_article_tiers,
     ensure_main_news_coverage,
     triage_with_deepseek,
 )
@@ -184,6 +185,37 @@ def test_empty_input_returns_empty():
         mock_llm.assert_not_called()
 
     assert result == []
+
+
+def test_assign_article_tiers_preserves_order_and_caps_headlines_per_category():
+    articles = [
+        {"title": "市场", "category": "财经", "score": 7},
+        {"title": "国际甲", "category": "国际", "ai_score": 10},
+        {"title": "国际乙", "category": "国际", "ai_score": 9},
+        {"title": "国际丙", "category": "国际", "ai_score": 8},
+        {"title": "科技", "category": "科技", "score": 6},
+        {"title": "市场快讯", "category": "财经", "score": 5},
+    ]
+    assert assign_article_tiers(articles) is articles
+    assert [article["tier"] for article in articles] == ["headline", "headline", "headline", "brief", "headline", "brief"]
+    assign_article_tiers(articles, headline_count=3, max_per_category=1)
+    assert [article["tier"] for article in articles] == ["headline", "headline", "brief", "brief", "headline", "brief"]
+
+
+def test_triage_backfill_does_not_restore_a_report_marked_as_same_event():
+    articles = _make_articles(10)
+    for article, category in zip(articles, ["国际"] * 4 + ["科技"] * 4 + ["财经"] * 2, strict=True):
+        article["category"] = category
+    decisions = [
+        {"id": index, "keep": index in {1, 5, 6, 7, 9, 10}, "score": 8, "reason": "精选"}
+        for index in range(1, len(articles) + 1)
+    ]
+    decisions[1]["duplicate_of"] = 1
+    with patch("digest.triage._call_deepseek_once", _fake_llm(decisions)):
+        result = triage_with_deepseek(articles)
+    assert articles[1] not in result
+    assert articles[2] in result and articles[3] in result
+    ensure_main_news_coverage(result)
 
 
 def test_per_category_quota_cap():

@@ -1,7 +1,7 @@
-"""github.py — GitHub 热榜独立板块（每期 5 条：3 黑马 + 2 老牌）。
+"""github.py — GitHub 热榜独立板块（每期最多 3 条：2 新晋 + 1 老牌）。
 
 独立板块，与主新闻三大类（国际/科技/财经）完全隔离：
-  GitHub Search API 拉候选 → 过滤去重集 → 选 3 黑马 / 2 老牌 → AI 批量写中文一句话
+  GitHub Search API 拉候选 → 过滤去重集 → 选 2 新晋 / 1 老牌 → AI 批量写中文一句话
   → main.py 注入 🔥 GitHub 热榜板块。
 
 与 bio.py 同构：独立成板块、容错优先、任何异常都不拖垮主推送。
@@ -124,49 +124,20 @@ def _collect_candidates() -> tuple[list[dict], list[dict]]:
     return rising_raw, veteran_raw
 
 
-def _select_five(
-    rising: list[dict],
-    veteran: list[dict],
-    sent: set[str],
-) -> list[dict]:
-    """纯函数：从候选里挑 5 条（3 黑马 + 2 老牌，不够互补）。
-
-    Args:
-        rising: 黑马候选，已含 kind="rising"
-        veteran: 老牌候选，已含 kind="veteran"
-        sent: 已推送过的 full_name 集合（用于去重）
-
-    Returns:
-        最多 5 条 repo dict，按 stars 降序。
-    """
-    # 过滤已推送
-    rising_fresh = [r for r in rising if r["full_name"] not in sent]
-    veteran_fresh = [v for v in veteran if v["full_name"] not in sent]
-
-    selected_rising = rising_fresh[:GITHUB_QUOTA["rising"]]
-    selected_names = {r["full_name"] for r in selected_rising}
-
-    # 老牌过滤已选黑马（防 full_name 重叠）
-    veteran_filtered = [v for v in veteran_fresh if v["full_name"] not in selected_names]
-    selected_veteran = veteran_filtered[:GITHUB_QUOTA["veteran"]]
-
-    result = selected_rising + selected_veteran
-
-    # 不够 5 条：用另一边剩余补满（黑马不足用老牌补，反之亦然）
-    if len(result) < 5:
-        deficit = 5 - len(result)
-        used_names = {r["full_name"] for r in result}
-
-        # 从所有候选里挑未使用的补位（维持 stars 降序）
-        all_remaining = [r for r in (rising_fresh + veteran_fresh)
-                         if r["full_name"] not in used_names]
-        fillers = sorted(all_remaining, key=lambda x: x["stargazers_count"], reverse=True)[:deficit]
-        # 补位的 kind 保持原值
-        result.extend(fillers)
-
-    # 按 stargazers_count 降序排列（便于阅读）
-    result.sort(key=lambda x: x["stargazers_count"], reverse=True)
-    return result
+def _select_repos(rising: list[dict], veteran: list[dict], sent: set[str]) -> list[dict]:
+    """按配额选出新晋和老牌仓库，同一期内每个仓库只出现一次。"""
+    selected = []
+    used_names = set(sent)
+    for candidates, kind in ((rising, "rising"), (veteran, "veteran")):
+        remaining = GITHUB_QUOTA[kind]
+        for repo in candidates:
+            if remaining <= 0:
+                break
+            if repo["full_name"] not in used_names:
+                selected.append(repo)
+                used_names.add(repo["full_name"])
+                remaining -= 1
+    return sorted(selected, key=lambda repo: repo["stargazers_count"], reverse=True)
 
 
 def _summarize_repos_zh(repos: list[dict]) -> list[dict]:
@@ -185,7 +156,7 @@ def _summarize_repos_zh(repos: list[dict]) -> list[dict]:
     repo_list = "\n".join(entries)
 
     system_prompt = (
-        "你是一个技术编辑。下面有最多 5 个 GitHub 热门仓库，请你逐个用一句中文（≤30 字）简要概括："
+        f"你是一个技术编辑。下面有 {len(repos)} 个 GitHub 热门仓库，请你逐个用一句中文（≤30 字）简要概括："
         "『做什么 + 为什么火』。严格按照编号输出，每行一条，格式为「编号. 一句话」。"
         "不要任何前缀、总结或解释。"
     )
@@ -237,7 +208,7 @@ def _summarize_repos_zh(repos: list[dict]) -> list[dict]:
 
 
 def pick_github_trending() -> list[dict] | None:
-    """挑 5 个 trending 仓库（3 黑马 + 2 老牌，不够互补），附 AI 中文一句话。
+    """挑最多 3 个 trending 仓库（2 新晋 + 1 老牌），附 AI 中文一句话。
 
     Returns:
         [{"full_name", "url", "description_zh", "stars", "language", "kind"}, ...]
@@ -255,7 +226,7 @@ def pick_github_trending() -> list[dict] | None:
             return None
 
         sent = load_sent_github_repos()
-        selected = _select_five(rising, veteran, sent)
+        selected = _select_repos(rising, veteran, sent)
 
         if not selected:
             log.info("🔥 GitHub 热榜：去重后无剩余，跳过")

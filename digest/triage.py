@@ -16,6 +16,8 @@ from .config import (
     CATEGORY_FLOOR,
     CATEGORY_QUOTA,
     FINAL_PICK,
+    HEADLINE_COUNT,
+    HEADLINE_MAX_PER_CATEGORY,
     MIN_MAIN_NEWS,
     READER_PROFILE,
     REQUIRED_MAIN_CATEGORIES,
@@ -27,6 +29,26 @@ log = logging.getLogger(__name__)
 
 class SelectionCoverageError(RuntimeError):
     """Raised when a digest would be too thin or miss a required news category."""
+
+
+def assign_article_tiers(
+    articles: list[dict],
+    headline_count: int = HEADLINE_COUNT,
+    max_per_category: int = HEADLINE_MAX_PER_CATEGORY,
+) -> list[dict]:
+    """写入档位，同时保留选稿的原始顺序。"""
+    ranked = sorted(articles, key=lambda article: article.get("ai_score", article.get("score", 0)), reverse=True)
+    counts: dict[str, int] = {}
+    remaining = headline_count
+    for article in ranked:
+        category = article.get("category", "")
+        used = counts.get(category, 0)
+        article["tier"] = "brief"
+        if remaining > 0 and used < max_per_category:
+            article["tier"] = "headline"
+            remaining -= 1
+            counts[category] = used + 1
+    return articles
 
 
 def _coverage_problems(articles: list[dict]) -> list[str]:
@@ -242,10 +264,13 @@ def triage_with_deepseek(articles: list[dict]) -> list[dict]:
         f"· 国际要闻：尽量保留约 {CATEGORY_QUOTA['国际']} 条（地缘政治/宏观事件必须覆盖，至少 {CATEGORY_FLOOR['国际']} 条）\n"
         f"· 科技与 AI：尽量保留约 {CATEGORY_QUOTA['科技']} 条\n"
         f"· 财经市场：尽量保留约 {CATEGORY_QUOTA['财经']} 条（含币圈/股票/投资/理财，至少 {CATEGORY_FLOOR['财经']} 条）\n"
-        "如果某分类候选不足上述数量，则全部保留。\n"
+        "同一核心事件的多篇报道只保留信息量最高的一条，包括同一目标遭连续袭击的重复快讯。"
+        "这条去重硬规则优先于分类配额。重复条目设 keep=false，并在 duplicate_of 填写保留条目的 id。\n"
+        "如果某分类候选不足上述数量，保留该类全部非重复候选。\n"
         "\n"
         "【输出要求】只输出纯 JSON 数组，不输出任何其他文字、markdown、代码块或解释。\n"
-        "格式：[{\"id\":1,\"keep\":true,\"score\":8,\"reason\":\"≤20字理由\"}, ...]\n"
+        "格式：[{\"id\":1,\"keep\":true,\"score\":8,\"reason\":\"≤20字理由\"}, "
+        "{\"id\":2,\"keep\":false,\"score\":4,\"reason\":\"同事件重复\",\"duplicate_of\":1}, ...]\n"
         "score 范围 1-10（10=必读），reason 不超过 20 个汉字。"
     )
     user_prompt = (
@@ -271,10 +296,11 @@ def triage_with_deepseek(articles: list[dict]) -> list[dict]:
     # ── 建 id→article 映射，把决策写回 article dict ──
     id_map = {i: art for i, art in enumerate(articles, 1)}
     kept = []
+    kept_ids: set[int] = set()
     for d in decisions:
         try:
             art_id = int(d.get("id", 0))
-            if art_id not in id_map:
+            if art_id not in id_map or art_id in kept_ids:
                 continue
             if not d.get("keep", False):
                 continue
@@ -282,6 +308,7 @@ def triage_with_deepseek(articles: list[dict]) -> list[dict]:
             art["ai_score"] = float(d.get("score", 5))
             art["ai_reason"] = str(d.get("reason", ""))
             kept.append(art)
+            kept_ids.add(art_id)
         except Exception:
             continue
 
@@ -289,7 +316,16 @@ def triage_with_deepseek(articles: list[dict]) -> list[dict]:
         return _fallback("LLM 决策后无保留条目")
 
     # 最终选稿：分类硬分桶「各排各的」（上限封顶 + 国际/财经下限保障），跨类零竞争
-    result = _select_by_category_quota(kept, articles)
+    duplicate_ids = set()
+    for decision in decisions:
+        try:
+            article_id = int(decision.get("id", 0))
+            if article_id not in kept_ids and int(decision.get("duplicate_of", 0)) in kept_ids:
+                duplicate_ids.add(article_id)
+        except (AttributeError, TypeError, ValueError):
+            continue
+    unique_candidates = [article for article_id, article in id_map.items() if article_id not in duplicate_ids]
+    result = _select_by_category_quota(kept, unique_candidates)
 
     log.info(f"triage 完成：{n} 条 → 精选 {len(result)} 条（模型：{TRIAGE_MODEL}）")
     return result

@@ -649,7 +649,7 @@ class TestFetchFeedContent:
 #  GitHub 热榜板块测试
 # ═══════════════════════════════════════════════════
 
-from digest.github import _select_five, _search_repos, _summarize_repos_zh, pick_github_trending  # noqa: E402
+from digest.github import _select_repos, _search_repos, _summarize_repos_zh, pick_github_trending  # noqa: E402
 from digest.storage import load_sent_github_repos, save_sent_github_repos  # noqa: E402
 
 
@@ -666,44 +666,41 @@ def _make_repo(full_name: str, stars: int = 1000, kind: str = "rising",
     }
 
 
-class TestSelectFive:
-    """_select_five 纯函数测试——不依赖任何 IO。"""
+class TestSelectRepos:
+    """_select_repos 纯函数测试——不依赖任何 IO。"""
 
-    def test_normal_3_rising_2_veteran(self):
-        """黑马足量 → 3 黑马 + 2 老牌。"""
+    def test_normal_2_rising_1_veteran(self):
+        """候选充足时选 2 新晋 + 1 老牌。"""
         rising = [_make_repo(f"owner/r{i}", stars=500 + i, kind="rising") for i in range(10)]
         veteran = [_make_repo(f"owner/v{i}", stars=10000 + i, kind="veteran") for i in range(10)]
-        result = _select_five(rising, veteran, set())
-        assert len(result) == 5
+        result = _select_repos(rising, veteran, set())
+        assert len(result) == 3
         kinds = [r["kind"] for r in result]
-        assert kinds.count("rising") == 3
-        assert kinds.count("veteran") == 2
+        assert kinds.count("rising") == 2
+        assert kinds.count("veteran") == 1
 
-    def test_rising_shortage_filled_by_veteran(self):
-        """黑马不足 → 老牌补满 5。"""
+    def test_rising_shortage_keeps_veteran_quota(self):
+        """新晋不足时仍只取一个老牌仓库。"""
         rising = [_make_repo("owner/r0", kind="rising")]
         veteran = [_make_repo(f"owner/v{i}", stars=10000 + i, kind="veteran") for i in range(10)]
-        result = _select_five(rising, veteran, set())
-        assert len(result) == 5
+        result = _select_repos(rising, veteran, set())
+        assert len(result) == 2
         kinds = [r["kind"] for r in result]
         assert kinds.count("rising") == 1
-        assert kinds.count("veteran") == 4
-
-    def test_veteran_shortage_filled_by_rising(self):
-        """老牌不足 → 黑马补满 5。"""
-        rising = [_make_repo(f"owner/r{i}", stars=500 + i, kind="rising") for i in range(10)]
-        veteran = [_make_repo("owner/v0", kind="veteran")]
-        result = _select_five(rising, veteran, set())
-        assert len(result) == 5
-        kinds = [r["kind"] for r in result]
-        assert kinds.count("rising") == 4
         assert kinds.count("veteran") == 1
+
+    def test_veteran_shortage_keeps_rising_quota(self):
+        """老牌不足时仍只取两个新晋仓库。"""
+        rising = [_make_repo(f"owner/r{i}", stars=500 + i, kind="rising") for i in range(10)]
+        result = _select_repos(rising, [], set())
+        assert len(result) == 2
+        assert all(repo["kind"] == "rising" for repo in result)
 
     def test_both_shortage_returns_actual(self):
         """两边都少 → 返回实际有的。"""
         rising = [_make_repo("owner/r0", kind="rising")]
         veteran = [_make_repo("owner/v0", kind="veteran")]
-        result = _select_five(rising, veteran, set())
+        result = _select_repos(rising, veteran, set())
         assert len(result) == 2
 
     def test_sent_filter_works(self):
@@ -711,7 +708,7 @@ class TestSelectFive:
         rising = [_make_repo(f"owner/r{i}", kind="rising") for i in range(10)]
         veteran = [_make_repo(f"owner/v{i}", kind="veteran") for i in range(10)]
         sent = {"owner/r0", "owner/r1", "owner/v0"}
-        result = _select_five(rising, veteran, sent)
+        result = _select_repos(rising, veteran, sent)
         names = {r["full_name"] for r in result}
         assert "owner/r0" not in names
         assert "owner/r1" not in names
@@ -724,23 +721,46 @@ class TestSelectFive:
         veteran = [
             _make_repo("owner/shared", stars=5000, kind="veteran"),
         ] + [_make_repo(f"owner/v{i}", kind="veteran") for i in range(5)]
-        result = _select_five(rising, veteran, set())
+        result = _select_repos(rising, veteran, set())
         names = [r["full_name"] for r in result]
         assert names.count("owner/shared") == 1
 
     def test_empty_inputs(self):
         """全空输入 → 返回空列表。"""
-        assert _select_five([], [], set()) == []
+        assert _select_repos([], [], set()) == []
 
 
-def test_github_section_uses_actual_repo_count():
-    """候选不足五条时，标题必须如实反映实际条数。"""
-    repos = [_make_repo(f"owner/r{i}") for i in range(4)]
+def test_github_section_uses_actual_repo_count_and_renders_two_line_cards():
+    repos = [_make_repo("owner/one", stars=1200), _make_repo("owner/two", kind="veteran")]
+    repos[0]["description_zh"] = "工具亮点\n补充说明"
 
     result = _insert_github_section("正文", repos)
 
-    assert "## 🔥 GitHub 热榜 · 今日 4 选" in result
-    assert "## 🔥 GitHub 热榜 · 今日 5 选" not in result
+    assert "## 🔥 GitHub 热榜 · 今日 2 选" in result
+    assert "今日 3 选" not in result
+    assert "**1. owner/one** ⭐ 1.2k · Python 🚀新晋 — 工具亮点 补充说明\n🔗 https://github.com/owner/one" in result
+
+
+def test_topics_render_three_compact_cards(monkeypatch):
+    from digest import topics
+
+    def fake_call(system, user, **kwargs):
+        assert kwargs["max_tokens"] == 800
+        assert "一句话切入点" in system
+        content = (
+            "## 🎬 今日自媒体选题\n"
+            "1. **为什么突然关停？** — 从许可证变更切入（依据：服务停运）\n"
+            "2. **价格谁来买单？** — 对比续订前后的成本（依据：价格调整）\n"
+            "3. **升级真省钱吗？** — 算清维修费用（依据：硬件更新）\n"
+            "## 添加的说明\n### 多余大纲\n"
+        )
+        return {"choices": [{"message": {"content": content}}]}
+
+    monkeypatch.setattr(topics, "_call_deepseek_once", fake_call)
+    section = topics.generate_topics([{"title": "今日新闻"}], [])
+    assert section.count("（依据：") == 3
+    assert section.count("## ") == 1
+    assert "多余大纲" not in section
 
 
 class TestSearchRepos:

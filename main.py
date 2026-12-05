@@ -51,6 +51,8 @@ from digest.config import (  # noqa: E402
     CLICKBAIT_PATTERNS,
     TITLE_STOPWORDS,
     BATCH_SIZE,
+    SCOUT_FINDINGS,
+    SELECTION_TABLE_IN_BODY,
     _HIGH_SIGNAL_RE,
     _MEDIUM_SIGNAL_RE,
     _LOW_VALUE_RE,
@@ -89,6 +91,8 @@ from digest.factcheck import (  # noqa: E402
 )
 from digest.ai import (  # noqa: E402
     DEEPSEEK_API_KEY,
+    EDITORIAL_HEADING,
+    OVERVIEW_HEADING,
     _build_system_prompt,
     _articles_to_text,
     _call_deepseek_once,
@@ -96,7 +100,7 @@ from digest.ai import (  # noqa: E402
     summarize_with_deepseek,
     strip_audit_block,
 )
-from digest.triage import ensure_main_news_coverage, triage_with_deepseek  # noqa: E402
+from digest.triage import assign_article_tiers, ensure_main_news_coverage, triage_with_deepseek  # noqa: E402
 from digest.critique import refine_digest  # noqa: E402
 from digest.scout import scout_for_gaps  # noqa: E402
 from digest.linkage import tag_progress  # noqa: E402
@@ -104,12 +108,17 @@ from digest.finalcheck import dedup_secondary, split_items, density_floor  # noq
 from digest.backfill import backfill_reference_depth  # noqa: E402
 from digest.bio import pick_bio_breakthrough  # noqa: E402
 from digest.github import pick_github_trending  # noqa: E402
-from digest.signals import pick_signals  # noqa: E402
+from digest.signals import SIGNALS_TOP_N, pick_signals  # noqa: E402
 from digest.topics import generate_topics  # noqa: E402
 from digest.evidence import build_evidence_cards, evidence_notice  # noqa: E402
 from digest.events import save_active_events_overview, save_event_archive, update_event_archive  # noqa: E402
 from digest.weekly import build_weekly_review, save_weekly_review  # noqa: E402
-from digest.quality import strip_internal_article_ids, validate_main_digest_evidence  # noqa: E402
+from digest.quality import (  # noqa: E402
+    parse_main_items,
+    strip_internal_article_ids,
+    validate_digest_layout_contract,
+    validate_main_digest_evidence,
+)
 from digest.storage import (  # noqa: E402
     save_evidence_sidecar,
     save_quality_report,
@@ -155,6 +164,9 @@ def _prepend_selection_table(summary: str, articles: list[dict]) -> str:
         reason = a.get("ai_reason", "")
         rows.append(f"| {i} | {score} | {title} | {reason} |")
     table = "\n".join(rows) + "\n"
+    log.info("今日选稿决策\n%s", table)
+    if not SELECTION_TABLE_IN_BODY:
+        return summary
 
     # 尝试插在「今日导语」段落之后（找第一个 ## 标题之前）
     first_section = summary.find("\n## ")
@@ -164,34 +176,29 @@ def _prepend_selection_table(summary: str, articles: list[dict]) -> str:
 
 
 def _prepend_one_minute(summary: str, articles: list[dict]) -> str:
-    """Put the three most important changes before the long-form digest."""
-    picked = sorted(articles, key=lambda article: article.get("ai_score", article.get("score", 0)), reverse=True)[:3]
-    if not picked:
+    """用已成稿的三条核心事实补齐缺失的手机首屏总览。"""
+    if OVERVIEW_HEADING in summary.splitlines():
         return summary
-    lines = ["## ⏱️ 1 分钟先读", ""]
-    for index, article in enumerate(picked, 1):
-        article_id = re.escape(article.get("article_id", ""))
-        section_match = re.search(
-            rf"<!-- article_id:{article_id} -->(.*?)(?=<!-- article_id:|\n## |\Z)",
-            summary,
-            flags=re.S,
-        )
-        section = section_match.group(1) if section_match else ""
-        title_match = re.search(r"\*\*(.*?)\*\*", section, flags=re.S)
-        title = title_match.group(1).strip() if title_match else (article.get("zh") or article.get("title", ""))
-        fact_match = re.search(r"【核心事实】\*\*：?\s*(.*?)(?=\n- \*\*【|\n> |\Z)", section, flags=re.S)
-        event = article.get("event", {})
-        new_fact = fact_match.group(1).strip() if fact_match else article.get("title", "")
-        observation = "；".join(event.get("open_questions", []) or ["后续是否出现可验证进展"])
-        label = "持续事件进展" if event.get("is_update") else "今日新主线"
-        lines.extend([
-            f"### {index}. {title}",
-            f"- **今天新增**：{new_fact}",
-            f"- **为什么重要**：{article.get('ai_reason') or label}",
-            f"- **接下来观察**：{observation}",
-            "",
-        ])
-    return "\n".join(lines) + summary
+
+    by_id = {item["article_id"]: item["content"] for item in parse_main_items(summary)}
+    ranked = sorted(articles, key=lambda article: article.get("ai_score", article.get("score", 0)), reverse=True)
+    lines = []
+    for article in ranked:
+        item = by_id.get(article.get("article_id"), "")
+        if not item:
+            continue
+        title = re.search(r"(?m)^\*\*(.+?)\*\*$", item)
+        fact = re.search(r"(?m)^- \*\*【核心事实】\*\*[：:]\s*(.+)$", item)
+        brief = item[title.end():].strip().split("\n", 1)[0] if title else ""
+        text = fact.group(1) if fact else brief
+        if text and not text.startswith(">"):
+            sentence = re.split(r"(?<=[。！？])", text, maxsplit=1)[0].rstrip("。！？.!?")
+            lines.append(sentence + "。")
+        if len(lines) == 3:
+            break
+    if not lines:
+        return summary
+    return f"{OVERVIEW_HEADING}\n\n{''.join(lines)}\n\n🟡 谨慎观望\n\n{summary}"
 
 
 def _insert_evidence_notices(summary: str, articles: list[dict]) -> str:
@@ -223,110 +230,77 @@ def run_weekly() -> None:
     print(summary)
 
 
+def _insert_before_editorial(summary: str, section: str) -> str:
+    if not section:
+        return summary
+    for marker in (EDITORIAL_HEADING, "『编辑手记", "```自我审计", "## 编辑手记"):
+        index = summary.find(marker)
+        if index != -1:
+            return f"{summary[:index].rstrip()}\n\n{section.strip()}\n\n{summary[index:]}"
+    return f"{summary.rstrip()}\n\n{section.strip()}"
+
+
+def _card_line(text: str | None) -> str:
+    return " ".join((text or "").split())
+
+
 def _insert_gap_section(summary: str, gaps: list[dict]) -> str:
-    """在简报末尾（编辑手记前）插入 💡 信息差侦察板块。gaps 为空则跳过。"""
     if not gaps:
         return summary
-
-    lines = ["\n## 💡 信息差侦察 · 今日认知增量\n"]
-    for i, g in enumerate(gaps, 1):
-        lines.append(f"### {i}. {g.get('title', '')}")
-        if g.get("why_valuable"):
-            lines.append(f"**为何有价值**：{g['why_valuable']}")
-        if g.get("why_underreported"):
-            lines.append(f"**为何被低估**：{g['why_underreported']}")
-        if g.get("url"):
-            lines.append(f"🔗 {g['url']}")
-        lines.append("")
-    section = "\n".join(lines)
-
-    # 插在「编辑手记」或「自我审计」之前，找不到就追加末尾
-    for marker in ["『编辑手记", "```自我审计", "## 编辑手记"]:
-        idx = summary.find(marker)
-        if idx != -1:
-            return summary[:idx] + section + "\n" + summary[idx:]
-    return summary + section
+    cards = []
+    for index, gap in enumerate(gaps[:SCOUT_FINDINGS], 1):
+        title = _card_line(gap.get("title"))
+        why = _card_line(gap.get("why_valuable"))
+        underreported = _card_line(gap.get("why_underreported"))
+        detail = " ".join(filter(None, (why, underreported)))
+        hook = f" — {detail}" if detail else ""
+        url = f"\n🔗 {gap['url']}" if gap.get("url") else ""
+        cards.append(f"**{index}. {title}**{hook}{url}")
+    return _insert_before_editorial(summary, "\n\n".join(["## 💡 信息差侦察", *cards]))
 
 
 def _insert_bio_section(summary: str, bio: dict | None) -> str:
-    """在简报末尾（编辑手记前）插入 🧬 生物前沿板块（每期 1 条）。bio 为 None 则跳过。"""
     if not bio:
         return summary
-
-    lines = ["\n## 🧬 生物前沿 · 今日一则\n", f"### {bio.get('title', '')}"]
-    if bio.get("summary_zh"):
-        lines.append(f"**一句话**：{bio['summary_zh']}")
-    if bio.get("source"):
-        src = bio["source"]
-        url = bio.get("url", "")
-        lines.append(f"> 📰 来源：{src}（{url}）" if url else f"> 📰 来源：{src}")
-    lines.append("")
-    section = "\n".join(lines)
-
-    for marker in ["『编辑手记", "```自我审计", "## 编辑手记"]:
-        idx = summary.find(marker)
-        if idx != -1:
-            return summary[:idx] + section + "\n" + summary[idx:]
-    return summary + section
+    title = _card_line(bio.get("title"))
+    detail = _card_line(bio.get("summary_zh"))
+    publisher = _card_line(bio.get("source")) or "未知来源"
+    url = bio.get("url")
+    source = f"{publisher}（{url}）" if url else publisher
+    hook = f" — {detail}" if detail else ""
+    return _insert_before_editorial(summary, f"## 🧬 生物前沿\n\n**{title}**{hook}\n> 📰 来源：{source}")
 
 
 def _insert_github_section(summary: str, repos: list[dict] | None) -> str:
-    """在简报末尾（编辑手记前）插入 🔥 GitHub 热榜板块。repos 为空/None 则跳过。"""
     if not repos:
         return summary
-
-    lines = [f"\n## 🔥 GitHub 热榜 · 今日 {len(repos)} 选\n"]
-    for i, r in enumerate(repos, 1):
-        # 星数格式化：≥1000 显示 12.3k
-        stars = r.get("stargazers_count", 0)
-        if stars >= 1000:
-            stars_str = f"{stars / 1000:.1f}k"
-        else:
-            stars_str = str(stars)
-
-        # 语言标签
-        lang = r.get("language", "")
-        lang_part = f" · {lang}" if lang else ""
-
-        # 角标
-        kind = r.get("kind", "rising")
-        badge = "🚀新晋" if kind == "rising" else "🏛️老牌"
-
-        lines.append(f"### {i}. {r['full_name']}  ⭐ {stars_str}{lang_part}  {badge}")
-        lines.append(r.get("description_zh", ""))
-        lines.append(f"🔗 {r.get('url', '')}")
-        lines.append("")
-    section = "\n".join(lines)
-
-    for marker in ["『编辑手记", "```自我审计", "## 编辑手记"]:
-        idx = summary.find(marker)
-        if idx != -1:
-            return summary[:idx] + section + "\n" + summary[idx:]
-    return summary + section
+    cards = []
+    for index, repo in enumerate(repos, 1):
+        stars = repo.get("stargazers_count", 0)
+        stars_label = f"{stars / 1000:.1f}k" if stars >= 1000 else str(stars)
+        lang = f" · {repo['language']}" if repo.get("language") else ""
+        badge = "🚀新晋" if repo.get("kind", "rising") == "rising" else "🏛️老牌"
+        detail = _card_line(repo.get("description_zh"))
+        hook = f" — {detail}" if detail else ""
+        url = repo.get("url") or repo.get("html_url", "")
+        cards.append(f"**{index}. {repo['full_name']}** ⭐ {stars_label}{lang} {badge}{hook}\n🔗 {url}")
+    heading = f"## 🔥 GitHub 热榜 · 今日 {len(cards)} 选"
+    return _insert_before_editorial(summary, "\n\n".join([heading, *cards]))
 
 
 def _insert_signals_section(summary: str, signals: list[dict] | None) -> str:
-    """在简报末尾（编辑手记前）插入 📡 信号监测板块。signals 为空/None 则跳过。"""
     if not signals:
         return summary
-
-    lines = ["\n## 📡 信号监测 · 今日工具/玩法\n"]
-    for i, s in enumerate(signals, 1):
-        lines.append(f"### {i}. {s.get('title', '')}")
-        if s.get("summary_zh"):
-            lines.append(f"**一句话**：{s['summary_zh']}")
-        if s.get("url"):
-            lines.append(f"🔗 {s['url']}")
-        if s.get("source"):
-            lines.append(f"> 📡 来源：{s['source']}")
-        lines.append("")
-    section = "\n".join(lines)
-
-    for marker in ["『编辑手记", "```自我审计", "## 编辑手记"]:
-        idx = summary.find(marker)
-        if idx != -1:
-            return summary[:idx] + section + "\n" + summary[idx:]
-    return summary + section
+    cards = []
+    for index, signal in enumerate(signals[:SIGNALS_TOP_N], 1):
+        title = _card_line(signal.get("title"))
+        detail = _card_line(signal.get("summary_zh"))
+        publisher = _card_line(signal.get("source"))
+        hook = f" — {detail}" if detail else ""
+        source = f"（{publisher}）" if publisher else ""
+        url = f"\n🔗 {signal['url']}" if signal.get("url") else ""
+        cards.append(f"**{index}. {title}**{hook}{source}{url}")
+    return _insert_before_editorial(summary, "\n\n".join(["## 📡 信号监测", *cards]))
 
 
 # ═══════════════════════════════════════════════════
@@ -372,6 +346,7 @@ def main() -> None:
         articles = triage_with_deepseek(articles)
         log.info(f"triage 后保留 {len(articles)} 条")
         ensure_main_news_coverage(articles)
+        assign_article_tiers(articles)
 
         log.info("🔍 信息差侦察兵启动（scout）...")
         gaps = scout_for_gaps()
@@ -419,7 +394,7 @@ def main() -> None:
         summary = refine_digest(summary, quality_report=quality_report, evidence_cards=evidence_cards)
 
         # ── #4-A 信息密度地板（观察期：只记日志摸阈值，暂不改稿）──
-        thin = density_floor(split_items(summary))
+        thin = density_floor([item for item in split_items(summary) if item["title"].startswith("🔥")])
         if thin:
             log.info(f"密度地板：{len(thin)} 条点评偏薄 → {thin}")
 
@@ -427,26 +402,28 @@ def main() -> None:
         news_titles = [a["title"] for a in articles]
         gaps, bio = dedup_secondary(news_titles, gaps, bio)
 
-        # ── 插入选稿决策表 ──
-        summary = _prepend_selection_table(summary, articles)
         summary = _prepend_one_minute(summary, articles)
-        # ── 插入信息差板块 ──
+        summary = _prepend_selection_table(summary, articles)
         summary = _insert_gap_section(summary, gaps)
-        # ── 插入生物前沿板块（每期 1 条）──
         summary = _insert_bio_section(summary, bio)
-        # ── 插入 GitHub 热榜板块（每期 5 条）──
         summary = _insert_github_section(summary, repos)
-        # ── 插入信号监测板块（每期 3 条）──
         summary = _insert_signals_section(summary, signals)
-        # ── 追加自媒体选题 ──
-        summary += generate_topics(articles, gaps)
+        summary = _insert_before_editorial(summary, generate_topics(articles, gaps))
         summary = _insert_evidence_notices(summary, articles)
-
-        # ── 去除 AI 自我审计块（内部自检用，读者无需看到）──
         summary = strip_audit_block(summary)
 
-        # ── 在最终成稿上重新生成质量报告用于持久化 ──
         final_quality_report = validate_main_digest_evidence(summary, evidence_cards)
+        layout = validate_digest_layout_contract(summary, articles)
+        final_quality_report["layout_contract"] = layout
+        checks = (
+            "no_placeholder_url", "all_sources_have_http_url", "no_empty_section_filler",
+            "no_duplicate_section_headers", "within_serverchan_single_chunk", "within_target_budget",
+            "within_mobile_goal",
+        )
+        warnings = [check for check in checks if not layout[check]]
+        log.info("成稿版式：%d 字（汉字 %d） / %d UTF-8 字节，契约告警：%s",
+                 layout["chars"], layout["chinese_chars"], layout["utf8_bytes"],
+                 "、".join(warnings) or "无")
 
         # article_id is an internal validation marker and must never reach readers.
         summary = strip_internal_article_ids(summary)
