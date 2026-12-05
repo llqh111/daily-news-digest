@@ -43,6 +43,33 @@ def test_handoff_rejects_unknown_or_untraceable_item(tmp_path):
         create_handoff(tmp_path, "daily:a1")
 
 
+def test_handoff_can_read_the_youtube_review_artifact(tmp_path):
+    artifact = tmp_path / "youtube-latest.json"
+    artifact.write_text(
+        json.dumps(
+            {
+                "date": "2026-07-22",
+                "items": [
+                    {
+                        "article_id": "radar:youtube:abc",
+                        "title": "Worth studying",
+                        "url": "https://example.com/video",
+                        "evidence_path": "D:/review/youtube/abc.md",
+                    }
+                ],
+            }
+        ),
+        encoding="utf-8",
+    )
+
+    output = create_handoff(tmp_path, "radar:youtube:abc", source_artifact=artifact)
+    payload = json.loads(output.read_text(encoding="utf-8"))
+
+    assert payload["source_item"]["title"] == "Worth studying"
+    assert payload["status"] == "pending"
+    assert not (tmp_path / "01_raw").exists()
+
+
 def test_existing_v1_handoff_is_upgraded_without_duplication(tmp_path):
     _bundle(tmp_path, [{"article_id": "daily:a1", "title": "AI", "url": "https://example.com/a", "evidence_path": "evidence.json"}])
     output = create_handoff(tmp_path, "daily:a1")

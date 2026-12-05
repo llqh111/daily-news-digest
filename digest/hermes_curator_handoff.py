@@ -15,8 +15,8 @@ class HandoffError(RuntimeError):
     """Raised when a requested intelligence item is not safe to hand off."""
 
 
-def _load_bundle(root: Path) -> dict[str, Any]:
-    path = root / "digests" / "hermes" / "ai-intelligence-latest.json"
+def _load_bundle(root: Path, source_artifact: Path | None = None) -> dict[str, Any]:
+    path = source_artifact or root / "digests" / "hermes" / "ai-intelligence-latest.json"
     try:
         payload = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError) as exc:
@@ -26,9 +26,16 @@ def _load_bundle(root: Path) -> dict[str, Any]:
     return payload
 
 
-def create_handoff(daily_root: Path, item_id: str, *, source_bot: str = "aisentinel", action: str = "curate") -> Path:
+def create_handoff(
+    daily_root: Path,
+    item_id: str,
+    *,
+    source_bot: str = "aisentinel",
+    action: str = "curate",
+    source_artifact: Path | None = None,
+) -> Path:
     """Create a preview artifact only; this function never writes to llm-wiki."""
-    bundle = _load_bundle(daily_root)
+    bundle = _load_bundle(daily_root, source_artifact)
     item = next((value for value in bundle["items"] if isinstance(value, dict) and value.get("article_id") == item_id), None)
     if item is None:
         raise HandoffError(f"Intelligence item not found: {item_id}")
@@ -176,6 +183,7 @@ def main() -> int:
     parser.add_argument("--wiki-root", type=Path, default=Path(r"D:\Documents\llm-wiki"))
     parser.add_argument("--knowledge-run")
     parser.add_argument("--entry-id")
+    parser.add_argument("--source-artifact", type=Path)
     args = parser.parse_args()
     try:
         if args.knowledge_run or args.entry_id:
@@ -188,7 +196,11 @@ def main() -> int:
                 args.entry_id,
             )
         elif args.item_id:
-            output = create_handoff(args.daily_root.resolve(), args.item_id)
+            output = create_handoff(
+                args.daily_root.resolve(),
+                args.item_id,
+                source_artifact=args.source_artifact.resolve() if args.source_artifact else None,
+            )
         else:
             parser.error("provide item_id or --knowledge-run with --entry-id")
     except HandoffError as exc:
