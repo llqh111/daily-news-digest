@@ -1,0 +1,1270 @@
+{
+  "schema_version": 1,
+  "source": "daily-news-digest",
+  "run_key": "2026-12-07-AM",
+  "date": "2026-12-07",
+  "session": "AM",
+  "delivered_at": "2026-12-07T07:33:58.106996+08:00",
+  "delivery_successful": true,
+  "exported_at": "2026-12-06T23:33:58.109025+00:00",
+  "quality": {
+    "schema_version": 2,
+    "total_items": 12,
+    "items_with_unsupported_numbers": 0,
+    "unsupported_ratio": 0.0,
+    "items_without_fulltext": 2,
+    "items_with_headline_only_numbers": 0,
+    "rewrite": {
+      "triggered": true,
+      "status": "complete",
+      "mode": "evidence_items",
+      "judge_status": "complete",
+      "judge_score": 6.0,
+      "judge_model": "deepseek-flash",
+      "items": [
+        {
+          "article_id": "a1_2ea50e04ba6628c60b6e6c48",
+          "status": "accepted"
+        },
+        {
+          "article_id": "a1_37fec03411768dccbe7673c7",
+          "status": "accepted"
+        },
+        {
+          "article_id": "a1_261b50a48b9f9e26e6b6f830",
+          "status": "source_fallback"
+        },
+        {
+          "article_id": "a1_dc3dc9cd3360099f92295974",
+          "status": "source_fallback"
+        },
+        {
+          "article_id": "a1_95ebb0284659b887665b3da8",
+          "status": "source_fallback"
+        },
+        {
+          "article_id": "a1_9d51fe8690f898535c960cac",
+          "status": "source_fallback"
+        }
+      ],
+      "unmapped_judge_issues": []
+    }
+  },
+  "items": [
+    {
+      "article_id": "a1_2ea50e04ba6628c60b6e6c48",
+      "title": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "publisher": "GitHub Trending",
+      "summary": "Chrome DevTools for coding agentshttps://developer.chrome.com/docs/devtools/agentsChrome DevTools for agents \n \nChrome DevTools for agents (chrome-devtools-mcp) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Protocol (MCP) server and as a CLI. Both give your AI coding assistant access to the full power of Chrome DevTools for reliable automation, in-depth debugging, and performance analysis. \nTo",
+      "category": "科技",
+      "published_at": "",
+      "why_relevant": "编程Agent接入DevTools",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Chrome DevTools for agents (chrome-devtools-mcp) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.091596+08:00",
+          "content_sha256": "6b847f3a0545178aba547f7b7e34136ff549d8989258486c8a7fcc6bc78dbc92",
+          "excerpt": "Chrome DevTools for agents (chrome-devtools-mcp) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser.",
+          "sentence_hash": "28cdd40e5495a79eca80b9084c355ac7dfeabfc53195c66e487d229b0d58016f",
+          "anchors": [
+            "dev",
+            "you",
+            "tool",
+            "tools",
+            "mcp",
+            "chrome"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "It is available as a Model-Context-Protocol (MCP) server and as a CLI.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.091631+08:00",
+          "content_sha256": "6b847f3a0545178aba547f7b7e34136ff549d8989258486c8a7fcc6bc78dbc92",
+          "excerpt": "It is available as a Model-Context-Protocol (MCP) server and as a CLI.",
+          "sentence_hash": "18bb240c33fac30271e053b6f984689beb55e275107439865c699ae3c934ab64",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Both give your AI coding assistant access to the full power of Chrome DevTools for reliable automation, in-depth debugging, and performance analysis.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.091666+08:00",
+          "content_sha256": "6b847f3a0545178aba547f7b7e34136ff549d8989258486c8a7fcc6bc78dbc92",
+          "excerpt": "Both give your AI coding assistant access to the full power of Chrome DevTools for reliable automation, in-depth debugging, and performance analysis.",
+          "sentence_hash": "34f10c096beb065e966044101476b65cd8f2d149838e4e0feab6aac366e41d50",
+          "anchors": [
+            "performance",
+            "you",
+            "reliable"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Tool reference | CLI | Skills | Changelog | Contributing | Troubleshooting | Design Principles - Get performance insights: Uses Chrome DevTools to record traces and extract actionable performance insights.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.091701+08:00",
+          "content_sha256": "6b847f3a0545178aba547f7b7e34136ff549d8989258486c8a7fcc6bc78dbc92",
+          "excerpt": "Tool reference | CLI | Skills | Changelog | Contributing | Troubleshooting | Design Principles - Get performance insights: Uses Chrome DevTools to record traces and extract actionable performance insights.",
+          "sentence_hash": "e9018c02596830a93ba9f8d1223a1bfb7ef42f8d14f82c62c5525557e4d330e6",
+          "anchors": [
+            "performance",
+            "ci"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Uses puppeteer to automate actions in Chrome and automatically wait for action results.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.091737+08:00",
+          "content_sha256": "6b847f3a0545178aba547f7b7e34136ff549d8989258486c8a7fcc6bc78dbc92",
+          "excerpt": "Uses puppeteer to automate actions in Chrome and automatically wait for action results.",
+          "sentence_hash": "dd3f72809ce92686c891b59da4a4e41c6ba3b96988b92e7f0462db3c043a2a0d",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "chrome-devtools-mcp exposes content of the browser instance to the MCP clients allowing them to inspect, debug, and modify any data in the browser or DevTools.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.091767+08:00",
+          "content_sha256": "6b847f3a0545178aba547f7b7e34136ff549d8989258486c8a7fcc6bc78dbc92",
+          "excerpt": "chrome-devtools-mcp exposes content of the browser instance to the MCP clients allowing them to inspect, debug, and modify any data in the browser or DevTools.",
+          "sentence_hash": "4efaf84a4f8743b9f1f9d69b4559e256ad6feba7ebe4d6e5170d2bee436590f4",
+          "anchors": [
+            "cli",
+            "dev",
+            "data",
+            "tool",
+            "tools",
+            "mcp",
+            "chrome"
+          ]
+        }
+      ],
+      "entities": [
+        "advanced",
+        "tool",
+        "google chrome",
+        "troubleshooting",
+        "claude",
+        "other chromium",
+        "both",
+        "protocol",
+        "extended stable chrome",
+        "collection",
+        "google privacy policy",
+        "changelog",
+        "analyze",
+        "data",
+        "you",
+        "servers",
+        "tools",
+        "performance",
+        "use",
+        "cursor",
+        "ci",
+        "chrome\nuser experience report",
+        "get",
+        "google",
+        "opting",
+        "api",
+        "google cr",
+        "add",
+        "uses",
+        "ai",
+        "avoid",
+        "context",
+        "design principles",
+        "skills",
+        "uses chrome dev",
+        "model",
+        "mcp",
+        "copilot",
+        "chrome",
+        "antigravity",
+        "cli",
+        "dev",
+        "chrome dev",
+        "contributing",
+        "reliable",
+        "testing"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 46
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_37fec03411768dccbe7673c7",
+      "title": "Hamas military chief killed in overnight Gaza strike",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC World",
+      "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "category": "国际",
+      "published_at": "2026-12-06T12:17:02+00:00",
+      "why_relevant": "哈马斯军事首领被击毙",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Six people in total died in the strike on an apartment building where Sabih was killed, according to Gaza's Hamas-run health ministry.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.094359+08:00",
+          "content_sha256": "25c60cdf2d01e12b9c98e1a0b35e0f1986fbe84f44272d2ed9328c2fa3f2f2ae",
+          "excerpt": "Six people in total died in the strike on an apartment building where Sabih was killed, according to Gaza's Hamas-run health ministry.",
+          "sentence_hash": "071a44437ba7895317fbbab9d6159a2313b78a80c2a4a3a4fd42d79b2fc00b09",
+          "anchors": [
+            "din"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The IDF said that prior to the strike, \"measures were taken to mitigate harm to civilians, including the use of precision munitions and aerial surveillance\".",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.094402+08:00",
+          "content_sha256": "25c60cdf2d01e12b9c98e1a0b35e0f1986fbe84f44272d2ed9328c2fa3f2f2ae",
+          "excerpt": "The IDF said that prior to the strike, \"measures were taken to mitigate harm to civilians, including the use of precision munitions and aerial surveillance\".",
+          "sentence_hash": "323c3bbac8b39ed5ac76cde44d828dfbe5f4dd72a383ccd9692d87d54c3f03e4",
+          "anchors": [
+            "din"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Sabih is the fifth commander to lead Hamas's military wing since the start of the Gaza war in October 2023.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.094445+08:00",
+          "content_sha256": "25c60cdf2d01e12b9c98e1a0b35e0f1986fbe84f44272d2ed9328c2fa3f2f2ae",
+          "excerpt": "Sabih is the fifth commander to lead Hamas's military wing since the start of the Gaza war in October 2023.",
+          "sentence_hash": "8433d4d22cf93467193810080282cb3ec21d59e131be7b93d0262b51b58d9478",
+          "anchors": [
+            "since",
+            "October 20"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "The IDF statement added: \"This is the offensive policy of our government, and we will continue to implement it with full determination until Hamas is no longer in Gaza - and Gaza is free of any threat.\" It added that Sabih had held several key Hamas positions, including head of i",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.094501+08:00",
+          "content_sha256": "25c60cdf2d01e12b9c98e1a0b35e0f1986fbe84f44272d2ed9328c2fa3f2f2ae",
+          "excerpt": "The IDF statement added: \"This is the offensive policy of our government, and we will continue to implement it with full determination until Hamas is no longer in Gaza - and Gaza is free of any threat.\" It added that Sabih had held several key Hamas positions, including head of i",
+          "sentence_hash": "a41962eaf1c95d759fb6072008225d4969aee511f330e1b25fe00b227517ed22",
+          "anchors": [
+            "din"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "The Hamas-run health ministry said 12 people were injured in the strike.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.094528+08:00",
+          "content_sha256": "25c60cdf2d01e12b9c98e1a0b35e0f1986fbe84f44272d2ed9328c2fa3f2f2ae",
+          "excerpt": "The Hamas-run health ministry said 12 people were injured in the strike.",
+          "sentence_hash": "92d073c4f45c04751dc27b626d25712fc7a6b1de0c7de9f90a8353f27f322a00",
+          "anchors": [
+            "12 people"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "A Hamas spokesperson, Basem Naim, confirmed the news of Sabih's death, writing on Telegram: \"This is a profound loss.\" He added: \"As for our enemy: You have succeeded in killing the leaders, but you will not succeed in breaking our will.\" The Gaza war was triggered by the Hamas-l",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.094595+08:00",
+          "content_sha256": "25c60cdf2d01e12b9c98e1a0b35e0f1986fbe84f44272d2ed9328c2fa3f2f2ae",
+          "excerpt": "A Hamas spokesperson, Basem Naim, confirmed the news of Sabih's death, writing on Telegram: \"This is a profound loss.\" He added: \"As for our enemy: You have succeeded in killing the leaders, but you will not succeed in breaking our will.\" The Gaza war was triggered by the Hamas-l",
+          "sentence_hash": "706bf77b5e6e3c1b8085313ac6c5e36eac5ee17cc35b6bf046d2c76c963f421b",
+          "anchors": [
+            "October 20",
+            "you",
+            "1,200 people"
+          ]
+        }
+      ],
+      "entities": [
+        "nafez sabih",
+        "israel",
+        "prime minister benjamin netanyahu",
+        "odeh",
+        "footage",
+        "haddad",
+        "gaza city",
+        "gaza",
+        "katz",
+        "related",
+        "idf",
+        "november",
+        "defence minister israel katz",
+        "you",
+        "the gaza",
+        "hamas",
+        "din",
+        "october",
+        "six",
+        "sabih",
+        "israel defense forces",
+        "reports",
+        "published\nisrael",
+        "sunday",
+        "since",
+        "mohammed odeh",
+        "published",
+        "gaza strip",
+        "israeli",
+        "izz",
+        "basem naim",
+        "telegram",
+        "the hamas",
+        "netanyahu",
+        "shin bet"
+      ],
+      "numbers": [
+        "74,800 people",
+        "1,200 people",
+        "12 people"
+      ],
+      "dates": [
+        "October 20"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 39
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_261b50a48b9f9e26e6b6f830",
+      "title": "Responding to G20 snub, Zelensky expresses doubt over Trump’s stance on Putin",
+      "url": "https://www.scmp.com/news/world/europe/article/3377045/responding-g20-snub-zelensky-expresses-doubt-over-trumps-stance-putin",
+      "publisher": "SCMP",
+      "summary": "Ukrainian President Volodymyr Zelensky confirmed that he had not been invited to the G20 summit in the United States and wondered out loud whether it was Donald Trump or Vladimir Putin who was calling the shots.\nZelensky’s comments, made in an interview published on Sunday, risk further angering Trump, with whom he has long had a fraught relationship, as US envoys seek to broker peace talks with Russia, which invaded Ukraine in 2022.\n“Who is [the] boss in the room? Putin or Trump?” Zelensky said",
+      "category": "国际",
+      "published_at": "2026-12-06T21:30:07+00:00",
+      "why_relevant": "泽连斯基未获G20邀请",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Zelensky’s comments, made in an interview published on Sunday, risk further angering Trump, with whom he has long had a fraught relationship, as US envoys seek to broker peace talks with Russia, which invaded Ukraine in 2022.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.095600+08:00",
+          "content_sha256": "5928ade5b954dbfc6bc445fa00634eb9d1fb5ab8948a0da5891bec1f07664294",
+          "excerpt": "Zelensky’s comments, made in an interview published on Sunday, risk further angering Trump, with whom he has long had a fraught relationship, as US envoys seek to broker peace talks with Russia, which invaded Ukraine in 2022.",
+          "sentence_hash": "9cf76b0615c6694ee6e7b8721ee78eda91ca8c1b92957e4df05fb75187bbdfd5",
+          "anchors": [
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "united states",
+        "sunday",
+        "ukrainian president volodymyr zelensky",
+        "president trump",
+        "russia",
+        "trump",
+        "putin\nthe ukrainian",
+        "china",
+        "putin",
+        "newsmax",
+        "ukraine",
+        "vladimir putin",
+        "responding",
+        "us",
+        "miami",
+        "zelensky",
+        "donald trump"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 1,
+        "anchor_count": 17
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_dc3dc9cd3360099f92295974",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "publisher": "OpenAI 博客",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "category": "科技",
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "why_relevant": "后量子密码迁移强信号",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.097344+08:00",
+          "content_sha256": "036e8882a119213b88d54c3a072b84fc391bab0abec5a0309ad0badfb412c476",
+          "excerpt": "We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly.",
+          "sentence_hash": "8562e150642165a13b5240989ac1a8f3b2f52353f3c6d103633ef11c77591999",
+          "anchors": [
+            "these"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The government referred to these discoveries in its December 2 announcement(opens in a new window).",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.097369+08:00",
+          "content_sha256": "036e8882a119213b88d54c3a072b84fc391bab0abec5a0309ad0badfb412c476",
+          "excerpt": "The government referred to these discoveries in its December 2 announcement(opens in a new window).",
+          "sentence_hash": "bd0aee8150d14fde64eb32690023c9a7c9700f88b7e33fdab2a819bf06acfb2a",
+          "anchors": [
+            "December 2",
+            "these",
+            "open"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "We strongly support the government’s call(opens in a new window) to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.097402+08:00",
+          "content_sha256": "036e8882a119213b88d54c3a072b84fc391bab0abec5a0309ad0badfb412c476",
+          "excerpt": "We strongly support the government’s call(opens in a new window) to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses.",
+          "sentence_hash": "99f7dba9d0c5996c71edd2cc88b84b2aa40c60bbbf8c9e99981ce93d421ae322",
+          "anchors": [
+            "open"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography(opens in a new window).",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.097442+08:00",
+          "content_sha256": "036e8882a119213b88d54c3a072b84fc391bab0abec5a0309ad0badfb412c476",
+          "excerpt": "These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography(opens in a new window).",
+          "sentence_hash": "318f0576a38379782e514f2c2e67f04c7d171520302ba044e58e579f4df64c77",
+          "anchors": [
+            "open"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "We and everyone else can address these challenges by taking the steps the NSA has laid out.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.097466+08:00",
+          "content_sha256": "036e8882a119213b88d54c3a072b84fc391bab0abec5a0309ad0badfb412c476",
+          "excerpt": "We and everyone else can address these challenges by taking the steps the NSA has laid out.",
+          "sentence_hash": "0d3774107e98be8d8f3c7b2b12838b3b411d2d2f20cc2d06a97617a7ae664639",
+          "anchors": [
+            "these",
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.097498+08:00",
+          "content_sha256": "036e8882a119213b88d54c3a072b84fc391bab0abec5a0309ad0badfb412c476",
+          "excerpt": "We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act.",
+          "sentence_hash": "01fff5f8ece0439da370915adfbed28805afe60b36c01dc4489fc4a8d188058f",
+          "anchors": [
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "anthropic",
+        "these",
+        "ai",
+        "december",
+        "shafi goldwasser",
+        "turing award",
+        "us",
+        "joint",
+        "both",
+        "american",
+        "nist",
+        "open",
+        "nsa"
+      ],
+      "numbers": [],
+      "dates": [
+        "December 2"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 14
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_8490b06442c3d26e49d69e87",
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "publisher": "The Verge",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling [&#8230;]",
+      "category": "科技",
+      "published_at": "2026-12-06T19:11:59+00:00",
+      "why_relevant": "苹果或建AI Agent商店",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "But Gurman suggests that might not be enough to help the company catch up, calling it a “legacy approach to software.” He says the HomeView is a perfect example of how the company is failing to be forward-thinking enough: The HomeView would be considerably more interesting if it ",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.098709+08:00",
+          "content_sha256": "7039deccb3cb5f45964859b3612db1f1277533475f2502eda1f1e6f6bfae8a24",
+          "excerpt": "But Gurman suggests that might not be enough to help the company catch up, calling it a “legacy approach to software.” He says the HomeView is a perfect example of how the company is failing to be forward-thinking enough: The HomeView would be considerably more interesting if it ",
+          "sentence_hash": "c43cf50fd998f2b49ef23a4f60acc1bdea764c094374b6dc50992d5c64b2e642",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Instead, the HomeView’s operating system is a mashup of iOS, tvOS and CarPlay, complete with a home screen grid of apps, widgets and iPhone-like touch app interfaces.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.098744+08:00",
+          "content_sha256": "7039deccb3cb5f45964859b3612db1f1277533475f2502eda1f1e6f6bfae8a24",
+          "excerpt": "Instead, the HomeView’s operating system is a mashup of iOS, tvOS and CarPlay, complete with a home screen grid of apps, widgets and iPhone-like touch app interfaces.",
+          "sentence_hash": "9ca8c94688fef215dae10a01b943f257875b96d64a2d3d42c5ce280df0b0218b",
+          "anchors": [
+            "home"
+          ]
+        }
+      ],
+      "entities": [
+        "but",
+        "but gurman",
+        "home",
+        "ai",
+        "instead",
+        "apple",
+        "play",
+        "app store",
+        "siri",
+        "mark gurman",
+        "car",
+        "phone",
+        "there",
+        "view",
+        "the home",
+        "bloomberg"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 2,
+        "anchor_count": 16
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_9d51fe8690f898535c960cac",
+      "title": "NSA is weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+      "publisher": "CNBC",
+      "summary": "Alphabet's Google, ​OpenAI and Anthropic have already paused AI-powered cryptography research at the request of the NSA, Reuters reported.",
+      "category": "财经",
+      "published_at": "2026-12-06T22:50:16+00:00",
+      "why_relevant": "NSA拟限制AI密码学研究",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "As part of the effort, the NSA is considering a requirement that the spy agency get a first look at any significant findings in AI-backed code-breaking work, the sources said.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.100857+08:00",
+          "content_sha256": "ebadd283d60034de068e43fd8ae3ca1169c7885f47ceaf9ae0ee61fd52c07ef2",
+          "excerpt": "As part of the effort, the NSA is considering a requirement that the spy agency get a first look at any significant findings in AI-backed code-breaking work, the sources said.",
+          "sentence_hash": "e7906c7d26fad5bd9dd3480ec57a4d08ee3a826feb81babfc96b9d08cb6dbfc7",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Alphabet's Google, OpenAI and Anthropic have already paused AI-powered cryptography research at the request of the NSA, the sources said.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.100889+08:00",
+          "content_sha256": "ebadd283d60034de068e43fd8ae3ca1169c7885f47ceaf9ae0ee61fd52c07ef2",
+          "excerpt": "Alphabet's Google, OpenAI and Anthropic have already paused AI-powered cryptography research at the request of the NSA, the sources said.",
+          "sentence_hash": "0476a5a8cf2a1948833f68170bd7b48316d126692305648240eb733ae1c80ec7",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Google effectively brought its cryptography research to a standstill in November, the sources said.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.100910+08:00",
+          "content_sha256": "ebadd283d60034de068e43fd8ae3ca1169c7885f47ceaf9ae0ee61fd52c07ef2",
+          "excerpt": "Google effectively brought its cryptography research to a standstill in November, the sources said.",
+          "sentence_hash": "245baba1092b40683fe18000d7e8d31a9d6c0d2b1b7a71deba4829d856308451",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Anthropic has been in a holding pattern on such work since October, according to one of the sources.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.100931+08:00",
+          "content_sha256": "ebadd283d60034de068e43fd8ae3ca1169c7885f47ceaf9ae0ee61fd52c07ef2",
+          "excerpt": "Anthropic has been in a holding pattern on such work since October, according to one of the sources.",
+          "sentence_hash": "c599a61552a1032a1f2caf1571e7dcc00a353c674c4fb2f88ecda9c12f281b63",
+          "anchors": [
+            "such"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "The NSA has shared its proposed rules with AI companies, the sources said.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.100949+08:00",
+          "content_sha256": "ebadd283d60034de068e43fd8ae3ca1169c7885f47ceaf9ae0ee61fd52c07ef2",
+          "excerpt": "The NSA has shared its proposed rules with AI companies, the sources said.",
+          "sentence_hash": "d92f8079297571ce72d725ea14e0e26dc3e0c9ed65db06526753535a1a0db018",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Reuters could not ascertain how the NSA would enforce a security clearance requirement.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.100997+08:00",
+          "content_sha256": "ebadd283d60034de068e43fd8ae3ca1169c7885f47ceaf9ae0ee61fd52c07ef2",
+          "excerpt": "Reuters could not ascertain how the NSA would enforce a security clearance requirement.",
+          "sentence_hash": "758bbc767e9acad0840a00a3b311439cda3cfad8c09da230735e092caefa4021",
+          "anchors": [
+            "ai"
+          ]
+        }
+      ],
+      "entities": [
+        "reuters",
+        "anthropic",
+        "ai",
+        "the information",
+        "the new york times",
+        "national security agency",
+        "open",
+        "alphabet",
+        "november",
+        "monday",
+        "such",
+        "american",
+        "october",
+        "thursday",
+        "google",
+        "the commerce department",
+        "nsa"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 17
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_2f9049d4b137d9f9752d5cd5",
+      "title": "Washington the focus with Fed rate decision and shutdown threat",
+      "url": "https://www.ft.com/content/4e5fc38c-96dd-4c73-8b49-ce37cb3632ae?syn-25a6b1a6=1",
+      "publisher": "FT",
+      "summary": "US government shutdown threat, Nobel Prizes awarded, GDP updates",
+      "category": "财经",
+      "published_at": "2026-12-06T18:15:09+00:00",
+      "why_relevant": "美联储决议叠加停摆风险",
+      "relevance_score": 7.0,
+      "confirmed_facts": [],
+      "entities": [
+        "nobel prizes",
+        "us",
+        "gdp"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "正文未抓到",
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": false,
+        "has_multiple_sources": false,
+        "fact_count": 0,
+        "anchor_count": 3
+      },
+      "evidence_complete": false
+    },
+    {
+      "article_id": "a1_4782de1134f88b92a64942a7",
+      "title": "Houthi drone attack hits Al Faisaliah Tower in Riyadh’s central business district",
+      "url": "https://www.ft.com/content/9fdd9880-79af-4188-8a1c-52a2c353ea73?syn-25a6b1a6=1",
+      "publisher": "FT",
+      "summary": "Weapon fired by Iran-backed group strikes first skyscraper built in Saudi Arabian capital",
+      "category": "财经",
+      "published_at": "2026-12-06T17:57:45+00:00",
+      "why_relevant": "胡塞无人机袭利雅得高楼",
+      "relevance_score": 7.0,
+      "confirmed_facts": [],
+      "entities": [
+        "weapon",
+        "iran",
+        "saudi arabian"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "正文未抓到",
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": false,
+        "has_multiple_sources": true,
+        "fact_count": 0,
+        "anchor_count": 3
+      },
+      "evidence_complete": false
+    },
+    {
+      "article_id": "a1_00aec533171a5df39d6fe1f7",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC World",
+      "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+      "category": "国际",
+      "published_at": "2026-12-06T18:02:44+00:00",
+      "why_relevant": "美民主党参院领袖不再连任",
+      "relevance_score": 6.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028 - Published Democratic Senator Chuck Schumer has said he will not seek re-election in 2028 and that his \"journey of a lifetime\" in public service was drawing to a close.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.103395+08:00",
+          "content_sha256": "e4007e4e18b5d69d8db032777e486e2e77d0b7ea52d61d6550559854e6d8b7df",
+          "excerpt": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028 - Published Democratic Senator Chuck Schumer has said he will not seek re-election in 2028 and that his \"journey of a lifetime\" in public service was drawing to a close.",
+          "sentence_hash": "96380577693b3e9a838010c59929e541cab6125a0c8a8ba669b658ad0a360680",
+          "anchors": [
+            "his"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The decision means he will spend his final two years in Congress as the Senate's majority leader, a position he was re-elected to last Tuesday.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.103444+08:00",
+          "content_sha256": "e4007e4e18b5d69d8db032777e486e2e77d0b7ea52d61d6550559854e6d8b7df",
+          "excerpt": "The decision means he will spend his final two years in Congress as the Senate's majority leader, a position he was re-elected to last Tuesday.",
+          "sentence_hash": "763930168846447b31a0f91ee93afe1d9dd1bbbe9ad709451e2586d0a21d71b5",
+          "anchors": [
+            "last",
+            "his"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "He has served as leader of the Democrats in the US Senate for almost a decade and held off a challenge to his role after the midterm elections last month.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.103477+08:00",
+          "content_sha256": "e4007e4e18b5d69d8db032777e486e2e77d0b7ea52d61d6550559854e6d8b7df",
+          "excerpt": "He has served as leader of the Democrats in the US Senate for almost a decade and held off a challenge to his role after the midterm elections last month.",
+          "sentence_hash": "1442d918c687e3367d62808d479cb185de36a553e6f8a8b6418ae250553ba616",
+          "anchors": [
+            "last",
+            "his"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Schumer has faced questions about whether he could win another term in his home state of New York, as some Democrats demand a change in top leadership.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.103505+08:00",
+          "content_sha256": "e4007e4e18b5d69d8db032777e486e2e77d0b7ea52d61d6550559854e6d8b7df",
+          "excerpt": "Schumer has faced questions about whether he could win another term in his home state of New York, as some Democrats demand a change in top leadership.",
+          "sentence_hash": "0448974399e4c5adb70b5d56ec65f7d3b94ff6d97fed589e81ca8dfef3ac92da",
+          "anchors": [
+            "his"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "His departure will spark both a contest for his open seat in New York and a competition for who will next serve as the Senate's top Democrat.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.103532+08:00",
+          "content_sha256": "e4007e4e18b5d69d8db032777e486e2e77d0b7ea52d61d6550559854e6d8b7df",
+          "excerpt": "His departure will spark both a contest for his open seat in New York and a competition for who will next serve as the Senate's top Democrat.",
+          "sentence_hash": "6287c48267b12d6401cecb36e6b24361ae2e1c19aba5037b67231f081f136383",
+          "anchors": [
+            "his"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Schumer said on Sunday that he wanted to retire to focus on enjoying life with his family, but would wait until Republican President Donald Trump was out of office.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.103561+08:00",
+          "content_sha256": "e4007e4e18b5d69d8db032777e486e2e77d0b7ea52d61d6550559854e6d8b7df",
+          "excerpt": "Schumer said on Sunday that he wanted to retire to focus on enjoying life with his family, but would wait until Republican President Donald Trump was out of office.",
+          "sentence_hash": "6bb127fa6e06a4aad2aecfaa2156f082d7b8d10c7e411a6d99a992af7fa0bea3",
+          "anchors": [
+            "us",
+            "his"
+          ]
+        }
+      ],
+      "entities": [
+        "senate",
+        "january",
+        "schumer",
+        "senate democrats",
+        "president barack obama",
+        "democrats",
+        "related",
+        "here",
+        "new york democratic representative alexandria ocasio",
+        "november",
+        "last",
+        "american",
+        "the democrats",
+        "new york",
+        "americans",
+        "maga",
+        "cortez",
+        "sunday",
+        "democratic",
+        "published\ndemocratic senator chuck schumer",
+        "published",
+        "chuck schumer",
+        "new york governor kathy hochul",
+        "new yorker",
+        "congress",
+        "democratic senate",
+        "white house",
+        "democrat",
+        "passing",
+        "his",
+        "republican president donald trump",
+        "tuesday",
+        "house",
+        "us",
+        "house minority leader hakeem jeffries",
+        "sen",
+        "maryland senator chris van hollen"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 37
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_95ebb0284659b887665b3da8",
+      "title": "US military kills 2 ‘narco-terrorists’ in Caribbean boat strike",
+      "url": "https://www.scmp.com/news/world/americas/article/3377047/us-military-kills-2-narco-terrorists-caribbean-boat-strike",
+      "publisher": "SCMP",
+      "summary": "The US military said on Sunday it had killed two people it called “narco-terrorists” in a strike on a boat in the Caribbean.\nThe strike is the latest in a series of attacks on boats that the US military says are involved in drug-running, which rights groups and legal experts have said may amount to extrajudicial killings.\nUS Southern Command (SOUTHCOM) said the “go-fast vessel” was “operating along established narco-trafficking routes” and that “confirmed intelligence” linked it to drug...",
+      "category": "国际",
+      "published_at": "2026-12-06T22:53:08+00:00",
+      "why_relevant": "美军加勒比海打击船只",
+      "relevance_score": 6.0,
+      "confirmed_facts": [],
+      "entities": [
+        "min",
+        "us",
+        "caribbean",
+        "advertisement",
+        "sunday",
+        "southern command",
+        "listen\nthe"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 0,
+        "anchor_count": 7
+      },
+      "evidence_complete": false
+    },
+    {
+      "article_id": "a1_e7ee209d8334b857505f6851",
+      "title": "Gambian president wins third term in tight election",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC World",
+      "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
+      "category": "国际",
+      "published_at": "2026-12-06T18:53:33+00:00",
+      "why_relevant": "冈比亚总统赢得第三任期",
+      "relevance_score": 6.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Barrow garnered just 39.3% of the vote with Ousainu Darboe trailing on 34.5%, results from the Independent Election Commission show.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.106959+08:00",
+          "content_sha256": "c74750bb0a5400dce6d2ad83a09658928c36b37d055a694731aa51ba8fb9cd63",
+          "excerpt": "Barrow garnered just 39.3% of the vote with Ousainu Darboe trailing on 34.5%, results from the Independent Election Commission show.",
+          "sentence_hash": "00315d2734e98e91215cebcc44e94423030a031c143ef0858277ee3c800548b3",
+          "anchors": [
+            "34.5%",
+            "39.3%"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Turnout was nearly 70% among the Gambia's 1.1 million registered voters.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.106987+08:00",
+          "content_sha256": "c74750bb0a5400dce6d2ad83a09658928c36b37d055a694731aa51ba8fb9cd63",
+          "excerpt": "Turnout was nearly 70% among the Gambia's 1.1 million registered voters.",
+          "sentence_hash": "2fcad227cf4d2fafc0bc855421dc94750856c7ee6680d0410987bc7c8b961ac0",
+          "anchors": [
+            "1.1 million",
+            "70%",
+            "among"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "The cost of living, unreliable electricity supply and unemployment, especially among younger Gambians, were key issues during the campaign.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.107015+08:00",
+          "content_sha256": "c74750bb0a5400dce6d2ad83a09658928c36b37d055a694731aa51ba8fb9cd63",
+          "excerpt": "The cost of living, unreliable electricity supply and unemployment, especially among younger Gambians, were key issues during the campaign.",
+          "sentence_hash": "0f1884da5a57ece6de76af9845974599c21f7617bebf1426f4e5a3479fab6e08",
+          "anchors": [
+            "among"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "He served as Barrow's vice-president from 2018 to 2019, before Barrow fired him and formed a new party, the National People's Party.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.107075+08:00",
+          "content_sha256": "c74750bb0a5400dce6d2ad83a09658928c36b37d055a694731aa51ba8fb9cd63",
+          "excerpt": "He served as Barrow's vice-president from 2018 to 2019, before Barrow fired him and formed a new party, the National People's Party.",
+          "sentence_hash": "d8a0591ad78433f710da20d2ae4eab676f0ea973481339f679c569b9e42a5152",
+          "anchors": [
+            "party"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Darboe stood in Sunday's vote as the candidate for Barrow's former party, the United Democratic Party.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.107097+08:00",
+          "content_sha256": "c74750bb0a5400dce6d2ad83a09658928c36b37d055a694731aa51ba8fb9cd63",
+          "excerpt": "Darboe stood in Sunday's vote as the candidate for Barrow's former party, the United Democratic Party.",
+          "sentence_hash": "11af0b543c8b2c3f63353d4bf7cefc54ce76fdefda99ac180936f77296e7a6cd",
+          "anchors": [
+            "party"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Five other candidates had a combined vote share of 26.3% and won none of the Gambia's 53 constituencies.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.107120+08:00",
+          "content_sha256": "c74750bb0a5400dce6d2ad83a09658928c36b37d055a694731aa51ba8fb9cd63",
+          "excerpt": "Five other candidates had a combined vote share of 26.3% and won none of the Gambia's 53 constituencies.",
+          "sentence_hash": "e4bb7b1321498c1d04c532e78364375f90bb015c6674115048a14c4726c86bad",
+          "anchors": [
+            "26.3%"
+          ]
+        }
+      ],
+      "entities": [
+        "canary islands",
+        "the truth",
+        "polls",
+        "turnout",
+        "yahya jammeh",
+        "national people",
+        "party",
+        "among",
+        "british",
+        "jammeh",
+        "gambia",
+        "reconciliation",
+        "the gambia",
+        "equatorial guinea",
+        "ousainu darboe",
+        "saturday",
+        "gambian",
+        "gambians",
+        "published\ngambian president adama barrow",
+        "reuters",
+        "reparations commission",
+        "darboe",
+        "migration",
+        "sunday",
+        "deyda hydara",
+        "trrc",
+        "united democratic party",
+        "international organization",
+        "senegal",
+        "west african",
+        "barrow",
+        "independent election commission",
+        "five"
+      ],
+      "numbers": [
+        "26.3%",
+        "34.5%",
+        "39.3%",
+        "1.1 million",
+        "70%"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 38
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_d1f33cfb0e43e0de85967d9f",
+      "title": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "publisher": "GitHub Trending",
+      "summary": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.https://voicestudio.sh \n  VoiceStudio \n    \n AI voice studio. On your device. \n Clone, design, dub, dictate, transcribe and narrate in 646 languages. \n Runs on your laptop, desktop, servers, phone, tablets and more \n  Website · Download · Get started · Docs · VoiceStudio Pro · VoiceStudio Cloud  \n  \n  \n  🇬🇧 English · 🇨🇳 简体",
+      "category": "科技",
+      "published_at": "",
+      "why_relevant": "全本地开源语音克隆",
+      "relevance_score": 6.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Runs on your laptop, desktop, servers, phone, tablets and more Website · Download · Get started · Docs · VoiceStudio Pro · VoiceStudio Cloud 🇬🇧 English · 🇨🇳 简体中文 · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇷🇺 Русский · 🇸🇦 العربية · 🇩🇪 Deutsch · 🇪🇸 Español · 🇫🇷 Français · 🇮🇳 हिन्दी 🇮🇩 Bahasa Indonesia · ",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.109688+08:00",
+          "content_sha256": "9a8085cce520499e1f208d72423080a09bab5b7d97c797ffdb517be67fc4648f",
+          "excerpt": "Runs on your laptop, desktop, servers, phone, tablets and more Website · Download · Get started · Docs · VoiceStudio Pro · VoiceStudio Cloud 🇬🇧 English · 🇨🇳 简体中文 · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇷🇺 Русский · 🇸🇦 العربية · 🇩🇪 Deutsch · 🇪🇸 Español · 🇫🇷 Français · 🇮🇳 हिन्दी 🇮🇩 Bahasa Indonesia · ",
+          "sentence_hash": "d38fb26db1ab8d57e940dc4713a0bfe98439ebd65fe5824ef4c69a6a07db0f4f",
+          "anchors": [
+            "日本語",
+            "start",
+            "power",
+            "local",
+            "more",
+            "other",
+            "watch",
+            "get",
+            "简体中文",
+            "繁體中文",
+            "default",
+            "one"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Everything above is free, runs on your own hardware and needs no account.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.109730+08:00",
+          "content_sha256": "9a8085cce520499e1f208d72423080a09bab5b7d97c797ffdb517be67fc4648f",
+          "excerpt": "Everything above is free, runs on your own hardware and needs no account.",
+          "sentence_hash": "b949ec89318f50403d5b42d0012e9c3f4907db8f851f52de34f8955418eac605",
+          "anchors": [
+            "runs"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Experimental Windows ROCm setup supports selected RDNA 2 RX 6000 GPUs with targets gfx1030, gfx1031 or gfx1032; RX 6500 XT (gfx1034) is excluded.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.109769+08:00",
+          "content_sha256": "9a8085cce520499e1f208d72423080a09bab5b7d97c797ffdb517be67fc4648f",
+          "excerpt": "Experimental Windows ROCm setup supports selected RDNA 2 RX 6000 GPUs with targets gfx1030, gfx1031 or gfx1032; RX 6500 XT (gfx1034) is excluded.",
+          "sentence_hash": "47cf9f9dc0379254e78c620e7522064a6e59db6af1192bbeb54c923467c7b78b",
+          "anchors": [
+            "get"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "GPU transcription uses a CTranslate2 build with native gfx1031 kernels that this repository builds from upstream source and pins by hash, and setup checks actual GPU kernel execution.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.109806+08:00",
+          "content_sha256": "9a8085cce520499e1f208d72423080a09bab5b7d97c797ffdb517be67fc4648f",
+          "excerpt": "GPU transcription uses a CTranslate2 build with native gfx1031 kernels that this repository builds from upstream source and pins by hash, and setup checks actual GPU kernel execution.",
+          "sentence_hash": "9b4950225693c236db5dd1d6de21ebad1bfdf66e433d7c0e8eb7a7f2cd098f28",
+          "anchors": [
+            "native",
+            "ui"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "RX 6700 XT tests also cover native Torch speech generation and PyTorch Whisper.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.109830+08:00",
+          "content_sha256": "9a8085cce520499e1f208d72423080a09bab5b7d97c797ffdb517be67fc4648f",
+          "excerpt": "RX 6700 XT tests also cover native Torch speech generation and PyTorch Whisper.",
+          "sentence_hash": "de187c824af58518365a27a43fde706f9940098ee48eb44fe57e16dc5e2eb6be",
+          "anchors": [
+            "native"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "ROCm 10 faster-whisper uses a separate inference process to preserve safe CPU selection and fallback.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-07T07:32:01.109858+08:00",
+          "content_sha256": "9a8085cce520499e1f208d72423080a09bab5b7d97c797ffdb517be67fc4648f",
+          "excerpt": "ROCm 10 faster-whisper uses a separate inference process to preserve safe CPU selection and fallback.",
+          "sentence_hash": "4df92eeb1ce4bd1a3ce323417194e07dabb73fb62ae1a5070131e05b8653f736",
+          "anchors": [
+            "pro"
+          ]
+        }
+      ],
+      "entities": [
+        "translate",
+        "日本語",
+        "power",
+        "choose",
+        "hd",
+        "intel",
+        "experimental windows",
+        "fran",
+        "pro",
+        "cosy",
+        "native",
+        "english",
+        "deutsch",
+        "default",
+        "narrate",
+        "studio cloud",
+        "start",
+        "gpu",
+        "mps",
+        "studio",
+        "ui",
+        "performance",
+        "model manager",
+        "everything",
+        "nvidia",
+        "metal",
+        "stories",
+        "one",
+        "italiano",
+        "cpu",
+        "amd",
+        "nederlands",
+        "shell",
+        "vulkan",
+        "torch",
+        "apple silicon",
+        "other",
+        "note",
+        "espa",
+        "繁體中文",
+        "polski",
+        "portugu",
+        "website",
+        "stable",
+        "limited\nthe",
+        "connect",
+        "more",
+        "omni",
+        "watch",
+        "linux",
+        "homebrew",
+        "strategic",
+        "voice",
+        "gatekeeper",
+        "download",
+        "gguf",
+        "see",
+        "get",
+        "api",
+        "dictate",
+        "xt",
+        "intel mac",
+        "special",
+        "mcp",
+        "studio pro",
+        "简体中文",
+        "torch whisper",
+        "runs",
+        "local",
+        "dmg",
+        "bahasa indonesia",
+        "cloud",
+        "docs",
+        "demo",
+        "rdna",
+        "windows",
+        "rx"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 77
+      },
+      "evidence_complete": true
+    }
+  ]
+}

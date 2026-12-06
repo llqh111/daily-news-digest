@@ -1,0 +1,244 @@
+{
+  "schema_version": 2,
+  "total_items": 12,
+  "items_without_fulltext": 2,
+  "limited_evidence_ratio": 0.16666666666666666,
+  "items_with_headline_only_numbers": 0,
+  "number_check_counts": {
+    "extraction_miss": 1,
+    "supported": 6
+  },
+  "items_with_unsupported_numbers": 0,
+  "items_with_missing_evidence": 0,
+  "unmatched_evidence_ids": [],
+  "validation_complete": true,
+  "unsupported_ratio": 0.0,
+  "items": [
+    {
+      "article_id": "a1_2ea50e04ba6628c60b6e6c48",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_37fec03411768dccbe7673c7",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [
+        {
+          "text": "6 人",
+          "value": 6.0,
+          "unit": "people",
+          "status": "extraction_miss",
+          "evidence": [
+            {
+              "text": "Six people",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "12 人",
+          "value": 12.0,
+          "unit": "people",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "12 people",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        }
+      ],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_261b50a48b9f9e26e6b6f830",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_dc3dc9cd3360099f92295974",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_00aec533171a5df39d6fe1f7",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_95ebb0284659b887665b3da8",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_e7ee209d8334b857505f6851",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [
+        {
+          "text": "39.3%",
+          "value": 39.3,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "39.3%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "39.3%",
+          "value": 39.3,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "39.3%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "34.5%",
+          "value": 34.5,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "34.5%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "70%",
+          "value": 70.0,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "70%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "26.3%",
+          "value": 26.3,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "26.3%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        }
+      ],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_8490b06442c3d26e49d69e87",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_d1f33cfb0e43e0de85967d9f",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_9d51fe8690f898535c960cac",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_2f9049d4b137d9f9752d5cd5",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": false
+    },
+    {
+      "article_id": "a1_4782de1134f88b92a64942a7",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": false
+    }
+  ],
+  "rewrite": {
+    "triggered": true,
+    "status": "complete",
+    "mode": "evidence_items",
+    "judge_status": "complete",
+    "judge_score": 6.0,
+    "judge_model": "deepseek-flash",
+    "items": [
+      {
+        "article_id": "a1_2ea50e04ba6628c60b6e6c48",
+        "status": "accepted"
+      },
+      {
+        "article_id": "a1_37fec03411768dccbe7673c7",
+        "status": "accepted"
+      },
+      {
+        "article_id": "a1_261b50a48b9f9e26e6b6f830",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_dc3dc9cd3360099f92295974",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_95ebb0284659b887665b3da8",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_9d51fe8690f898535c960cac",
+        "status": "source_fallback"
+      }
+    ],
+    "unmapped_judge_issues": []
+  },
+  "layout_contract": {
+    "no_placeholder_url": true,
+    "all_sources_have_http_url": true,
+    "invalid_source_article_ids": [],
+    "no_empty_section_filler": true,
+    "no_duplicate_section_headers": true,
+    "chars": 6033,
+    "chinese_chars": 2102,
+    "utf8_bytes": 11104,
+    "within_chinese_char_goal": false,
+    "within_serverchan_single_chunk": true,
+    "within_target_budget": true,
+    "within_mobile_goal": true
+  }
+}

@@ -1,6 +1,73 @@
 # 活跃事件总览
 
-> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-06 07:33。
+> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-07 07:33。
+
+## debpalash/VoiceStudio
+- 状态：更新中；首见 2026-10-27；最近更新 2026-12-07
+- 最新事实：Runs on your laptop, desktop, servers, phone, tablets and more Website · Download · Get started · Docs · VoiceStudio Pro · VoiceStudio Cloud 🇬🇧 English · 🇨🇳 简体中文 · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇷🇺 Русский · 🇸🇦 العربية · 🇩🇪 Deutsch · 🇪🇸 Español · 🇫🇷 Français · 🇮🇳 हिन्दी 🇮🇩 Bahasa Indonesia · 
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261027_5e74a8519164`
+
+## ChromeDevTools/chrome-devtools-mcp
+- 状态：更新中；首见 2026-11-16；最近更新 2026-12-07
+- 最新事实：Chrome DevTools for agents (chrome-devtools-mcp) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261116_0527a641bf3b`
+
+## Hamas military chief killed in overnight Gaza strike
+- 状态：更新中；首见 2026-12-07；最近更新 2026-12-07
+- 最新事实：Six people in total died in the strike on an apartment building where Sabih was killed, according to Gaza's Hamas-run health ministry.
+- 事件 ID：`evt_20261207_336a1c8b4dd4`
+
+## Responding to G20 snub, Zelensky expresses doubt over Trump’s stance on Putin
+- 状态：更新中；首见 2026-12-07；最近更新 2026-12-07
+- 最新事实：Zelensky’s comments, made in an interview published on Sunday, risk further angering Trump, with whom he has long had a fraught relationship, as US envoys seek to broker peace talks with Russia, which invaded Ukraine in 2022.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261207_fa1a8ead55cb`
+
+## Joint statement from OpenAI and Anthropic on recent advances in cryptography
+- 状态：更新中；首见 2026-12-07；最近更新 2026-12-07
+- 最新事实：We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly.
+- 事件 ID：`evt_20261207_395f02a252b6`
+
+## Apple could build an App Store for AI agents
+- 状态：更新中；首见 2026-12-07；最近更新 2026-12-07
+- 最新事实：But Gurman suggests that might not be enough to help the company catch up, calling it a “legacy approach to software.” He says the HomeView is a perfect example of how the company is failing to be forward-thinking enough: The HomeView would be considerably more interesting if it 
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261207_ce5dfdc8c053`
+
+## NSA is weighing restrictions on AI-powered cryptography work
+- 状态：更新中；首见 2026-12-07；最近更新 2026-12-07
+- 最新事实：As part of the effort, the NSA is considering a requirement that the spy agency get a first look at any significant findings in AI-backed code-breaking work, the sources said.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261207_1d631e499fa7`
+
+## Washington the focus with Fed rate decision and shutdown threat
+- 状态：更新中；首见 2026-12-07；最近更新 2026-12-07
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261207_d903c3d67e04`
+
+## Houthi drone attack hits Al Faisaliah Tower in Riyadh’s central business district
+- 状态：更新中；首见 2026-12-07；最近更新 2026-12-07
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261207_2c9c55d9a9ad`
+
+## Democratic Senate leader Chuck Schumer will not seek re-election in 2028
+- 状态：更新中；首见 2026-12-07；最近更新 2026-12-07
+- 最新事实：Democratic Senate leader Chuck Schumer will not seek re-election in 2028 - Published Democratic Senator Chuck Schumer has said he will not seek re-election in 2028 and that his "journey of a lifetime" in public service was drawing to a close.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261207_d2770a126843`
+
+## US military kills 2 ‘narco-terrorists’ in Caribbean boat strike
+- 状态：更新中；首见 2026-12-07；最近更新 2026-12-07
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261207_320153a0f240`
+
+## Gambian president wins third term in tight election
+- 状态：更新中；首见 2026-12-07；最近更新 2026-12-07
+- 最新事实：Barrow garnered just 39.3% of the vote with Ousainu Darboe trailing on 34.5%, results from the Independent Election Commission show.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261207_929e11faeda5`
 
 ## elementalsouls/Claude-BugHunter
 - 状态：更新中；首见 2026-11-17；最近更新 2026-12-06
@@ -1304,12 +1371,6 @@
 - 仍待观察：缺少明确时间
 - 事件 ID：`evt_20261116_b3d26554d210`
 
-## ChromeDevTools/chrome-devtools-mcp
-- 状态：更新中；首见 2026-11-16；最近更新 2026-11-16
-- 最新事实：Chrome DevTools for agents (chrome-devtools-mcp) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261116_0527a641bf3b`
-
 ## Vulcan rocket fails, destroying 40 Amazon Leo satellites
 - 状态：更新中；首见 2026-11-16；最近更新 2026-11-16
 - 仍待观察：缺少明确时间
@@ -1994,77 +2055,4 @@
 - 最新事实：The African National Congress is on course to suffer a bruising defeat in South Africa’s local elections, with the once dominant party of Nelson Mandela falling to under a third of the vote nationally with more than 80% of ballots counted.
 - 仍待观察：缺少明确时间
 - 事件 ID：`evt_20261107_4637f7e62211`
-
-## Major tech stocks plunge as US midterms add to fears of AI slowdown
-- 状态：更新中；首见 2026-11-06；最近更新 2026-11-06
-- 最新事实：Major tech stocks plunge as US midterms add to fears of AI slowdown - Published Hundreds of billions of dollars in market value has been wiped from major tech firms in a stock market rout after the US midterm elections sparked concerns of a slowdown in AI development.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261106_c673809ee6f7`
-
-## garrytan/gstack
-- 状态：更新中；首见 2026-11-06；最近更新 2026-11-06
-- 最新事实：Reload to refresh your session.You signed out in another tab or window.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261106_cb7f745426d9`
-
-## Bitcion tumbles to $76,000 as collapsing AI trade drags stocks sharply lower
-- 状态：更新中；首见 2026-11-06；最近更新 2026-11-06
-- 最新事实：Bitcion tumbles to $76,000 as collapsing AI trade drags stocks sharply lower
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261106_4a6b1ec669ed`
-
-## Americans voted against Trump's Iran war. Gulf countries hope that means an end to the conflict
-- 状态：更新中；首见 2026-11-06；最近更新 2026-11-06
-- 最新事实：November 5, 2026 After his party's resounding defeat in the US midterm elections this week, President Donald Trump conceded that the war with Iran had likely played a part.
-- 事件 ID：`evt_20261106_4755fee4e15d`
-
-## Iran sent nuclear proposal to the US via Qatar, senior Iranian official tells Reuters
-- 状态：更新中；首见 2026-11-06；最近更新 2026-11-06
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261106_c9afa41ed9df`
-
-## Melania Trump calls for lasting Ukraine truce as she hosts Russian and Ukrainian officials
-- 状态：更新中；首见 2026-11-06；最近更新 2026-11-06
-- 最新事实：Melania Trump calls for lasting Ukraine truce as she hosts Russian and Ukrainian officials - Published US First Lady Melania Trump called for a "more enduring" ceasefire in Ukraine as she welcomed Russian and Ukrainian delegations at the White House following last week's truce in
-- 事件 ID：`evt_20261106_4424610864a9`
-
-## Google plans $17 billion Wyoming data center amid rising threats of curbs
-- 状态：更新中；首见 2026-11-06；最近更新 2026-11-06
-- 最新事实：Google plans $17 billion Wyoming data center amid rising threats of curbs&nbsp;&nbsp;Reuters
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261106_c39cc5d4071d`
-
-## Trump says he met Putin envoy Dmitriev
-- 状态：更新中；首见 2026-11-06；最近更新 2026-11-06
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261106_557605203e7b`
-
-## NVIDIA/auto-ontology
-- 状态：更新中；首见 2026-11-06；最近更新 2026-11-06
-- 最新事实：NVIDIA Auto Ontology is an open library that builds that layer from enterprise metadata, reconciles definitions across systems, and exposes it to any agent harness through MCP, CLI, and API.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261106_a2897aba5b31`
-
-## vercel-labs/agent-desktop
-- 状态：更新中；首见 2026-11-06；最近更新 2026-11-06
-- 最新事实：Computer use for AI agents: see and operate desktop apps on macOS, Windows, and Linux through the OS accessibility tree.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261106_129489b9c156`
-
-## OpenAI president Greg Brockman says company could be IPO ready in 2027
-- 状态：更新中；首见 2026-11-06；最近更新 2026-11-06
-- 最新事实：OpenAI co-founder and president Greg Brockman said the company would be ready for an IPO in 2027, noting that its enterprise revenue has been growing.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261106_0304620259d6`
-
-## Google could take stake in bitcoin miner TeraWulf’s $19 billion AI project if Anthropic defaults
-- 状态：更新中；首见 2026-11-06；最近更新 2026-11-06
-- 最新事实：Google could take stake in bitcoin miner TeraWulf’s $19 billion AI project if Anthropic defaults
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261106_45dcf12c47d6`
-
-## Stock futures fall after Nasdaq slips into correction; traders await big payrolls report: Live updates
-- 状态：更新中；首见 2026-11-06；最近更新 2026-11-06
-- 最新事实：Stock futures fell Thursday evening after a punishing sell-off in artificial intelligence stocks that sent the Nasdaq into correction territory.
-- 事件 ID：`evt_20261106_8258566ec525`
 
