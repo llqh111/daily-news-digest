@@ -1,6 +1,76 @@
 # 活跃事件总览
 
-> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-07 07:33。
+> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-08 07:34。
+
+## Trump threatens Ukraine aid, military shift over budget row with Democrats
+- 状态：更新中；首见 2026-12-08；最近更新 2026-12-08
+- 最新事实：United States President Donald Trump has threatened to drastically pull back the country’s international aid and military footprint if Democratic lawmakers block the passage of a new federal budget this week.
+- 事件 ID：`evt_20261208_3cf9e87a18ff`
+
+## From Shenzhen to Pyongyang, a test for East Asia’s uneasy peace
+- 状态：更新中；首见 2026-12-08；最近更新 2026-12-08
+- 最新事实：Advertisement Opinion From Shenzhen to Pyongyang, a test for East Asia’s uneasy peace The challenge is for the region’s major powers to keep their divergent interests from closing off other forms of cooperation 4-MIN READ4-MIN Listen Hao Nan is a Susan Strange Associate Fellow wi
+- 事件 ID：`evt_20261208_b04aa55fd68b`
+
+## Nvidia shares drop nearly 9% on earnings delay, reported Alice Huang probe
+- 状态：更新中；首见 2026-12-08；最近更新 2026-12-08
+- 最新事实：WASHINGTON -- Nvidia shares plunged as much as 8.8% on Monday after the chipmaker disclosed a delay in filing its third-quarter financial results, while a reported federal investigation into a woman who had an affair with CEO Jensen Huang added to the company's troubles.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261208_37d741cbb8c9`
+
+## Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up
+- 状态：更新中；首见 2026-12-08；最近更新 2026-12-08
+- 最新事实：While being grilled by lawmakers last week, Nvidia CEO Jensen Huang memorably explained that a hidden deal between his firm and the Chinese government wasn’t “a secret — it’s a non-public agreement.” Now, that nonpublic agreement is attracting new scrutiny because of its connecti
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261208_4eb7f86015b2`
+
+## Nvidia, Microsoft, and OpenAI team up to connect AI agents
+- 状态：更新中；首见 2026-12-08；最近更新 2026-12-08
+- 最新事实：OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261208_ea2db8b60471`
+
+## Italy warns 'tech bubble' has parallels with 2008 financial crisis
+- 状态：更新中；首见 2026-12-08；最近更新 2026-12-08
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261208_1b43282848ba`
+
+## Lebanese army fires tear gas at Hezbollah supporters
+- 状态：更新中；首见 2026-12-08；最近更新 2026-12-08
+- 最新事实：Lebanese army fires tear gas at Hezbollah supporters NewsFeed Lebanese army fires tear gas at Hezbollah supporters The Lebanese army fired tear gas at protesters in Martyrs’ Square after they blocked a road in opposition to the government’s decision to refer the Dahr el-Baidar ex
+- 事件 ID：`evt_20261208_4ba768a417b9`
+
+## Germany-China diplomacy stuck on trade tensions, Russia support
+- 状态：更新中；首见 2026-12-08；最近更新 2026-12-08
+- 最新事实：Germany-China diplomacy stuck on trade tensions, Russia support December 7, 2026 German Foreign Minister Johann Wadephul is on a two-day visit to Beijing this week at a critical moment for Europe's relations with China.
+- 事件 ID：`evt_20261208_208cc97cb62c`
+
+## unslothai/unsloth
+- 状态：更新中；首见 2026-12-08；最近更新 2026-12-08
+- 最新事实：Features • Quickstart • Notebooks • Documentation Download the native Unsloth Desktop app for your operating system: Download from Unsloth or GitHub Releases.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261208_dcb29a68282b`
+
+## Tesla and SpaceX end talks over blockbuster merger
+- 状态：更新中；首见 2026-12-08；最近更新 2026-12-08
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261208_2acd7ef66e58`
+
+## Bitcoin volatility surpasses FTX collapse turmoil
+- 状态：更新中；首见 2026-12-08；最近更新 2026-12-08
+- 最新事实：Thirty-day implied volatility in the world's biggest crypto asset surged to over 140 this weekend, even higher than during the fallout surrounding the collapse of Sam Bankman-Fried's FTX exchange in November 2022, according to the Volmex BVIV Index.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261208_4dbc56aaeffa`
+
+## A web app for running live transcription through Cohere Transcribe 2
+- 状态：更新中；首见 2026-12-08；最近更新 2026-12-08
+- 最新事实：A web app for running live transcription through Cohere Transcribe 2 7th December 2026 Cohere released their new Transcribe 2 family of speech-to-text models this morning—two models, one full-sized and one “nano” variant, both under the Apache 2.0 license.
+- 事件 ID：`evt_20261208_d73eb799b83d`
+
+## Coinbase, BlackRock Back Push to Fortify Bitcoin’s Tech Defense
+- 状态：更新中；首见 2026-12-08；最近更新 2026-12-08
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261208_350612be263c`
 
 ## debpalash/VoiceStudio
 - 状态：更新中；首见 2026-10-27；最近更新 2026-12-07
@@ -1981,78 +2051,4 @@
 - 状态：更新中；首见 2026-11-08；最近更新 2026-11-08
 - 仍待观察：正文未抓到；缺少明确时间
 - 事件 ID：`evt_20261108_b592baa5a247`
-
-## OpenAI valued at $1.25 trillion, as rival Anthropic nears its IPO
-- 状态：更新中；首见 2026-11-07；最近更新 2026-11-07
-- 最新事实：OpenAI is now valued at $1.25 trillion in a new round of funding that has raised another $11 billion, according to Bloomberg.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261107_057867298f47`
-
-## scenario-labs/skills
-- 状态：更新中；首见 2026-11-07；最近更新 2026-11-07
-- 最新事实：Agent Skills that teach AI coding agents (Claude Code, Cursor, Codex, Copilot, and 70+ others) how to create production-ready content with Scenario through the Scenario MCP server: images, video, audio, textures, skyboxes, 3D assets, and custom-trained models, for games, entertai
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261107_3b4019e804ec`
-
-## vercel-labs/agent-browser
-- 状态：更新中；首见 2026-11-07；最近更新 2026-11-07
-- 最新事实：Browser automation for AI agents: open pages, read them as an accessibility tree, and act on elements from the shell.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261107_b001d7108a5e`
-
-## Higgs Realtime Duplex: a 45B MoE full-duplex model that listens, watches and talks at once, and thinks, calls tools and delegates in the background [N]
-- 状态：更新中；首见 2026-11-07；最近更新 2026-11-07
-- 最新事实：Not open weights; the Duplex API has a waitlist, and the previous turn-based Higgs Realtime is available now.
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261107_251e5e8b72e9`
-
-## Anthropic to press ahead with IPO targeting $1.5tn valuation
-- 状态：更新中；首见 2026-11-07；最近更新 2026-11-07
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261107_074e7c2ae3da`
-
-## Live updates: Bitcoin flatlines under $76,000 as stock bounce loses steam into the close
-- 状态：更新中；首见 2026-11-07；最近更新 2026-11-07
-- 最新事实：Live updates: Bitcoin flatlines under $76,000 as stock bounce loses steam into the close
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261107_4b75f2013fed`
-
-## Over $1 billion in bullish bets liquidated while ETF flows suggest no help in spot market
-- 状态：更新中；首见 2026-11-07；最近更新 2026-11-07
-- 最新事实：Over $1 billion in bullish bets liquidated while ETF flows suggest no help in spot market
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261107_fe52b5f7190c`
-
-## AI stocks climb after trillions wiped from market values
-- 状态：更新中；首见 2026-11-07；最近更新 2026-11-07
-- 最新事实：AI stocks climb after trillions wiped from market values - Published Shares in artificial intelligence and technology firms have recovered slightly from an enormous sell-off that wiped trillions of dollars off stock values.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261107_41ec3fc84a40`
-
-## Microsoft is winding down Oracle deal to rent AI cloud capacity, Bloomberg News reports
-- 状态：更新中；首见 2026-11-07；最近更新 2026-11-07
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261107_6734184ea490`
-
-## How Trump’s unconvincing narrative on Iran lost him the US midterms
-- 状态：更新中；首见 2026-11-07；最近更新 2026-11-07
-- 最新事实：It was the most expensive election in American history: nearly $12bn spent, much of it on advertisements, with the majority of that money going to Republican candidates.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261107_d66e0f0d317f`
-
-## For people in Iran, a constant threat of war and dearth of information
-- 状态：更新中；首见 2026-11-07；最近更新 2026-11-07
-- 最新事实：For people in Iran, a constant threat of war and dearth of information November 6, 2026 "There is a constant sense of fear in the air," a 37-year-old mother in Tehran told DW.
-- 事件 ID：`evt_20261107_94950a6fd374`
-
-## Ueno Bank scandal plunges Paraguay into political crisis
-- 状态：更新中；首见 2026-11-07；最近更新 2026-11-07
-- 最新事实：Ueno Bank scandal plunges Paraguay into political crisis November 6, 2026 The Ueno Bank collapse is turning into one of the biggest financial and political scandals in the history of Paraguay.
-- 事件 ID：`evt_20261107_e41e9af52c2b`
-
-## ANC faces bruising defeat in South African local elections with 80% of ballots counted
-- 状态：更新中；首见 2026-11-07；最近更新 2026-11-07
-- 最新事实：The African National Congress is on course to suffer a bruising defeat in South Africa’s local elections, with the once dominant party of Nelson Mandela falling to under a third of the vote nationally with more than 80% of ballots counted.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261107_4637f7e62211`
 

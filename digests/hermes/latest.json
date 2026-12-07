@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
   "source": "daily-news-digest",
-  "run_key": "2026-12-07-AM",
-  "date": "2026-12-07",
+  "run_key": "2026-12-08-AM",
+  "date": "2026-12-08",
   "session": "AM",
-  "delivered_at": "2026-12-07T07:33:58.106996+08:00",
+  "delivered_at": "2026-12-08T07:34:02.377429+08:00",
   "delivery_successful": true,
-  "exported_at": "2026-12-06T23:33:58.109025+00:00",
+  "exported_at": "2026-12-07T23:34:02.378555+00:00",
   "quality": {
     "schema_version": 2,
-    "total_items": 12,
+    "total_items": 13,
     "items_with_unsupported_numbers": 0,
     "unsupported_ratio": 0.0,
-    "items_without_fulltext": 2,
+    "items_without_fulltext": 3,
     "items_with_headline_only_numbers": 0,
     "rewrite": {
       "triggered": true,
@@ -23,27 +23,19 @@
       "judge_model": "deepseek-flash",
       "items": [
         {
-          "article_id": "a1_2ea50e04ba6628c60b6e6c48",
+          "article_id": "a1_f587dd71f546e655594e23ac",
           "status": "accepted"
         },
         {
-          "article_id": "a1_37fec03411768dccbe7673c7",
+          "article_id": "a1_e63b4a07e034206ac9d01139",
+          "status": "source_fallback"
+        },
+        {
+          "article_id": "a1_b39909e20abadc17ff9d1a1a",
           "status": "accepted"
         },
         {
-          "article_id": "a1_261b50a48b9f9e26e6b6f830",
-          "status": "source_fallback"
-        },
-        {
-          "article_id": "a1_dc3dc9cd3360099f92295974",
-          "status": "source_fallback"
-        },
-        {
-          "article_id": "a1_95ebb0284659b887665b3da8",
-          "status": "source_fallback"
-        },
-        {
-          "article_id": "a1_9d51fe8690f898535c960cac",
+          "article_id": "a1_efc58be68f515b2dcf9e1913",
           "status": "source_fallback"
         }
       ],
@@ -52,349 +44,302 @@
   },
   "items": [
     {
-      "article_id": "a1_2ea50e04ba6628c60b6e6c48",
-      "title": "ChromeDevTools/chrome-devtools-mcp",
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "publisher": "GitHub Trending",
-      "summary": "Chrome DevTools for coding agentshttps://developer.chrome.com/docs/devtools/agentsChrome DevTools for agents \n \nChrome DevTools for agents (chrome-devtools-mcp) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Protocol (MCP) server and as a CLI. Both give your AI coding assistant access to the full power of Chrome DevTools for reliable automation, in-depth debugging, and performance analysis. \nTo",
-      "category": "科技",
-      "published_at": "",
-      "why_relevant": "编程Agent接入DevTools",
+      "article_id": "a1_f587dd71f546e655594e23ac",
+      "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
+      "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "summary": "Democrats have suggested they will seek to withhold funding for the Iran war in upcoming budget negotiations.",
+      "category": "国际",
+      "published_at": "2026-12-07T22:59:50+00:00",
+      "why_relevant": "特朗普威胁乌克兰援助",
       "relevance_score": 8.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "Chrome DevTools for agents (chrome-devtools-mcp) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser.",
+          "text": "United States President Donald Trump has threatened to drastically pull back the country’s international aid and military footprint if Democratic lawmakers block the passage of a new federal budget this week.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.091596+08:00",
-          "content_sha256": "6b847f3a0545178aba547f7b7e34136ff549d8989258486c8a7fcc6bc78dbc92",
-          "excerpt": "Chrome DevTools for agents (chrome-devtools-mcp) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser.",
-          "sentence_hash": "28cdd40e5495a79eca80b9084c355ac7dfeabfc53195c66e487d229b0d58016f",
+          "captured_at": "2026-12-08T07:32:05.606204+08:00",
+          "content_sha256": "964f04a0534b1668ea5a2c41a096db2744c0b21ba86ec28f4e609900a8f5731d",
+          "excerpt": "United States President Donald Trump has threatened to drastically pull back the country’s international aid and military footprint if Democratic lawmakers block the passage of a new federal budget this week.",
+          "sentence_hash": "21c9a33c24e3654f43a6df5249867101bc8121603158ec0974c21a9123374af7",
           "anchors": [
-            "dev",
-            "you",
-            "tool",
-            "tools",
-            "mcp",
-            "chrome"
+            "and"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "It is available as a Model-Context-Protocol (MCP) server and as a CLI.",
+          "text": "Congress has until Friday to pass federal funding or face a government shutdown.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.091631+08:00",
-          "content_sha256": "6b847f3a0545178aba547f7b7e34136ff549d8989258486c8a7fcc6bc78dbc92",
-          "excerpt": "It is available as a Model-Context-Protocol (MCP) server and as a CLI.",
-          "sentence_hash": "18bb240c33fac30271e053b6f984689beb55e275107439865c699ae3c934ab64",
+          "captured_at": "2026-12-08T07:32:05.606245+08:00",
+          "content_sha256": "964f04a0534b1668ea5a2c41a096db2744c0b21ba86ec28f4e609900a8f5731d",
+          "excerpt": "Congress has until Friday to pass federal funding or face a government shutdown.",
+          "sentence_hash": "988ae1a4a6a756423fc1d1d0cc8962dc88e9437a21dfb227308fd2af5afc783a",
           "anchors": [
-            "ai"
+            "shutdown"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "Both give your AI coding assistant access to the full power of Chrome DevTools for reliable automation, in-depth debugging, and performance analysis.",
+          "text": "“If the Democrats force a Shutdown, we will be forced to move our Troops from Asia, Europe (including Ukraine and NATO), Africa, and other parts of the World.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.091666+08:00",
-          "content_sha256": "6b847f3a0545178aba547f7b7e34136ff549d8989258486c8a7fcc6bc78dbc92",
-          "excerpt": "Both give your AI coding assistant access to the full power of Chrome DevTools for reliable automation, in-depth debugging, and performance analysis.",
-          "sentence_hash": "34f10c096beb065e966044101476b65cd8f2d149838e4e0feab6aac366e41d50",
+          "captured_at": "2026-12-08T07:32:05.606281+08:00",
+          "content_sha256": "964f04a0534b1668ea5a2c41a096db2744c0b21ba86ec28f4e609900a8f5731d",
+          "excerpt": "“If the Democrats force a Shutdown, we will be forced to move our Troops from Asia, Europe (including Ukraine and NATO), Africa, and other parts of the World.",
+          "sentence_hash": "d2e52b8863b17dfed6da73dd74c1473555c018f43ff4b29f87e86283bb9b3c24",
           "anchors": [
-            "performance",
-            "you",
-            "reliable"
+            "and"
           ]
         },
         {
           "fact_id": "f4",
-          "text": "Tool reference | CLI | Skills | Changelog | Contributing | Troubleshooting | Design Principles - Get performance insights: Uses Chrome DevTools to record traces and extract actionable performance insights.",
+          "text": "He added that he would also cut aid for immigrants who entered the country irregularly, and he falsely characterised the Somali diaspora in the US as “100%” undocumented.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.091701+08:00",
-          "content_sha256": "6b847f3a0545178aba547f7b7e34136ff549d8989258486c8a7fcc6bc78dbc92",
-          "excerpt": "Tool reference | CLI | Skills | Changelog | Contributing | Troubleshooting | Design Principles - Get performance insights: Uses Chrome DevTools to record traces and extract actionable performance insights.",
-          "sentence_hash": "e9018c02596830a93ba9f8d1223a1bfb7ef42f8d14f82c62c5525557e4d330e6",
+          "captured_at": "2026-12-08T07:32:05.606314+08:00",
+          "content_sha256": "964f04a0534b1668ea5a2c41a096db2744c0b21ba86ec28f4e609900a8f5731d",
+          "excerpt": "He added that he would also cut aid for immigrants who entered the country irregularly, and he falsely characterised the Somali diaspora in the US as “100%” undocumented.",
+          "sentence_hash": "ad1234e18a11844b851d9d311faf65d6e5ec92f69f2c4f0807447ceae4d89f8a",
           "anchors": [
-            "performance",
-            "ci"
+            "undocumented",
+            "100%",
+            "and"
           ]
         },
         {
           "fact_id": "f5",
-          "text": "Uses puppeteer to automate actions in Chrome and automatically wait for action results.",
+          "text": "Weighing an amendment to the budget This month’s budget negotiations will be the last for the outgoing 119th Congress, which will be replaced by the 120th Congress on January 3.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.091737+08:00",
-          "content_sha256": "6b847f3a0545178aba547f7b7e34136ff549d8989258486c8a7fcc6bc78dbc92",
-          "excerpt": "Uses puppeteer to automate actions in Chrome and automatically wait for action results.",
-          "sentence_hash": "dd3f72809ce92686c891b59da4a4e41c6ba3b96988b92e7f0462db3c043a2a0d",
+          "captured_at": "2026-12-08T07:32:05.606347+08:00",
+          "content_sha256": "964f04a0534b1668ea5a2c41a096db2744c0b21ba86ec28f4e609900a8f5731d",
+          "excerpt": "Weighing an amendment to the budget This month’s budget negotiations will be the last for the outgoing 119th Congress, which will be replaced by the 120th Congress on January 3.",
+          "sentence_hash": "a7b326ee603b0cf99bd8bfce89a712719b8351f9aacc716062e98a888a06b935",
           "anchors": [
-            "ai"
+            "January 3"
           ]
         },
         {
           "fact_id": "f6",
-          "text": "chrome-devtools-mcp exposes content of the browser instance to the MCP clients allowing them to inspect, debug, and modify any data in the browser or DevTools.",
+          "text": "But Democrats will enjoy a historic majority in both the Senate and House of Representatives in the new year, thanks to a landslide victory in the 2026 midterm elections.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.091767+08:00",
-          "content_sha256": "6b847f3a0545178aba547f7b7e34136ff549d8989258486c8a7fcc6bc78dbc92",
-          "excerpt": "chrome-devtools-mcp exposes content of the browser instance to the MCP clients allowing them to inspect, debug, and modify any data in the browser or DevTools.",
-          "sentence_hash": "4efaf84a4f8743b9f1f9d69b4559e256ad6feba7ebe4d6e5170d2bee436590f4",
+          "captured_at": "2026-12-08T07:32:05.606376+08:00",
+          "content_sha256": "964f04a0534b1668ea5a2c41a096db2744c0b21ba86ec28f4e609900a8f5731d",
+          "excerpt": "But Democrats will enjoy a historic majority in both the Senate and House of Representatives in the new year, thanks to a landslide victory in the 2026 midterm elections.",
+          "sentence_hash": "e5db8622197ee6e33eb44192323c74cdc549f572f73115132552511fc79c1bb3",
           "anchors": [
-            "cli",
-            "dev",
-            "data",
-            "tool",
-            "tools",
-            "mcp",
-            "chrome"
+            "us",
+            "and"
           ]
         }
       ],
       "entities": [
-        "advanced",
-        "tool",
-        "google chrome",
-        "troubleshooting",
-        "claude",
-        "other chromium",
-        "both",
-        "protocol",
-        "extended stable chrome",
-        "collection",
-        "google privacy policy",
-        "changelog",
-        "analyze",
-        "data",
-        "you",
-        "servers",
-        "tools",
-        "performance",
-        "use",
-        "cursor",
-        "ci",
-        "chrome\nuser experience report",
-        "get",
-        "google",
-        "opting",
-        "api",
-        "google cr",
-        "add",
-        "uses",
-        "ai",
-        "avoid",
-        "context",
-        "design principles",
-        "skills",
-        "uses chrome dev",
-        "model",
-        "mcp",
-        "copilot",
-        "chrome",
-        "antigravity",
-        "cli",
-        "dev",
-        "chrome dev",
-        "contributing",
-        "reliable",
-        "testing"
-      ],
-      "numbers": [],
-      "dates": [],
-      "unknowns": [
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": false,
-        "fact_count": 6,
-        "anchor_count": 46
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_37fec03411768dccbe7673c7",
-      "title": "Hamas military chief killed in overnight Gaza strike",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC World",
-      "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-      "category": "国际",
-      "published_at": "2026-12-06T12:17:02+00:00",
-      "why_relevant": "哈马斯军事首领被击毙",
-      "relevance_score": 7.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "Six people in total died in the strike on an apartment building where Sabih was killed, according to Gaza's Hamas-run health ministry.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.094359+08:00",
-          "content_sha256": "25c60cdf2d01e12b9c98e1a0b35e0f1986fbe84f44272d2ed9328c2fa3f2f2ae",
-          "excerpt": "Six people in total died in the strike on an apartment building where Sabih was killed, according to Gaza's Hamas-run health ministry.",
-          "sentence_hash": "071a44437ba7895317fbbab9d6159a2313b78a80c2a4a3a4fd42d79b2fc00b09",
-          "anchors": [
-            "din"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "The IDF said that prior to the strike, \"measures were taken to mitigate harm to civilians, including the use of precision munitions and aerial surveillance\".",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.094402+08:00",
-          "content_sha256": "25c60cdf2d01e12b9c98e1a0b35e0f1986fbe84f44272d2ed9328c2fa3f2f2ae",
-          "excerpt": "The IDF said that prior to the strike, \"measures were taken to mitigate harm to civilians, including the use of precision munitions and aerial surveillance\".",
-          "sentence_hash": "323c3bbac8b39ed5ac76cde44d828dfbe5f4dd72a383ccd9692d87d54c3f03e4",
-          "anchors": [
-            "din"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "Sabih is the fifth commander to lead Hamas's military wing since the start of the Gaza war in October 2023.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.094445+08:00",
-          "content_sha256": "25c60cdf2d01e12b9c98e1a0b35e0f1986fbe84f44272d2ed9328c2fa3f2f2ae",
-          "excerpt": "Sabih is the fifth commander to lead Hamas's military wing since the start of the Gaza war in October 2023.",
-          "sentence_hash": "8433d4d22cf93467193810080282cb3ec21d59e131be7b93d0262b51b58d9478",
-          "anchors": [
-            "since",
-            "October 20"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "The IDF statement added: \"This is the offensive policy of our government, and we will continue to implement it with full determination until Hamas is no longer in Gaza - and Gaza is free of any threat.\" It added that Sabih had held several key Hamas positions, including head of i",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.094501+08:00",
-          "content_sha256": "25c60cdf2d01e12b9c98e1a0b35e0f1986fbe84f44272d2ed9328c2fa3f2f2ae",
-          "excerpt": "The IDF statement added: \"This is the offensive policy of our government, and we will continue to implement it with full determination until Hamas is no longer in Gaza - and Gaza is free of any threat.\" It added that Sabih had held several key Hamas positions, including head of i",
-          "sentence_hash": "a41962eaf1c95d759fb6072008225d4969aee511f330e1b25fe00b227517ed22",
-          "anchors": [
-            "din"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "The Hamas-run health ministry said 12 people were injured in the strike.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.094528+08:00",
-          "content_sha256": "25c60cdf2d01e12b9c98e1a0b35e0f1986fbe84f44272d2ed9328c2fa3f2f2ae",
-          "excerpt": "The Hamas-run health ministry said 12 people were injured in the strike.",
-          "sentence_hash": "92d073c4f45c04751dc27b626d25712fc7a6b1de0c7de9f90a8353f27f322a00",
-          "anchors": [
-            "12 people"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "A Hamas spokesperson, Basem Naim, confirmed the news of Sabih's death, writing on Telegram: \"This is a profound loss.\" He added: \"As for our enemy: You have succeeded in killing the leaders, but you will not succeed in breaking our will.\" The Gaza war was triggered by the Hamas-l",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.094595+08:00",
-          "content_sha256": "25c60cdf2d01e12b9c98e1a0b35e0f1986fbe84f44272d2ed9328c2fa3f2f2ae",
-          "excerpt": "A Hamas spokesperson, Basem Naim, confirmed the news of Sabih's death, writing on Telegram: \"This is a profound loss.\" He added: \"As for our enemy: You have succeeded in killing the leaders, but you will not succeed in breaking our will.\" The Gaza war was triggered by the Hamas-l",
-          "sentence_hash": "706bf77b5e6e3c1b8085313ac6c5e36eac5ee17cc35b6bf046d2c76c963f421b",
-          "anchors": [
-            "October 20",
-            "you",
-            "1,200 people"
-          ]
-        }
-      ],
-      "entities": [
-        "nafez sabih",
-        "israel",
-        "prime minister benjamin netanyahu",
-        "odeh",
-        "footage",
-        "haddad",
-        "gaza city",
-        "gaza",
-        "katz",
-        "related",
-        "idf",
-        "november",
-        "defence minister israel katz",
-        "you",
-        "the gaza",
-        "hamas",
-        "din",
-        "october",
-        "six",
-        "sabih",
-        "israel defense forces",
-        "reports",
-        "published\nisrael",
-        "sunday",
-        "since",
-        "mohammed odeh",
-        "published",
-        "gaza strip",
+        "friday",
+        "democrats\ndemocrats",
+        "europe",
         "israeli",
-        "izz",
-        "basem naim",
-        "telegram",
-        "the hamas",
-        "netanyahu",
-        "shin bet"
+        "us",
+        "polls",
+        "january",
+        "troops",
+        "democrats",
+        "shutdown",
+        "nato",
+        "currently",
+        "republican",
+        "representatives",
+        "key republican",
+        "democratic senator tammy duckworth",
+        "still",
+        "democratic",
+        "africa",
+        "republican party",
+        "somali",
+        "ukraine",
+        "senate",
+        "house",
+        "trump",
+        "npr",
+        "united states president donald trump",
+        "foreign aid",
+        "duckworth",
+        "american",
+        "senate majority leader john thune",
+        "congress",
+        "weighing",
+        "and",
+        "asia",
+        "monday",
+        "but democrats",
+        "undocumented",
+        "iran",
+        "right",
+        "but",
+        "republicans"
       ],
       "numbers": [
-        "74,800 people",
-        "1,200 people",
-        "12 people"
+        "100%"
       ],
       "dates": [
-        "October 20"
+        "January 3"
       ],
       "unknowns": [],
       "coverage": {
         "has_fulltext": true,
         "has_multiple_sources": true,
         "fact_count": 6,
-        "anchor_count": 39
+        "anchor_count": 44
       },
       "evidence_complete": true
     },
     {
-      "article_id": "a1_261b50a48b9f9e26e6b6f830",
-      "title": "Responding to G20 snub, Zelensky expresses doubt over Trump’s stance on Putin",
-      "url": "https://www.scmp.com/news/world/europe/article/3377045/responding-g20-snub-zelensky-expresses-doubt-over-trumps-stance-putin",
+      "article_id": "a1_e63b4a07e034206ac9d01139",
+      "title": "From Shenzhen to Pyongyang, a test for East Asia’s uneasy peace",
+      "url": "https://www.scmp.com/opinion/asia-opinion/article/3376861/shenzhen-pyongyang-test-east-asias-uneasy-peace",
       "publisher": "SCMP",
-      "summary": "Ukrainian President Volodymyr Zelensky confirmed that he had not been invited to the G20 summit in the United States and wondered out loud whether it was Donald Trump or Vladimir Putin who was calling the shots.\nZelensky’s comments, made in an interview published on Sunday, risk further angering Trump, with whom he has long had a fraught relationship, as US envoys seek to broker peace talks with Russia, which invaded Ukraine in 2022.\n“Who is [the] boss in the room? Putin or Trump?” Zelensky said",
+      "summary": "President Xi Jinping, Russian President Vladimir Putin and US President Donald Trump met in Shenzhen on November 19 and issued a declaration promising a dialogue on nuclear risk reduction. Less than two weeks later, North Korean leader Kim Jong-un made a state visit to Beijing and said developing relations with China was North Korea’s first strategic task.\nNeither meeting settled a regional dispute, but they point to a feature of Northeast Asian diplomacy that is easily overlooked. States with..",
       "category": "国际",
-      "published_at": "2026-12-06T21:30:07+00:00",
-      "why_relevant": "泽连斯基未获G20邀请",
-      "relevance_score": 7.0,
+      "published_at": "2026-12-07T21:30:07+00:00",
+      "why_relevant": "东亚和平与核风险考验",
+      "relevance_score": 8.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "Zelensky’s comments, made in an interview published on Sunday, risk further angering Trump, with whom he has long had a fraught relationship, as US envoys seek to broker peace talks with Russia, which invaded Ukraine in 2022.",
+          "text": "Advertisement Opinion From Shenzhen to Pyongyang, a test for East Asia’s uneasy peace The challenge is for the region’s major powers to keep their divergent interests from closing off other forms of cooperation 4-MIN READ4-MIN Listen Hao Nan is a Susan Strange Associate Fellow wi",
           "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.095600+08:00",
-          "content_sha256": "5928ade5b954dbfc6bc445fa00634eb9d1fb5ab8948a0da5891bec1f07664294",
-          "excerpt": "Zelensky’s comments, made in an interview published on Sunday, risk further angering Trump, with whom he has long had a fraught relationship, as US envoys seek to broker peace talks with Russia, which invaded Ukraine in 2022.",
-          "sentence_hash": "9cf76b0615c6694ee6e7b8721ee78eda91ca8c1b92957e4df05fb75187bbdfd5",
+          "captured_at": "2026-12-08T07:32:05.607211+08:00",
+          "content_sha256": "4b5f8e81a49d8607c9ba48c5cf9ddee8a730edf930283110da3bd5cfacb181b9",
+          "excerpt": "Advertisement Opinion From Shenzhen to Pyongyang, a test for East Asia’s uneasy peace The challenge is for the region’s major powers to keep their divergent interests from closing off other forms of cooperation 4-MIN READ4-MIN Listen Hao Nan is a Susan Strange Associate Fellow wi",
+          "sentence_hash": "51b140026b699829010e65080e208f7a862344f661a60d5512e1c515ef76f953",
           "anchors": [
-            "us"
+            "us",
+            "for"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "President Xi Jinping, Russian President Vladimir Putin and US President Donald Trump met in Shenzhen on November 19 and issued a declaration promising a dialogue on nuclear risk reduction.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-08T07:32:05.607234+08:00",
+          "content_sha256": "4b5f8e81a49d8607c9ba48c5cf9ddee8a730edf930283110da3bd5cfacb181b9",
+          "excerpt": "President Xi Jinping, Russian President Vladimir Putin and US President Donald Trump met in Shenzhen on November 19 and issued a declaration promising a dialogue on nuclear risk reduction.",
+          "sentence_hash": "de79964bcf2b281385e0a6aafaf6b8d34ad65c841525a59df793ac74e903c6cc",
+          "anchors": [
+            "us",
+            "November 19"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Preserving those connections might be one condition that has helped keep the region relatively peaceful.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-08T07:32:05.607264+08:00",
+          "content_sha256": "4b5f8e81a49d8607c9ba48c5cf9ddee8a730edf930283110da3bd5cfacb181b9",
+          "excerpt": "Preserving those connections might be one condition that has helped keep the region relatively peaceful.",
+          "sentence_hash": "48d630d303393dac3d66d06e9b39015093a50babcfce6646df1ff6ec0ff3c86a",
+          "anchors": [
+            "relative"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "This should not be mistaken for the absence of conflict.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-08T07:32:05.607280+08:00",
+          "content_sha256": "4b5f8e81a49d8607c9ba48c5cf9ddee8a730edf930283110da3bd5cfacb181b9",
+          "excerpt": "This should not be mistaken for the absence of conflict.",
+          "sentence_hash": "34c6832350a5a7eaa52d49f967b701a1bc98a0a3b9075eefaca5b4d01c1b2b2d",
+          "anchors": [
+            "for"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Relative stability has rested on deterrence and strategic restraint, prioritising economic development and regional forums that keep communication open.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-08T07:32:05.607296+08:00",
+          "content_sha256": "4b5f8e81a49d8607c9ba48c5cf9ddee8a730edf930283110da3bd5cfacb181b9",
+          "excerpt": "Relative stability has rested on deterrence and strategic restraint, prioritising economic development and regional forums that keep communication open.",
+          "sentence_hash": "8c8ec40d76ce19f3811e813fb451984ff7a398037e73d0048849ac4c66e4b458",
+          "anchors": [
+            "for"
           ]
         }
       ],
       "entities": [
-        "united states",
-        "sunday",
-        "ukrainian president volodymyr zelensky",
-        "president trump",
-        "russia",
-        "trump",
-        "putin\nthe ukrainian",
         "china",
-        "putin",
-        "newsmax",
-        "ukraine",
-        "vladimir putin",
-        "responding",
+        "relative",
+        "shenzhen",
+        "kim jong",
         "us",
-        "miami",
-        "zelensky",
-        "donald trump"
+        "korean",
+        "north korean",
+        "horizon",
+        "min",
+        "pyongyang",
+        "north korea",
+        "advertisement\nopinion\nfrom shenzhen",
+        "nuclear futures fellow",
+        "beijing",
+        "november",
+        "east asia",
+        "preserving",
+        "president donald trump",
+        "less",
+        "listen\nhao nan",
+        "neither",
+        "ploughshares fund",
+        "for",
+        "northeast asian",
+        "susan strange associate fellow",
+        "states",
+        "president xi jinping",
+        "helsinki geoeconomics society",
+        "russian president vladimir putin"
       ],
       "numbers": [],
+      "dates": [
+        "November 19"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 5,
+        "anchor_count": 30
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_e7afe04608219f98e40cd80f",
+      "title": "Nvidia shares drop nearly 9% on earnings delay, reported Alice Huang probe",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-shares-drop-nearly-9-on-earnings-delay-reported-alice-huang-probe2",
+      "publisher": "Nikkei Asia",
+      "summary": "",
+      "category": "国际",
+      "published_at": "",
+      "why_relevant": "Nvidia财报延迟股价近9%",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "WASHINGTON -- Nvidia shares plunged as much as 8.8% on Monday after the chipmaker disclosed a delay in filing its third-quarter financial results, while a reported federal investigation into a woman who had an affair with CEO Jensen Huang added to the company's troubles.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-08T07:32:05.607525+08:00",
+          "content_sha256": "efc371b88a8df4c09cad4326f16206ccf29e98f08f9b91d299bfc1d48fde2a5d",
+          "excerpt": "WASHINGTON -- Nvidia shares plunged as much as 8.8% on Monday after the chipmaker disclosed a delay in filing its third-quarter financial results, while a reported federal investigation into a woman who had an affair with CEO Jensen Huang added to the company's troubles.",
+          "sentence_hash": "efc371b88a8df4c09cad4326f16206ccf29e98f08f9b91d299bfc1d48fde2a5d",
+          "anchors": [
+            "8.8%"
+          ]
+        }
+      ],
+      "entities": [
+        "nvidia",
+        "jensen huang",
+        "ceo",
+        "monday"
+      ],
+      "numbers": [
+        "8.8%"
+      ],
       "dates": [],
       "unknowns": [
         "缺少明确时间"
@@ -403,667 +348,658 @@
         "has_fulltext": true,
         "has_multiple_sources": false,
         "fact_count": 1,
-        "anchor_count": 17
+        "anchor_count": 5
       },
       "evidence_complete": true
     },
     {
-      "article_id": "a1_dc3dc9cd3360099f92295974",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "publisher": "OpenAI 博客",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "article_id": "a1_b39909e20abadc17ff9d1a1a",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "publisher": "TechCrunch",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
       "category": "科技",
-      "published_at": "2026-12-05T09:00:00+00:00",
-      "why_relevant": "后量子密码迁移强信号",
-      "relevance_score": 7.0,
+      "published_at": "2026-12-07T21:23:35+00:00",
+      "why_relevant": "揭秘Nvidia对华秘密协议",
+      "relevance_score": 8.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly.",
+          "text": "While being grilled by lawmakers last week, Nvidia CEO Jensen Huang memorably explained that a hidden deal between his firm and the Chinese government wasn’t “a secret — it’s a non-public agreement.” Now, that nonpublic agreement is attracting new scrutiny because of its connecti",
           "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.097344+08:00",
-          "content_sha256": "036e8882a119213b88d54c3a072b84fc391bab0abec5a0309ad0badfb412c476",
-          "excerpt": "We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly.",
-          "sentence_hash": "8562e150642165a13b5240989ac1a8f3b2f52353f3c6d103633ef11c77591999",
+          "captured_at": "2026-12-08T07:32:05.608787+08:00",
+          "content_sha256": "e68877f7c6bdaea191b0fd8c2a4762de31021cead6d5f913fb69b549e3fb45a8",
+          "excerpt": "While being grilled by lawmakers last week, Nvidia CEO Jensen Huang memorably explained that a hidden deal between his firm and the Chinese government wasn’t “a secret — it’s a non-public agreement.” Now, that nonpublic agreement is attracting new scrutiny because of its connecti",
+          "sentence_hash": "fb0b4771c8a5dfea8e704f32596ea3eaadaf6a844cd51174f7229d65a46afd2d",
           "anchors": [
-            "these"
+            "ai",
+            "ib"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "The government referred to these discoveries in its December 2 announcement(opens in a new window).",
+          "text": "After integrating the gear into Nvidia products for years, the company moved to acquire Mellanox in a $6.9 billion deal.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.097369+08:00",
-          "content_sha256": "036e8882a119213b88d54c3a072b84fc391bab0abec5a0309ad0badfb412c476",
-          "excerpt": "The government referred to these discoveries in its December 2 announcement(opens in a new window).",
-          "sentence_hash": "bd0aee8150d14fde64eb32690023c9a7c9700f88b7e33fdab2a819bf06acfb2a",
+          "captured_at": "2026-12-08T07:32:05.608818+08:00",
+          "content_sha256": "e68877f7c6bdaea191b0fd8c2a4762de31021cead6d5f913fb69b549e3fb45a8",
+          "excerpt": "After integrating the gear into Nvidia products for years, the company moved to acquire Mellanox in a $6.9 billion deal.",
+          "sentence_hash": "0c8a0b1d258b6272bade6124c02f5d917c23ed9973f489ba4b666e0b955cd79d",
           "anchors": [
-            "December 2",
-            "these",
-            "open"
+            "$6.9 billion",
+            "6.9 billion"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "We strongly support the government’s call(opens in a new window) to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses.",
+          "text": "Chinese antitrust regulators wouldn’t approve the deal unless Nvidia agreed to several nonpublic provisions designed to ensure that Chinese companies could still access the tech; one notably said that Mellanox’s critical technology wouldn’t be moved to the United States, where U.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.097402+08:00",
-          "content_sha256": "036e8882a119213b88d54c3a072b84fc391bab0abec5a0309ad0badfb412c476",
-          "excerpt": "We strongly support the government’s call(opens in a new window) to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses.",
-          "sentence_hash": "99f7dba9d0c5996c71edd2cc88b84b2aa40c60bbbf8c9e99981ce93d421ae322",
+          "captured_at": "2026-12-08T07:32:05.608857+08:00",
+          "content_sha256": "e68877f7c6bdaea191b0fd8c2a4762de31021cead6d5f913fb69b549e3fb45a8",
+          "excerpt": "Chinese antitrust regulators wouldn’t approve the deal unless Nvidia agreed to several nonpublic provisions designed to ensure that Chinese companies could still access the tech; one notably said that Mellanox’s critical technology wouldn’t be moved to the United States, where U.",
+          "sentence_hash": "39a003ad065bd395c845deb550b7d63a949d6b22a8b8d98c18ba6c14d5df2d99",
           "anchors": [
-            "open"
+            "one",
+            "ai",
+            "tech"
           ]
         },
         {
           "fact_id": "f4",
-          "text": "These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography(opens in a new window).",
+          "text": "regulators might be able to prevent the export of its networking tech abroad.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.097442+08:00",
-          "content_sha256": "036e8882a119213b88d54c3a072b84fc391bab0abec5a0309ad0badfb412c476",
-          "excerpt": "These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography(opens in a new window).",
-          "sentence_hash": "318f0576a38379782e514f2c2e67f04c7d171520302ba044e58e579f4df64c77",
+          "captured_at": "2026-12-08T07:32:05.608872+08:00",
+          "content_sha256": "e68877f7c6bdaea191b0fd8c2a4762de31021cead6d5f913fb69b549e3fb45a8",
+          "excerpt": "regulators might be able to prevent the export of its networking tech abroad.",
+          "sentence_hash": "32cafcb036b2011c523677cb66cb58be6435fc2c823e5ffa42fa768e22eb213c",
           "anchors": [
-            "open"
+            "even",
+            "tech"
           ]
         },
         {
           "fact_id": "f5",
-          "text": "We and everyone else can address these challenges by taking the steps the NSA has laid out.",
+          "text": "When their V3 model dropped, it was a major moment in the evolution of open weight models, with Andrej Karpathy calling it a “frontier-grade LLM trained on a joke of a budget.” The capabilities created by the lab at a training cost of just under $6 million required them to get cr",
           "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.097466+08:00",
-          "content_sha256": "036e8882a119213b88d54c3a072b84fc391bab0abec5a0309ad0badfb412c476",
-          "excerpt": "We and everyone else can address these challenges by taking the steps the NSA has laid out.",
-          "sentence_hash": "0d3774107e98be8d8f3c7b2b12838b3b411d2d2f20cc2d06a97617a7ae664639",
+          "captured_at": "2026-12-08T07:32:05.608910+08:00",
+          "content_sha256": "e68877f7c6bdaea191b0fd8c2a4762de31021cead6d5f913fb69b549e3fb45a8",
+          "excerpt": "When their V3 model dropped, it was a major moment in the evolution of open weight models, with Andrej Karpathy calling it a “frontier-grade LLM trained on a joke of a budget.” The capabilities created by the lab at a training cost of just under $6 million required them to get cr",
+          "sentence_hash": "138824e1a7f637696af7af257e8d59f36075819684bbed83389264434b0aba4a",
           "anchors": [
-            "these",
-            "ai"
+            "$6 million",
+            "ai",
+            "6 million"
           ]
         },
         {
           "fact_id": "f6",
-          "text": "We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act.",
+          "text": "DeepSeek was using Nvidia H800 chips to train its model, an export-approved version of the H100 chips with slower communication links.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.097498+08:00",
-          "content_sha256": "036e8882a119213b88d54c3a072b84fc391bab0abec5a0309ad0badfb412c476",
-          "excerpt": "We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act.",
-          "sentence_hash": "01fff5f8ece0439da370915adfbed28805afe60b36c01dc4489fc4a8d188058f",
+          "captured_at": "2026-12-08T07:32:05.608927+08:00",
+          "content_sha256": "e68877f7c6bdaea191b0fd8c2a4762de31021cead6d5f913fb69b549e3fb45a8",
+          "excerpt": "DeepSeek was using Nvidia H800 chips to train its model, an export-approved version of the H100 chips with slower communication links.",
+          "sentence_hash": "9e55a749bc4e0f109460cb01e08c19aba8498bb19b0bdae1b95766bf2e7db53d",
           "anchors": [
-            "us"
+            "ai"
           ]
         }
       ],
       "entities": [
-        "anthropic",
-        "these",
-        "ai",
-        "december",
-        "shafi goldwasser",
-        "turing award",
-        "us",
-        "joint",
-        "both",
+        "crunch",
+        "after",
+        "china",
+        "ib",
+        "reports",
+        "israeli",
+        "mellanox",
+        "chinese",
+        "malaysia",
+        "band",
+        "andrej karpathy",
+        "gpu",
+        "nvidia",
+        "united states",
         "american",
-        "nist",
+        "deep",
+        "infini",
+        "until",
+        "seek",
+        "while",
+        "one",
+        "llm",
+        "tech",
+        "cbs",
+        "even",
+        "chat",
+        "jensen huang",
+        "ai",
+        "ceo",
+        "now",
+        "southeast asia"
+      ],
+      "numbers": [
+        "$6.9 billion",
+        "$6 million",
+        "6.9 billion",
+        "6 million"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 35
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_efc58be68f515b2dcf9e1913",
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "publisher": "The Verge",
+      "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, [&#8230;]",
+      "category": "科技",
+      "published_at": "2026-12-07T18:26:12+00:00",
+      "why_relevant": "巨头联手统一Agent互联",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-08T07:32:05.609537+08:00",
+          "content_sha256": "e77b605c3c10fe54d7073ed4da49ac73b351814341457b1d4fa966b709cbf5aa",
+          "excerpt": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg.",
+          "sentence_hash": "3d46dbb54bac58339f7e016a484d2bc1dcb27a791bb5e373a281c6f0e5358c8f",
+          "anchors": [
+            "agents",
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "In an announcement on Monday, the companies commit to adopting new and existing “Interoperable Context” standards that will allow them to share skills, plugins, and instructions between different AI agents: Nvidia, Microsoft, and OpenAI team up to connect AI agents Their ‘Interop",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-08T07:32:05.609562+08:00",
+          "content_sha256": "e77b605c3c10fe54d7073ed4da49ac73b351814341457b1d4fa966b709cbf5aa",
+          "excerpt": "In an announcement on Monday, the companies commit to adopting new and existing “Interoperable Context” standards that will allow them to share skills, plugins, and instructions between different AI agents: Nvidia, Microsoft, and OpenAI team up to connect AI agents Their ‘Interop",
+          "sentence_hash": "bbb3c5b16d92e0be15c577d00e8eecf3489ea1a490212585891ad20c3530727b",
+          "anchors": [
+            "agents"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Moving forward, we, the companies building agents and context systems, commit to expanding support for standards that enable interoperable context.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-08T07:32:05.609578+08:00",
+          "content_sha256": "e77b605c3c10fe54d7073ed4da49ac73b351814341457b1d4fa966b709cbf5aa",
+          "excerpt": "Moving forward, we, the companies building agents and context systems, commit to expanding support for standards that enable interoperable context.",
+          "sentence_hash": "69f2e1bc8009b62a53c3bb92fb885bd01b22a7cdfa98bc895e23b85f8bfef58c",
+          "anchors": [
+            "agents",
+            "interoperable context"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "The group argues that making an agent’s skills and knowledge interoperable gives users more choice, while letting individuals and businesses adopt new AI agents without having to re-teach them.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-08T07:32:05.609600+08:00",
+          "content_sha256": "e77b605c3c10fe54d7073ed4da49ac73b351814341457b1d4fa966b709cbf5aa",
+          "excerpt": "The group argues that making an agent’s skills and knowledge interoperable gives users more choice, while letting individuals and businesses adopt new AI agents without having to re-teach them.",
+          "sentence_hash": "8aa0fe0f5497f563dcbfd9e93ea4ff6526cc35508ccb449777583be9fdd61947",
+          "anchors": [
+            "agents"
+          ]
+        }
+      ],
+      "entities": [
+        "notion",
+        "their",
+        "agent skills",
+        "monday",
+        "microsoft",
         "open",
-        "nsa"
+        "though",
+        "agent plugins",
+        "bloomberg",
+        "interoperable context",
+        "moving",
+        "model context protocol",
+        "nvidia",
+        "agents",
+        "ai"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 4,
+        "anchor_count": 15
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_c2f78b05fb360cf73644e2ff",
+      "title": "Italy warns 'tech bubble' has parallels with 2008 financial crisis",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONTRNTkpRQUNvbWxyWlRvWk4wYTBOc1lCVnMyblplWFg1bW9Ka21haG1RVDA2VXZQNnh3b21tVTZFVzFHTXFqcndLNThDQ1ZxbkNkaGFMaWw4X3VxaWtxNFA4elNPZGxEWGxZaEIzSURSMngyRnFqR2EzWUhlOUFJcllkRkpfZGlCSnhiQ3NMRE9vQ082a3JPOUJlWmY0SjR2OTdiNkhZaThxSWpRRDFKYmpZMzZGN0NG?oc=5",
+      "publisher": "Reuters",
+      "summary": "Italy warns 'tech bubble' has parallels with 2008 financial crisis&nbsp;&nbsp;Reuters",
+      "category": "国际",
+      "published_at": "2026-12-07T19:23:00+00:00",
+      "why_relevant": "意大利警告科技泡沫",
+      "relevance_score": 7.0,
+      "confirmed_facts": [],
+      "entities": [
+        "italy",
+        "reuters"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "正文未抓到",
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": false,
+        "has_multiple_sources": false,
+        "fact_count": 0,
+        "anchor_count": 2
+      },
+      "evidence_complete": false
+    },
+    {
+      "article_id": "a1_7fcd211b73a117a1c8743fef",
+      "title": "Lebanese army fires tear gas at Hezbollah supporters",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/lebanese-army-fires-tear-gas-at-hezbollah-supporters?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "summary": "The Lebanese army fired tear gas at protesters in Martyrs’ Square after they blocked a road.",
+      "category": "国际",
+      "published_at": "2026-12-07T22:06:12+00:00",
+      "why_relevant": "黎军与真主党支持者冲突",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Lebanese army fires tear gas at Hezbollah supporters NewsFeed Lebanese army fires tear gas at Hezbollah supporters The Lebanese army fired tear gas at protesters in Martyrs’ Square after they blocked a road in opposition to the government’s decision to refer the Dahr el-Baidar ex",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-08T07:32:05.610082+08:00",
+          "content_sha256": "ddddd03e0c0fa5a90b65fe8c5978433b905eecbce600940e12c9004655f7fa06",
+          "excerpt": "Lebanese army fires tear gas at Hezbollah supporters NewsFeed Lebanese army fires tear gas at Hezbollah supporters The Lebanese army fired tear gas at protesters in Martyrs’ Square after they blocked a road in opposition to the government’s decision to refer the Dahr el-Baidar ex",
+          "sentence_hash": "f04fafb299b37b00a8189fcedb002305a5604ce0b6a47c1efd3481deaab348af",
+          "anchors": [
+            "dec"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Published On 7 Dec 2026",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-08T07:32:05.610092+08:00",
+          "content_sha256": "ddddd03e0c0fa5a90b65fe8c5978433b905eecbce600940e12c9004655f7fa06",
+          "excerpt": "Published On 7 Dec 2026",
+          "sentence_hash": "2a37a80dfea56085edac123bef5b480e114a1f5807b988eb96138be13bc393e5",
+          "anchors": [
+            "Dec 20"
+          ]
+        }
+      ],
+      "entities": [
+        "dahr",
+        "hezbollah",
+        "published on",
+        "square",
+        "the lebanese",
+        "martyrs",
+        "judicial council",
+        "baidar",
+        "lebanese",
+        "dec",
+        "feed\nlebanese"
       ],
       "numbers": [],
       "dates": [
-        "December 2"
+        "Dec 20"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 2,
+        "anchor_count": 12
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_437a93ea72ccff4ca4ebf7a0",
+      "title": "Germany-China diplomacy stuck on trade tensions, Russia support",
+      "url": "https://www.dw.com/en/germany-china-diplomacy-stuck-on-trade-tensions-russia-support/a-80158989?maca=en-rss-en-world-4025-xml-mrss",
+      "publisher": "DW",
+      "summary": "Germany's foreign minister is visiting Beijing, with trade imbalances, access to rare earths and China's support for Russia dominating the agenda.",
+      "category": "国际",
+      "published_at": "2026-12-07T13:09:00+00:00",
+      "why_relevant": "德中外长会谈贸易摩擦",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Germany-China diplomacy stuck on trade tensions, Russia support December 7, 2026 German Foreign Minister Johann Wadephul is on a two-day visit to Beijing this week at a critical moment for Europe's relations with China.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-08T07:32:05.611914+08:00",
+          "content_sha256": "620aa4c2813eabd6395b7f75646491ed169e02d087023e4c0ed1d782ed8b6f09",
+          "excerpt": "Germany-China diplomacy stuck on trade tensions, Russia support December 7, 2026 German Foreign Minister Johann Wadephul is on a two-day visit to Beijing this week at a critical moment for Europe's relations with China.",
+          "sentence_hash": "2ccc0b0403b635e2804754deb3656463b02d894bf3914caf898cbcdf23041464",
+          "anchors": [
+            "December 7",
+            "for"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Just like during his last visit in December 2025, trade, rare earths and China's role in Russia's war against Ukraine continue to be major talking points.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-08T07:32:05.611947+08:00",
+          "content_sha256": "620aa4c2813eabd6395b7f75646491ed169e02d087023e4c0ed1d782ed8b6f09",
+          "excerpt": "Just like during his last visit in December 2025, trade, rare earths and China's role in Russia's war against Ukraine continue to be major talking points.",
+          "sentence_hash": "29e3a0002fbd4dd20319882b26421ac3d7a606c4cf77f80d1fc4b31eec93e905",
+          "anchors": [
+            "December 20"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "\"The international situation requires that we coordinate closely, that we exchange views, and that we take stock of where we stand,\" the German foreign minister said.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-08T07:32:05.611986+08:00",
+          "content_sha256": "620aa4c2813eabd6395b7f75646491ed169e02d087023e4c0ed1d782ed8b6f09",
+          "excerpt": "\"The international situation requires that we coordinate closely, that we exchange views, and that we take stock of where we stand,\" the German foreign minister said.",
+          "sentence_hash": "764b2be407eca64607c6aca024e90450e123688b4ad3498569ee69018d92ba9d",
+          "anchors": [
+            "for"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Liu mentioned the first snowfall of the winter season in Beijing during Wadephul's visit as a good omen for German-Chinese relations.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-08T07:32:05.612002+08:00",
+          "content_sha256": "620aa4c2813eabd6395b7f75646491ed169e02d087023e4c0ed1d782ed8b6f09",
+          "excerpt": "Liu mentioned the first snowfall of the winter season in Beijing during Wadephul's visit as a good omen for German-Chinese relations.",
+          "sentence_hash": "b53c504ae615b0d54570651343b908a9f5646ae4e46a783fab2193abc1dd7669",
+          "anchors": [
+            "for"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "\"Heavy snowfall means a good harvest for the coming year … I believe it also bodes well for our China-Germany relations,\" he said, adding that he appreciated Wadephul's efforts to develop Sino-German ties.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-08T07:32:05.612031+08:00",
+          "content_sha256": "620aa4c2813eabd6395b7f75646491ed169e02d087023e4c0ed1d782ed8b6f09",
+          "excerpt": "\"Heavy snowfall means a good harvest for the coming year … I believe it also bodes well for our China-Germany relations,\" he said, adding that he appreciated Wadephul's efforts to develop Sino-German ties.",
+          "sentence_hash": "76a318ede67e61485ef0cb8a593b5fa5d9f1bb4010842d4e4f1767ce2f9c5bdf",
+          "anchors": [
+            "for"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Wadephul also met with Chinese Commerce Minister Wang Wentao, and posted afterwards on X that although China remains an important economic partner for Germany, trade ties must become \"more balanced\" with equal market access under \"reliable, fair and transparent rules.\" Throughout",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-08T07:32:05.612077+08:00",
+          "content_sha256": "620aa4c2813eabd6395b7f75646491ed169e02d087023e4c0ed1d782ed8b6f09",
+          "excerpt": "Wadephul also met with Chinese Commerce Minister Wang Wentao, and posted afterwards on X that although China remains an important economic partner for Germany, trade ties must become \"more balanced\" with equal market access under \"reliable, fair and transparent rules.\" Throughout",
+          "sentence_hash": "61167825e348ad16b242ecf505a9014737a240ed2e7e95bbe8ec37dd8cadd303",
+          "anchors": [
+            "for"
+          ]
+        }
+      ],
+      "entities": [
+        "dw",
+        "guo jiakun",
+        "german",
+        "europe",
+        "russia",
+        "german foreign minister johann wadephul",
+        "chinese",
+        "beijing",
+        "international department",
+        "liu haixing",
+        "wadephul",
+        "european",
+        "in october",
+        "china",
+        "european union",
+        "cora jungbluth",
+        "germany",
+        "ukraine",
+        "liu",
+        "sino",
+        "throughout",
+        "just",
+        "heavy",
+        "along",
+        "chinese communist party",
+        "on monday",
+        "august",
+        "ccp",
+        "china\ndespite",
+        "december",
+        "for",
+        "bertelsmann foundation",
+        "eu",
+        "chinese commerce minister wang wentao",
+        "chinese foreign ministry",
+        "iw",
+        "german economic institute"
+      ],
+      "numbers": [
+        "100 billion",
+        "52.7 billion"
+      ],
+      "dates": [
+        "October 20",
+        "December 7",
+        "August 20",
+        "December 20"
       ],
       "unknowns": [],
       "coverage": {
         "has_fulltext": true,
         "has_multiple_sources": true,
         "fact_count": 6,
-        "anchor_count": 14
+        "anchor_count": 43
       },
       "evidence_complete": true
     },
     {
-      "article_id": "a1_8490b06442c3d26e49d69e87",
-      "title": "Apple could build an App Store for AI agents",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "publisher": "The Verge",
-      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling [&#8230;]",
+      "article_id": "a1_7ebcef5656b111945992d25c",
+      "title": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "publisher": "GitHub Trending",
+      "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.https://unsloth.ai    \n Unsloth is the first desktop app to run and train models.  \n Features • Quickstart • Notebooks • Documentation  \n     \n⚡ Get started \nDownload the native Unsloth Desktop app for your operating system: \n \n \n   \n   Platform \n   Link \n   \n   \n   Windows (x64 and ARM64) \n   Download \n   \n   \n   macOS \n   Download \n   \n   \n   Linux / Ubuntu (deb) \n ",
       "category": "科技",
-      "published_at": "2026-12-06T19:11:59+00:00",
-      "why_relevant": "苹果或建AI Agent商店",
+      "published_at": "",
+      "why_relevant": "本地LLM训练热门前沿",
       "relevance_score": 7.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "But Gurman suggests that might not be enough to help the company catch up, calling it a “legacy approach to software.” He says the HomeView is a perfect example of how the company is failing to be forward-thinking enough: The HomeView would be considerably more interesting if it ",
+          "text": "Features • Quickstart • Notebooks • Documentation Download the native Unsloth Desktop app for your operating system: Download from Unsloth or GitHub Releases.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.098709+08:00",
-          "content_sha256": "7039deccb3cb5f45964859b3612db1f1277533475f2502eda1f1e6f6bfae8a24",
-          "excerpt": "But Gurman suggests that might not be enough to help the company catch up, calling it a “legacy approach to software.” He says the HomeView is a perfect example of how the company is failing to be forward-thinking enough: The HomeView would be considerably more interesting if it ",
-          "sentence_hash": "c43cf50fd998f2b49ef23a4f60acc1bdea764c094374b6dc50992d5c64b2e642",
+          "captured_at": "2026-12-08T07:32:05.613544+08:00",
+          "content_sha256": "252950ca0c5e3384beb273fc906012a79273f795b7296ad94357b2f4ac630935",
+          "excerpt": "Features • Quickstart • Notebooks • Documentation Download the native Unsloth Desktop app for your operating system: Download from Unsloth or GitHub Releases.",
+          "sentence_hash": "6255dd9a00071651a01881908e03fdc15c050258b22aef6c10e7b1ab48640eb6",
           "anchors": [
-            "ai"
+            "ui"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "Instead, the HomeView’s operating system is a mashup of iOS, tvOS and CarPlay, complete with a home screen grid of apps, widgets and iPhone-like touch app interfaces.",
+          "text": "Or if you prefer to install manually: curl -fsSL https://unsloth.ai/install.sh | shirm https://unsloth.ai/install.ps1 | iex The Unsloth Docker image unsloth/unsloth is available on Docker.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.098744+08:00",
-          "content_sha256": "7039deccb3cb5f45964859b3612db1f1277533475f2502eda1f1e6f6bfae8a24",
-          "excerpt": "Instead, the HomeView’s operating system is a mashup of iOS, tvOS and CarPlay, complete with a home screen grid of apps, widgets and iPhone-like touch app interfaces.",
-          "sentence_hash": "9ca8c94688fef215dae10a01b943f257875b96d64a2d3d42c5ce280df0b0218b",
+          "captured_at": "2026-12-08T07:32:05.613576+08:00",
+          "content_sha256": "252950ca0c5e3384beb273fc906012a79273f795b7296ad94357b2f4ac630935",
+          "excerpt": "Or if you prefer to install manually: curl -fsSL https://unsloth.ai/install.sh | shirm https://unsloth.ai/install.ps1 | iex The Unsloth Docker image unsloth/unsloth is available on Docker.",
+          "sentence_hash": "967bd030ca73d3ba155a0ce5b58822441c2b4394d76b6d97cfb0a3f1a3e87660",
           "anchors": [
-            "home"
-          ]
-        }
-      ],
-      "entities": [
-        "but",
-        "but gurman",
-        "home",
-        "ai",
-        "instead",
-        "apple",
-        "play",
-        "app store",
-        "siri",
-        "mark gurman",
-        "car",
-        "phone",
-        "there",
-        "view",
-        "the home",
-        "bloomberg"
-      ],
-      "numbers": [],
-      "dates": [],
-      "unknowns": [
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": false,
-        "fact_count": 2,
-        "anchor_count": 16
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_9d51fe8690f898535c960cac",
-      "title": "NSA is weighing restrictions on AI-powered cryptography work",
-      "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
-      "publisher": "CNBC",
-      "summary": "Alphabet's Google, ​OpenAI and Anthropic have already paused AI-powered cryptography research at the request of the NSA, Reuters reported.",
-      "category": "财经",
-      "published_at": "2026-12-06T22:50:16+00:00",
-      "why_relevant": "NSA拟限制AI密码学研究",
-      "relevance_score": 7.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "As part of the effort, the NSA is considering a requirement that the spy agency get a first look at any significant findings in AI-backed code-breaking work, the sources said.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.100857+08:00",
-          "content_sha256": "ebadd283d60034de068e43fd8ae3ca1169c7885f47ceaf9ae0ee61fd52c07ef2",
-          "excerpt": "As part of the effort, the NSA is considering a requirement that the spy agency get a first look at any significant findings in AI-backed code-breaking work, the sources said.",
-          "sentence_hash": "e7906c7d26fad5bd9dd3480ec57a4d08ee3a826feb81babfc96b9d08cb6dbfc7",
-          "anchors": [
-            "ai"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "Alphabet's Google, OpenAI and Anthropic have already paused AI-powered cryptography research at the request of the NSA, the sources said.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.100889+08:00",
-          "content_sha256": "ebadd283d60034de068e43fd8ae3ca1169c7885f47ceaf9ae0ee61fd52c07ef2",
-          "excerpt": "Alphabet's Google, OpenAI and Anthropic have already paused AI-powered cryptography research at the request of the NSA, the sources said.",
-          "sentence_hash": "0476a5a8cf2a1948833f68170bd7b48316d126692305648240eb733ae1c80ec7",
-          "anchors": [
-            "ai"
+            "unsloth",
+            "http",
+            "rl",
+            "image",
+            "https"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "Google effectively brought its cryptography research to a standstill in November, the sources said.",
+          "text": "Read guide.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.100910+08:00",
-          "content_sha256": "ebadd283d60034de068e43fd8ae3ca1169c7885f47ceaf9ae0ee61fd52c07ef2",
-          "excerpt": "Google effectively brought its cryptography research to a standstill in November, the sources said.",
-          "sentence_hash": "245baba1092b40683fe18000d7e8d31a9d6c0d2b1b7a71deba4829d856308451",
+          "captured_at": "2026-12-08T07:32:05.613587+08:00",
+          "content_sha256": "252950ca0c5e3384beb273fc906012a79273f795b7296ad94357b2f4ac630935",
+          "excerpt": "Read guide.",
+          "sentence_hash": "828550d17b22ed38de892ec1aac3b185385c0f372d7d6a3e892ff0c5f833b171",
           "anchors": [
-            "ai"
+            "ui"
           ]
         },
         {
           "fact_id": "f4",
-          "text": "Anthropic has been in a holding pattern on such work since October, according to one of the sources.",
+          "text": "brew install --cask unslothwinget install --id UnslothAI.Unsloth -e If endpoint protection blocks irm ...",
           "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.100931+08:00",
-          "content_sha256": "ebadd283d60034de068e43fd8ae3ca1169c7885f47ceaf9ae0ee61fd52c07ef2",
-          "excerpt": "Anthropic has been in a holding pattern on such work since October, according to one of the sources.",
-          "sentence_hash": "c599a61552a1032a1f2caf1571e7dcc00a353c674c4fb2f88ecda9c12f281b63",
+          "captured_at": "2026-12-08T07:32:05.613607+08:00",
+          "content_sha256": "252950ca0c5e3384beb273fc906012a79273f795b7296ad94357b2f4ac630935",
+          "excerpt": "brew install --cask unslothwinget install --id UnslothAI.Unsloth -e If endpoint protection blocks irm ...",
+          "sentence_hash": "45911f5c1f3044648a22ba1c2f67480beea525f200abfc9c25ef48f7e063ccbe",
           "anchors": [
-            "such"
+            "unsloth",
+            "dpo"
           ]
         },
         {
           "fact_id": "f5",
-          "text": "The NSA has shared its proposed rules with AI companies, the sources said.",
+          "text": "| iex on a managed PC, use winget.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.100949+08:00",
-          "content_sha256": "ebadd283d60034de068e43fd8ae3ca1169c7885f47ceaf9ae0ee61fd52c07ef2",
-          "excerpt": "The NSA has shared its proposed rules with AI companies, the sources said.",
-          "sentence_hash": "d92f8079297571ce72d725ea14e0e26dc3e0c9ed65db06526753535a1a0db018",
+          "captured_at": "2026-12-08T07:32:05.613620+08:00",
+          "content_sha256": "252950ca0c5e3384beb273fc906012a79273f795b7296ad94357b2f4ac630935",
+          "excerpt": "| iex on a managed PC, use winget.",
+          "sentence_hash": "4c4ce3367d32bb0af28a95a03e64f70cadcd2f1c94540d81e8a762f5582232e8",
           "anchors": [
-            "ai"
+            "use"
           ]
         },
         {
           "fact_id": "f6",
-          "text": "Reuters could not ascertain how the NSA would enforce a security clearance requirement.",
+          "text": "- Run and train LLMs, MLX, GGUF, NVFP4, FP8, diffusion, decision, embedding, audio models: Qwen4, Qwen3.8, GLM-5.3-Flash, Kimi K3, Qwen-Image-2.1, MiniMax-H3, DeepSeek-V4, Gemma 4.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.100997+08:00",
-          "content_sha256": "ebadd283d60034de068e43fd8ae3ca1169c7885f47ceaf9ae0ee61fd52c07ef2",
-          "excerpt": "Reuters could not ascertain how the NSA would enforce a security clearance requirement.",
-          "sentence_hash": "758bbc767e9acad0840a00a3b311439cda3cfad8c09da230735e092caefa4021",
+          "captured_at": "2026-12-08T07:32:05.613658+08:00",
+          "content_sha256": "252950ca0c5e3384beb273fc906012a79273f795b7296ad94357b2f4ac630935",
+          "excerpt": "- Run and train LLMs, MLX, GGUF, NVFP4, FP8, diffusion, decision, embedding, audio models: Qwen4, Qwen3.8, GLM-5.3-Flash, Kimi K3, Qwen-Image-2.1, MiniMax-H3, DeepSeek-V4, Gemma 4.",
+          "sentence_hash": "69a534a7cad4c8fdb0eaa8c1d877e1134f168d1c083e67e0e14b999bafeb856a",
           "anchors": [
-            "ai"
+            "train",
+            "ud"
           ]
         }
       ],
       "entities": [
-        "reuters",
-        "anthropic",
-        "ai",
-        "the information",
-        "the new york times",
-        "national security agency",
+        "unsloth desktop",
+        "gemma",
+        "unsloth",
         "open",
-        "alphabet",
-        "november",
-        "monday",
-        "such",
-        "american",
-        "october",
-        "thursday",
-        "google",
-        "the commerce department",
-        "nsa"
-      ],
-      "numbers": [],
-      "dates": [],
-      "unknowns": [
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": true,
-        "fact_count": 6,
-        "anchor_count": 17
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_2f9049d4b137d9f9752d5cd5",
-      "title": "Washington the focus with Fed rate decision and shutdown threat",
-      "url": "https://www.ft.com/content/4e5fc38c-96dd-4c73-8b49-ce37cb3632ae?syn-25a6b1a6=1",
-      "publisher": "FT",
-      "summary": "US government shutdown threat, Nobel Prizes awarded, GDP updates",
-      "category": "财经",
-      "published_at": "2026-12-06T18:15:09+00:00",
-      "why_relevant": "美联储决议叠加停摆风险",
-      "relevance_score": 7.0,
-      "confirmed_facts": [],
-      "entities": [
-        "nobel prizes",
-        "us",
-        "gdp"
-      ],
-      "numbers": [],
-      "dates": [],
-      "unknowns": [
-        "正文未抓到",
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": false,
-        "has_multiple_sources": false,
-        "fact_count": 0,
-        "anchor_count": 3
-      },
-      "evidence_complete": false
-    },
-    {
-      "article_id": "a1_4782de1134f88b92a64942a7",
-      "title": "Houthi drone attack hits Al Faisaliah Tower in Riyadh’s central business district",
-      "url": "https://www.ft.com/content/9fdd9880-79af-4188-8a1c-52a2c353ea73?syn-25a6b1a6=1",
-      "publisher": "FT",
-      "summary": "Weapon fired by Iran-backed group strikes first skyscraper built in Saudi Arabian capital",
-      "category": "财经",
-      "published_at": "2026-12-06T17:57:45+00:00",
-      "why_relevant": "胡塞无人机袭利雅得高楼",
-      "relevance_score": 7.0,
-      "confirmed_facts": [],
-      "entities": [
-        "weapon",
-        "iran",
-        "saudi arabian"
-      ],
-      "numbers": [],
-      "dates": [],
-      "unknowns": [
-        "正文未抓到",
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": false,
-        "has_multiple_sources": true,
-        "fact_count": 0,
-        "anchor_count": 3
-      },
-      "evidence_complete": false
-    },
-    {
-      "article_id": "a1_00aec533171a5df39d6fe1f7",
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC World",
-      "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
-      "category": "国际",
-      "published_at": "2026-12-06T18:02:44+00:00",
-      "why_relevant": "美民主党参院领袖不再连任",
-      "relevance_score": 6.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028 - Published Democratic Senator Chuck Schumer has said he will not seek re-election in 2028 and that his \"journey of a lifetime\" in public service was drawing to a close.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.103395+08:00",
-          "content_sha256": "e4007e4e18b5d69d8db032777e486e2e77d0b7ea52d61d6550559854e6d8b7df",
-          "excerpt": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028 - Published Democratic Senator Chuck Schumer has said he will not seek re-election in 2028 and that his \"journey of a lifetime\" in public service was drawing to a close.",
-          "sentence_hash": "96380577693b3e9a838010c59929e541cab6125a0c8a8ba669b658ad0a360680",
-          "anchors": [
-            "his"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "The decision means he will spend his final two years in Congress as the Senate's majority leader, a position he was re-elected to last Tuesday.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.103444+08:00",
-          "content_sha256": "e4007e4e18b5d69d8db032777e486e2e77d0b7ea52d61d6550559854e6d8b7df",
-          "excerpt": "The decision means he will spend his final two years in Congress as the Senate's majority leader, a position he was re-elected to last Tuesday.",
-          "sentence_hash": "763930168846447b31a0f91ee93afe1d9dd1bbbe9ad709451e2586d0a21d71b5",
-          "anchors": [
-            "last",
-            "his"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "He has served as leader of the Democrats in the US Senate for almost a decade and held off a challenge to his role after the midterm elections last month.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.103477+08:00",
-          "content_sha256": "e4007e4e18b5d69d8db032777e486e2e77d0b7ea52d61d6550559854e6d8b7df",
-          "excerpt": "He has served as leader of the Democrats in the US Senate for almost a decade and held off a challenge to his role after the midterm elections last month.",
-          "sentence_hash": "1442d918c687e3367d62808d479cb185de36a553e6f8a8b6418ae250553ba616",
-          "anchors": [
-            "last",
-            "his"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "Schumer has faced questions about whether he could win another term in his home state of New York, as some Democrats demand a change in top leadership.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.103505+08:00",
-          "content_sha256": "e4007e4e18b5d69d8db032777e486e2e77d0b7ea52d61d6550559854e6d8b7df",
-          "excerpt": "Schumer has faced questions about whether he could win another term in his home state of New York, as some Democrats demand a change in top leadership.",
-          "sentence_hash": "0448974399e4c5adb70b5d56ec65f7d3b94ff6d97fed589e81ca8dfef3ac92da",
-          "anchors": [
-            "his"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "His departure will spark both a contest for his open seat in New York and a competition for who will next serve as the Senate's top Democrat.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.103532+08:00",
-          "content_sha256": "e4007e4e18b5d69d8db032777e486e2e77d0b7ea52d61d6550559854e6d8b7df",
-          "excerpt": "His departure will spark both a contest for his open seat in New York and a competition for who will next serve as the Senate's top Democrat.",
-          "sentence_hash": "6287c48267b12d6401cecb36e6b24361ae2e1c19aba5037b67231f081f136383",
-          "anchors": [
-            "his"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "Schumer said on Sunday that he wanted to retire to focus on enjoying life with his family, but would wait until Republican President Donald Trump was out of office.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.103561+08:00",
-          "content_sha256": "e4007e4e18b5d69d8db032777e486e2e77d0b7ea52d61d6550559854e6d8b7df",
-          "excerpt": "Schumer said on Sunday that he wanted to retire to focus on enjoying life with his family, but would wait until Republican President Donald Trump was out of office.",
-          "sentence_hash": "6bb127fa6e06a4aad2aecfaa2156f082d7b8d10c7e411a6d99a992af7fa0bea3",
-          "anchors": [
-            "us",
-            "his"
-          ]
-        }
-      ],
-      "entities": [
-        "senate",
-        "january",
-        "schumer",
-        "senate democrats",
-        "president barack obama",
-        "democrats",
-        "related",
-        "here",
-        "new york democratic representative alexandria ocasio",
-        "november",
-        "last",
-        "american",
-        "the democrats",
-        "new york",
-        "americans",
-        "maga",
-        "cortez",
-        "sunday",
-        "democratic",
-        "published\ndemocratic senator chuck schumer",
-        "published",
-        "chuck schumer",
-        "new york governor kathy hochul",
-        "new yorker",
-        "congress",
-        "democratic senate",
-        "white house",
-        "democrat",
-        "passing",
-        "his",
-        "republican president donald trump",
-        "tuesday",
-        "house",
-        "us",
-        "house minority leader hakeem jeffries",
-        "sen",
-        "maryland senator chris van hollen"
-      ],
-      "numbers": [],
-      "dates": [],
-      "unknowns": [
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": true,
-        "fact_count": 6,
-        "anchor_count": 37
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_95ebb0284659b887665b3da8",
-      "title": "US military kills 2 ‘narco-terrorists’ in Caribbean boat strike",
-      "url": "https://www.scmp.com/news/world/americas/article/3377047/us-military-kills-2-narco-terrorists-caribbean-boat-strike",
-      "publisher": "SCMP",
-      "summary": "The US military said on Sunday it had killed two people it called “narco-terrorists” in a strike on a boat in the Caribbean.\nThe strike is the latest in a series of attacks on boats that the US military says are involved in drug-running, which rights groups and legal experts have said may amount to extrajudicial killings.\nUS Southern Command (SOUTHCOM) said the “go-fast vessel” was “operating along established narco-trafficking routes” and that “confirmed intelligence” linked it to drug...",
-      "category": "国际",
-      "published_at": "2026-12-06T22:53:08+00:00",
-      "why_relevant": "美军加勒比海打击船只",
-      "relevance_score": 6.0,
-      "confirmed_facts": [],
-      "entities": [
-        "min",
-        "us",
-        "caribbean",
-        "advertisement",
-        "sunday",
-        "southern command",
-        "listen\nthe"
-      ],
-      "numbers": [],
-      "dates": [],
-      "unknowns": [
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": true,
-        "fact_count": 0,
-        "anchor_count": 7
-      },
-      "evidence_complete": false
-    },
-    {
-      "article_id": "a1_e7ee209d8334b857505f6851",
-      "title": "Gambian president wins third term in tight election",
-      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC World",
-      "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
-      "category": "国际",
-      "published_at": "2026-12-06T18:53:33+00:00",
-      "why_relevant": "冈比亚总统赢得第三任期",
-      "relevance_score": 6.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "Barrow garnered just 39.3% of the vote with Ousainu Darboe trailing on 34.5%, results from the Independent Election Commission show.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.106959+08:00",
-          "content_sha256": "c74750bb0a5400dce6d2ad83a09658928c36b37d055a694731aa51ba8fb9cd63",
-          "excerpt": "Barrow garnered just 39.3% of the vote with Ousainu Darboe trailing on 34.5%, results from the Independent Election Commission show.",
-          "sentence_hash": "00315d2734e98e91215cebcc44e94423030a031c143ef0858277ee3c800548b3",
-          "anchors": [
-            "34.5%",
-            "39.3%"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "Turnout was nearly 70% among the Gambia's 1.1 million registered voters.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.106987+08:00",
-          "content_sha256": "c74750bb0a5400dce6d2ad83a09658928c36b37d055a694731aa51ba8fb9cd63",
-          "excerpt": "Turnout was nearly 70% among the Gambia's 1.1 million registered voters.",
-          "sentence_hash": "2fcad227cf4d2fafc0bc855421dc94750856c7ee6680d0410987bc7c8b961ac0",
-          "anchors": [
-            "1.1 million",
-            "70%",
-            "among"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "The cost of living, unreliable electricity supply and unemployment, especially among younger Gambians, were key issues during the campaign.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.107015+08:00",
-          "content_sha256": "c74750bb0a5400dce6d2ad83a09658928c36b37d055a694731aa51ba8fb9cd63",
-          "excerpt": "The cost of living, unreliable electricity supply and unemployment, especially among younger Gambians, were key issues during the campaign.",
-          "sentence_hash": "0f1884da5a57ece6de76af9845974599c21f7617bebf1426f4e5a3479fab6e08",
-          "anchors": [
-            "among"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "He served as Barrow's vice-president from 2018 to 2019, before Barrow fired him and formed a new party, the National People's Party.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.107075+08:00",
-          "content_sha256": "c74750bb0a5400dce6d2ad83a09658928c36b37d055a694731aa51ba8fb9cd63",
-          "excerpt": "He served as Barrow's vice-president from 2018 to 2019, before Barrow fired him and formed a new party, the National People's Party.",
-          "sentence_hash": "d8a0591ad78433f710da20d2ae4eab676f0ea973481339f679c569b9e42a5152",
-          "anchors": [
-            "party"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "Darboe stood in Sunday's vote as the candidate for Barrow's former party, the United Democratic Party.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.107097+08:00",
-          "content_sha256": "c74750bb0a5400dce6d2ad83a09658928c36b37d055a694731aa51ba8fb9cd63",
-          "excerpt": "Darboe stood in Sunday's vote as the candidate for Barrow's former party, the United Democratic Party.",
-          "sentence_hash": "11af0b543c8b2c3f63353d4bf7cefc54ce76fdefda99ac180936f77296e7a6cd",
-          "anchors": [
-            "party"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "Five other candidates had a combined vote share of 26.3% and won none of the Gambia's 53 constituencies.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.107120+08:00",
-          "content_sha256": "c74750bb0a5400dce6d2ad83a09658928c36b37d055a694731aa51ba8fb9cd63",
-          "excerpt": "Five other candidates had a combined vote share of 26.3% and won none of the Gambia's 53 constituencies.",
-          "sentence_hash": "e4bb7b1321498c1d04c532e78364375f90bb015c6674115048a14c4726c86bad",
-          "anchors": [
-            "26.3%"
-          ]
-        }
-      ],
-      "entities": [
-        "canary islands",
-        "the truth",
-        "polls",
-        "turnout",
-        "yahya jammeh",
-        "national people",
-        "party",
-        "among",
-        "british",
-        "jammeh",
-        "gambia",
-        "reconciliation",
-        "the gambia",
-        "equatorial guinea",
-        "ousainu darboe",
-        "saturday",
-        "gambian",
-        "gambians",
-        "published\ngambian president adama barrow",
-        "reuters",
-        "reparations commission",
-        "darboe",
-        "migration",
-        "sunday",
-        "deyda hydara",
-        "trrc",
-        "united democratic party",
-        "international organization",
-        "senegal",
-        "west african",
-        "barrow",
-        "independent election commission",
-        "five"
+        "deploy",
+        "tts",
+        "git",
+        "lan",
+        "build",
+        "tools",
+        "max",
+        "quickstart",
+        "unsloth core",
+        "linux",
+        "unsloth start",
+        "chat",
+        "documentation\ndownload",
+        "have",
+        "windows",
+        "kimi",
+        "mini",
+        "datasets",
+        "desktop",
+        "dpo",
+        "flash",
+        "remote",
+        "rl",
+        "image",
+        "claude",
+        "gguf",
+        "sandboxing",
+        "access",
+        "intel",
+        "train",
+        "deep",
+        "read",
+        "rag",
+        "seek",
+        "mcp",
+        "unset",
+        "write",
+        "amd",
+        "http",
+        "edit",
+        "fine",
+        "choose",
+        "limit",
+        "browser",
+        "multi",
+        "grpo",
+        "hub releases",
+        "run",
+        "search",
+        "ui",
+        "pc",
+        "gpu",
+        "nvidia",
+        "agents",
+        "glm",
+        "connect",
+        "api",
+        "complete",
+        "https",
+        "the unsloth docker",
+        "vulkan",
+        "use",
+        "codex",
+        "notebooks",
+        "serve",
+        "mlx",
+        "features",
+        "for desktop",
+        "supports",
+        "bash",
+        "ud",
+        "data recipes",
+        "docx",
+        "qwen",
+        "cloudflare",
+        "unsloth studio",
+        "claude code",
+        "wsl",
+        "docker",
+        "vram",
+        "computer",
+        "download",
+        "export"
       ],
       "numbers": [
-        "26.3%",
-        "34.5%",
-        "39.3%",
-        "1.1 million",
         "70%"
       ],
       "dates": [],
@@ -1074,186 +1010,186 @@
         "has_fulltext": true,
         "has_multiple_sources": false,
         "fact_count": 6,
-        "anchor_count": 38
+        "anchor_count": 88
       },
       "evidence_complete": true
     },
     {
-      "article_id": "a1_d1f33cfb0e43e0de85967d9f",
-      "title": "debpalash/VoiceStudio",
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "publisher": "GitHub Trending",
-      "summary": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.https://voicestudio.sh \n  VoiceStudio \n    \n AI voice studio. On your device. \n Clone, design, dub, dictate, transcribe and narrate in 646 languages. \n Runs on your laptop, desktop, servers, phone, tablets and more \n  Website · Download · Get started · Docs · VoiceStudio Pro · VoiceStudio Cloud  \n  \n  \n  🇬🇧 English · 🇨🇳 简体",
-      "category": "科技",
-      "published_at": "",
-      "why_relevant": "全本地开源语音克隆",
-      "relevance_score": 6.0,
+      "article_id": "a1_013d3efef7c57225ee10be14",
+      "title": "Tesla and SpaceX end talks over blockbuster merger",
+      "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2?syn-25a6b1a6=1",
+      "publisher": "FT",
+      "summary": "Elon Musk’s companies failed to agree on terms including valuation",
+      "category": "财经",
+      "published_at": "2026-12-07T21:49:24+00:00",
+      "why_relevant": "Tesla SpaceX合并谈判破裂",
+      "relevance_score": 7.0,
+      "confirmed_facts": [],
+      "entities": [
+        "elon musk"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "正文未抓到",
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": false,
+        "has_multiple_sources": false,
+        "fact_count": 0,
+        "anchor_count": 1
+      },
+      "evidence_complete": false
+    },
+    {
+      "article_id": "a1_ec4330eb91781e2c576eed36",
+      "title": "Bitcoin volatility surpasses FTX collapse turmoil",
+      "url": "https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html",
+      "publisher": "CNBC",
+      "summary": "Bitcoin volatility surpasses FTX collapse; here's where the biggest traders see it going next",
+      "category": "财经",
+      "published_at": "2026-12-07T19:53:26+00:00",
+      "why_relevant": "比特币波动超FTX危机",
+      "relevance_score": 7.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "Runs on your laptop, desktop, servers, phone, tablets and more Website · Download · Get started · Docs · VoiceStudio Pro · VoiceStudio Cloud 🇬🇧 English · 🇨🇳 简体中文 · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇷🇺 Русский · 🇸🇦 العربية · 🇩🇪 Deutsch · 🇪🇸 Español · 🇫🇷 Français · 🇮🇳 हिन्दी 🇮🇩 Bahasa Indonesia · ",
+          "text": "Thirty-day implied volatility in the world's biggest crypto asset surged to over 140 this weekend, even higher than during the fallout surrounding the collapse of Sam Bankman-Fried's FTX exchange in November 2022, according to the Volmex BVIV Index.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.109688+08:00",
-          "content_sha256": "9a8085cce520499e1f208d72423080a09bab5b7d97c797ffdb517be67fc4648f",
-          "excerpt": "Runs on your laptop, desktop, servers, phone, tablets and more Website · Download · Get started · Docs · VoiceStudio Pro · VoiceStudio Cloud 🇬🇧 English · 🇨🇳 简体中文 · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇷🇺 Русский · 🇸🇦 العربية · 🇩🇪 Deutsch · 🇪🇸 Español · 🇫🇷 Français · 🇮🇳 हिन्दी 🇮🇩 Bahasa Indonesia · ",
-          "sentence_hash": "d38fb26db1ab8d57e940dc4713a0bfe98439ebd65fe5824ef4c69a6a07db0f4f",
+          "captured_at": "2026-12-08T07:32:05.614923+08:00",
+          "content_sha256": "32daedc11c3ddfbac122338523d4720fabcc3452444acb47f78c9766f019ff05",
+          "excerpt": "Thirty-day implied volatility in the world's biggest crypto asset surged to over 140 this weekend, even higher than during the fallout surrounding the collapse of Sam Bankman-Fried's FTX exchange in November 2022, according to the Volmex BVIV Index.",
+          "sentence_hash": "5d211032e84db10c5d25d435849c837508f4d38620d75414d49c6b3698048f6d",
           "anchors": [
-            "日本語",
-            "start",
-            "power",
-            "local",
-            "more",
-            "other",
-            "watch",
-            "get",
-            "简体中文",
-            "繁體中文",
-            "default",
-            "one"
+            "implied"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "Everything above is free, runs on your own hardware and needs no account.",
+          "text": "\"The surge underscores the extraordinary uncertainty facing bitcoin and the border digital asset market as investors grapple with growing concerns about quantum computing's implications for blockchain security,\" Cole Kennelly, Founder & CEO of Volmex Labs, said in an email.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.109730+08:00",
-          "content_sha256": "9a8085cce520499e1f208d72423080a09bab5b7d97c797ffdb517be67fc4648f",
-          "excerpt": "Everything above is free, runs on your own hardware and needs no account.",
-          "sentence_hash": "b949ec89318f50403d5b42d0012e9c3f4907db8f851f52de34f8955418eac605",
+          "captured_at": "2026-12-08T07:32:05.614955+08:00",
+          "content_sha256": "32daedc11c3ddfbac122338523d4720fabcc3452444acb47f78c9766f019ff05",
+          "excerpt": "\"The surge underscores the extraordinary uncertainty facing bitcoin and the border digital asset market as investors grapple with growing concerns about quantum computing's implications for blockchain security,\" Cole Kennelly, Founder & CEO of Volmex Labs, said in an email.",
+          "sentence_hash": "38f2b00d41bd688837398e6c6d9127e82c329a0c0b472568db10acbd34ba7bb0",
           "anchors": [
-            "runs"
+            "bitcoin"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "Experimental Windows ROCm setup supports selected RDNA 2 RX 6000 GPUs with targets gfx1030, gfx1031 or gfx1032; RX 6500 XT (gfx1034) is excluded.",
+          "text": "The iShares Bitcoin Trust ETF (IBIT) fell 1.5% Monday, stabilizing after a month-to-date decline of 20%.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.109769+08:00",
-          "content_sha256": "9a8085cce520499e1f208d72423080a09bab5b7d97c797ffdb517be67fc4648f",
-          "excerpt": "Experimental Windows ROCm setup supports selected RDNA 2 RX 6000 GPUs with targets gfx1030, gfx1031 or gfx1032; RX 6500 XT (gfx1034) is excluded.",
-          "sentence_hash": "47cf9f9dc0379254e78c620e7522064a6e59db6af1192bbeb54c923467c7b78b",
+          "captured_at": "2026-12-08T07:32:05.614971+08:00",
+          "content_sha256": "32daedc11c3ddfbac122338523d4720fabcc3452444acb47f78c9766f019ff05",
+          "excerpt": "The iShares Bitcoin Trust ETF (IBIT) fell 1.5% Monday, stabilizing after a month-to-date decline of 20%.",
+          "sentence_hash": "b7e1ed67bf83d36caa4b4a74cc51795e56d9ce18452f2f7a329782a2e89d4917",
           "anchors": [
-            "get"
+            "20%",
+            "1.5%"
           ]
         },
         {
           "fact_id": "f4",
-          "text": "GPU transcription uses a CTranslate2 build with native gfx1031 kernels that this repository builds from upstream source and pins by hash, and setup checks actual GPU kernel execution.",
+          "text": "The first trader closed out $44 million of 65,000 33-strikes expiring year-end and let $16 million ride on the same number of 27–strikes with the same expiry.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.109806+08:00",
-          "content_sha256": "9a8085cce520499e1f208d72423080a09bab5b7d97c797ffdb517be67fc4648f",
-          "excerpt": "GPU transcription uses a CTranslate2 build with native gfx1031 kernels that this repository builds from upstream source and pins by hash, and setup checks actual GPU kernel execution.",
-          "sentence_hash": "9b4950225693c236db5dd1d6de21ebad1bfdf66e433d7c0e8eb7a7f2cd098f28",
+          "captured_at": "2026-12-08T07:32:05.615022+08:00",
+          "content_sha256": "32daedc11c3ddfbac122338523d4720fabcc3452444acb47f78c9766f019ff05",
+          "excerpt": "The first trader closed out $44 million of 65,000 33-strikes expiring year-end and let $16 million ride on the same number of 27–strikes with the same expiry.",
+          "sentence_hash": "a9858eef696872cee77d3da38c432e94ddfa7a67ca3759bfe05aed301b68ba23",
           "anchors": [
-            "native",
-            "ui"
+            "$16 million",
+            "16 million",
+            "$44 million",
+            "44 million"
           ]
         },
         {
           "fact_id": "f5",
-          "text": "RX 6700 XT tests also cover native Torch speech generation and PyTorch Whisper.",
+          "text": "They spent $2.50 for each of the new contracts, meaning IBIT needs to fall another 10% to reach the $24.50 breakeven.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.109830+08:00",
-          "content_sha256": "9a8085cce520499e1f208d72423080a09bab5b7d97c797ffdb517be67fc4648f",
-          "excerpt": "RX 6700 XT tests also cover native Torch speech generation and PyTorch Whisper.",
-          "sentence_hash": "de187c824af58518365a27a43fde706f9940098ee48eb44fe57e16dc5e2eb6be",
+          "captured_at": "2026-12-08T07:32:05.615040+08:00",
+          "content_sha256": "32daedc11c3ddfbac122338523d4720fabcc3452444acb47f78c9766f019ff05",
+          "excerpt": "They spent $2.50 for each of the new contracts, meaning IBIT needs to fall another 10% to reach the $24.50 breakeven.",
+          "sentence_hash": "ffea19382febdb98e738629efc141f71ba2fffad3ac110a9383337dcfa7e7d2b",
           "anchors": [
-            "native"
+            "$2.50 ",
+            "$24.50 ",
+            "10%"
           ]
         },
         {
           "fact_id": "f6",
-          "text": "ROCm 10 faster-whisper uses a separate inference process to preserve safe CPU selection and fallback.",
+          "text": "The other trader sold $40 million of 27-strikes expiring Jan.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-07T07:32:01.109858+08:00",
-          "content_sha256": "9a8085cce520499e1f208d72423080a09bab5b7d97c797ffdb517be67fc4648f",
-          "excerpt": "ROCm 10 faster-whisper uses a separate inference process to preserve safe CPU selection and fallback.",
-          "sentence_hash": "4df92eeb1ce4bd1a3ce323417194e07dabb73fb62ae1a5070131e05b8653f736",
+          "captured_at": "2026-12-08T07:32:05.615054+08:00",
+          "content_sha256": "32daedc11c3ddfbac122338523d4720fabcc3452444acb47f78c9766f019ff05",
+          "excerpt": "The other trader sold $40 million of 27-strikes expiring Jan.",
+          "sentence_hash": "a467d93168060bd4a28527dd44939b81ce8be1381288a7ca79e78c6f4f9a8399",
           "anchors": [
-            "pro"
+            "$40 million",
+            "40 million"
           ]
         }
       ],
       "entities": [
-        "translate",
-        "日本語",
-        "power",
-        "choose",
-        "hd",
-        "intel",
-        "experimental windows",
-        "fran",
-        "pro",
-        "cosy",
-        "native",
-        "english",
-        "deutsch",
-        "default",
-        "narrate",
-        "studio cloud",
-        "start",
-        "gpu",
-        "mps",
-        "studio",
-        "ui",
-        "performance",
-        "model manager",
-        "everything",
-        "nvidia",
-        "metal",
-        "stories",
-        "one",
-        "italiano",
-        "cpu",
-        "amd",
-        "nederlands",
-        "shell",
-        "vulkan",
-        "torch",
-        "apple silicon",
-        "other",
-        "note",
-        "espa",
-        "繁體中文",
-        "polski",
-        "portugu",
-        "website",
-        "stable",
-        "limited\nthe",
-        "connect",
-        "more",
-        "omni",
-        "watch",
-        "linux",
-        "homebrew",
-        "strategic",
-        "voice",
-        "gatekeeper",
-        "download",
-        "gguf",
-        "see",
-        "get",
-        "api",
-        "dictate",
-        "xt",
-        "intel mac",
-        "special",
-        "mcp",
-        "studio pro",
-        "简体中文",
-        "torch whisper",
-        "runs",
-        "local",
-        "dmg",
-        "bahasa indonesia",
-        "cloud",
-        "docs",
-        "demo",
-        "rdna",
-        "windows",
-        "rx"
+        "friday",
+        "future publishing",
+        "cole kennelly",
+        "options action\nbitcoin",
+        "etf",
+        "yichang city",
+        "they",
+        "hubei province",
+        "index",
+        "volmex labs",
+        "volmex",
+        "bitcoin",
+        "think",
+        "ceo",
+        "many",
+        "cfoto",
+        "fried",
+        "china",
+        "trading",
+        "getty images",
+        "sam bankman",
+        "spot",
+        "bviv",
+        "jan",
+        "key points",
+        "ftx",
+        "ibit",
+        "november",
+        "founder",
+        "monday",
+        "gamma",
+        "thirty",
+        "december",
+        "photo",
+        "shares bitcoin trust",
+        "implied",
+        "those",
+        "swim"
       ],
-      "numbers": [],
+      "numbers": [
+        "$16 million",
+        "$2.50 ",
+        "$38 million",
+        "1.5%",
+        "44 million",
+        "$1.89 ",
+        "20%",
+        "16 million",
+        "15%",
+        "$24.50 ",
+        "$44 million",
+        "10%",
+        "38 million",
+        "$40 million",
+        "40 million"
+      ],
       "dates": [],
       "unknowns": [
         "缺少明确时间"
@@ -1262,9 +1198,179 @@
         "has_fulltext": true,
         "has_multiple_sources": false,
         "fact_count": 6,
-        "anchor_count": 77
+        "anchor_count": 53
       },
       "evidence_complete": true
+    },
+    {
+      "article_id": "a1_60e071ca8a8acd821ecf0ffe",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "publisher": "Simon Willison",
+      "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription.\nThe new models score well on the Hugging Face OpenASR leaderboard. The full model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here.\n\nI read about the new models on my phone thi",
+      "category": "科技",
+      "published_at": "2026-12-07T21:46:56+00:00",
+      "why_relevant": "Cohere开源语音模型",
+      "relevance_score": 6.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "A web app for running live transcription through Cohere Transcribe 2 7th December 2026 Cohere released their new Transcribe 2 family of speech-to-text models this morning—two models, one full-sized and one “nano” variant, both under the Apache 2.0 license.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-08T07:32:05.616228+08:00",
+          "content_sha256": "fceaa518bf04b04ca4749221ca5a8b6926ce1a09c1c2a748e1a12f9cc87eb80f",
+          "excerpt": "A web app for running live transcription through Cohere Transcribe 2 7th December 2026 Cohere released their new Transcribe 2 family of speech-to-text models this morning—two models, one full-sized and one “nano” variant, both under the Apache 2.0 license.",
+          "sentence_hash": "e60f92ae041743d1a27e7d5d2620c506ab071ba1e28f708f3cd744c28bd719cb",
+          "anchors": [
+            "here",
+            "nano",
+            "live",
+            "December 20"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-08T07:32:05.616249+08:00",
+          "content_sha256": "fceaa518bf04b04ca4749221ca5a8b6926ce1a09c1c2a748e1a12f9cc87eb80f",
+          "excerpt": "I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription.",
+          "sentence_hash": "05c26d3108c5f21513e77ee1f6ba091a8f8945348737b4ca07a0099e530338fb",
+          "anchors": [
+            "live",
+            "ui"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Cohere are running a live demo here.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-08T07:32:05.616265+08:00",
+          "content_sha256": "fceaa518bf04b04ca4749221ca5a8b6926ce1a09c1c2a748e1a12f9cc87eb80f",
+          "excerpt": "Cohere are running a live demo here.",
+          "sentence_hash": "d08f8d3816130702c1dc11c90a54ff643352597e5e9c0c9ade00168b66e86be4",
+          "anchors": [
+            "here",
+            "live"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "After some iteration—almost all of it through my phone, previewing the app via Tailscale—I had something that worked really well.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-08T07:32:05.616292+08:00",
+          "content_sha256": "fceaa518bf04b04ca4749221ca5a8b6926ce1a09c1c2a748e1a12f9cc87eb80f",
+          "excerpt": "After some iteration—almost all of it through my phone, previewing the app via Tailscale—I had something that worked really well.",
+          "sentence_hash": "9b183eb51066467143ef7cc3aa5d8659607f4146986426db59234acf308ea519",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "The code is at simonw/cohere-transcribe-ui.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-08T07:32:05.616304+08:00",
+          "content_sha256": "fceaa518bf04b04ca4749221ca5a8b6926ce1a09c1c2a748e1a12f9cc87eb80f",
+          "excerpt": "The code is at simonw/cohere-transcribe-ui.",
+          "sentence_hash": "0938be5cebafee75a6ce4eb51b29875b0caf67cdbde4aa6222b3d98319f1c716",
+          "anchors": [
+            "code",
+            "transcribe",
+            "ui",
+            "cohere",
+            "here"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The app lets you upload audio, or record from a microphone to transcribe audio against either of the two models (or both of them at once).",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-08T07:32:05.616326+08:00",
+          "content_sha256": "fceaa518bf04b04ca4749221ca5a8b6926ce1a09c1c2a748e1a12f9cc87eb80f",
+          "excerpt": "The app lets you upload audio, or record from a microphone to transcribe audio against either of the two models (or both of them at once).",
+          "sentence_hash": "3986001796d72ac7b9319effb1953e51c10c7efbd53684c0c928644de2075d72",
+          "anchors": [
+            "ai",
+            "transcribe"
+          ]
+        }
+      ],
+      "entities": [
+        "claude",
+        "after",
+        "code",
+        "transcribe",
+        "three",
+        "nano",
+        "book pro",
+        "ui",
+        "cohere",
+        "cohere transcribe",
+        "tailscale",
+        "mac",
+        "here",
+        "november",
+        "apache",
+        "llm",
+        "live",
+        "claude opus",
+        "december",
+        "more",
+        "lenny",
+        "podcast",
+        "ladybird",
+        "ai",
+        "coding",
+        "claude code remote control",
+        "hugging face open"
+      ],
+      "numbers": [],
+      "dates": [
+        "November 20",
+        "December 20"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 29
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_97b14fd24ed7c0ca613d654b",
+      "title": "Coinbase, BlackRock Back Push to Fortify Bitcoin’s Tech Defense",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT3d2c01saVAwOTY0SzVGdnhfSnVTVE1YY3d4emNFT01Qa2ZoSTZtWXJtT3psVGlheXJtbTlkZGFCeFBRcEdHby1jYnhmbTBUUlBaZVlJVGRsS3U4UDZiQzNKQlF1WEV1bnFNbTJyZ09Hd0otLVNfWGZycWVZVUdmMGRwZ01FVHdIS21LVEMtM1BDTTlNZlBQMWNGZXVuaW9COC1tYXlFbFRvS3gzanU4blJwWQ?oc=5",
+      "publisher": "Bloomberg",
+      "summary": "Coinbase, BlackRock Back Push to Fortify Bitcoin’s Tech Defense&nbsp;&nbsp;Bloomberg.com",
+      "category": "财经",
+      "published_at": "2026-12-07T21:21:44+00:00",
+      "why_relevant": "Coinbase黑石护比特币技术",
+      "relevance_score": 6.0,
+      "confirmed_facts": [],
+      "entities": [
+        "tech defense",
+        "bloomberg",
+        "coinbase",
+        "black",
+        "fortify bitcoin",
+        "rock back push"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "正文未抓到",
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": false,
+        "has_multiple_sources": false,
+        "fact_count": 0,
+        "anchor_count": 6
+      },
+      "evidence_complete": false
     }
   ]
 }

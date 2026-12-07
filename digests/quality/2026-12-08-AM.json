@@ -1,0 +1,243 @@
+{
+  "schema_version": 2,
+  "total_items": 13,
+  "items_without_fulltext": 3,
+  "limited_evidence_ratio": 0.23076923076923078,
+  "items_with_headline_only_numbers": 0,
+  "number_check_counts": {
+    "supported": 7
+  },
+  "items_with_unsupported_numbers": 0,
+  "items_with_missing_evidence": 0,
+  "unmatched_evidence_ids": [],
+  "validation_complete": true,
+  "unsupported_ratio": 0.0,
+  "items": [
+    {
+      "article_id": "a1_f587dd71f546e655594e23ac",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_e63b4a07e034206ac9d01139",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_b39909e20abadc17ff9d1a1a",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [
+        {
+          "text": "69 亿美元",
+          "value": 6900000000.0,
+          "unit": "USD",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "$6.9 billion",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "600 万美元",
+          "value": 6000000.0,
+          "unit": "USD",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "$6 million",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        }
+      ],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_efc58be68f515b2dcf9e1913",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_e7afe04608219f98e40cd80f",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [
+        {
+          "text": "8.8%",
+          "value": 8.8,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "8.8%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "8.8%",
+          "value": 8.8,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "8.8%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        }
+      ],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_c2f78b05fb360cf73644e2ff",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": false
+    },
+    {
+      "article_id": "a1_7fcd211b73a117a1c8743fef",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_437a93ea72ccff4ca4ebf7a0",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_7ebcef5656b111945992d25c",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_60e071ca8a8acd821ecf0ffe",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_013d3efef7c57225ee10be14",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": false
+    },
+    {
+      "article_id": "a1_ec4330eb91781e2c576eed36",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [
+        {
+          "text": "1.5%",
+          "value": 1.5,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "1.5%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "20%",
+          "value": 20.0,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "20%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "10%",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "10%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        }
+      ],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_97b14fd24ed7c0ca613d654b",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": false
+    }
+  ],
+  "rewrite": {
+    "triggered": true,
+    "status": "complete",
+    "mode": "evidence_items",
+    "judge_status": "complete",
+    "judge_score": 6.0,
+    "judge_model": "deepseek-flash",
+    "items": [
+      {
+        "article_id": "a1_f587dd71f546e655594e23ac",
+        "status": "accepted"
+      },
+      {
+        "article_id": "a1_e63b4a07e034206ac9d01139",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_b39909e20abadc17ff9d1a1a",
+        "status": "accepted"
+      },
+      {
+        "article_id": "a1_efc58be68f515b2dcf9e1913",
+        "status": "source_fallback"
+      }
+    ],
+    "unmapped_judge_issues": []
+  },
+  "layout_contract": {
+    "no_placeholder_url": true,
+    "all_sources_have_http_url": true,
+    "invalid_source_article_ids": [],
+    "no_empty_section_filler": true,
+    "no_duplicate_section_headers": true,
+    "chars": 7242,
+    "chinese_chars": 2470,
+    "utf8_bytes": 13131,
+    "within_chinese_char_goal": false,
+    "within_serverchan_single_chunk": true,
+    "within_target_budget": true,
+    "within_mobile_goal": true
+  }
+}
