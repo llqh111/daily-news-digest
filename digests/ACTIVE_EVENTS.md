@@ -1,6 +1,79 @@
 # 活跃事件总览
 
-> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-08 07:34。
+> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-09 07:34。
+
+## Far right takes power in German state for first time since World War Two
+- 状态：更新中；首见 2026-12-09；最近更新 2026-12-09
+- 最新事实：Far right takes power in German state for first time since World War Two - Published Lawmakers in Germany's eastern state of Saxony-Anhalt have voted for an AfD leader to become state premier, the first time the far right has won control of a regional government since World War T
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261209_fcc0d022d131`
+
+## Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows
+- 状态：更新中；首见 2026-12-09；最近更新 2026-12-09
+- 最新事实：Nvidia made 'non-public' agreement with China, top lawyer tells Congress A transcript of the testimony provided to the US Congress by Nvidia's top lawyer has been published - revealing more about a "non-public" agreement with Chinese regulators, and what he knew about his boss's 
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261209_fc08749bc1ed`
+
+## Anthropic blocks Claude from cybersecurity research that could crack encryption
+- 状态：更新中；首见 2026-12-09；最近更新 2026-12-09
+- 最新事实：Anthropic will now prevent Claude from developing new or improved ways to break cryptography — the backbone of internet security.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261209_7fc971d61390`
+
+## FirstFT: US charges Chinese businessman in Nvidia chip-smuggling probe
+- 状态：更新中；首见 2026-12-09；最近更新 2026-12-09
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261209_7a0d5e010cfe`
+
+## Pakistan attacks Afghan site after terror attack on mine project
+- 状态：更新中；首见 2026-12-09；最近更新 2026-12-09
+- 最新事实：Pakistan attacks Afghan site after terror attack on mine project December 8, 2026 Pakistan said on Tuesday that it carried out airstrikes in Afghanistan's southwestern Nimroz province overnight, hitting a compound allegedly linked to Saturday's deadly attack on the Reko Diq minin
+- 事件 ID：`evt_20261209_9f806210897b`
+
+## Estonia questions whether Nato ready to fend off Russian threat by 2030
+- 状态：更新中；首见 2026-12-09；最近更新 2026-12-09
+- 最新事实：Martin Herem, a former head of Estonia's armed forces, said that if Ukraine and Russia agreed a ceasefire before 2030, then that could be a potentially "scary moment" for Estonia and the military alliance.
+- 事件 ID：`evt_20261209_49f782ccc9a4`
+
+## Kushner says US and Europe to hold military talks on Ukraine in ‘coming days’
+- 状态：更新中；首见 2026-12-09；最近更新 2026-12-09
+- 最新事实：Kushner says US and Europe to hold military talks on Ukraine in ‘coming days’ European officials have been concerned over US talk of a new security architecture for the continent US envoy Jared Kushner said on Tuesday that military representatives from the United States, Ukraine,
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261209_13c1716e9995`
+
+## World on borrowed time with AI safety, Microsoft warns
+- 状态：更新中；首见 2026-12-09；最近更新 2026-12-09
+- 最新事实：World on borrowed time with AI safety, Microsoft warns - Published Microsoft is calling for urgent global action to reduce the risks posed by AI, warning the BBC that, unchecked, the tech could cause problems such as a cyber-attack on a city's water supply as soon as 2027.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261209_e5de49ca5216`
+
+## NVIDIA Manages To Squeeze A Whopping 89,500 Tokens/Sec Per GPU Out Of Amazon’s 1.1T Ergo On Vera Rubin NVL72
+- 状态：更新中；首见 2026-12-09；最近更新 2026-12-09
+- 最新事实：Recently, the GPU giant put that expertise to work on Amazon's new Ergo model, dramatically boosting inference speeds by targeting three core bottlenecks: generating tokens, routing experts across GPUs, and processing and reusing long context.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261209_8087a03bd4ab`
+
+## SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets
+- 状态：更新中；首见 2026-12-09；最近更新 2026-12-09
+- 最新事实：SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets Washington D.C., Dec.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261209_f2e13c2e5913`
+
+## The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)
+- 状态：更新中；首见 2026-12-09；最近更新 2026-12-09
+- 最新事实：7th December 2026 - Link Blog The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7).
+- 事件 ID：`evt_20261209_c2c3bdeb2916`
+
+## ruvnet/ruflo
+- 状态：更新中；首见 2026-12-09；最近更新 2026-12-09
+- 最新事实：Get ruOS free → · Connect it to ChatGPT or Claude via MCP: https://ruos.cognitum.one/mcp Run this in your project folder: npx ruflo@latest init Then open Claude Code in the same folder and give it a real task, for example: Use a ruflo swarm to review this repo: find the riskiest 
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261209_3d1b60ac8b1e`
+
+## Crypto Casino Stake Winds Down US Operations Amid Scrutiny
+- 状态：更新中；首见 2026-12-09；最近更新 2026-12-09
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261209_3550f63273cc`
 
 ## Trump threatens Ukraine aid, military shift over budget row with Democrats
 - 状态：更新中；首见 2026-12-08；最近更新 2026-12-08
@@ -1979,76 +2052,4 @@
 - 状态：更新中；首见 2026-11-09；最近更新 2026-11-09
 - 仍待观察：缺少明确时间
 - 事件 ID：`evt_20261109_0924fbbc9cb4`
-
-## 2026 U.S. Senate Election Results
-- 状态：更新中；首见 2026-11-08；最近更新 2026-11-08
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261108_0360be8ff031`
-
-## Claude Code's "Don't Ask Again" exposes passwords in 1,122 public GitHub files
-- 状态：更新中；首见 2026-11-08；最近更新 2026-11-08
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261108_9a297b4ca9a5`
-
-## The end of Microsoft Research's AI Frontiers group
-- 状态：更新中；首见 2026-11-08；最近更新 2026-11-08
-- 最新事实：In AI Frontiers, we actively tried to organize coherent research efforts.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261108_39ae1bde55c0`
-
-## The US let Nvidia sell chips to an empty office in China
-- 状态：更新中；首见 2026-11-08；最近更新 2026-11-08
-- 最新事实：Concerns are being raised that neither the Commerce Department nor Nvidia are doing their due diligence when it comes to vetting Chinese firms cleared to handle the company’s H200 AI chips.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261108_b00a7c943df3`
-
-## US believes Nvidia’s Huang had romantic relationship with alleged Chinese spy
-- 状态：更新中；首见 2026-11-08；最近更新 2026-11-08
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261108_d092f9119dd5`
-
-## Israel's president tasks opposition leader Eisenkot with forming government
-- 状态：更新中；首见 2026-11-08；最近更新 2026-11-08
-- 最新事实：Isaac Herzog has been holding talks with political parties after neither Eisenkot's bloc nor that of Prime Minister Benjamin Netanyahu secured a majority in Israel's parliament, known as the Knesset, following last week's election.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261108_364ed5f8c792`
-
-## US offers $20m reward for information about Iran's nuclear programme
-- 状态：更新中；首见 2026-11-08；最近更新 2026-11-08
-- 最新事实：US offers $20m reward for information about Iran's nuclear programme - Published The US has announced a reward of up to $20 million for information about Iran's nuclear programme.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261108_0699b31a7138`
-
-## Ukraine’s Zaporizhzhia faces threat as Russian drones close in
-- 状态：更新中；首见 2026-11-08；最近更新 2026-11-08
-- 最新事实：Published On 7 Nov 2026
-- 事件 ID：`evt_20261108_5a45dea14dea`
-
-## After victory in the midterms, what next for US Democrats?
-- 状态：更新中；首见 2026-11-08；最近更新 2026-11-08
-- 最新事实：After victory in the midterms, what next for US Democrats?
-- 事件 ID：`evt_20261108_c70e776c83d3`
-
-## Ant Ling introduces Ling-3.2-flash: 560B/25B native multimodal MoE with 1M context [N]
-- 状态：更新中；首见 2026-11-08；最近更新 2026-11-08
-- 最新事实：The official documentation specifies text, image and video inputs.
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261108_da210124df54`
-
-## U.S. Treasury moves to cut off crypto exchange MEXC over $16 billion in alleged illicit flows
-- 状态：更新中；首见 2026-11-08；最近更新 2026-11-08
-- 最新事实：Treasury moves to cut off crypto exchange MEXC over $16 billion in alleged illicit flows
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261108_8325764b5cd2`
-
-## Houthis say at least 25 killed in Saudi air strike
-- 状态：更新中；首见 2026-11-08；最近更新 2026-11-08
-- 最新事实：Houthis say at least 25 killed in Saudi air strike - Published Media linked to the Houthi movement in Yemen say that at least 25 people, including women and children, have been killed in airstrikes by Saudi Arabia.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261108_c3b878f0dd6b`
-
-## Binance users in some European countries told to pull crypto before fees kick in, with accounts closing by year end
-- 状态：更新中；首见 2026-11-08；最近更新 2026-11-08
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261108_b592baa5a247`
 

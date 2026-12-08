@@ -1,0 +1,161 @@
+{
+  "schema_version": 2,
+  "total_items": 13,
+  "items_without_fulltext": 2,
+  "limited_evidence_ratio": 0.15384615384615385,
+  "items_with_headline_only_numbers": 0,
+  "number_check_counts": {
+    "supported": 1
+  },
+  "items_with_unsupported_numbers": 0,
+  "items_with_missing_evidence": 0,
+  "unmatched_evidence_ids": [],
+  "validation_complete": true,
+  "unsupported_ratio": 0.0,
+  "items": [
+    {
+      "article_id": "a1_b73bc800b016d92238c93cbd",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [
+        {
+          "text": "44%",
+          "value": 44.0,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "44%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        }
+      ],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_f9041a42090b71f14d4dd080",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_8739dfa27e32aa6031405683",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_4784fec776c117702acb3f5f",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": false
+    },
+    {
+      "article_id": "a1_b153d6c6921eb96c9727da2c",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_e228956e0c682a4b38de9da9",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_62aaa57f2a7743b1582cd8d6",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_1342116f2b6b69d67c2b1a20",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_dd288364970e0dc419390ffa",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_799e00b334ed7b05f767198a",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_2dec728b60b73385f62398e5",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_c842cd7de4f035e546a828e3",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_af91c35e1cfb34df14c0b96c",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": false
+    }
+  ],
+  "rewrite": {
+    "triggered": true,
+    "status": "complete",
+    "mode": "evidence_items",
+    "judge_status": "complete",
+    "judge_score": 6.0,
+    "judge_model": "deepseek-flash",
+    "items": [
+      {
+        "article_id": "a1_b73bc800b016d92238c93cbd",
+        "status": "accepted"
+      },
+      {
+        "article_id": "a1_e228956e0c682a4b38de9da9",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_dd288364970e0dc419390ffa",
+        "status": "source_fallback"
+      }
+    ],
+    "unmapped_judge_issues": [
+      "全局：「1 分钟看懂今天」里「市场情绪：偏冷，风险偏好收缩，合规与安保溢价上行」没有数据或来源支撑，是空泛定性；要么给出具体指标，要么删掉，避免正确的废话。"
+    ]
+  },
+  "layout_contract": {
+    "no_placeholder_url": true,
+    "all_sources_have_http_url": true,
+    "invalid_source_article_ids": [],
+    "no_empty_section_filler": true,
+    "no_duplicate_section_headers": true,
+    "chars": 7354,
+    "chinese_chars": 2554,
+    "utf8_bytes": 13422,
+    "within_chinese_char_goal": false,
+    "within_serverchan_single_chunk": true,
+    "within_target_budget": true,
+    "within_mobile_goal": true
+  }
+}
