@@ -1,6 +1,73 @@
 # 活跃事件总览
 
-> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-09 07:34。
+> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-10 07:33。
+
+## mksglu/context-mode
+- 状态：更新中；首见 2026-09-09；最近更新 2026-12-10
+- 最新事实：35K GitHub stars · 1.1M npm downloads (read 2026-12-09, stats.json) · on the Hacker News front page and GitHub Trending: charts and sources The Context Mode plugin is free and local, with its source open on GitHub.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20260909_3cf43d79c681`
+
+## Here are the five key takeaways from the Fed rate decision and Warsh's press conference
+- 状态：更新中；首见 2026-12-10；最近更新 2026-12-10
+- 最新事实：Here's a look at five key takeaways from the day's proceedings: A hawkish hike surprise: While the rate increase was fully baked into the markets, a nod toward two more hikes in 2027 — and a potential third — was at least a little bit of a surprise given recent labor market softn
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261210_37191b781ba0`
+
+## China unveils 0.1nm X-ray machine for advanced chip production, reverse engineering
+- 状态：更新中；首见 2026-12-10；最近更新 2026-12-10
+- 最新事实：Advertisement China unveils 0.1nm X-ray machine for advanced chip production, reverse engineering Scientists develop an atomic-scale inspection system capable of probing hidden nanoscale structures without damaging them 3-MIN READ3-MIN Listen Chao Kongin Beijing Chinese scientist
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261210_31b93f60af6c`
+
+## One killed in drone attack that Colombian president says targeted him
+- 状态：更新中；首见 2026-12-10；最近更新 2026-12-10
+- 最新事实：One killed in drone attack that Colombian president says targeted him Abelardo de la Espriella claimed that a drone intended for his helicopter crashed, leaving a woman dead.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261210_bde945bc651d`
+
+## More than 80 crypto firms jointly commit to developing post-quantum security measures
+- 状态：更新中；首见 2026-12-10；最近更新 2026-12-10
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261210_87da45dac64c`
+
+## US plans space weapon test in 2027, Air Force chief says
+- 状态：更新中；首见 2026-12-10；最近更新 2026-12-10
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261210_fdc0542b7e4a`
+
+## ‘Not passing the buck’: Rubio distances from Nvidia scandal, defends Xi-Trump diplomacy
+- 状态：更新中；首见 2026-12-10；最近更新 2026-12-10
+- 最新事实：Advertisement ‘Not passing the buck’: Rubio distances from Nvidia scandal, defends Xi-Trump diplomacy US Secretary of State claims any future tech probe must deliver ‘a full and fulsome investigation’ during end-of-year press conference 4-MIN READ4-MIN Listen Khushboo Razdanin Ot
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261210_fe25f531d8e1`
+
+## US House passes Chinese car ban after lengthy negotiations
+- 状态：更新中；首见 2026-12-10；最近更新 2026-12-10
+- 最新事实：Advertisement US House passes Chinese car ban after lengthy negotiations Bipartisan bill would restrict connected vehicles from 2027, with exemptions that could shield foreign carmakers such as Mercedes-Benz 3-MIN READ3-MIN Listen The US House of Representatives on Wednesday pass
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261210_6a2965e655c5`
+
+## magnitudedev/magnitude
+- 状态：更新中；首见 2026-12-10；最近更新 2026-12-10
+- 最新事实：Run powerful open models on the hardware you already own Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261210_e96b95e4ad8a`
+
+## Quoting Anthropic
+- 状态：更新中；首见 2026-12-10；最近更新 2026-12-10
+- 最新事实：8th December 2026 Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.
+- 事件 ID：`evt_20261210_ff7f304c07eb`
+
+## Try your Google AI Ultra plan in eligible coding agents
+- 状态：更新中；首见 2026-12-10；最近更新 2026-12-10
+- 最新事实：Try your Google AI Ultra plan in eligible coding agents Today, we’re launching a new pilot that lets Google AI Ultra subscribers use their personal plan to access Gemini 4 models directly inside eligible third-party coding tools and agents, beginning with Amp, fx from Vercel, Her
+- 事件 ID：`evt_20261210_494ed53a6814`
+
+## Nvidia says it was subpoenaed over Megaspeed in delayed financial filing
+- 状态：更新中；首见 2026-12-10；最近更新 2026-12-10
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261210_a8a4baf60d29`
 
 ## Far right takes power in German state for first time since World War Two
 - 状态：更新中；首见 2026-12-09；最近更新 2026-12-09
@@ -1981,75 +2048,4 @@
 - 状态：更新中；首见 2026-11-10；最近更新 2026-11-10
 - 仍待观察：正文未抓到；缺少明确时间
 - 事件 ID：`evt_20261110_dd3db03dec7b`
-
-## Aramco Tower hit in heart of Saudi capital as Houthis launch fresh strikes
-- 状态：更新中；首见 2026-11-09；最近更新 2026-11-09
-- 最新事实：It came a day after the Houthis accused a Saudi-led coalition of killing at least 33 people, including women and children, in an air strike on Yemen.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261109_fbce18582322`
-
-## Llama-modchip: 284B DeepSeek on 64GB RAM, no GPU
-- 状态：更新中；首见 2026-11-09；最近更新 2026-11-09
-- 最新事实：llama-modchip is a set of ggml/llama.cpp kernel patches, quantization transcoders, and runtime tools designed to run sparse Mixture-of-Experts (MoE) checkpoints entirely in system RAM on x86_64 (AVX-512 / AVX2) and ARM64 (NEON / SVE / Apple Metal) processors: - Fitting 284B DeepS
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261109_1fa9d0375073`
-
-## Goldman Sachs is pulling Claude Code from its bankers and traders
-- 状态：更新中；首见 2026-11-09；最近更新 2026-11-09
-- 最新事实：Strats, who work across trading, quantitative research and software engineering, still have access, according to a second person familiar with the matter.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261109_4bdb73619742`
-
-## Trump says renewed Iran strikes ‘highly unlikely’ if talks progress but warns he could still strike
-- 状态：更新中；首见 2026-11-09；最近更新 2026-11-09
-- 最新事实："It depends on whether or not they sign a very strong agreement," Trump said.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261109_87e8dca21e03`
-
-## Attempts to find resolution for Israel’s new government and Ukraine’s war
-- 状态：更新中；首见 2026-11-09；最近更新 2026-11-09
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261109_6f3a84540d15`
-
-## Stock futures rise slightly as investors eye AI trade, brace for more data and earnings: Live updates
-- 状态：更新中；首见 2026-11-09；最近更新 2026-11-09
-- 最新事实：Stock futures were slightly higher Sunday evening with traders eyeing whether technology shares can continue to recover, while they are awaiting the release of key inflation data and earnings from major AI companies this week.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261109_67165187744a`
-
-## Attack on Iraq gas complex disrupts supply to region’s power plants, authorities say
-- 状态：更新中；首见 2026-11-09；最近更新 2026-11-09
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261109_f0222f93f91a`
-
-## Iraq has reached understandings with US to allow oil exports through Hormuz, minister says
-- 状态：更新中；首见 2026-11-09；最近更新 2026-11-09
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261109_3ae32d7c3b50`
-
-## Cryptocurrencies slide to two-month lows after US midterms
-- 状态：更新中；首见 2026-11-09；最近更新 2026-11-09
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261109_a5a4f7cd8912`
-
-## Saudi Arabia turns to Syria for help as fighting with Houthis escalates
-- 状态：更新中；首见 2026-11-09；最近更新 2026-11-09
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261109_b8ed7ecdfb68`
-
-## Apple is racing to make Siri more agentic
-- 状态：更新中；首见 2026-11-09；最近更新 2026-11-09
-- 最新事实：Bloomberg’s Mark Gurman says CEO John Ternus is pressuring AI czar Craig Federighi to accelerate the Siri roadmap and deliver a powerful AI agent that can compete with OpenAI’s Dots or Meta’s Muse.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261109_e0f7adbaf7c0`
-
-## Nvidia Board of Directors Is Investigating Jensen Huang
-- 状态：更新中；首见 2026-11-09；最近更新 2026-11-09
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261109_9a9529a3534f`
-
-## Binance hack clouds Singapore crypto push for tokenized stocks
-- 状态：更新中；首见 2026-11-09；最近更新 2026-11-09
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261109_0924fbbc9cb4`
 

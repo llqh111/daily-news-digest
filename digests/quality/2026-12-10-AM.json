@@ -1,0 +1,136 @@
+{
+  "schema_version": 2,
+  "total_items": 12,
+  "items_without_fulltext": 2,
+  "limited_evidence_ratio": 0.16666666666666666,
+  "items_with_headline_only_numbers": 0,
+  "number_check_counts": {},
+  "items_with_unsupported_numbers": 0,
+  "items_with_missing_evidence": 0,
+  "unmatched_evidence_ids": [],
+  "validation_complete": true,
+  "unsupported_ratio": 0.0,
+  "items": [
+    {
+      "article_id": "a1_bf5d0a16a0f70c20a595606a",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_f6880bdd9bde556534c06b0f",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_b2f21324e1fc5627125ab8f5",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_a66af74f1e34b8ad9989e0e2",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_e675cdcbf6ac53969a94d817",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": false
+    },
+    {
+      "article_id": "a1_50252a4567f010361456be46",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_6c255a9757a1cfd35fd832ac",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_de76b5b63f5c99544d066798",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_86aab1a51eff0e772ae8dd87",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_ec4f2ffe22002a8a1b79ca8c",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_f8cbf7c7b1f60029050a83dc",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_632e2e6932d791ce4c2649ec",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": false
+    }
+  ],
+  "rewrite": {
+    "triggered": true,
+    "status": "complete",
+    "mode": "evidence_items",
+    "judge_status": "complete",
+    "judge_score": 6.0,
+    "judge_model": "deepseek-flash",
+    "items": [
+      {
+        "article_id": "a1_bf5d0a16a0f70c20a595606a",
+        "status": "accepted"
+      },
+      {
+        "article_id": "a1_f6880bdd9bde556534c06b0f",
+        "status": "accepted"
+      },
+      {
+        "article_id": "a1_a66af74f1e34b8ad9989e0e2",
+        "status": "accepted"
+      }
+    ],
+    "unmapped_judge_issues": []
+  },
+  "layout_contract": {
+    "no_placeholder_url": true,
+    "all_sources_have_http_url": true,
+    "invalid_source_article_ids": [],
+    "no_empty_section_filler": true,
+    "no_duplicate_section_headers": true,
+    "chars": 7389,
+    "chinese_chars": 2778,
+    "utf8_bytes": 13963,
+    "within_chinese_char_goal": false,
+    "within_serverchan_single_chunk": true,
+    "within_target_budget": true,
+    "within_mobile_goal": true
+  }
+}

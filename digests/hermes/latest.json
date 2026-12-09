@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "source": "daily-news-digest",
-  "run_key": "2026-12-09-AM",
-  "date": "2026-12-09",
+  "run_key": "2026-12-10-AM",
+  "date": "2026-12-10",
   "session": "AM",
-  "delivered_at": "2026-12-09T07:34:07.462199+08:00",
+  "delivered_at": "2026-12-10T07:33:44.100827+08:00",
   "delivery_successful": true,
-  "exported_at": "2026-12-08T23:34:07.464192+00:00",
+  "exported_at": "2026-12-09T23:33:44.101823+00:00",
   "quality": {
     "schema_version": 2,
-    "total_items": 13,
+    "total_items": 12,
     "items_with_unsupported_numbers": 0,
     "unsupported_ratio": 0.0,
     "items_without_fulltext": 2,
@@ -23,403 +23,355 @@
       "judge_model": "deepseek-flash",
       "items": [
         {
-          "article_id": "a1_b73bc800b016d92238c93cbd",
+          "article_id": "a1_bf5d0a16a0f70c20a595606a",
           "status": "accepted"
         },
         {
-          "article_id": "a1_e228956e0c682a4b38de9da9",
-          "status": "source_fallback"
+          "article_id": "a1_f6880bdd9bde556534c06b0f",
+          "status": "accepted"
         },
         {
-          "article_id": "a1_dd288364970e0dc419390ffa",
-          "status": "source_fallback"
+          "article_id": "a1_a66af74f1e34b8ad9989e0e2",
+          "status": "accepted"
         }
       ],
-      "unmapped_judge_issues": [
-        "全局：「1 分钟看懂今天」里「市场情绪：偏冷，风险偏好收缩，合规与安保溢价上行」没有数据或来源支撑，是空泛定性；要么给出具体指标，要么删掉，避免正确的废话。"
-      ]
+      "unmapped_judge_issues": []
     }
   },
   "items": [
     {
-      "article_id": "a1_b73bc800b016d92238c93cbd",
-      "title": "Far right takes power in German state for first time since World War Two",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC World",
-      "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
-      "category": "国际",
-      "published_at": "2026-12-08T16:56:50+00:00",
-      "why_relevant": "AfD首次掌德国州政权，欧洲政治地震",
-      "relevance_score": 8.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "Far right takes power in German state for first time since World War Two - Published Lawmakers in Germany's eastern state of Saxony-Anhalt have voted for an AfD leader to become state premier, the first time the far right has won control of a regional government since World War T",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.729565+08:00",
-          "content_sha256": "5093203a56a4b8677b84595018708cfb32a5186337fae643b8b80f2d14e09782",
-          "excerpt": "Far right takes power in German state for first time since World War Two - Published Lawmakers in Germany's eastern state of Saxony-Anhalt have voted for an AfD leader to become state premier, the first time the far right has won control of a regional government since World War T",
-          "sentence_hash": "71cfc8c783b1a89de9e3963bf03e9f0305a9fa47889d9a0debed495fdb01c2ed",
-          "anchors": [
-            "far"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "The AfD won nearly 44% of the vote in September state elections, which left the party just three seats short of an overall majority in the 83-seat state parliament.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.729707+08:00",
-          "content_sha256": "5093203a56a4b8677b84595018708cfb32a5186337fae643b8b80f2d14e09782",
-          "excerpt": "The AfD won nearly 44% of the vote in September state elections, which left the party just three seats short of an overall majority in the 83-seat state parliament.",
-          "sentence_hash": "00cb4d653a583fd460bd6349b008a8e2a7295d4ae437505c396dc0f3c7a6ba62",
-          "anchors": [
-            "44%"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "In Berlin, AfD officials hailed the result as the end of Germany's political firewall â Brandmauer in German â a longstanding policy by mainstream parties not to work with the far right.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.729752+08:00",
-          "content_sha256": "5093203a56a4b8677b84595018708cfb32a5186337fae643b8b80f2d14e09782",
-          "excerpt": "In Berlin, AfD officials hailed the result as the end of Germany's political firewall â Brandmauer in German â a longstanding policy by mainstream parties not to work with the far right.",
-          "sentence_hash": "200d1d1e48845e87771faf916cda4b857b05fe3374c3bfd12317bea68eb6d414",
-          "anchors": [
-            "far",
-            "mainstream"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "Although the AfD rejects the far-",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.729778+08:00",
-          "content_sha256": "5093203a56a4b8677b84595018708cfb32a5186337fae643b8b80f2d14e09782",
-          "excerpt": "Although the AfD rejects the far-",
-          "sentence_hash": "7da65ebe7a99dbe8270b743c0e4dedd3ebef9e5e02863423c1b08d594de3765d",
-          "anchors": [
-            "far"
-          ]
-        }
-      ],
-      "entities": [
-        "the af",
-        "in berlin",
-        "cdu",
-        "mainstream",
-        "federal republic",
-        "for merz",
-        "nobody",
-        "anhalt",
-        "magdeburg",
-        "although",
-        "dpa",
-        "chancellor friedrich merz",
-        "world war two",
-        "asked",
-        "alternative",
-        "quite",
-        "october",
-        "published\nlawmakers",
-        "christian democrats",
-        "bbc",
-        "siegmund",
-        "ulrich siegmund",
-        "german",
-        "brandmauer",
-        "alice weidel",
-        "saxony",
-        "green party",
-        "september",
-        "tobias rausch",
-        "sebastian",
-        "germany",
-        "social democrats",
-        "bundestag",
-        "lars klingbeil",
-        "felix banaszak",
-        "far",
-        "germans",
-        "weidel"
-      ],
-      "numbers": [
-        "44%"
-      ],
-      "dates": [],
-      "unknowns": [
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": true,
-        "fact_count": 4,
-        "anchor_count": 39
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_f9041a42090b71f14d4dd080",
-      "title": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOUhCU2hGa1gxM3N1OE9QNG9yYjNZc19MdC16dUI3OUpaN1QtTXFRRWQwZ0lmQkRhTm9uU0xSdXlhVzVONlJ3Z00ya092UEctaXRoSng1Uk0wYnNOcHZmdjBiRWtfWDljb1hPX0h5Mk03a250eWtmRWV1YWVsejZxQk5DWmp3YnppMGFUYVMxZV9qQQ?oc=5",
-      "publisher": "AP",
-      "summary": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows&nbsp;&nbsp;AP News",
-      "category": "国际",
-      "published_at": "2026-12-08T02:33:00+00:00",
-      "why_relevant": "英伟达对华非公开条件，芯片地缘关键",
-      "relevance_score": 8.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress A transcript of the testimony provided to the US Congress by Nvidia's top lawyer has been published - revealing more about a \"non-public\" agreement with Chinese regulators, and what he knew about his boss's ",
-          "source_id": "source:backfill",
-          "captured_at": "2026-12-09T07:32:03.732064+08:00",
-          "content_sha256": "eba4152f8b1983babfc6b744bfe0aee6df4880ac1dda6909815371c4c81ea4c1",
-          "excerpt": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress A transcript of the testimony provided to the US Congress by Nvidia's top lawyer has been published - revealing more about a \"non-public\" agreement with Chinese regulators, and what he knew about his boss's ",
-          "sentence_hash": "7c65166c22a59207b5e19257db9770897cd8dcf36734f9befd9c7a6518369b68",
-          "anchors": [
-            "ai"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "Tim Teter was questioned for hours on 2 December behind closed doors by a pair of committees on the same week that Nvidia chief executive Jensen Huang faced lawmakers himself.",
-          "source_id": "source:backfill",
-          "captured_at": "2026-12-09T07:32:03.732327+08:00",
-          "content_sha256": "eba4152f8b1983babfc6b744bfe0aee6df4880ac1dda6909815371c4c81ea4c1",
-          "excerpt": "Tim Teter was questioned for hours on 2 December behind closed doors by a pair of committees on the same week that Nvidia chief executive Jensen Huang faced lawmakers himself.",
-          "sentence_hash": "879ba04e6b58576c4e1cc532a41e36cb1c9f8f57c93c07ddbb0a32466197d388",
-          "anchors": [
-            "ai"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "Among other issues, the committees have been trying to get to the bottom of the question of whether and how the company's highly sought-after technology ended up in the hands of Beijing, as the US and China remain in fierce competition for supremacy in AI.",
-          "source_id": "source:backfill",
-          "captured_at": "2026-12-09T07:32:03.732581+08:00",
-          "content_sha256": "eba4152f8b1983babfc6b744bfe0aee6df4880ac1dda6909815371c4c81ea4c1",
-          "excerpt": "Among other issues, the committees have been trying to get to the bottom of the question of whether and how the company's highly sought-after technology ended up in the hands of Beijing, as the US and China remain in fierce competition for supremacy in AI.",
-          "sentence_hash": "d1da17c67c4f203e447660a5a113a88857b11c469e47f870f68236e1ddc379ae",
-          "anchors": [
-            "ai"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "Nvidia's deal with China included 'weird provision' Teter was questioned by the committees about Nvidia's acquisition of an Israeli firm, Mellanox, that did business in China - a deal that was closed in 2020.",
-          "source_id": "source:backfill",
-          "captured_at": "2026-12-09T07:32:03.732832+08:00",
-          "content_sha256": "eba4152f8b1983babfc6b744bfe0aee6df4880ac1dda6909815371c4c81ea4c1",
-          "excerpt": "Nvidia's deal with China included 'weird provision' Teter was questioned by the committees about Nvidia's acquisition of an Israeli firm, Mellanox, that did business in China - a deal that was closed in 2020.",
-          "sentence_hash": "3d44dfe95f387c8cb8417574a1d59ef0ce2dbaf42eee14d606bd198fadec9b1e",
-          "anchors": [
-            "us"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "Teter said one of the provisions of the deal had been that the US firm keep the business of Mellanox in Israel.",
-          "source_id": "source:backfill",
-          "captured_at": "2026-12-09T07:32:03.733072+08:00",
-          "content_sha256": "eba4152f8b1983babfc6b744bfe0aee6df4880ac1dda6909815371c4c81ea4c1",
-          "excerpt": "Teter said one of the provisions of the deal had been that the US firm keep the business of Mellanox in Israel.",
-          "sentence_hash": "82f350eddcd60e5c65a42ef2447fbfea4d699b04f6c7c916dcda4fa65b0d6b19",
-          "anchors": [
-            "ai",
-            "us"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "Otherwise, he explained, Chinese regulators had been concerned that \"all of a sudden Mellanox would be controlled by the US and they couldn't access whatever they were accessing from Mellanox before\".",
-          "source_id": "source:backfill",
-          "captured_at": "2026-12-09T07:32:03.733325+08:00",
-          "content_sha256": "eba4152f8b1983babfc6b744bfe0aee6df4880ac1dda6909815371c4c81ea4c1",
-          "excerpt": "Otherwise, he explained, Chinese regulators had been concerned that \"all of a sudden Mellanox would be controlled by the US and they couldn't access whatever they were accessing from Mellanox before\".",
-          "sentence_hash": "01b9317050e9a56628385db839ea857d121812e849248b9cea389f880b7bbc45",
-          "anchors": [
-            "ai"
-          ]
-        }
-      ],
-      "entities": [
-        "teter",
-        "jensen huang",
-        "december",
-        "john moolenaar",
-        "huang",
-        "china",
-        "among",
-        "congress",
-        "ai",
-        "moonelaar",
-        "israel",
-        "tim teter",
-        "beijing",
-        "moolenaar",
-        "us",
-        "mellanox",
-        "asked",
-        "chinese communist party",
-        "alice huang",
-        "alic",
-        "israeli",
-        "singapore",
-        "but",
-        "megaspeed",
-        "otherwise",
-        "chinese",
-        "nvidia",
-        "here",
-        "republican"
-      ],
-      "numbers": [],
-      "dates": [],
-      "unknowns": [
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": true,
-        "fact_count": 6,
-        "anchor_count": 29
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_8739dfa27e32aa6031405683",
-      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-      "publisher": "The Verge",
-      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research [&#8230;]",
-      "category": "科技",
-      "published_at": "2026-12-08T21:31:00+00:00",
-      "why_relevant": "Anthropic禁止Claude攻破密码学，影响AI开发者",
-      "relevance_score": 8.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography — the backbone of internet security.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.734753+08:00",
-          "content_sha256": "9a309e9309e7b3529dca6cc39b8929b73e31050bb85d9b042c8d2605e47961ba",
-          "excerpt": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography — the backbone of internet security.",
-          "sentence_hash": "1d705e70df306e782f7e2101f1f2f317760eb3e5fa6af9e5146412f2fb58e4ba",
-          "anchors": [
-            "cryptography"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "In its announcement, Anthropic says it’s updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.734789+08:00",
-          "content_sha256": "9a309e9309e7b3529dca6cc39b8929b73e31050bb85d9b042c8d2605e47961ba",
-          "excerpt": "In its announcement, Anthropic says it’s updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography.",
-          "sentence_hash": "375fb3d17941467f0ed07b71c0675073ab216e194b8ffb5abdceee5ba0d0c7df",
-          "anchors": [
-            "cryptography",
-            "us"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "Anthropic blocks Claude from cybersecurity research that could crack encryption The safeguards prevent people from using Claude to find new ways to break cryptography.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.734819+08:00",
-          "content_sha256": "9a309e9309e7b3529dca6cc39b8929b73e31050bb85d9b042c8d2605e47961ba",
-          "excerpt": "Anthropic blocks Claude from cybersecurity research that could crack encryption The safeguards prevent people from using Claude to find new ways to break cryptography.",
-          "sentence_hash": "b4f891a4025bfb9dfe041ab3deb4cf868b12d568feb07b9ee86abdd17c9c7153",
-          "anchors": [
-            "cryptography",
-            "us"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "The safeguards will prevent users from using Claude to research “new ways to break widely used cryptography, such as attacks on today’s standard algorithms, their post-quantum replacements, or the design of secure communication protocols,” according to Anthropic.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.734858+08:00",
-          "content_sha256": "9a309e9309e7b3529dca6cc39b8929b73e31050bb85d9b042c8d2605e47961ba",
-          "excerpt": "The safeguards will prevent users from using Claude to research “new ways to break widely used cryptography, such as attacks on today’s standard algorithms, their post-quantum replacements, or the design of secure communication protocols,” according to Anthropic.",
-          "sentence_hash": "2e03fe1eacde22fe3606e50ad5ff60a98385ca2d8f5cc161b0b0151b51945e26",
-          "anchors": [
-            "cryptography",
-            "us"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "They apply across Claude Opus 5.5, Fable 5.2, and Mythos 5.2.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.734877+08:00",
-          "content_sha256": "9a309e9309e7b3529dca6cc39b8929b73e31050bb85d9b042c8d2605e47961ba",
-          "excerpt": "They apply across Claude Opus 5.5, Fable 5.2, and Mythos 5.2.",
-          "sentence_hash": "376e43b5669e5dc437742dbfd984e157475f65fc91b9fbb338fe2ae77583e49a",
-          "anchors": [
-            "us"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "Cryptography involves using math and algorithms to secure information on the web, underpinning technologies like encrypted messaging and cryptocurrency.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.734901+08:00",
-          "content_sha256": "9a309e9309e7b3529dca6cc39b8929b73e31050bb85d9b042c8d2605e47961ba",
-          "excerpt": "Cryptography involves using math and algorithms to secure information on the web, underpinning technologies like encrypted messaging and cryptocurrency.",
-          "sentence_hash": "5e987f9ef0df2e03b36855e8f1493d9fc7b307ec838b17c6d4257835d8f687bd",
-          "anchors": [
-            "us"
-          ]
-        }
-      ],
-      "entities": [
-        "microsoft",
-        "anthropic",
-        "us",
-        "claude opus",
-        "cryptography",
-        "claude",
-        "last",
-        "ai",
-        "fable",
-        "google",
-        "amazon",
-        "open",
-        "apple",
-        "mythos",
-        "they"
-      ],
-      "numbers": [],
-      "dates": [],
-      "unknowns": [
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": false,
-        "fact_count": 6,
-        "anchor_count": 15
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_4784fec776c117702acb3f5f",
-      "title": "FirstFT: US charges Chinese businessman in Nvidia chip-smuggling probe",
-      "url": "https://www.ft.com/content/37086e32-a3ba-4c95-96b4-7b2fee6cec4e?syn-25a6b1a6=1",
-      "publisher": "FT",
-      "summary": "Also in today’s newsletter: Citi’s latest setback and NSA says foreign actors are ‘actively targeting’ US AI companies",
+      "article_id": "a1_bf5d0a16a0f70c20a595606a",
+      "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+      "publisher": "CNBC",
+      "summary": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
       "category": "财经",
-      "published_at": "2026-12-08T21:39:45+00:00",
-      "why_relevant": "英伟达芯片走私案被起诉，六媒同报",
+      "published_at": "2026-12-09T22:10:57+00:00",
+      "why_relevant": "Fed加息与2027展望必读",
       "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Here's a look at five key takeaways from the day's proceedings: A hawkish hike surprise: While the rate increase was fully baked into the markets, a nod toward two more hikes in 2027 — and a potential third — was at least a little bit of a surprise given recent labor market softn",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.151886+08:00",
+          "content_sha256": "b441e50663e43759f28a3e1e002705c1d788a42f03a005163068970d173b7072",
+          "excerpt": "Here's a look at five key takeaways from the day's proceedings: A hawkish hike surprise: While the rate increase was fully baked into the markets, a nod toward two more hikes in 2027 — and a potential third — was at least a little bit of a surprise given recent labor market softn",
+          "sentence_hash": "3f3b81240b6e512a18d50b0ae1702c66803a32314a7f16e11501d016661bd819",
+          "anchors": [
+            "inflation",
+            "from",
+            "ts"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Not only did the Fed hike, it reaffirmed a clear message that presidential pressure does not apply.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.151914+08:00",
+          "content_sha256": "b441e50663e43759f28a3e1e002705c1d788a42f03a005163068970d173b7072",
+          "excerpt": "Not only did the Fed hike, it reaffirmed a clear message that presidential pressure does not apply.",
+          "sentence_hash": "b130ff708f94b2a0538e5fec386a40b7222de948e3f9b82c33f9b32219739d38",
+          "anchors": [
+            "not",
+            "president"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Warsh, meanwhile, seemed unaffected.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.151923+08:00",
+          "content_sha256": "b441e50663e43759f28a3e1e002705c1d788a42f03a005163068970d173b7072",
+          "excerpt": "Warsh, meanwhile, seemed unaffected.",
+          "sentence_hash": "cb383247ea93d8d80185585f418cf06658130512b68e448778009f9ae4e44215",
+          "anchors": [
+            "while"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "\"The president, leaders in Congress, the Treasury secretary, they can express their views on a whole range of matters, including monetary policy.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.151936+08:00",
+          "content_sha256": "b441e50663e43759f28a3e1e002705c1d788a42f03a005163068970d173b7072",
+          "excerpt": "\"The president, leaders in Congress, the Treasury secretary, they can express their views on a whole range of matters, including monetary policy.",
+          "sentence_hash": "a54938aa75c382c3f89ce0fec115874b1327d55f477effaf597fa92a5132f921",
+          "anchors": [
+            "president",
+            "they"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Warsh said the economy is expanding \"at a strong pace,\" though he did note rising uncertainty \"owing in part to geopolitical developments.\" Except for inflation: Indeed, inflation remains economic Public Enemy No.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.151961+08:00",
+          "content_sha256": "b441e50663e43759f28a3e1e002705c1d788a42f03a005163068970d173b7072",
+          "excerpt": "Warsh said the economy is expanding \"at a strong pace,\" though he did note rising uncertainty \"owing in part to geopolitical developments.\" Except for inflation: Indeed, inflation remains economic Public Enemy No.",
+          "sentence_hash": "50f196fff645033109acfc2487f3a8c5a9829f47b3efa17c9642a0ac4da751f4",
+          "anchors": [
+            "not",
+            "inflation",
+            "ts"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Inflation \"erodes people's sense of well-being, making it among the most regressive and unfair burdens for our fellow Americans.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.151976+08:00",
+          "content_sha256": "b441e50663e43759f28a3e1e002705c1d788a42f03a005163068970d173b7072",
+          "excerpt": "Inflation \"erodes people's sense of well-being, making it among the most regressive and unfair burdens for our fellow Americans.",
+          "sentence_hash": "cb18c43252258f2ef3da2f31aa16a3a55e7d9d4c235ec6e0d8554703b32ac700",
+          "anchors": [
+            "well"
+          ]
+        }
+      ],
+      "entities": [
+        "traitors",
+        "near",
+        "while",
+        "they",
+        "from",
+        "lombard",
+        "except",
+        "dario perkins",
+        "not",
+        "the federal reserve",
+        "ts",
+        "public enemy no",
+        "treasury",
+        "wednesday",
+        "chairman kevin warsh",
+        "natalie harp",
+        "here",
+        "even",
+        "cut",
+        "fed board",
+        "cnbc",
+        "president",
+        "congress",
+        "warsh",
+        "governors",
+        "fed",
+        "americans",
+        "well",
+        "communication",
+        "president donald trump",
+        "indeed",
+        "inflation",
+        "the fed",
+        "sorry",
+        "fomc"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 35
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_f6880bdd9bde556534c06b0f",
+      "title": "China unveils 0.1nm X-ray machine for advanced chip production, reverse engineering",
+      "url": "https://www.scmp.com/news/china/science/article/3377388/china-unveils-01nm-x-ray-machine-advanced-chip-production-reverse-engineering",
+      "publisher": "SCMP",
+      "summary": "Chinese scientists have developed an X-ray inspection system that can probe hidden nanoscale structures without damaging them, with a reported measurement precision of 0.1 nanometres.\nThe technology could help improve advanced chip manufacturing and may have applications in semiconductor reverse engineering.\nOne-tenth of a nanometre is equivalent to one angstrom, a unit commonly used to describe distances at the atomic scale.\nLed by researchers at the Shanghai Advanced Research Institute of the.",
+      "category": "国际",
+      "published_at": "2026-12-09T22:00:14+00:00",
+      "why_relevant": "国产0.1nm X射线检测突破",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Advertisement China unveils 0.1nm X-ray machine for advanced chip production, reverse engineering Scientists develop an atomic-scale inspection system capable of probing hidden nanoscale structures without damaging them 3-MIN READ3-MIN Listen Chao Kongin Beijing Chinese scientist",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.152248+08:00",
+          "content_sha256": "83fd25ee6a8b445a490f7ea89b1260ec61cc21450d5815bceaf3c4837aad13c2",
+          "excerpt": "Advertisement China unveils 0.1nm X-ray machine for advanced chip production, reverse engineering Scientists develop an atomic-scale inspection system capable of probing hidden nanoscale structures without damaging them 3-MIN READ3-MIN Listen Chao Kongin Beijing Chinese scientist",
+          "sentence_hash": "db98b23693f9304fd3bd7eebd5685c3f2b3e2d3725a759431585e485d804075b",
+          "anchors": [
+            "scientists"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "One-tenth of a nanometre is equivalent to one angstrom, a unit commonly used to describe distances at the atomic scale.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.152257+08:00",
+          "content_sha256": "83fd25ee6a8b445a490f7ea89b1260ec61cc21450d5815bceaf3c4837aad13c2",
+          "excerpt": "One-tenth of a nanometre is equivalent to one angstrom, a unit commonly used to describe distances at the atomic scale.",
+          "sentence_hash": "b6b3c11fbd0cc74e567feb48a56217120f346f46be2ddf74497e65fb0cff12ca",
+          "anchors": [
+            "one"
+          ]
+        }
+      ],
+      "entities": [
+        "listen\nchao kongin beijing\nchinese",
+        "min",
+        "advertisement\nchina",
+        "one",
+        "scientists"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 2,
+        "anchor_count": 5
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_b2f21324e1fc5627125ab8f5",
+      "title": "One killed in drone attack that Colombian president says targeted him",
+      "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "summary": "Abelardo de la Espriella claimed that a drone intended for his helicopter crashed, leaving a woman dead.",
+      "category": "国际",
+      "published_at": "2026-12-09T22:26:58+00:00",
+      "why_relevant": "哥伦比亚总统遇无人机袭击",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "One killed in drone attack that Colombian president says targeted him Abelardo de la Espriella claimed that a drone intended for his helicopter crashed, leaving a woman dead.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.153225+08:00",
+          "content_sha256": "25fde0ee1053690e83344866facd2c93b8b39fe9686d488704bbb46d7eb07974",
+          "excerpt": "One killed in drone attack that Colombian president says targeted him Abelardo de la Espriella claimed that a drone intended for his helicopter crashed, leaving a woman dead.",
+          "sentence_hash": "6ae3bbd53631fa97cb17c5e98972ab45cea406b9479610c24b87f942d05e0d5c",
+          "anchors": [
+            "one",
+            "his"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Colombian President Abelardo de la Espriella has claimed that the presidential helicopter was targeted in a deadly drone attack in the southern region of Narino.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.153238+08:00",
+          "content_sha256": "25fde0ee1053690e83344866facd2c93b8b39fe9686d488704bbb46d7eb07974",
+          "excerpt": "Colombian President Abelardo de la Espriella has claimed that the presidential helicopter was targeted in a deadly drone attack in the southern region of Narino.",
+          "sentence_hash": "2983829e916c7a1a0cb62f9e5f091c0711b66edc1f2386a239198fd2ffae7e13",
+          "anchors": [
+            "one"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "In a social media post on Wednesday, the right-wing president explained that the drone was intended to strike his helicopter and security detail, which were together at a helipad in the city of Pasto.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.153250+08:00",
+          "content_sha256": "25fde0ee1053690e83344866facd2c93b8b39fe9686d488704bbb46d7eb07974",
+          "excerpt": "In a social media post on Wednesday, the right-wing president explained that the drone was intended to strike his helicopter and security detail, which were together at a helipad in the city of Pasto.",
+          "sentence_hash": "0aeffb65771d818e78c328ba22bbacab8260d9eb60e9b2778c67993a1fb6e75e",
+          "anchors": [
+            "one",
+            "his"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "But instead, he said, the drone missed and crashed “a short distance from the helipad”, killing one person and wounding another.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.153262+08:00",
+          "content_sha256": "25fde0ee1053690e83344866facd2c93b8b39fe9686d488704bbb46d7eb07974",
+          "excerpt": "But instead, he said, the drone missed and crashed “a short distance from the helipad”, killing one person and wounding another.",
+          "sentence_hash": "ceef869920995c82ce185241d87c4e5bccec4a44bf77c07ff55074b8649e6674",
+          "anchors": [
+            "one"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "“Today, in Pasto, Narino, a terrorist attack was carried out that, according to initial investigations, appears to have been directed against my security and the aircraft assigned for my transportation,” he wrote in his post.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.153277+08:00",
+          "content_sha256": "25fde0ee1053690e83344866facd2c93b8b39fe9686d488704bbb46d7eb07974",
+          "excerpt": "“Today, in Pasto, Narino, a terrorist attack was carried out that, according to initial investigations, appears to have been directed against my security and the aircraft assigned for my transportation,” he wrote in his post.",
+          "sentence_hash": "401fe43db13d351a2940d9d4222c3861372f8bfddef294a28d3a9e7e35b562f8",
+          "anchors": [
+            "his"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "“Sadly, this criminal act claimed the life of a woman and left another person in critical condition.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.153288+08:00",
+          "content_sha256": "25fde0ee1053690e83344866facd2c93b8b39fe9686d488704bbb46d7eb07974",
+          "excerpt": "“Sadly, this criminal act claimed the life of a woman and left another person in critical condition.",
+          "sentence_hash": "09cbda2f2e52b9a909b00cf46d040c1fd0d55d5d4b7e37f280af17ab9776620f",
+          "anchors": [
+            "his"
+          ]
+        }
+      ],
+      "entities": [
+        "colombian president abelardo",
+        "pueblo",
+        "pasto",
+        "his",
+        "abelardo",
+        "today",
+        "the associated press",
+        "espriella",
+        "narino",
+        "wednesday",
+        "august",
+        "one",
+        "colombia",
+        "gustavo petro",
+        "but",
+        "during",
+        "sadly",
+        "since",
+        "colombian",
+        "november",
+        "there",
+        "defensoria"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 22
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_e675cdcbf6ac53969a94d817",
+      "title": "More than 80 crypto firms jointly commit to developing post-quantum security measures",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY0lCMXp2V3JpMk90dEFRZVVybUpPRE5EZmttWEdIWUZydG92YTd4QXp3UW5HYUNMc1AxdF80SzZHQUZGenRDLThOUFRTWFRxUXdYVG9kaHZWUGpCTEFKNVpRVDF3WmZkTEJ3YUgzMjFxTXU2VkcxSEZCQkNJd2lhd1lSTWVhaEx3ZlJsWnNSWEpNTkJ5NFpYNHV1UFhzUXY5YUFuanQ0Ql9FTGIwLTVnMVlQMXJab3NZRkE?oc=5",
+      "publisher": "Reuters",
+      "summary": "More than 80 crypto firms jointly commit to developing post-quantum security measures&nbsp;&nbsp;Reuters",
+      "category": "国际",
+      "published_at": "2026-12-09T19:37:31+00:00",
+      "why_relevant": "80家加密公司布局后量子",
+      "relevance_score": 7.0,
       "confirmed_facts": [],
       "entities": [
-        "ai",
-        "citi",
-        "also",
-        "us",
-        "nsa"
+        "more",
+        "reuters"
       ],
       "numbers": [],
       "dates": [],
@@ -429,290 +381,36 @@
       ],
       "coverage": {
         "has_fulltext": false,
-        "has_multiple_sources": true,
+        "has_multiple_sources": false,
         "fact_count": 0,
-        "anchor_count": 5
+        "anchor_count": 2
       },
       "evidence_complete": false
     },
     {
-      "article_id": "a1_b153d6c6921eb96c9727da2c",
-      "title": "Pakistan attacks Afghan site after terror attack on mine project",
-      "url": "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-world-4025-xml-mrss",
-      "publisher": "DW",
-      "summary": "Pakistan says it has killed dozens of militants in an overnight strike in Afghanistan's Nimroz province. The attack comes after Islamabad blamed an assault on a mining site in Balochistan on Afghanistan-based militants.",
-      "category": "国际",
-      "published_at": "2026-12-08T12:49:00+00:00",
-      "why_relevant": "巴基斯坦空袭阿富汗，南亚局势升级",
-      "relevance_score": 7.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "Pakistan attacks Afghan site after terror attack on mine project December 8, 2026 Pakistan said on Tuesday that it carried out airstrikes in Afghanistan's southwestern Nimroz province overnight, hitting a compound allegedly linked to Saturday's deadly attack on the Reko Diq minin",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.737250+08:00",
-          "content_sha256": "8e0947e80f68f73be0de1c1373a2e011b21e44a80b1b8fefbb50844c0baab25f",
-          "excerpt": "Pakistan attacks Afghan site after terror attack on mine project December 8, 2026 Pakistan said on Tuesday that it carried out airstrikes in Afghanistan's southwestern Nimroz province overnight, hitting a compound allegedly linked to Saturday's deadly attack on the Reko Diq minin",
-          "sentence_hash": "92c22c301f70d5abfd705eecc7411baaa122c4a3d2416b5b7e97c222cf74e388",
-          "anchors": [
-            "December 8"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "While Islamabad claimed more than 36 militants had been killed in the strikes, Afghan authorities said the attack had struck a security post, killing three members of their forces.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.737286+08:00",
-          "content_sha256": "8e0947e80f68f73be0de1c1373a2e011b21e44a80b1b8fefbb50844c0baab25f",
-          "excerpt": "While Islamabad claimed more than 36 militants had been killed in the strikes, Afghan authorities said the attack had struck a security post, killing three members of their forces.",
-          "sentence_hash": "bb75924e2ab65c3485c680376abb245c4db92980d3b03a43a95bf1972c9be316",
-          "anchors": [
-            "three"
-          ]
-        }
-      ],
-      "entities": [
-        "attaullah tarar",
-        "afghan",
-        "december",
-        "tarar",
-        "abdul qahar balkhi",
-        "nimroz",
-        "taliban",
-        "pakistani",
-        "afghanistan",
-        "according",
-        "while islamabad",
-        "balochistan",
-        "saturday",
-        "tuesday",
-        "south africans",
-        "pakistanis",
-        "the pakistani",
-        "on sunday",
-        "australian",
-        "india",
-        "pakistan",
-        "sudais baloch",
-        "islamabad",
-        "afghan taliban",
-        "reko diq",
-        "three",
-        "foreign ministry"
-      ],
-      "numbers": [],
-      "dates": [
-        "December 8"
-      ],
-      "unknowns": [],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": true,
-        "fact_count": 2,
-        "anchor_count": 28
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_e228956e0c682a4b38de9da9",
-      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC World",
-      "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
-      "category": "国际",
-      "published_at": "2026-12-08T17:18:43+00:00",
-      "why_relevant": "爱沙尼亚质疑北约2030年前防御能力",
-      "relevance_score": 7.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "Martin Herem, a former head of Estonia's armed forces, said that if Ukraine and Russia agreed a ceasefire before 2030, then that could be a potentially \"scary moment\" for Estonia and the military alliance.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.740104+08:00",
-          "content_sha256": "011dfa49cf316cd518e9cde4d6efd528332cfe57df03c308494ad084f69a1022",
-          "excerpt": "Martin Herem, a former head of Estonia's armed forces, said that if Ukraine and Russia agreed a ceasefire before 2030, then that could be a potentially \"scary moment\" for Estonia and the military alliance.",
-          "sentence_hash": "dcac9e4c113d199b345d6de9ebe5b0f411beec8dfe06d1bf7d599d5b90dd1706",
-          "anchors": [
-            "armed forces"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "The government says defence spending will by then have risen to 3% of its national income, or GDP.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.740161+08:00",
-          "content_sha256": "011dfa49cf316cd518e9cde4d6efd528332cfe57df03c308494ad084f69a1022",
-          "excerpt": "The government says defence spending will by then have risen to 3% of its national income, or GDP.",
-          "sentence_hash": "de331568ffa189fb26033f33f88ee472c05620b1cf7a5c15fc4064781f2a1e35",
-          "anchors": [
-            "3%"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "He said Russia was already using 200 long-range Geran drones, around 200 glide bombs and 9,000 smaller FPV drones a day in its war with Ukraine.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.740216+08:00",
-          "content_sha256": "011dfa49cf316cd518e9cde4d6efd528332cfe57df03c308494ad084f69a1022",
-          "excerpt": "He said Russia was already using 200 long-range Geran drones, around 200 glide bombs and 9,000 smaller FPV drones a day in its war with Ukraine.",
-          "sentence_hash": "443cd1249f6ec59a3589b50cdbd531f84731c126396384918780a45a7bc3b201",
-          "anchors": [
-            "around"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "In a table-top exercise, simulating a hypothetical Russian invasion of Estonia in July 2029, it concluded that Estonian and Nato forces could halt a Russian advance within 72 hours.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.740262+08:00",
-          "content_sha256": "011dfa49cf316cd518e9cde4d6efd528332cfe57df03c308494ad084f69a1022",
-          "excerpt": "In a table-top exercise, simulating a hypothetical Russian invasion of Estonia in July 2029, it concluded that Estonian and Nato forces could halt a Russian advance within 72 hours.",
-          "sentence_hash": "d309e04bbc3311137afb873f7bc977ccbc3c2b5f86b279db8d266a58e987cc84",
-          "anchors": [
-            "July 20"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "The IISS wargame assumed that Britain would send a brigade of more than 4,000 troops to defend its Baltic ally ahead of any attack.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.740296+08:00",
-          "content_sha256": "011dfa49cf316cd518e9cde4d6efd528332cfe57df03c308494ad084f69a1022",
-          "excerpt": "The IISS wargame assumed that Britain would send a brigade of more than 4,000 troops to defend its Baltic ally ahead of any attack.",
-          "sentence_hash": "14bc43a6bd7117a46d8234e57a751c921588d46cb3f5d8b251c4ec753a61b8f2",
-          "anchors": [
-            "any",
-            "4,000 troops"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "Around 100 British Army engineers are currently helping Estonia build their new defensive lines.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.740336+08:00",
-          "content_sha256": "011dfa49cf316cd518e9cde4d6efd528332cfe57df03c308494ad084f69a1022",
-          "excerpt": "Around 100 British Army engineers are currently helping Estonia build their new defensive lines.",
-          "sentence_hash": "27dee2f5f75d40b15b04fdceb0443b3b2a5fb77822155b3509247c20d3c76e46",
-          "anchors": [
-            "currently"
-          ]
-        }
-      ],
-      "entities": [
-        "ukraine",
-        "geran",
-        "gdp",
-        "london",
-        "herem",
-        "defence secretary wes streeting",
-        "estonian",
-        "armed forces",
-        "baltic",
-        "international institute",
-        "any",
-        "britain",
-        "russian",
-        "russia",
-        "july",
-        "british army",
-        "speaking",
-        "british",
-        "nato",
-        "uk",
-        "currently",
-        "published\nestonia",
-        "they",
-        "fpv",
-        "however",
-        "iiss",
-        "estonia",
-        "europe",
-        "martin herem",
-        "around",
-        "strategic studies"
-      ],
-      "numbers": [
-        "3%",
-        "4,000 troops"
-      ],
-      "dates": [
-        "July 20"
-      ],
-      "unknowns": [],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": false,
-        "fact_count": 6,
-        "anchor_count": 34
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_62aaa57f2a7743b1582cd8d6",
-      "title": "Kushner says US and Europe to hold military talks on Ukraine in ‘coming days’",
-      "url": "https://www.scmp.com/news/world/europe/article/3377354/kushner-says-us-and-europe-hold-military-talks-ukraine-coming-days",
+      "article_id": "a1_50252a4567f010361456be46",
+      "title": "US plans space weapon test in 2027, Air Force chief says",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3377491/us-plans-space-weapon-test-2027-air-force-chief-says",
       "publisher": "SCMP",
-      "summary": "US envoy Jared Kushner said on Tuesday that military representatives from the United States, Ukraine, key European countries and Nato would meet in Brussels “over the coming days” for talks on the Ukraine war.\nThe aim is “to plan post-war security arrangements and support for Ukraine”, Kushner said in a social media post, adding that European representatives include those from Britain, France, Germany, Italy, Poland and the EU.\nKushner’s announcement came days after he and fellow envoy Steve...",
+      "summary": "The ⁠US plans to test a space-based ⁠missile interceptor next year, accelerating a key element of President Donald Trump’s Golden Dome programme weeks after China fired a projectile from orbit in a world first, Air Force Secretary Troy Meink ‌said on Wednesday.\nMeink said the Pentagon is making great progress on its Golden Dome programme, which involves an array of missile-tracking sensors and a constellation of satellites capable of firing missiles from orbit, known as space-based...",
       "category": "国际",
-      "published_at": "2026-12-08T22:07:56+00:00",
-      "why_relevant": "美欧乌将举行军事会谈，俄乌进展",
+      "published_at": "2026-12-09T19:48:11+00:00",
+      "why_relevant": "美国2027太空武器测试",
       "relevance_score": 7.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "Kushner says US and Europe to hold military talks on Ukraine in ‘coming days’ European officials have been concerned over US talk of a new security architecture for the continent US envoy Jared Kushner said on Tuesday that military representatives from the United States, Ukraine,",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.741280+08:00",
-          "content_sha256": "e5716b2e01e4283ad628ee9aad68f4e4f3913da985d6f6cf40251b51f13e3ad1",
-          "excerpt": "Kushner says US and Europe to hold military talks on Ukraine in ‘coming days’ European officials have been concerned over US talk of a new security architecture for the continent US envoy Jared Kushner said on Tuesday that military representatives from the United States, Ukraine,",
-          "sentence_hash": "4efc63ca744710ea62def2f10d240fb568bfd732ba02a9659b2d8f47ee7769b2",
-          "anchors": [
-            "us"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "The aim is “to plan post-war security arrangements and support for Ukraine”, Kushner said in a social media post, adding that European representatives include those from Britain, France, Germany, Italy, Poland and the EU.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.741322+08:00",
-          "content_sha256": "e5716b2e01e4283ad628ee9aad68f4e4f3913da985d6f6cf40251b51f13e3ad1",
-          "excerpt": "The aim is “to plan post-war security arrangements and support for Ukraine”, Kushner said in a social media post, adding that European representatives include those from Britain, France, Germany, Italy, Poland and the EU.",
-          "sentence_hash": "1b99331c0804810175a8a4d63295c699f673373281c33f1dac47cd3c0829d2de",
-          "anchors": [
-            "us"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "Kushner’s announcement came days after he and fellow envoy Steve Witkoff met national security advisers from France, Britain and Germany in the US capital amid efforts to end the war and talks on post-war security in Europe.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.741360+08:00",
-          "content_sha256": "e5716b2e01e4283ad628ee9aad68f4e4f3913da985d6f6cf40251b51f13e3ad1",
-          "excerpt": "Kushner’s announcement came days after he and fellow envoy Steve Witkoff met national security advisers from France, Britain and Germany in the US capital amid efforts to end the war and talks on post-war security in Europe.",
-          "sentence_hash": "98c5de80e246ae79461436e1bb5fb7f8176d1f306298a0e38f67101eaff4f749",
-          "anchors": [
-            "us"
-          ]
-        }
-      ],
+      "confirmed_facts": [],
       "entities": [
-        "ukraine",
-        "poland",
-        "steve witkoff",
-        "eu",
-        "united states",
-        "brussels",
-        "britain",
-        "germany",
-        "kushner",
-        "italy",
-        "nato",
-        "tuesday",
-        "france",
+        "spacepower conference",
+        "orlando",
+        "china",
+        "pentagon",
+        "meink",
         "us",
-        "european",
-        "europe",
-        "jared kushner"
+        "air force",
+        "trump",
+        "air force secretary troy meink",
+        "president donald trump",
+        "golden dome",
+        "wednesday"
       ],
       "numbers": [],
       "dates": [],
@@ -721,373 +419,97 @@
       ],
       "coverage": {
         "has_fulltext": true,
-        "has_multiple_sources": false,
-        "fact_count": 3,
-        "anchor_count": 17
+        "has_multiple_sources": true,
+        "fact_count": 0,
+        "anchor_count": 12
       },
-      "evidence_complete": true
+      "evidence_complete": false
     },
     {
-      "article_id": "a1_1342116f2b6b69d67c2b1a20",
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC World",
-      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "article_id": "a1_6c255a9757a1cfd35fd832ac",
+      "title": "‘Not passing the buck’: Rubio distances from Nvidia scandal, defends Xi-Trump diplomacy",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377495/not-passing-buck-rubio-distances-nvidia-scandal-defends-xi-trump-diplomacy",
+      "publisher": "SCMP",
+      "summary": "United States Secretary of State Marco Rubio spent much of his year-end briefing on Wednesday trying to distance himself from the Nvidia scandal and the alleged flow of restricted AI chips to China, even as he defended direct talks between US President Donald Trump and Chinese President Xi Jinping ahead of their meeting in Miami next week.\n“I am 100 per cent confident that, to the extent I have, the National Security Council and the State Department have fulfilled its obligations in informing...",
       "category": "国际",
-      "published_at": "2026-12-08T17:47:05+00:00",
-      "why_relevant": "微软警告AI安全窗口期紧迫",
+      "published_at": "2026-12-09T22:10:58+00:00",
+      "why_relevant": "Rubio切割Nvidia丑闻",
       "relevance_score": 7.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "World on borrowed time with AI safety, Microsoft warns - Published Microsoft is calling for urgent global action to reduce the risks posed by AI, warning the BBC that, unchecked, the tech could cause problems such as a cyber-attack on a city's water supply as soon as 2027.",
+          "text": "Advertisement ‘Not passing the buck’: Rubio distances from Nvidia scandal, defends Xi-Trump diplomacy US Secretary of State claims any future tech probe must deliver ‘a full and fulsome investigation’ during end-of-year press conference 4-MIN READ4-MIN Listen Khushboo Razdanin Ot",
           "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.743333+08:00",
-          "content_sha256": "30696766a4a751a782b21ad5bb57aae688fea4d29a292bc5b38e31e997a544a6",
-          "excerpt": "World on borrowed time with AI safety, Microsoft warns - Published Microsoft is calling for urgent global action to reduce the risks posed by AI, warning the BBC that, unchecked, the tech could cause problems such as a cyber-attack on a city's water supply as soon as 2027.",
-          "sentence_hash": "49f7d72e9cf63b8970f2713890161d758c8707e05a7b12065fd8555172b5da4d",
+          "captured_at": "2026-12-10T07:32:09.154075+08:00",
+          "content_sha256": "213074d0101c4fda938016030edefbde331a60e521f9c69de3fd742c207b943d",
+          "excerpt": "Advertisement ‘Not passing the buck’: Rubio distances from Nvidia scandal, defends Xi-Trump diplomacy US Secretary of State claims any future tech probe must deliver ‘a full and fulsome investigation’ during end-of-year press conference 4-MIN READ4-MIN Listen Khushboo Razdanin Ot",
+          "sentence_hash": "5e33be1cd15ff03b6ea0535a9179aceca4da91fde6092b1821c74705f8afa000",
           "anchors": [
-            "us"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "This year has seen concerns about AI rapidly escalate, with fears it could break the encryption that protects data online, fuel a new wave of damaging cyber-attacks or even end humanity itself.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.743371+08:00",
-          "content_sha256": "30696766a4a751a782b21ad5bb57aae688fea4d29a292bc5b38e31e997a544a6",
-          "excerpt": "This year has seen concerns about AI rapidly escalate, with fears it could break the encryption that protects data online, fuel a new wave of damaging cyber-attacks or even end humanity itself.",
-          "sentence_hash": "7dfe99c5020e743e281f4d1af63267202953474bf072fda47cf1834ef2093e36",
-          "anchors": [
-            "its"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "\"I think the fundamental question for all of us is, are we going to wait for something truly catastrophic to happen, or will we act before there is this kind of accident?\" Other examples of harms AI could enable, Smith said, were \"the widescale theft of people's money\" from a sma",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.743425+08:00",
-          "content_sha256": "30696766a4a751a782b21ad5bb57aae688fea4d29a292bc5b38e31e997a544a6",
-          "excerpt": "\"I think the fundamental question for all of us is, are we going to wait for something truly catastrophic to happen, or will we act before there is this kind of accident?\" Other examples of harms AI could enable, Smith said, were \"the widescale theft of people's money\" from a sma",
-          "sentence_hash": "641c1d02c0f4c9a2e495f0fc1a9131c5e229483a13952bdf21c41865bd4a987c",
-          "anchors": [
-            "one",
-            "ai",
-            "there",
-            "us"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "\"There are lots of things that can go wrong,\" he said.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.743442+08:00",
-          "content_sha256": "30696766a4a751a782b21ad5bb57aae688fea4d29a292bc5b38e31e997a544a6",
-          "excerpt": "\"There are lots of things that can go wrong,\" he said.",
-          "sentence_hash": "6437e2adc282b88ec41605f98bb88bfcec92e52e8aa5f46191c7f4aa9a5f9f4f",
-          "anchors": [
+            "us",
             "ai"
           ]
         },
         {
-          "fact_id": "f5",
-          "text": "Microsoft has invested heavily in AI, with its Copilot tool widely used by businesses, including the BBC, but the company still receives considerable revenues from its traditional software services and applications.",
+          "fact_id": "f2",
+          "text": "“I am 100 per cent confident that, to the extent I have, the National Security Council and the State Department have fulfilled its obligations in informing our system accurately about both the opportunities and the dangers involved in any commercial relations, both in respect to ",
           "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.743472+08:00",
-          "content_sha256": "30696766a4a751a782b21ad5bb57aae688fea4d29a292bc5b38e31e997a544a6",
-          "excerpt": "Microsoft has invested heavily in AI, with its Copilot tool widely used by businesses, including the BBC, but the company still receives considerable revenues from its traditional software services and applications.",
-          "sentence_hash": "de9c9d5a35dd7d960877cf9aa3874eb2604d11d70d087bea12d52031770a8e0e",
+          "captured_at": "2026-12-10T07:32:09.154094+08:00",
+          "content_sha256": "213074d0101c4fda938016030edefbde331a60e521f9c69de3fd742c207b943d",
+          "excerpt": "“I am 100 per cent confident that, to the extent I have, the National Security Council and the State Department have fulfilled its obligations in informing our system accurately about both the opportunities and the dangers involved in any commercial relations, both in respect to ",
+          "sentence_hash": "4e9dec4d49e8dff0044e4f322bc59327a8290dfb52647eb685cbe4be917d4929",
           "anchors": [
-            "its",
+            "min",
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Rubio repeatedly pointed to ongoing congressional and Justice Department investigations, including a recently announced indictment, saying he would not prejudge their findings.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.154105+08:00",
+          "content_sha256": "213074d0101c4fda938016030edefbde331a60e521f9c69de3fd742c207b943d",
+          "excerpt": "Rubio repeatedly pointed to ongoing congressional and Justice Department investigations, including a recently announced indictment, saying he would not prejudge their findings.",
+          "sentence_hash": "4ed8d14cf1dc4fa51b48562e846b87e7c618a64f2c9f509a3cbad962793ee443",
+          "anchors": [
+            "not",
             "us"
           ]
         },
         {
-          "fact_id": "f6",
-          "text": "Its spending has not matched the likes of Anthropic â the developer of Claude â or ChatGPT-maker OpenAI, whose entire business models depend on AI.",
+          "fact_id": "f4",
+          "text": "He said the facts would become clearer in the coming weeks and months.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.743498+08:00",
-          "content_sha256": "30696766a4a751a782b21ad5bb57aae688fea4d29a292bc5b38e31e997a544a6",
-          "excerpt": "Its spending has not matched the likes of Anthropic â the developer of Claude â or ChatGPT-maker OpenAI, whose entire business models depend on AI.",
-          "sentence_hash": "ab9c82ce77bc0b5b61667d82b38190db05fef3a1129dc6d92757dc348ac6514d",
+          "captured_at": "2026-12-10T07:32:09.154113+08:00",
+          "content_sha256": "213074d0101c4fda938016030edefbde331a60e521f9c69de3fd742c207b943d",
+          "excerpt": "He said the facts would become clearer in the coming weeks and months.",
+          "sentence_hash": "8d3261f7feb72f967436b0c2d45fa461a3c483f58559ce79c110dc48c0319c8c",
           "anchors": [
-            "us"
+            "min",
+            "ai"
           ]
         }
       ],
       "entities": [
-        "there",
-        "chat",
-        "other",
-        "ai",
-        "smith",
-        "open",
-        "president donald trump",
-        "one",
-        "its",
-        "copilot",
+        "advertisement",
+        "nvidia",
+        "state marco rubio",
+        "state department",
         "us",
-        "microsoft",
-        "microsoft president brad smith",
-        "anthropic",
-        "radio",
-        "published\nmicrosoft",
-        "claude",
-        "bbc"
-      ],
-      "numbers": [],
-      "dates": [],
-      "unknowns": [
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": true,
-        "fact_count": 6,
-        "anchor_count": 18
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_dd288364970e0dc419390ffa",
-      "title": "NVIDIA Manages To Squeeze A Whopping 89,500 Tokens/Sec Per GPU Out Of Amazon’s 1.1T Ergo On Vera Rubin NVL72",
-      "url": "https://wccftech.com/nvidia-manages-to-squeeze-a-whopping-89500-tokens-sec-per-gpu-out-of-amazons-1-1t-ergo-on-vera-rubin-nvl72/",
-      "publisher": "Wccftech",
-      "summary": "NVIDIA's work on its own open-weight Nemotron models has given it serious street cred when it comes to throughput optimization. Recently, the GPU giant put that expertise to work on Amazon's new Ergo model, dramatically boosting inference speeds by targeting three core bottlenecks: generating tokens, routing experts across GPUs, and processing and reusing long context. NVIDIA turns Amazon’s sprawling 1.1-trillion-parameter MoE into a hyper-efficient speed demon built for real-time agentic workfl",
-      "category": "科技",
-      "published_at": "2026-12-08T22:00:25+00:00",
-      "why_relevant": "英伟达Vera Rubin吞吐优化，硬件关键指标",
-      "relevance_score": 7.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "Recently, the GPU giant put that expertise to work on Amazon's new Ergo model, dramatically boosting inference speeds by targeting three core bottlenecks: generating tokens, routing experts across GPUs, and processing and reusing long context.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.746214+08:00",
-          "content_sha256": "f22eb225aaeacd6a79a407bb034b9e3e01df63af919e0ba60c8d036776c5d900",
-          "excerpt": "Recently, the GPU giant put that expertise to work on Amazon's new Ergo model, dramatically boosting inference speeds by targeting three core bottlenecks: generating tokens, routing experts across GPUs, and processing and reusing long context.",
-          "sentence_hash": "3f26ed11be5bd4df3a35a97620a4b95a81ad0a0b70ec871088c94fffe79273e4",
-          "anchors": [
-            "experts"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "NVIDIA turns Amazon’s sprawling 1.1-trillion-parameter MoE into a hyper-efficient speed demon built for real-time agentic workflows.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.746249+08:00",
-          "content_sha256": "f22eb225aaeacd6a79a407bb034b9e3e01df63af919e0ba60c8d036776c5d900",
-          "excerpt": "NVIDIA turns Amazon’s sprawling 1.1-trillion-parameter MoE into a hyper-efficient speed demon built for real-time agentic workflows.",
-          "sentence_hash": "58d75518e1259069fa9c2effe693b51298585c948c004d72100c65213aad4766",
-          "anchors": [
-            "for"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "For the benefit of those who might not be aware, Amazon Ergo is a massive 1.1-trillion-parameter Mixture-of-Experts (MoE) transformer — an architectural design that splits a giant AI brain into hundreds of smaller, specialized sub-networks rather than firing up the entire model a",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.746293+08:00",
-          "content_sha256": "f22eb225aaeacd6a79a407bb034b9e3e01df63af919e0ba60c8d036776c5d900",
-          "excerpt": "For the benefit of those who might not be aware, Amazon Ergo is a massive 1.1-trillion-parameter Mixture-of-Experts (MoE) transformer — an architectural design that splits a giant AI brain into hundreds of smaller, specialized sub-networks rather than firing up the entire model a",
-          "sentence_hash": "cc1b44f70253a4794193e08ddd26d4bd5f44487165b052bea853c8eb96eb7ce4",
-          "anchors": [
-            "ai",
-            "for"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "Specifically, Ergo houses 256 routed experts alongside a single shared expert, which is a baseline network that processes every input.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.746319+08:00",
-          "content_sha256": "f22eb225aaeacd6a79a407bb034b9e3e01df63af919e0ba60c8d036776c5d900",
-          "excerpt": "Specifically, Ergo houses 256 routed experts alongside a single shared expert, which is a baseline network that processes every input.",
-          "sentence_hash": "7d72232cdbfe5ce946f602e05a1cf6cf9263f3c1e2933c059117ca5192b38223",
-          "anchors": [
-            "experts"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "Whenever the model processes a token (a small chunk of text or code), a built-in routing mechanism selects just eight appropriate specialized experts plus that one shared expert to handle the job.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.746347+08:00",
-          "content_sha256": "f22eb225aaeacd6a79a407bb034b9e3e01df63af919e0ba60c8d036776c5d900",
-          "excerpt": "Whenever the model processes a token (a small chunk of text or code), a built-in routing mechanism selects just eight appropriate specialized experts plus that one shared expert to handle the job.",
-          "sentence_hash": "f8b55b9186162fb9c7b569a38648b96d071db18bebded81984873e7eccfa473a",
-          "anchors": [
-            "experts"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "As a result, only 55 billion parameters — roughly 5 percent of the model's total capacity — are active for any given token, giving Ergo the deep knowledge of a trillion-parameter heavyweight while keeping computation fast and lightweight.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.746388+08:00",
-          "content_sha256": "f22eb225aaeacd6a79a407bb034b9e3e01df63af919e0ba60c8d036776c5d900",
-          "excerpt": "As a result, only 55 billion parameters — roughly 5 percent of the model's total capacity — are active for any given token, giving Ergo the deep knowledge of a trillion-parameter heavyweight while keeping computation fast and lightweight.",
-          "sentence_hash": "eedd35170ba3578b04744e676e597d441f22ebd85da79f86b8ba7c5343f895fb",
-          "anchors": [
-            "55 billion",
-            "for"
-          ]
-        }
-      ],
-      "entities": [
-        "gpu",
-        "experts",
-        "nemotron",
-        "amazon ergo",
+        "state",
+        "rubio",
+        "secretary",
+        "chinese president xi jinping",
+        "not",
+        "president donald trump",
+        "wednesday",
+        "min",
+        "national security council",
+        "china",
+        "listen\nkhushboo razdanin ottawa\nunited states secretary",
         "ai",
-        "amazon",
-        "ergo",
-        "specifically",
-        "vera rubin",
-        "mixture",
-        "wide expert parallelism",
-        "wide",
-        "for",
-        "recently",
-        "whenever",
-        "under",
-        "gb",
-        "nvidia"
-      ],
-      "numbers": [
-        "55 billion"
-      ],
-      "dates": [],
-      "unknowns": [
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": true,
-        "fact_count": 6,
-        "anchor_count": 19
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_c842cd7de4f035e546a828e3",
-      "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
-      "publisher": "SEC 新闻稿",
-      "summary": "The Securities and Exchange Commission today proposed amendments to existing rules, as well as a new rule, to provide a comprehensive framework for the application of the broker-dealer financial responsibility requirements to tokenized securities and non…",
-      "category": "财经",
-      "published_at": "2026-12-08T14:06:33+00:00",
-      "why_relevant": "SEC加密经纪商资本规则提案",
-      "relevance_score": 7.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets Washington D.C., Dec.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.748414+08:00",
-          "content_sha256": "0d14671cdef5ee348dc6a78c29de124e27e131407c17088192a295beb276b806",
-          "excerpt": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets Washington D.C., Dec.",
-          "sentence_hash": "8c236bbb428478ba60af91f4415f29bdd9c4be423a84081cce6abdb1a9f444c6",
-          "anchors": [
-            "for"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "8, 2026 — The Securities and Exchange Commission today proposed amendments to existing rules, as well as a new rule, to provide a comprehensive framework for the application of the broker-dealer financial responsibility requirements to tokenized securities and non-security crypto",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.748464+08:00",
-          "content_sha256": "0d14671cdef5ee348dc6a78c29de124e27e131407c17088192a295beb276b806",
-          "excerpt": "8, 2026 — The Securities and Exchange Commission today proposed amendments to existing rules, as well as a new rule, to provide a comprehensive framework for the application of the broker-dealer financial responsibility requirements to tokenized securities and non-security crypto",
-          "sentence_hash": "991ce0cc4d3c3348206a39cd09ba3cd7c2df9517919d3953de4595f7813c4bc5",
-          "anchors": [
-            "for",
-            "sec",
-            "dealer financial responsibility requirements",
-            "today",
-            "broker"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "The Commission’s proposal would update the net capital, customer protection, books and records, reporting, notification, and securities count rules for broker-dealers.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.748497+08:00",
-          "content_sha256": "0d14671cdef5ee348dc6a78c29de124e27e131407c17088192a295beb276b806",
-          "excerpt": "The Commission’s proposal would update the net capital, customer protection, books and records, reporting, notification, and securities count rules for broker-dealers.",
-          "sentence_hash": "7c3c844e5f0384aec80605ac7ddba8d62850af5f4ba277d5e6a466e6300f8aad",
-          "anchors": [
-            "for",
-            "sec",
-            "broker"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "It would also establish a customer protection rule specifically for non-security crypto assets.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.748518+08:00",
-          "content_sha256": "0d14671cdef5ee348dc6a78c29de124e27e131407c17088192a295beb276b806",
-          "excerpt": "It would also establish a customer protection rule specifically for non-security crypto assets.",
-          "sentence_hash": "f7c5e663265b31e1510acd194c8d4218f1cf580980c4b8197fd950d3501f28e6",
-          "anchors": [
-            "for",
-            "sec"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "Together, these changes would clarify how these broker-dealer financial responsibility rules apply to tokenized securities and non-security crypto assets, reduce existing regulatory uncertainty that may have deterred market participants, and promote customer protection.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.748552+08:00",
-          "content_sha256": "0d14671cdef5ee348dc6a78c29de124e27e131407c17088192a295beb276b806",
-          "excerpt": "Together, these changes would clarify how these broker-dealer financial responsibility rules apply to tokenized securities and non-security crypto assets, reduce existing regulatory uncertainty that may have deterred market participants, and promote customer protection.",
-          "sentence_hash": "a85f3bf3346f4e13e0f918f1661900a78d58f3d16338ab96cb094d4debdce8d3",
-          "anchors": [
-            "sec",
-            "broker"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "“Today, the Commission proposed amendments to its broker-dealer financial responsibility rules that provide a clear pathway for broker-dealers to custody non-security crypto assets on behalf of their customers.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.748589+08:00",
-          "content_sha256": "0d14671cdef5ee348dc6a78c29de124e27e131407c17088192a295beb276b806",
-          "excerpt": "“Today, the Commission proposed amendments to its broker-dealer financial responsibility rules that provide a clear pathway for broker-dealers to custody non-security crypto assets on behalf of their customers.",
-          "sentence_hash": "db6776ee0f5de8233f6dbdbaffcd0664f6af046fd14ad23303ed9c06aa33e32b",
-          "anchors": [
-            "for",
-            "sec",
-            "broker"
-          ]
-        }
-      ],
-      "entities": [
-        "chairman paul",
-        "federal register",
-        "securities exchange act",
-        "sec",
-        "dealer financial responsibility requirements",
-        "trading",
-        "the securities",
-        "proposes amendments",
-        "dec",
-        "division",
-        "today",
-        "commission",
-        "exchange commission",
-        "jamie selway",
-        "for",
-        "markets",
-        "atkins",
-        "broker",
-        "crypto assets\nwashington",
-        "director",
-        "last reviewed",
-        "the commission",
-        "together",
-        "updated"
+        "trump",
+        "miami",
+        "justice department"
       ],
       "numbers": [],
       "dates": [],
@@ -1097,285 +519,631 @@
       "coverage": {
         "has_fulltext": true,
         "has_multiple_sources": false,
-        "fact_count": 6,
-        "anchor_count": 24
+        "fact_count": 4,
+        "anchor_count": 20
       },
       "evidence_complete": true
     },
     {
-      "article_id": "a1_799e00b334ed7b05f767198a",
-      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-      "url": "https://simonwillison.net/2026/Dec/7/llm/",
-      "publisher": "Simon Willison",
-      "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)\nI've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM.\nI demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August.\nThe first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available v",
-      "category": "科技",
-      "published_at": "2026-12-07T23:57:32+00:00",
-      "why_relevant": "LLM命令行工具升级，实用性强",
-      "relevance_score": 6.0,
+      "article_id": "a1_de76b5b63f5c99544d066798",
+      "title": "US House passes Chinese car ban after lengthy negotiations",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377496/us-house-passes-chinese-car-ban-after-lengthy-negotiations",
+      "publisher": "SCMP",
+      "summary": "The US House of Representatives on Wednesday passed legislation to bar Chinese-linked connected vehicles from the American market, following months of negotiations over how broadly the restrictions should apply.\nThe Connected Vehicle Security Act of 2026, a bipartisan bill sponsored by Republican congressman John Moolenaar and Democratic congresswoman Debbie Dingell, would ban the import, manufacture and sale of vehicles and connected technology linked to China and other US adversaries from...",
+      "category": "国际",
+      "published_at": "2026-12-09T23:15:17+00:00",
+      "why_relevant": "美众院通过中国车禁令",
+      "relevance_score": 7.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "7th December 2026 - Link Blog The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7).",
+          "text": "Advertisement US House passes Chinese car ban after lengthy negotiations Bipartisan bill would restrict connected vehicles from 2027, with exemptions that could shield foreign carmakers such as Mercedes-Benz 3-MIN READ3-MIN Listen The US House of Representatives on Wednesday pass",
           "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.750209+08:00",
-          "content_sha256": "cb6fdb89d621fefb42dfa878c5eac6b7170b907331db174e32b3131fecb0b1aa",
-          "excerpt": "7th December 2026 - Link Blog The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7).",
-          "sentence_hash": "f3cd55003287acb5348381c1726ca62f59f26970c1e3de09abbaf0f74ebb5afb",
+          "captured_at": "2026-12-10T07:32:09.154406+08:00",
+          "content_sha256": "8be14916f9a97076923c9d88fb3b181219258d21df6da88a883e5ab886207cf4",
+          "excerpt": "Advertisement US House passes Chinese car ban after lengthy negotiations Bipartisan bill would restrict connected vehicles from 2027, with exemptions that could shield foreign carmakers such as Mercedes-Benz 3-MIN READ3-MIN Listen The US House of Representatives on Wednesday pass",
+          "sentence_hash": "e0adcd86f76190f06a8e02de1bccf36f97220af8b8e78a602042d0c8385f3a18",
           "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The Connected Vehicle Security Act of 2026, a bipartisan bill sponsored by Republican congressman John Moolenaar and Democratic congresswoman Debbie Dingell, would ban the import, manufacture and sale of vehicles and connected technology linked to China and other US adversaries f",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.154422+08:00",
+          "content_sha256": "8be14916f9a97076923c9d88fb3b181219258d21df6da88a883e5ab886207cf4",
+          "excerpt": "The Connected Vehicle Security Act of 2026, a bipartisan bill sponsored by Republican congressman John Moolenaar and Democratic congresswoman Debbie Dingell, would ban the import, manufacture and sale of vehicles and connected technology linked to China and other US adversaries f",
+          "sentence_hash": "dcb1988597d94b70ad12f5c46ea6939b10cca8d5e372db17fd02bcb72dc393c1",
+          "anchors": [
+            "bipartisan"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Moolenaar, chairman of the House Select Committee on China, said Chinese vehicles posed national security risks.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.154433+08:00",
+          "content_sha256": "8be14916f9a97076923c9d88fb3b181219258d21df6da88a883e5ab886207cf4",
+          "excerpt": "Moolenaar, chairman of the House Select Committee on China, said Chinese vehicles posed national security risks.",
+          "sentence_hash": "ab9ee2cb6b277edc94e21856cbf2c69641c106e3a7f8d3755ae714ab914193b7",
+          "anchors": [
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "moolenaar",
+        "advertisement",
+        "house",
+        "john moolenaar",
+        "us",
+        "commerce department",
+        "american",
+        "benz",
+        "mercedes",
+        "debbie dingell",
+        "wednesday",
+        "republican",
+        "min",
+        "democratic",
+        "china",
+        "house select committee",
+        "chinese",
+        "representatives",
+        "listen\nthe",
+        "bipartisan",
+        "the connected vehicle security act"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 3,
+        "anchor_count": 21
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_a66af74f1e34b8ad9989e0e2",
+      "title": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "publisher": "GitHub Trending",
+      "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.https://contextmode.aiContext Mode \nA free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever. \n    \n35K GitHub stars · 1.1M npm download",
+      "category": "科技",
+      "published_at": "",
+      "why_relevant": "优化Claude Code上下文，实用",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "35K GitHub stars · 1.1M npm downloads (read 2026-12-09, stats.json) · on the Hacker News front page and GitHub Trending: charts and sources The Context Mode plugin is free and local, with its source open on GitHub.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.155203+08:00",
+          "content_sha256": "1f1068a983d06a4b1121ff272d071a802ffb8142fd502b68c6c6a0d85c9f4684",
+          "excerpt": "35K GitHub stars · 1.1M npm downloads (read 2026-12-09, stats.json) · on the Hacker News front page and GitHub Trending: charts and sources The Context Mode plugin is free and local, with its source open on GitHub.",
+          "sentence_hash": "ed7ce532227f19bb371acaad14a0cd5e4ec051726d16e9c67af43f73985dfd28",
+          "anchors": [
+            "stars",
+            "open"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what your agents learn across sessions and tools.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.155223+08:00",
+          "content_sha256": "1f1068a983d06a4b1121ff272d071a802ffb8142fd502b68c6c6a0d85c9f4684",
+          "excerpt": "It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what your agents learn across sessions and tools.",
+          "sentence_hash": "65268bc3b759d74eec5ae4b8f811ff619a0d8875491a3900cb12af642ffcb5f8",
+          "anchors": [
+            "tools"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "See how the Gateway works Contents: Why · Adoption · Install · Try it · Use cases · Benchmarks · How it works · Tools · Security and privacy · Context Mode Gateway · License · Community A coding agent reads files, runs commands and fetches pages, and every result goes into its co",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.155244+08:00",
+          "content_sha256": "1f1068a983d06a4b1121ff272d071a802ffb8142fd502b68c6c6a0d85c9f4684",
+          "excerpt": "See how the Gateway works Contents: Why · Adoption · Install · Try it · Use cases · Benchmarks · How it works · Tools · Security and privacy · Context Mode Gateway · License · Community A coding agent reads files, runs commands and fetches pages, and every result goes into its co",
+          "sentence_hash": "1df26e36ffd56596052b259486bd5375dafd639e890055b8ca7a63c05bd4c56d",
+          "anchors": [
+            "works",
+            "runs",
+            "every"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "The Context Mode plugin runs that work in a local sandbox, keeps the full output in a SQLite index on your machine, and gives the agent the part it asks for.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.155259+08:00",
+          "content_sha256": "1f1068a983d06a4b1121ff272d071a802ffb8142fd502b68c6c6a0d85c9f4684",
+          "excerpt": "The Context Mode plugin runs that work in a local sandbox, keeps the full output in a SQLite index on your machine, and gives the agent the part it asks for.",
+          "sentence_hash": "3ce990fbe82d03d46ab94007a6a783491ccaf36ee114cf575975d670aba39854",
+          "anchors": [
+            "runs",
+            "sandbox"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Use it at home and at work, free of charge, under a source-available license.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.155270+08:00",
+          "content_sha256": "1f1068a983d06a4b1121ff272d071a802ffb8142fd502b68c6c6a0d85c9f4684",
+          "excerpt": "Use it at home and at work, free of charge, under a source-available license.",
+          "sentence_hash": "5ca1169e8e10f101e75c8a402424ea969af0872af963de0400d1d1b00553dbc9",
+          "anchors": [
+            "license"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The hooks, the sandbox and search run as local processes next to your agent.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.155281+08:00",
+          "content_sha256": "1f1068a983d06a4b1121ff272d071a802ffb8142fd502b68c6c6a0d85c9f4684",
+          "excerpt": "The hooks, the sandbox and search run as local processes next to your agent.",
+          "sentence_hash": "e0bdc5fb2a8b93d77f3286e35aa44ba945fccbdd68ea6ea4a6a7c011a54c81a9",
+          "anchors": [
+            "sandbox"
+          ]
+        }
+      ],
+      "entities": [
+        "stars",
+        "runs",
+        "security",
+        "zero",
+        "gateway memory",
+        "works",
+        "try",
+        "gateway recall",
+        "code mode",
+        "lite",
+        "contents",
+        "codex",
+        "starred",
+        "the context mode",
+        "hub trending",
+        "install",
+        "see",
+        "hub graph",
+        "tabs",
+        "gateway",
+        "hub",
+        "every",
+        "hacker news",
+        "community",
+        "context mode gateway",
+        "use",
+        "pick",
+        "adoption",
+        "sandbox",
+        "benchmarks",
+        "small",
+        "kb",
+        "open",
+        "git",
+        "gemini",
+        "claude code",
+        "license",
+        "api",
+        "mcp",
+        "tools"
+      ],
+      "numbers": [
+        "99.4%",
+        "98%"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 42
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_86aab1a51eff0e772ae8dd87",
+      "title": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "publisher": "GitHub Trending",
+      "summary": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.https://magnitude.dev \n  \n   \n   \n   \n   \nMagnitude \nRun powerful open models on the hardware you already own \n       \nMagnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. It works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. One click c",
+      "category": "科技",
+      "published_at": "",
+      "why_relevant": "本地大模型跨设备推理",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Run powerful open models on the hardware you already own Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.156099+08:00",
+          "content_sha256": "5cf11ef5701425f546fc5a8c6c03a213e25075e131a75795c07e388ab5bc37e1",
+          "excerpt": "Run powerful open models on the hardware you already own Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs.",
+          "sentence_hash": "46eb9e39a2941220ddbd6eb6587ae6dd0c22344617923866f792011b1f38aa2b",
+          "anchors": [
+            "run",
+            "open"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "It works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.156109+08:00",
+          "content_sha256": "5cf11ef5701425f546fc5a8c6c03a213e25075e131a75795c07e388ab5bc37e1",
+          "excerpt": "It works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+          "sentence_hash": "87f0a1cc550459bcce1a96bbe6a6705892106c5b3195283cae07759948c230d5",
+          "anchors": [
+            "works"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "One click connects it to the agent you already use (Pi, OpenCode, Hermes, Codex, and more).",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.156119+08:00",
+          "content_sha256": "5cf11ef5701425f546fc5a8c6c03a213e25075e131a75795c07e388ab5bc37e1",
+          "excerpt": "One click connects it to the agent you already use (Pi, OpenCode, Hermes, Codex, and more).",
+          "sentence_hash": "b0ffaa8621437af03aa7300db79170099d88229411824adb2422b0b1e65ebd3e",
+          "anchors": [
+            "cli",
+            "use"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Download the installer: - macOS: Apple silicon · Intel - Windows: x64 - Linux x64: .deb · .rpm · .pkg.tar.zst - Linux ARM64: .deb · .rpm Note Updating from Desktop 0.3.21 or 0.3.22?",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.156143+08:00",
+          "content_sha256": "5cf11ef5701425f546fc5a8c6c03a213e25075e131a75795c07e388ab5bc37e1",
+          "excerpt": "Download the installer: - macOS: Apple silicon · Intel - Windows: x64 - Linux x64: .deb · .rpm · .pkg.tar.zst - Linux ARM64: .deb · .rpm Note Updating from Desktop 0.3.21 or 0.3.22?",
+          "sentence_hash": "26db28d48ae94676debac2c78c0250d501bad6373daeab7cb382e98b4c1c0d18",
+          "anchors": [
+            "install"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Download and run the latest installer above (or from magnitude.dev/download) — it upgrades in-place and keeps your models, chats, and settings.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.156160+08:00",
+          "content_sha256": "5cf11ef5701425f546fc5a8c6c03a213e25075e131a75795c07e388ab5bc37e1",
+          "excerpt": "Download and run the latest installer above (or from magnitude.dev/download) — it upgrades in-place and keeps your models, chats, and settings.",
+          "sentence_hash": "e754fcaa2b7b92a73ba6417b34e0f7bd8e7a2e7b4830ba69742f89b1c00fee1d",
+          "anchors": [
+            "install",
+            "setting",
+            "download",
+            "run",
+            "magnitude"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Install the CLI only: curl -fsSL https://magnitude.dev/install.sh | sh # macOS / Linux irm https://magnitude.dev/install.ps1 | iex # Windows PowerShell For more info, see CLI only.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.156177+08:00",
+          "content_sha256": "5cf11ef5701425f546fc5a8c6c03a213e25075e131a75795c07e388ab5bc37e1",
+          "excerpt": "Install the CLI only: curl -fsSL https://magnitude.dev/install.sh | sh # macOS / Linux irm https://magnitude.dev/install.ps1 | iex # Windows PowerShell For more info, see CLI only.",
+          "sentence_hash": "93669791c73f0a5d5024664b990088c1200e08dd0f8a19f70d40c618fa04d6a5",
+          "anchors": [
+            "install",
+            "see",
+            "magnitude"
+          ]
+        }
+      ],
+      "entities": [
+        "ssd",
+        "apache",
+        "windows power",
+        "nvidia",
+        "ram",
+        "other",
+        "gpu",
+        "built",
+        "help",
+        "works",
+        "amd",
+        "download",
+        "run",
+        "code",
+        "free",
+        "codex",
+        "linux",
+        "hermes",
+        "apple silicon",
+        "install",
+        "vram",
+        "see",
+        "docker",
+        "cli",
+        "for docker",
+        "magnitude",
+        "use",
+        "shell\nfor",
+        "tuned",
+        "note\nupdating",
+        "one",
+        "setting",
+        "windows",
+        "apple",
+        "kv",
+        "desktop",
+        "most",
+        "any apple silicon",
+        "open",
+        "cpu",
+        "star",
+        "intel",
+        "macs"
+      ],
+      "numbers": [
+        "5%"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 44
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_ec4f2ffe22002a8a1b79ca8c",
+      "title": "Quoting Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "publisher": "Simon Willison",
+      "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.\n&mdash; Anthropic, Updates to our Usage Policy and cyber safeguards for cryptanalysis\n\n    Tags: anthropic, claude, ai, llms, ai-ethics, generative-ai, ai-security-research, cryptography",
+      "category": "科技",
+      "published_at": "2026-12-08T19:17:25+00:00",
+      "why_relevant": "Anthropic禁破解密码学",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "8th December 2026 Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.156470+08:00",
+          "content_sha256": "7aedb06bcfdaf8e686446342ea7f95ee43120022697b5da8acbe0b4533c3f3f4",
+          "excerpt": "8th December 2026 Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.",
+          "sentence_hash": "18b8c9bd8c0407631ff6cbe4987bb3c5be9b164c09718e9cb5631ee60d47a1e0",
+          "anchors": [
+            "at",
             "December 20"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well.",
+          "text": "— Anthropic, Updates to our Usage Policy and cyber safeguards for cryptanalysis Recent articles - dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026 - A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026 - L",
           "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.750253+08:00",
-          "content_sha256": "cb6fdb89d621fefb42dfa878c5eac6b7170b907331db174e32b3131fecb0b1aa",
-          "excerpt": "The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well.",
-          "sentence_hash": "72be19a9a968c737e12a880bde59a50618dca1379aa51842f66464f7b7f7ad30",
+          "captured_at": "2026-12-10T07:32:09.156487+08:00",
+          "content_sha256": "7aedb06bcfdaf8e686446342ea7f95ee43120022697b5da8acbe0b4533c3f3f4",
+          "excerpt": "— Anthropic, Updates to our Usage Policy and cyber safeguards for cryptanalysis Recent articles - dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026 - A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026 - L",
+          "sentence_hash": "bb94c004baae2056da104dd014a1eade0f39220eb35f3d68b6dcd437ca1060de",
           "anchors": [
-            "ai"
+            "at",
+            "December 20"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "The second is the llm openai endpoint command, which can be.",
+          "text": "- 29th November 2026 - Code-driven AI illustrations are more useful than images from dedicated image models - 28th November 2026",
           "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.750272+08:00",
-          "content_sha256": "cb6fdb89d621fefb42dfa878c5eac6b7170b907331db174e32b3131fecb0b1aa",
-          "excerpt": "The second is the llm openai endpoint command, which can be.",
-          "sentence_hash": "9b31a2a30d37a79cdfcd16a2c0075a9e246a508a4cd3ec1842db6d9559933b20",
+          "captured_at": "2026-12-10T07:32:09.156498+08:00",
+          "content_sha256": "7aedb06bcfdaf8e686446342ea7f95ee43120022697b5da8acbe0b4533c3f3f4",
+          "excerpt": "- 29th November 2026 - Code-driven AI illustrations are more useful than images from dedicated image models - 28th November 2026",
+          "sentence_hash": "aaec25e228c78da983f81cd1a7586e8fd35a201549cabaf1dd9704b98382d8eb",
           "anchors": [
-            "open",
-            "ai",
-            "llm"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "used to run prompts against any OpenAI-compatible API endpoint in a single command.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.750291+08:00",
-          "content_sha256": "cb6fdb89d621fefb42dfa878c5eac6b7170b907331db174e32b3131fecb0b1aa",
-          "excerpt": "used to run prompts against any OpenAI-compatible API endpoint in a single command.",
-          "sentence_hash": "5e6da5e0ef1ebe5f745c95623863dedd4e70bc38fd24cb8bbba3c62b9d9ba938",
-          "anchors": [
-            "ai"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "Here's the command I use in the video to have Qwen 4 35B-A3B running locally via llama-server describe a photograph I took of some pelicans: uvx llm openai endpoint http://localhost:8080/v1 \\ --model Qwen4-35B-A3B \\ 'describe this photo' -a pelicans.jpg --responses The video also",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.750333+08:00",
-          "content_sha256": "cb6fdb89d621fefb42dfa878c5eac6b7170b907331db174e32b3131fecb0b1aa",
-          "excerpt": "Here's the command I use in the video to have Qwen 4 35B-A3B running locally via llama-server describe a photograph I took of some pelicans: uvx llm openai endpoint http://localhost:8080/v1 \\ --model Qwen4-35B-A3B \\ 'describe this photo' -a pelicans.jpg --responses The video also",
-          "sentence_hash": "913ed43923c040445d06044c54f3ed42d39b520be6d108aa4efb57f2dddec8ff",
-          "anchors": [
-            "ai",
-            "datasette",
-            "open",
-            "llm"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "Recent articles - A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026 - Lenny's Podcast: Coding is solved—now what do we do?",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.750369+08:00",
-          "content_sha256": "cb6fdb89d621fefb42dfa878c5eac6b7170b907331db174e32b3131fecb0b1aa",
-          "excerpt": "Recent articles - A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026 - Lenny's Podcast: Coding is solved—now what do we do?",
-          "sentence_hash": "37c37fe0762a8f12cf9faccd83607ae2d61659daa46bf10ba88b3dc4c325b8cc",
-          "anchors": [
-            "December 20",
-            "here"
+            "at",
+            "November 20"
           ]
         }
       ],
       "entities": [
-        "lenny",
-        "datasette",
-        "python",
-        "december",
-        "qwen",
-        "link blog\nthe",
-        "ai",
-        "november",
-        "open",
-        "code",
-        "llm",
-        "thanks",
-        "datasette advent day",
-        "podcast",
-        "api",
         "recent",
+        "lenny",
+        "bluesky",
+        "at",
+        "december",
+        "usage policy",
         "cohere transcribe",
-        "august",
-        "three",
-        "cli",
-        "here",
-        "coding"
+        "claude",
+        "podcast",
+        "coding",
+        "updates",
+        "code",
+        "anthropic",
+        "starting",
+        "lite",
+        "protocol",
+        "november",
+        "ai"
       ],
       "numbers": [],
       "dates": [
-        "December 20",
-        "November 20"
+        "November 20",
+        "December 20"
       ],
       "unknowns": [],
       "coverage": {
         "has_fulltext": true,
-        "has_multiple_sources": true,
-        "fact_count": 6,
-        "anchor_count": 24
+        "has_multiple_sources": false,
+        "fact_count": 3,
+        "anchor_count": 20
       },
       "evidence_complete": true
     },
     {
-      "article_id": "a1_2dec728b60b73385f62398e5",
-      "title": "ruvnet/ruflo",
-      "url": "https://github.com/ruvnet/ruflo",
-      "publisher": "GitHub Trending",
-      "summary": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integratedhttps://cognitum.one/ruPro \n  \n \n   \n    \n    \n    \n     \n An agent meta-harness for Claude Code and Codex. \n  \n     \n          \n \n \n ruOS Desktop \n  \n Get ruOS free → · Connect it to ChatGPT or Claude via ",
+      "article_id": "a1_f8cbf7c7b1f60029050a83dc",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "publisher": "Google AI 博客",
+      "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
       "category": "科技",
-      "published_at": "",
-      "why_relevant": "多智能体编排框架，契合Agent关注点",
-      "relevance_score": 6.0,
+      "published_at": "2026-12-09T22:30:00+00:00",
+      "why_relevant": "Gemini 4接入编程Agent",
+      "relevance_score": 7.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "Get ruOS free → · Connect it to ChatGPT or Claude via MCP: https://ruos.cognitum.one/mcp Run this in your project folder: npx ruflo@latest init Then open Claude Code in the same folder and give it a real task, for example: Use a ruflo swarm to review this repo: find the riskiest ",
+          "text": "Try your Google AI Ultra plan in eligible coding agents Today, we’re launching a new pilot that lets Google AI Ultra subscribers use their personal plan to access Gemini 4 models directly inside eligible third-party coding tools and agents, beginning with Amp, fx from Vercel, Her",
           "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.752783+08:00",
-          "content_sha256": "39ac32ef23f1a574257b2b8fbecd46dd4a02aecd7029997db98b5ce451ca7c18",
-          "excerpt": "Get ruOS free → · Connect it to ChatGPT or Claude via MCP: https://ruos.cognitum.one/mcp Run this in your project folder: npx ruflo@latest init Then open Claude Code in the same folder and give it a real task, for example: Use a ruflo swarm to review this repo: find the riskiest ",
-          "sentence_hash": "847abfd55c1e76eb7430e2309cd34a917ab6af87b8792d3f6d82ffc00b1d138c",
+          "captured_at": "2026-12-10T07:32:09.157222+08:00",
+          "content_sha256": "effcbc492e7b5222ea1e14d977fd0219e72279e708bce7a1481722c3ec3dca1d",
+          "excerpt": "Try your Google AI Ultra plan in eligible coding agents Today, we’re launching a new pilot that lets Google AI Ultra subscribers use their personal plan to access Gemini 4 models directly inside eligible third-party coding tools and agents, beginning with Amp, fx from Vercel, Her",
+          "sentence_hash": "158cb52a7874e39f792d4bb4649070d07c272353f3f9612e9d0670191ae3c796",
           "anchors": [
-            "mcp",
-            "for",
-            "ask",
-            "review",
-            "one"
+            "you",
+            "eligible",
+            "inside",
+            "January 9",
+            "our"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "init adds ruflo's agents, hooks, memory and MCP server to the project, and Claude Code picks them up on its next start.",
+          "text": "Ultra subscribers receive a separate monthly allowance to try our latest Gemini 4 models in eligible apps — with no impact on existing usage limits in Google Antigravity, the Gemini app, or Google AI Studio.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.752822+08:00",
-          "content_sha256": "39ac32ef23f1a574257b2b8fbecd46dd4a02aecd7029997db98b5ce451ca7c18",
-          "excerpt": "init adds ruflo's agents, hooks, memory and MCP server to the project, and Claude Code picks them up on its next start.",
-          "sentence_hash": "1bb2de916f30605904da1f24f9dab723444d1ce489f26da6b31a48b0a5c9ddba",
+          "captured_at": "2026-12-10T07:32:09.157241+08:00",
+          "content_sha256": "effcbc492e7b5222ea1e14d977fd0219e72279e708bce7a1481722c3ec3dca1d",
+          "excerpt": "Ultra subscribers receive a separate monthly allowance to try our latest Gemini 4 models in eligible apps — with no impact on existing usage limits in Google Antigravity, the Gemini app, or Google AI Studio.",
+          "sentence_hash": "2aefc443fb9b842c6dfbf33ed72c14389f5cf73d820b8bf4f60f1486b0211c2b",
           "anchors": [
-            "its",
-            "pick",
-            "add"
+            "low",
+            "eligible",
+            "our",
+            "try"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "Codex and other MCP clients work too: point them at npx -y ruflo@latest mcp start.",
+          "text": "For heavy, everyday coding, Google Antigravity remains the primary home for your Google AI Ultra plan, with our highest weekly usage limits and deepest Gemini 4 integration.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.752847+08:00",
-          "content_sha256": "39ac32ef23f1a574257b2b8fbecd46dd4a02aecd7029997db98b5ce451ca7c18",
-          "excerpt": "Codex and other MCP clients work too: point them at npx -y ruflo@latest mcp start.",
-          "sentence_hash": "93e9061d2e631bfc118f89e4ab5a7cc8a9549731ede48d8dcd925ee2b0ed8753",
+          "captured_at": "2026-12-10T07:32:09.157257+08:00",
+          "content_sha256": "effcbc492e7b5222ea1e14d977fd0219e72279e708bce7a1481722c3ec3dca1d",
+          "excerpt": "For heavy, everyday coding, Google Antigravity remains the primary home for your Google AI Ultra plan, with our highest weekly usage limits and deepest Gemini 4 integration.",
+          "sentence_hash": "4fd50c7f84b1aa25b672a3cb55dc24ddb0d28edba7d7d580b61a31affe73aa3c",
           "anchors": [
-            "mcp",
-            "other"
+            "you",
+            "deep",
+            "ai",
+            "for",
+            "our"
           ]
         },
         {
           "fact_id": "f4",
-          "text": "Ask the agent to name the module it chose, show the test it added, and report the test command and result.",
+          "text": "If you use up your monthly third-party allowance, you can connect a Gemini API key at any time to continue, and claim the monthly API credits included in your personal Ultra subscription.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.752876+08:00",
-          "content_sha256": "39ac32ef23f1a574257b2b8fbecd46dd4a02aecd7029997db98b5ce451ca7c18",
-          "excerpt": "Ask the agent to name the module it chose, show the test it added, and report the test command and result.",
-          "sentence_hash": "ced6a38899c43307af619fa3973ed2c9a3a2a661b52852d78e427899229a3e9d",
+          "captured_at": "2026-12-10T07:32:09.157272+08:00",
+          "content_sha256": "effcbc492e7b5222ea1e14d977fd0219e72279e708bce7a1481722c3ec3dca1d",
+          "excerpt": "If you use up your monthly third-party allowance, you can connect a Gemini API key at any time to continue, and claim the monthly API credits included in your personal Ultra subscription.",
+          "sentence_hash": "85406783cbd7acaf09b97d9f906b858d08c158f44d46a14088fe36a5096d25c5",
           "anchors": [
-            "add"
+            "you",
+            "low",
+            "ai",
+            "connect",
+            "our"
           ]
         },
         {
           "fact_id": "f5",
-          "text": "First task walkthrough · Inspect a run in Mission Control · Other ways to install Other ways to install There are two different install paths with very different surface areas.",
+          "text": "Connect your Google AI Ultra plan Inside an eligible coding agent's model provider settings, select Google AI Ultra plan.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.752914+08:00",
-          "content_sha256": "39ac32ef23f1a574257b2b8fbecd46dd4a02aecd7029997db98b5ce451ca7c18",
-          "excerpt": "First task walkthrough · Inspect a run in Mission Control · Other ways to install Other ways to install There are two different install paths with very different surface areas.",
-          "sentence_hash": "412ab077ac030dbe6ee49bcaa65cd1d2a9f3d01b387a35da68b0197a340d666f",
+          "captured_at": "2026-12-10T07:32:09.157284+08:00",
+          "content_sha256": "effcbc492e7b5222ea1e14d977fd0219e72279e708bce7a1481722c3ec3dca1d",
+          "excerpt": "Connect your Google AI Ultra plan Inside an eligible coding agent's model provider settings, select Google AI Ultra plan.",
+          "sentence_hash": "6c7e058db1140b2d4683602db6de73611f46593b33e1311e21e5a00226a3a748",
           "anchors": [
-            "run",
-            "all",
-            "ask"
+            "you",
+            "eligible",
+            "our"
           ]
         },
         {
           "fact_id": "f6",
-          "text": "This route installs core tools, the visual console and runtime mods, with no files added to your project.",
+          "text": "This opens your system browser, where you can choose the personal Google Account linked to your Google AI Ultra plan and select Connect.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.752944+08:00",
-          "content_sha256": "39ac32ef23f1a574257b2b8fbecd46dd4a02aecd7029997db98b5ce451ca7c18",
-          "excerpt": "This route installs core tools, the visual console and runtime mods, with no files added to your project.",
-          "sentence_hash": "c5634a1e005fe8944ec2a0a4b92a96aeb1c20f48dec7a4dc790c0ac7a8e913fb",
+          "captured_at": "2026-12-10T07:32:09.157297+08:00",
+          "content_sha256": "effcbc492e7b5222ea1e14d977fd0219e72279e708bce7a1481722c3ec3dca1d",
+          "excerpt": "This opens your system browser, where you can choose the personal Google Account linked to your Google AI Ultra plan and select Connect.",
+          "sentence_hash": "25c42ee9f7cd6bacba18b1a8194f89eb841b318d3bd4c99a1ee7a064e7de40d0",
           "anchors": [
-            "run",
-            "all",
-            "add",
-            "mods"
+            "here",
+            "open",
+            "you",
+            "our"
           ]
         }
       ],
       "entities": [
-        "connect",
-        "there",
-        "git",
-        "use",
-        "chat",
-        "linux",
-        "add ruflo",
-        "one",
-        "windows",
-        "mcp",
-        "inspect",
+        "carbon",
+        "hermes agent",
+        "today",
+        "january",
+        "amp",
+        "global",
+        "gemini",
+        "you",
+        "hydrogen",
+        "try",
+        "once",
+        "flash",
+        "here",
+        "code",
+        "google drive",
+        "connecting",
+        "lite",
+        "google",
+        "speed",
         "get",
-        "for",
-        "codex",
-        "pick",
-        "ask",
-        "claude",
-        "interactive",
-        "quick",
-        "check",
-        "mods",
-        "msys",
-        "first",
-        "see",
-        "add",
-        "mission control",
-        "configure",
-        "posix",
-        "claude code",
-        "other",
-        "then",
-        "plain",
-        "run",
-        "its",
-        "windows power",
-        "wsl",
-        "power",
-        "bash",
-        "all",
-        "from",
-        "review",
-        "ui",
-        "shell"
+        "eligible",
+        "google chat",
+        "inside",
+        "available",
+        "studio",
+        "connect",
+        "our",
+        "google antigravity",
+        "neon",
+        "ultra",
+        "low",
+        "gmail",
+        "claw",
+        "google account",
+        "open",
+        "cloud billing",
+        "starting",
+        "vercel",
+        "deep",
+        "ai",
+        "api",
+        "for"
       ],
       "numbers": [],
-      "dates": [],
-      "unknowns": [
-        "缺少明确时间"
+      "dates": [
+        "January 9"
       ],
+      "unknowns": [],
       "coverage": {
         "has_fulltext": true,
         "has_multiple_sources": false,
@@ -1385,21 +1153,20 @@
       "evidence_complete": true
     },
     {
-      "article_id": "a1_af91c35e1cfb34df14c0b96c",
-      "title": "Crypto Casino Stake Winds Down US Operations Amid Scrutiny",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONFp1WnNCdkRnc0k1clF1dXh0ZEZrbnAyQm9ZYlZ3OVdZb05jYjdGZDhwTWp1eVFjOGVONVNlZlVWVXFnTjBuTEc1a2xOanJnVHNPMzhBNV9yZUxqOXY2WlBxaXJSdnlOSDVJNE93RnZDOXZ6OXpORkNwZDFxcVBoamJPc19WT0xtdUJNQW9SRUt6S3FCYnFxQmE3WDBxTEZ2a2o5eDh4WXBRVkNGWGc?oc=5",
-      "publisher": "Bloomberg",
-      "summary": "Crypto Casino Stake Winds Down US Operations Amid Scrutiny&nbsp;&nbsp;Bloomberg.com",
+      "article_id": "a1_632e2e6932d791ce4c2649ec",
+      "title": "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
+      "url": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
+      "publisher": "FT",
+      "summary": "Chip giant missed 10-Q filing deadline after flagging ‘material weaknesses’ following revelations of CEO Jensen Huang’s affairs",
       "category": "财经",
-      "published_at": "2026-12-08T20:04:52+00:00",
-      "why_relevant": "加密赌场Stake退出美国，监管信号",
-      "relevance_score": 6.0,
+      "published_at": "2026-12-09T22:29:12+00:00",
+      "why_relevant": "Nvidia传票与财报延迟",
+      "relevance_score": 7.0,
       "confirmed_facts": [],
       "entities": [
-        "crypto casino stake winds down",
-        "bloomberg",
-        "us",
-        "operations amid scrutiny"
+        "chip",
+        "jensen huang",
+        "ceo"
       ],
       "numbers": [],
       "dates": [],
@@ -1409,9 +1176,9 @@
       ],
       "coverage": {
         "has_fulltext": false,
-        "has_multiple_sources": false,
+        "has_multiple_sources": true,
         "fact_count": 0,
-        "anchor_count": 4
+        "anchor_count": 3
       },
       "evidence_complete": false
     }
