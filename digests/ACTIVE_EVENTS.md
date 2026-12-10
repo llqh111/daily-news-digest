@@ -1,6 +1,72 @@
 # 活跃事件总览
 
-> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-10 07:33。
+> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-11 07:33。
+
+## China, US unlikely to reach Miami consensus on military crisis communication, sources say
+- 状态：更新中；首见 2026-12-11；最近更新 2026-12-11
+- 最新事实：Advertisement ExclusiveChina, US unlikely to reach Miami consensus on military crisis communication, sources say But two sides are said to be holding intense negotiations to finalise a draft agreement and a breakthrough cannot be ruled out 3-MIN READ3-MIN 1 Listen Nayan Sethin Mi
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261211_a712e358acb3`
+
+## Israel’s Gadi Eisenkot ousts Netanyahu, takes power with fragile new government
+- 状态：更新中；首见 2026-12-11；最近更新 2026-12-11
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261211_ed9570b84e69`
+
+## DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO
+- 状态：更新中；首见 2026-12-11；最近更新 2026-12-11
+- 最新事实：On December 10, 2026, at 09:11 UTC, Reuters published an exclusive about DeepSeek, the Hangzhou-based Chinese AI company whose R1 model shook global markets in January 2025.
+- 事件 ID：`evt_20261211_3564918e6e64`
+
+## Garry’s Mod Successor s&box Ditches Valve’s Source 2 Renderer, Delivers Over 3x Higher FPS Without Sacrificing Visual Quality
+- 状态：更新中；首见 2026-12-11；最近更新 2026-12-11
+- 最新事实：The open-source, GPU-driven Vulkan renderer replaces Valve's Source 2 renderer altogether, with some of the developer's own benchmarks demonstrating staggering performance gains of over 3x without compromising visual fidelity.
+- 事件 ID：`evt_20261211_1cda1a1a8b6d`
+
+## Stocks slide and dollar surges after Fed signals further rate rises
+- 状态：更新中；首见 2026-12-11；最近更新 2026-12-11
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261211_7daa00965d96`
+
+## Ukrainian strike on Russian city of Taganrog kills 14, authorities say
+- 状态：更新中；首见 2026-12-11；最近更新 2026-12-11
+- 最新事实：Another nine people were still unaccounted for and 69 were hospitalised after Wednesday's strike, according to Rostov region Governor Yuri Slyusar, in one of the deadliest carried out by Ukraine against Russia since the start of the war.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261211_63466661177b`
+
+## Microsoft issues emergency fix for critical flaw under active attack
+- 状态：更新中；首见 2026-12-11；最近更新 2026-12-11
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261211_776393eabaa5`
+
+## US racks up $587 billion deficit for first two months of fiscal 2027
+- 状态：更新中；首见 2026-12-11；最近更新 2026-12-11
+- 最新事实：US racks up $587 billion deficit for first two months of fiscal 2027&nbsp;&nbsp;Reuters
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261211_5ca5f6099a92`
+
+## MiniMax-AI/minimax-code
+- 状态：更新中；首见 2026-12-11；最近更新 2026-12-11
+- 最新事实：Open-source agentic coding harness and local runtime — terminal TUI, headless CLI, TypeScript & Python SDKs, ACP server, and the Bunny multi-workline coordinator.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261211_b7a7e43260d6`
+
+## Nvidia Set to Erase $952 Billion Jump From Huang’s Return as CEO
+- 状态：更新中；首见 2026-12-11；最近更新 2026-12-11
+- 最新事实：Nvidia Set to Erase $952 Billion Jump From Huang’s Return as CEO&nbsp;&nbsp;Bloomberg
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261211_0b33486378e2`
+
+## Canada has been quietly building its first ever foreign spy service, Carney says
+- 状态：更新中；首见 2026-12-11；最近更新 2026-12-11
+- 最新事实："All our rivals and adversaries have foreign spy agencies, and they use them against us," he said, adding that work on the new service started last year and some intelligence gathering has already begun.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261211_33d27d2692b8`
+
+## Gold set for biggest intraday drop in over one month as Fed outlook weighs
+- 状态：更新中；首见 2026-12-11；最近更新 2026-12-11
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261211_edcb8886e955`
 
 ## mksglu/context-mode
 - 状态：更新中；首见 2026-09-09；最近更新 2026-12-10
@@ -1999,53 +2065,4 @@
 - 状态：更新中；首见 2026-11-11；最近更新 2026-11-11
 - 最新事实：Russia expels Moldovan diplomat in tit-for-tat move Relations between Moscow and Chisinau have worsened since the 2022 Ukraine war.
 - 事件 ID：`evt_20261111_8ceb588449f7`
-
-## COP31 opens amid energy crisis as activists demand climate action
-- 状态：更新中；首见 2026-11-10；最近更新 2026-11-10
-- 最新事实：Published On 9 Nov 2026
-- 事件 ID：`evt_20261110_6071f4dc71cd`
-
-## Trump says FBI investigating Nvidia boss's affair with alleged Chinese spy
-- 状态：更新中；首见 2026-11-10；最近更新 2026-11-10
-- 最新事实：Trump says FBI investigating Nvidia boss's affair with alleged Chinese spy - Published Donald Trump has said the FBI is investigating the affair between the boss of Nvidia and an alleged Chinese spy.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261110_2a1fa8ce90a3`
-
-## OpenAI Squeezed At The Frontier-End By Anthropic’s Claude Fable 5.2, While Meta’s Muse Ember Gives Its Bargain-Class GPT-6 Luna A Bruise
-- 状态：更新中；首见 2026-11-10；最近更新 2026-11-10
-- 最新事实：Today is not a good day for OpenAI, especially as it is getting hammered from two sides, with Anthropic's Claude Fable 5.2 leaving GPT-6 Astra in the proverbial dust, and Meta's Muse Ember squeezing GPT-6 Luna hard in the bargain category of AI models.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261110_47e4acb98fc2`
-
-## anthropics/skills
-- 状态：更新中；首见 2026-11-10；最近更新 2026-11-10
-- 最新事实：Note: This repository contains Anthropic's implementation of skills for Claude.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261110_fbb05d1f56ab`
-
-## Anthropic launches new Claude Fable and Mythos 5.2 models
-- 状态：更新中；首见 2026-11-10；最近更新 2026-11-10
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261110_e8dbe18ee9a1`
-
-## NYSE picks Avalanche to settle tokenized stocks amid Wall Street's blockchain race
-- 状态：更新中；首见 2026-11-10；最近更新 2026-11-10
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261110_afe1f2227e5b`
-
-## High fossil fuel prices spread inflation ‘like a cancer’, UN climate chief tells Cop31
-- 状态：更新中；首见 2026-11-10；最近更新 2026-11-10
-- 最新事实：A global fossil fuel price crisis is “spreading inflation like a cancer” around the planet, the UN’s climate chief, Simon Stiell, told the opening plenary of critical UN climate talks in Turkey.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261110_122445a05aa7`
-
-## Hide your slop PR descriptions behind <details><summary>
-- 状态：更新中；首见 2026-11-10；最近更新 2026-11-10
-- 最新事实：Hide your slop PR descriptions behind <details><summary> 9th November 2026 Most of the changes I make to my projects these days come in the form of PRs opened for me by Claude Code or Codex.
-- 事件 ID：`evt_20261110_268805fdeba1`
-
-## Wall St jumps as oil slide cools inflation worries; Nvidia slumps
-- 状态：更新中；首见 2026-11-10；最近更新 2026-11-10
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261110_dd3db03dec7b`
 

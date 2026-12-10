@@ -1,0 +1,1087 @@
+{
+  "schema_version": 1,
+  "source": "daily-news-digest",
+  "run_key": "2026-12-11-AM",
+  "date": "2026-12-11",
+  "session": "AM",
+  "delivered_at": "2026-12-11T07:33:23.713761+08:00",
+  "delivery_successful": true,
+  "exported_at": "2026-12-10T23:33:23.716100+00:00",
+  "quality": {
+    "schema_version": 2,
+    "total_items": 12,
+    "items_with_unsupported_numbers": 0,
+    "unsupported_ratio": 0.0,
+    "items_without_fulltext": 5,
+    "items_with_headline_only_numbers": 0,
+    "rewrite": {
+      "triggered": true,
+      "status": "complete",
+      "mode": "evidence_items",
+      "judge_status": "complete",
+      "judge_score": 6.0,
+      "judge_model": "deepseek-flash",
+      "items": [
+        {
+          "article_id": "a1_15389a7393c6643b55605e49",
+          "status": "accepted"
+        },
+        {
+          "article_id": "a1_75bec526bb363f4f2cab23ad",
+          "status": "accepted"
+        },
+        {
+          "article_id": "a1_971790274c4be07fcd47c451",
+          "status": "accepted"
+        },
+        {
+          "article_id": "a1_1ab2cdb19a6f8817628e3e6b",
+          "status": "source_fallback"
+        },
+        {
+          "article_id": "a1_b52c59b52e615a08fcf56201",
+          "status": "source_fallback"
+        },
+        {
+          "article_id": "a1_fdf9e955dcddfdac1b0d1b49",
+          "status": "source_fallback"
+        },
+        {
+          "article_id": "a1_1053fa7a5349bf187b96c54c",
+          "status": "source_fallback"
+        }
+      ],
+      "unmapped_judge_issues": [
+        "【a1_2e52b8 / a1_d68c38 / a1_5eeb3c / a1_3822e / a1_6d0f89】财经与部分国际快讯共5条都是“仅标题或摘要”的空模板，只写“本条不作影响判断”，等于没内容；而且美联储三条（股跌、美元涨、金价跌）讲同一件事，应合并成一条，现在既重复又零密度；开篇“1分钟看懂”已把“美联储紧缩压住股票与黄金、美元走强”说完，正文再列三条空壳，属于二次重复。"
+      ]
+    }
+  },
+  "items": [
+    {
+      "article_id": "a1_15389a7393c6643b55605e49",
+      "title": "China, US unlikely to reach Miami consensus on military crisis communication, sources say",
+      "url": "https://www.scmp.com/news/china/military/article/3377543/china-us-unlikely-reach-miami-consensus-military-crisis-communication-sources-say",
+      "publisher": "SCMP",
+      "summary": "Washington and Beijing are in discussions to finalise a draft agreement on military crisis communication and prevention but it is unlikely their leaders will reach a consensus during talks in Miami next week, according to sources.\nOne person with direct knowledge of the discussions said the defence-focused memorandum of understanding (MOU) may not be ready to announce when US President Donald Trump and Chinese leader Xi Jinping meet on the sidelines of the Group of 20 (G20) summit, and it was...",
+      "category": "国际",
+      "published_at": "2026-12-10T22:00:13+00:00",
+      "why_relevant": "中美军事危机沟通，迈阿密难达共识",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Advertisement ExclusiveChina, US unlikely to reach Miami consensus on military crisis communication, sources say But two sides are said to be holding intense negotiations to finalise a draft agreement and a breakthrough cannot be ruled out 3-MIN READ3-MIN 1 Listen Nayan Sethin Mi",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-11T07:31:48.861637+08:00",
+          "content_sha256": "f96e493c57d8eb00c05bb725ddd68eab3f9cdf640288e04e5b5779194c468dcb",
+          "excerpt": "Advertisement ExclusiveChina, US unlikely to reach Miami consensus on military crisis communication, sources say But two sides are said to be holding intense negotiations to finalise a draft agreement and a breakthrough cannot be ruled out 3-MIN READ3-MIN 1 Listen Nayan Sethin Mi",
+          "sentence_hash": "c13ee4ae58360b4ce7b27043dd854c4c1937a77f089d4998113013c85b4b6893",
+          "anchors": [
+            "us",
+            "but"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "One person with direct knowledge of the discussions said the defence-focused memorandum of understanding (MOU) may not be ready to announce when US President Donald Trump and Chinese leader Xi Jinping meet on the sidelines of the Group of 20 (G20) summit, and it was more likely t",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-11T07:31:48.861676+08:00",
+          "content_sha256": "f96e493c57d8eb00c05bb725ddd68eab3f9cdf640288e04e5b5779194c468dcb",
+          "excerpt": "One person with direct knowledge of the discussions said the defence-focused memorandum of understanding (MOU) may not be ready to announce when US President Donald Trump and Chinese leader Xi Jinping meet on the sidelines of the Group of 20 (G20) summit, and it was more likely t",
+          "sentence_hash": "789d9a3a8de8ad24c88cde1030776865477f98118a7b57625c63ba21d680a4f9",
+          "anchors": [
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "group",
+        "president donald trump",
+        "one",
+        "xi jinping",
+        "min",
+        "china",
+        "but",
+        "however",
+        "advertisement\nexclusive",
+        "miami",
+        "beijing",
+        "chinese",
+        "mou",
+        "listen\nnayan sethin miami\nwashington",
+        "us"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 2,
+        "anchor_count": 15
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_75bec526bb363f4f2cab23ad",
+      "title": "Israel’s Gadi Eisenkot ousts Netanyahu, takes power with fragile new government",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3377653/israels-gadi-eisenkot-ousts-netanyahu-takes-power-fragile-new-government",
+      "publisher": "SCMP",
+      "summary": "Former Israeli army chief Gadi Eisenkot ousted Benjamin Netanyahu ⁠as prime minister on Thursday, winning parliamentary approval for a fragile minority government that ends the veteran leader’s grip on power but faces daunting challenges at home and abroad.\nEisenkot, 66, won by a 58-50 vote with 11 abstentions in the 120-seat parliament that points to the deep fractures running through Israeli politics and underscores the fragility of his new coalition at a critical moment for a country beset by",
+      "category": "国际",
+      "published_at": "2026-12-10T20:43:49+00:00",
+      "why_relevant": "以色列变天，内塔尼亚胡下台",
+      "relevance_score": 8.0,
+      "confirmed_facts": [],
+      "entities": [
+        "former israeli",
+        "west bank",
+        "netanyahu",
+        "iran",
+        "israel",
+        "united states",
+        "thursday",
+        "lebanon",
+        "western",
+        "israeli",
+        "gaza",
+        "benjamin netanyahu",
+        "eisenkot",
+        "gadi eisenkot"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 0,
+        "anchor_count": 14
+      },
+      "evidence_complete": false
+    },
+    {
+      "article_id": "a1_971790274c4be07fcd47c451",
+      "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+      "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+      "publisher": "Hacker News",
+      "summary": "Article URL: https://maccus.fr/en/deepseek-ipo-250-billion/\nComments URL: https://news.ycombinator.com/item?id=50842707\nPoints: 322\n# Comments: 190",
+      "category": "科技",
+      "published_at": "2026-12-10T19:11:45+00:00",
+      "why_relevant": "DeepSeek拟2500亿美元估值沪IPO",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "On December 10, 2026, at 09:11 UTC, Reuters published an exclusive about DeepSeek, the Hangzhou-based Chinese AI company whose R1 model shook global markets in January 2025.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-11T07:31:48.864339+08:00",
+          "content_sha256": "8b0ea99542e2da46cfaf8c1f271e9d1c02babdf655ecee18885924a493318aaf",
+          "excerpt": "On December 10, 2026, at 09:11 UTC, Reuters published an exclusive about DeepSeek, the Hangzhou-based Chinese AI company whose R1 model shook global markets in January 2025.",
+          "sentence_hash": "8891418401942ac79157ab0ee0dd6b48b99b9ffce3694f8ddd188c8440863646",
+          "anchors": [
+            "market",
+            "December 10",
+            "January 20"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Two people with knowledge of the matter told the news agency that DeepSeek is seeking a valuation of around $250 billion in an initial public offering (IPO), its first sale of shares on a stock exchange.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-11T07:31:48.864373+08:00",
+          "content_sha256": "8b0ea99542e2da46cfaf8c1f271e9d1c02babdf655ecee18885924a493318aaf",
+          "excerpt": "Two people with knowledge of the matter told the news agency that DeepSeek is seeking a valuation of around $250 billion in an initial public offering (IPO), its first sale of shares on a stock exchange.",
+          "sentence_hash": "3becdaa20aa842c3f302b2c315ee6e0e7001520432153bbe0c4831a70deb37a5",
+          "anchors": [
+            "$250 billion",
+            "250 billion",
+            "seek"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "The same two people said the company aims to file its listing application in Shanghai by February 6, 2027, and to start trading around mid-2027.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-11T07:31:48.864395+08:00",
+          "content_sha256": "8b0ea99542e2da46cfaf8c1f271e9d1c02babdf655ecee18885924a493318aaf",
+          "excerpt": "The same two people said the company aims to file its listing application in Shanghai by February 6, 2027, and to start trading around mid-2027.",
+          "sentence_hash": "eb7716629e8a8f83adf4acb40748a3b8836bd5401bbfb1ec3a367ef0c458b1a2",
+          "anchors": [
+            "ai",
+            "February 6",
+            "two",
+            "star"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "The plan the two people describe The people told Reuters that DeepSeek has discussed the valuation target internally in recent days.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-11T07:31:48.864428+08:00",
+          "content_sha256": "8b0ea99542e2da46cfaf8c1f271e9d1c02babdf655ecee18885924a493318aaf",
+          "excerpt": "The plan the two people describe The people told Reuters that DeepSeek has discussed the valuation target internally in recent days.",
+          "sentence_hash": "5e9035ac995effb41783a0d3a8612f2c760e8ff26fa664338c4d22be9d9dcab3",
+          "anchors": [
+            "two"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "This one is a target: as of December 10, no share price had been set and no IPO document filed.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-11T07:31:48.864453+08:00",
+          "content_sha256": "8b0ea99542e2da46cfaf8c1f271e9d1c02babdf655ecee18885924a493318aaf",
+          "excerpt": "This one is a target: as of December 10, no share price had been set and no IPO document filed.",
+          "sentence_hash": "10696b874818b2d0a1f24250f86fa3501301d2962d8ad1853e6527a899932bfc",
+          "anchors": [
+            "December 10"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The February 6 date the people gave coincides with the start of the Lunar New Year, China’s biggest annual holiday.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-11T07:31:48.864477+08:00",
+          "content_sha256": "8b0ea99542e2da46cfaf8c1f271e9d1c02babdf655ecee18885924a493318aaf",
+          "excerpt": "The February 6 date the people gave coincides with the start of the Lunar New Year, China’s biggest annual holiday.",
+          "sentence_hash": "a2baf1d3b85cdc5f5711548c68151939157da906ead4d3702ae5e191769db2ec",
+          "anchors": [
+            "star",
+            "February 6"
+          ]
+        }
+      ],
+      "entities": [
+        "ai",
+        "anthropic",
+        "hangzhou",
+        "the february",
+        "on december",
+        "shanghai stock exchange",
+        "reuters",
+        "deep",
+        "seek",
+        "january",
+        "chinese",
+        "lunar new year",
+        "nasdaq",
+        "american",
+        "they",
+        "star",
+        "new york",
+        "in june",
+        "according",
+        "hong kong",
+        "july",
+        "market",
+        "china",
+        "shanghai",
+        "ipo",
+        "december",
+        "october",
+        "two",
+        "june",
+        "february",
+        "utc"
+      ],
+      "numbers": [
+        "600 billion",
+        "$52 billion",
+        "$7.4 billion",
+        "250 billion",
+        "7.4 billion",
+        "$250 billion",
+        "$90 billion",
+        "90 billion",
+        "52 billion",
+        "100 billion",
+        "350.88 billion"
+      ],
+      "dates": [
+        "February 6",
+        "December 10",
+        "October 20",
+        "January 20"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 46
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_1ab2cdb19a6f8817628e3e6b",
+      "title": "Garry’s Mod Successor s&box Ditches Valve’s Source 2 Renderer, Delivers Over 3x Higher FPS Without Sacrificing Visual Quality",
+      "url": "https://wccftech.com/garrys-mod-successor-sbox-ditches-valves-source-2-renderer-delivers-over-3x-higher-fps-without-sacrificing-visual-quality/",
+      "publisher": "Wccftech",
+      "summary": "\"We finally fixed our shitty performance.\" That's how Facepunch Studios, the developers behind the immensely popular Garry's Mod and Rust, announced the arrival of an entirely new rendering backend for s&#38;box, dubbed Borealis. The open-source, GPU-driven Vulkan renderer replaces Valve's Source 2 renderer altogether, with some of the developer's own benchmarks demonstrating staggering performance gains of over 3x without compromising visual fidelity. Originally launched on Steam on April 28, 2",
+      "category": "科技",
+      "published_at": "2026-12-10T16:37:23+00:00",
+      "why_relevant": "s&box弃Source 2新渲染，帧率翻三倍",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "The open-source, GPU-driven Vulkan renderer replaces Valve's Source 2 renderer altogether, with some of the developer's own benchmarks demonstrating staggering performance gains of over 3x without compromising visual fidelity.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-11T07:31:48.866297+08:00",
+          "content_sha256": "9bbc2dcd292dda5eed1ebd7d7f89c7597582a4f024f6274abd067aa72da0d59d",
+          "excerpt": "The open-source, GPU-driven Vulkan renderer replaces Valve's Source 2 renderer altogether, with some of the developer's own benchmarks demonstrating staggering performance gains of over 3x without compromising visual fidelity.",
+          "sentence_hash": "348af1dfcb4ab82bd156430300fe724d9d54b911cf1975a3bfd5f22c87f9fb94",
+          "anchors": [
+            "source",
+            "with"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Originally launched on Steam on April 28, 2026, s&box is the spiritual successor to Garry's Mod, allowing players to create, share, monetize, and enjoy a seemingly endless variety of community-made games.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-11T07:31:48.866330+08:00",
+          "content_sha256": "9bbc2dcd292dda5eed1ebd7d7f89c7597582a4f024f6274abd067aa72da0d59d",
+          "excerpt": "Originally launched on Steam on April 28, 2026, s&box is the spiritual successor to Garry's Mod, allowing players to create, share, monetize, and enjoy a seemingly endless variety of community-made games.",
+          "sentence_hash": "ae9569b0ab850ba5c6a6d1d12b44561c8609800a329f960882d0c46bb89873fb",
+          "anchors": [
+            "April 28"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "However, the ambitious platform has historically struggled with performance, something Facepunch is now looking to rectify.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-11T07:31:48.866350+08:00",
+          "content_sha256": "9bbc2dcd292dda5eed1ebd7d7f89c7597582a4f024f6274abd067aa72da0d59d",
+          "excerpt": "However, the ambitious platform has historically struggled with performance, something Facepunch is now looking to rectify.",
+          "sentence_hash": "e15962fb3a8afd7d5ed8efbed623f5a9b01488496a18fdc2849b718a8423df44",
+          "anchors": [
+            "with"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "This isn't necessarily Valve's fault, as the company can optimize its technology around the specific requirements of its own games, whereas s&box must accommodate virtually anything its community throws at it.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-11T07:31:48.866390+08:00",
+          "content_sha256": "9bbc2dcd292dda5eed1ebd7d7f89c7597582a4f024f6274abd067aa72da0d59d",
+          "excerpt": "This isn't necessarily Valve's fault, as the company can optimize its technology around the specific requirements of its own games, whereas s&box must accommodate virtually anything its community throws at it.",
+          "sentence_hash": "05c3580089ce63bb61ccdeaccb358bf2b33dec44fa55e12484304397aa03fc9a",
+          "anchors": [
+            "mod"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "In one particularly impressive demonstration featuring the iconic Construct map, a system equipped with an AMD Ryzen 9 7950X CPU and a Radeon RX 7900 XTX GPU achieved a 3.5x average FPS improvement.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-11T07:31:48.866432+08:00",
+          "content_sha256": "9bbc2dcd292dda5eed1ebd7d7f89c7597582a4f024f6274abd067aa72da0d59d",
+          "excerpt": "In one particularly impressive demonstration featuring the iconic Construct map, a system equipped with an AMD Ryzen 9 7950X CPU and a Radeon RX 7900 XTX GPU achieved a 3.5x average FPS improvement.",
+          "sentence_hash": "b278570b54c994c6160f57f6f46e2e904ee67a1803cedd2af77c536647fac510",
+          "anchors": [
+            "with"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The instantaneous frame rate jumped from 169 FPS with Source 2 (CPU-bound) to a whopping 673 FPS with Borealis (GPU-bound).",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-11T07:31:48.866451+08:00",
+          "content_sha256": "9bbc2dcd292dda5eed1ebd7d7f89c7597582a4f024f6274abd067aa72da0d59d",
+          "excerpt": "The instantaneous frame rate jumped from 169 FPS with Source 2 (CPU-bound) to a whopping 673 FPS with Borealis (GPU-bound).",
+          "sentence_hash": "652f591d9651fb08e41a32587291dd0c7bbd36fbe6196aaa97cfe425797a68e7",
+          "anchors": [
+            "with"
+          ]
+        }
+      ],
+      "entities": [
+        "with",
+        "steam deck",
+        "steam",
+        "driven vulkan renderer shifts",
+        "interested",
+        "upscaling",
+        "meanwhile",
+        "borealis",
+        "aurora borealis",
+        "rx",
+        "radeon",
+        "vulkan",
+        "source",
+        "facepunch",
+        "nearly quadrupling",
+        "however",
+        "nvidia",
+        "facepunch studios",
+        "gpu",
+        "amd",
+        "april",
+        "valve",
+        "rust",
+        "intel xe",
+        "originally",
+        "super resolution",
+        "one demonstration\nin",
+        "construct",
+        "garry",
+        "fsr",
+        "ryzen",
+        "code entirely",
+        "going free",
+        "xtx",
+        "after",
+        "bottleneck from",
+        "mod",
+        "facepunch wants",
+        "even",
+        "eliminate its reliance",
+        "dlss",
+        "play next week\nbeyond",
+        "fps",
+        "cpu"
+      ],
+      "numbers": [
+        "42%",
+        "6.5 million"
+      ],
+      "dates": [
+        "April 28"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 47
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_2e52b843ebf929a54516f689",
+      "title": "Stocks slide and dollar surges after Fed signals further rate rises",
+      "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
+      "publisher": "FT",
+      "summary": "Wall Street indices fall after central bank lifts borrowing costs and data confirms stubbornly high US inflation",
+      "category": "财经",
+      "published_at": "2026-12-10T21:07:25+00:00",
+      "why_relevant": "美联储鹰派信号，美股美元剧震",
+      "relevance_score": 8.0,
+      "confirmed_facts": [],
+      "entities": [
+        "wall street",
+        "us"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "正文未抓到",
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": false,
+        "has_multiple_sources": true,
+        "fact_count": 0,
+        "anchor_count": 2
+      },
+      "evidence_complete": false
+    },
+    {
+      "article_id": "a1_b52c59b52e615a08fcf56201",
+      "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+      "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC World",
+      "summary": "Nine people were still missing following the attack on Wednesday, local authorities said.",
+      "category": "国际",
+      "published_at": "2026-12-10T19:23:11+00:00",
+      "why_relevant": "乌军袭塔甘罗格致14死",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Another nine people were still unaccounted for and 69 were hospitalised after Wednesday's strike, according to Rostov region Governor Yuri Slyusar, in one of the deadliest carried out by Ukraine against Russia since the start of the war.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-11T07:31:48.868172+08:00",
+          "content_sha256": "f18383052d34d203c4f5c3c9a752687fd80453782ad98ce9fd643b7fe1fae4d0",
+          "excerpt": "Another nine people were still unaccounted for and 69 were hospitalised after Wednesday's strike, according to Rostov region Governor Yuri Slyusar, in one of the deadliest carried out by Ukraine against Russia since the start of the war.",
+          "sentence_hash": "bcabad79352c594de728cc78e1089379697730a0cfba656f6f9d5ac58796911d",
+          "anchors": [
+            "according",
+            "un"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "\"Throughout the day today, search and rescue operations to clear the ârubble âhave â been under way at the site âof the tragedy âin â Taganrog,\" Slyusar said on Thursday.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-11T07:31:48.868201+08:00",
+          "content_sha256": "f18383052d34d203c4f5c3c9a752687fd80453782ad98ce9fd643b7fe1fae4d0",
+          "excerpt": "\"Throughout the day today, search and rescue operations to clear the ârubble âhave â been under way at the site âof the tragedy âin â Taganrog,\" Slyusar said on Thursday.",
+          "sentence_hash": "d796ec465a1ce80ec6217370c53c0f27684d87ed458f6c18c6629881dc6b807c",
+          "anchors": [
+            "un"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "The attack in Taganrog is one of the deadliest since Russia launched its full-scale invasion of Ukraine in 2022.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-11T07:31:48.868262+08:00",
+          "content_sha256": "f18383052d34d203c4f5c3c9a752687fd80453782ad98ce9fd643b7fe1fae4d0",
+          "excerpt": "The attack in Taganrog is one of the deadliest since Russia launched its full-scale invasion of Ukraine in 2022.",
+          "sentence_hash": "78b58ec0d43695b3a39b8057f5e7ee726a007e56d29d3e66a9244cedd64d1539",
+          "anchors": [
+            "un"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "In late 2023, 25 people were killed when Ukraine shelled the border city of Belgorod, while a strike on the town of Nizhnekamsk left 13 dead last August.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-11T07:31:48.868286+08:00",
+          "content_sha256": "f18383052d34d203c4f5c3c9a752687fd80453782ad98ce9fd643b7fe1fae4d0",
+          "excerpt": "In late 2023, 25 people were killed when Ukraine shelled the border city of Belgorod, while a strike on the town of Nizhnekamsk left 13 dead last August.",
+          "sentence_hash": "bd965ee5bbf1b98b313ccf2a80d8b56ba0337e897113724f3abecd708b51fe8f",
+          "anchors": [
+            "25 people",
+            "13 dead"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "As the fifth anniversary of Russia's full-scale invasion of Ukraine approaches, civilian casualties are mounting.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-11T07:31:48.868303+08:00",
+          "content_sha256": "f18383052d34d203c4f5c3c9a752687fd80453782ad98ce9fd643b7fe1fae4d0",
+          "excerpt": "As the fifth anniversary of Russia's full-scale invasion of Ukraine approaches, civilian casualties are mounting.",
+          "sentence_hash": "aa63e43e7e99e2d94a87f98051840c02bd68205d29c39920b30833a030f0ea10",
+          "anchors": [
+            "un"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Independent estimates suggest Ukraine controls almost 25% of the Zaporizhzhia region, and the Ukrainian military said Gerasimov had \"systematically and consistently\" misled Putin.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-11T07:31:48.868338+08:00",
+          "content_sha256": "f18383052d34d203c4f5c3c9a752687fd80453782ad98ce9fd643b7fe1fae4d0",
+          "excerpt": "Independent estimates suggest Ukraine controls almost 25% of the Zaporizhzhia region, and the Ukrainian military said Gerasimov had \"systematically and consistently\" misled Putin.",
+          "sentence_hash": "ca9cce14ac1fb68f33814ef7608aa3147a0aeab4221cab423cd56c12ed7772b6",
+          "anchors": [
+            "25%"
+          ]
+        }
+      ],
+      "entities": [
+        "but russian",
+        "putin",
+        "on thursday",
+        "ukrainian",
+        "aero",
+        "august",
+        "thursday",
+        "nizhnekamsk",
+        "another",
+        "governor yuri slyusar",
+        "published\nfourteen",
+        "gerasimov",
+        "the ukrainian",
+        "zaporizhzhia",
+        "belgorod",
+        "july",
+        "according",
+        "throughout",
+        "altant",
+        "ukraine",
+        "wednesday",
+        "un",
+        "every",
+        "bbc",
+        "president vladimir putin",
+        "rostov",
+        "russia",
+        "kyiv",
+        "tv",
+        "november",
+        "valery gerasimov",
+        "taganrog mechanical college",
+        "russian",
+        "independent",
+        "slyusar",
+        "taganrog"
+      ],
+      "numbers": [
+        "25 people",
+        "25%",
+        "13 dead"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 39
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_3822ea90bb21045d71658930",
+      "title": "Microsoft issues emergency fix for critical flaw under active attack",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc?oc=5",
+      "publisher": "Reuters",
+      "summary": "Microsoft issues emergency fix for critical flaw under active attack&nbsp;&nbsp;Reuters",
+      "category": "国际",
+      "published_at": "2026-12-10T20:55:51+00:00",
+      "why_relevant": "微软紧急修复在野利用严重漏洞",
+      "relevance_score": 7.0,
+      "confirmed_facts": [],
+      "entities": [
+        "reuters",
+        "microsoft"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "正文未抓到",
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": false,
+        "has_multiple_sources": false,
+        "fact_count": 0,
+        "anchor_count": 2
+      },
+      "evidence_complete": false
+    },
+    {
+      "article_id": "a1_6d0f89d1bbe22c3ec689b2c7",
+      "title": "US racks up $587 billion deficit for first two months of fiscal 2027",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZURmcHZ1MDZuMHBMVmpZbk5EYUFBaFF0eFBHRllYSzV0djBWM0lraUpPeXFfZUozZS0xZW1wQlEwdjBKSnVseGplTF9FbXI5YlFub0ItMm1UT1VHRWVsYS1kN25tRTZkNHVEdGIxV0o5em12dkhiN2ptX0JYLXFVTGpVUEUzSnNjTGNVSFd0dzFsazZDQm9TTE1LZE1tYTB2ZkhIVnpodGhSbDg?oc=5",
+      "publisher": "Reuters",
+      "summary": "US racks up $587 billion deficit for first two months of fiscal 2027&nbsp;&nbsp;Reuters",
+      "category": "国际",
+      "published_at": "2026-12-10T20:51:39+00:00",
+      "why_relevant": "美两月赤字5870亿，财政恶化",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "US racks up $587 billion deficit for first two months of fiscal 2027&nbsp;&nbsp;Reuters",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-11T07:31:48.868698+08:00",
+          "content_sha256": "a4dc748e716b23774f4886a0d5c35aeddda681b068a0bbf63289c67379cd16a9",
+          "excerpt": "US racks up $587 billion deficit for first two months of fiscal 2027&nbsp;&nbsp;Reuters",
+          "sentence_hash": "d13ef454c443b86ee3d54594e1e6c082907f2a1ae0f4e4a24d379501b2bc8f00",
+          "anchors": [
+            "$587 billion",
+            "587 billion"
+          ]
+        }
+      ],
+      "entities": [
+        "us",
+        "reuters"
+      ],
+      "numbers": [
+        "$587 billion",
+        "587 billion"
+      ],
+      "dates": [],
+      "unknowns": [
+        "正文未抓到",
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": false,
+        "has_multiple_sources": true,
+        "fact_count": 1,
+        "anchor_count": 4
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_1053fa7a5349bf187b96c54c",
+      "title": "MiniMax-AI/minimax-code",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "publisher": "GitHub Trending",
+      "summary": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraintshttps://code.minimax.cn/about \n  \n   \n   \n   \n   \nMiniMax Code \nOpen-source agentic coding harness and local runtime — terminal TUI, headless CLI, TypeScript & Python SDKs, ACP server, and the Bunny multi-workline coordinator. \n Download MCode · Install CLI · Technical Report · Capabilities · SDKs & ACP · Bunny (Preview) · Documentation · Contributing  \nEnglish · 简体中文 \n       \nMiniMax Code (mcode, v0.8.5) pairs an interact",
+      "category": "科技",
+      "published_at": "",
+      "why_relevant": "国产开源agentic编程工具，值得关注",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Open-source agentic coding harness and local runtime — terminal TUI, headless CLI, TypeScript & Python SDKs, ACP server, and the Bunny multi-workline coordinator.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-11T07:31:48.870397+08:00",
+          "content_sha256": "a54db9bdd87d053a1ce47ef8395207d3bb8538bc6075f097cfe2b8574dc5d08d",
+          "excerpt": "Open-source agentic coding harness and local runtime — terminal TUI, headless CLI, TypeScript & Python SDKs, ACP server, and the Bunny multi-workline coordinator.",
+          "sentence_hash": "dd666c8388c90304dff8c4929d4678c598fd311a5e4ae970d2e2812ca2f4c483",
+          "anchors": [
+            "agent"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Download MCode · Install CLI · Technical Report · Capabilities · SDKs & ACP · Bunny (Preview) · Documentation · Contributing English · 简体中文 MiniMax Code (mcode, v0.8.5) pairs an interactive terminal coding agent with an in-process agentic runtime.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-11T07:31:48.870445+08:00",
+          "content_sha256": "a54db9bdd87d053a1ce47ef8395207d3bb8538bc6075f097cfe2b8574dc5d08d",
+          "excerpt": "Download MCode · Install CLI · Technical Report · Capabilities · SDKs & ACP · Bunny (Preview) · Documentation · Contributing English · 简体中文 MiniMax Code (mcode, v0.8.5) pairs an interactive terminal coding agent with an in-process agentic runtime.",
+          "sentence_hash": "601a696aee7f018f965defb9fc465e2c20846c96515320cb37a99339e4ff7dbb",
+          "anchors": [
+            "agent",
+            "简体中文",
+            "code"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Use it with a MiniMax account / Token Plan or bring your own API key across OpenAI, Anthropic, and Google Gemini protocols—from an interactive terminal, CI pipelines, Node.js and Python applications, or Agent Client Protocol (ACP) editors.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-11T07:31:48.870486+08:00",
+          "content_sha256": "a54db9bdd87d053a1ce47ef8395207d3bb8538bc6075f097cfe2b8574dc5d08d",
+          "excerpt": "Use it with a MiniMax account / Token Plan or bring your own API key across OpenAI, Anthropic, and Google Gemini protocols—from an interactive terminal, CI pipelines, Node.js and Python applications, or Agent Client Protocol (ACP) editors.",
+          "sentence_hash": "25ffea0b258b3b9bc0be15d9d45c2f621a0cb915473ef6f652517cbb1589b352",
+          "anchors": [
+            "mini"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Read the Technical Report on arXiv → · Explore the runtime architecture → · What's new in 0.8.5 → · Watch recorded demos → MiniMax Code: Harness Engineering for Agent Efficiency — arXiv:2612.13801 · arXiv PDF · GitHub PDF · 简体中文 PDF Agent harnesses are often dismissed as thin wra",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-11T07:31:48.870546+08:00",
+          "content_sha256": "a54db9bdd87d053a1ce47ef8395207d3bb8538bc6075f097cfe2b8574dc5d08d",
+          "excerpt": "Read the Technical Report on arXiv → · Explore the runtime architecture → · What's new in 0.8.5 → · Watch recorded demos → MiniMax Code: Harness Engineering for Agent Efficiency — arXiv:2612.13801 · arXiv PDF · GitHub PDF · 简体中文 PDF Agent harnesses are often dismissed as thin wra",
+          "sentence_hash": "60d4241e401d3d6ebc6843bf4890f717cbeb5e49e7729a37b5db64b01c5bb4b8",
+          "anchors": [
+            "ci",
+            "简体中文",
+            "res",
+            "token"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Because an agent that saves compute by exhausting its user merely shifts the bill into a human attention tax, we formulate whole-system efficiency—accepted work per unit of scarce resource under a non-inferiority quality gate—across three human-centered layers: Token Efficiency (",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-11T07:31:48.870604+08:00",
+          "content_sha256": "a54db9bdd87d053a1ce47ef8395207d3bb8538bc6075f097cfe2b8574dc5d08d",
+          "excerpt": "Because an agent that saves compute by exhausting its user merely shifts the bill into a human attention tax, we formulate whole-system efficiency—accepted work per unit of scarce resource under a non-inferiority quality gate—across three human-centered layers: Token Efficiency (",
+          "sentence_hash": "778073452ed1ce01e59a1dcc15cd3b9347d633ebcc4c35483de507e7ef915a56",
+          "anchors": [
+            "use",
+            "res",
+            "agent",
+            "ci",
+            "read"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Engineered across all three layers, MiniMax Code stands on the Pareto frontier—matching Claude Code's frontier quality using 57% fewer tokens (less than half the token cost per task), with no harness scoring higher on fewer tokens—and is open-sourced under the MIT license.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-11T07:31:48.870648+08:00",
+          "content_sha256": "a54db9bdd87d053a1ce47ef8395207d3bb8538bc6075f097cfe2b8574dc5d08d",
+          "excerpt": "Engineered across all three layers, MiniMax Code stands on the Pareto frontier—matching Claude Code's frontier quality using 57% fewer tokens (less than half the token cost per task), with no harness scoring higher on fewer tokens—and is open-sourced under the MIT license.",
+          "sentence_hash": "f8609c83408e475fa6862766cddaa79c801e9d97d4f31fb2799db408390b9d80",
+          "anchors": [
+            "open",
+            "57%",
+            "token"
+          ]
+        }
+      ],
+      "entities": [
+        "quick",
+        "watch",
+        "pdf",
+        "mit",
+        "res",
+        "assembly",
+        "pareto",
+        "java",
+        "preview",
+        "optional",
+        "ci",
+        "简体中文",
+        "engineered",
+        "explore",
+        "google gemini",
+        "cli",
+        "trigger",
+        "inspect",
+        "attention efficiency",
+        "download",
+        "harness engineering",
+        "use",
+        "install",
+        "documentation",
+        "mini apps",
+        "tui",
+        "hub",
+        "script",
+        "python",
+        "capabilities",
+        "git",
+        "anthropic",
+        "agent efficiency",
+        "instead",
+        "token plan",
+        "token efficiency",
+        "bunny",
+        "leverage efficiency",
+        "mini",
+        "xiv",
+        "agent",
+        "claude code",
+        "because",
+        "code",
+        "cache",
+        "open",
+        "scripts",
+        "acp",
+        "default",
+        "technical report",
+        "type",
+        "agent client protocol",
+        "web",
+        "store",
+        "node",
+        "token",
+        "byok",
+        "contributing\nenglish",
+        "api",
+        "max",
+        "read",
+        "max code"
+      ],
+      "numbers": [
+        "57%"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 63
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_d68c3874988d9bf92ea77158",
+      "title": "Nvidia Set to Erase $952 Billion Jump From Huang’s Return as CEO",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdkFqZ3p1WEREaWUwb3AtUDFiWkpTWnBZdjRtbVU2eG5nQWlRMDdydHMwUnprZHgtOWs2M1VFa1VQOEp2QmFwSXl1VkZqUTdBRGFKMHQ2ZjVCOF9VYnVfOHE2N2wtTnJqd3UxaWhRTlNiSHJaeDdtd1NaeWx5QVNXUC1qOWJ1eXpPTjZEcVgxS3NSNGhvUTB4Q1FrR1NlUXU1c200YWZYVkRvTUQ5bmR6ZzBjWjE?oc=5",
+      "publisher": "Bloomberg",
+      "summary": "Nvidia Set to Erase $952 Billion Jump From Huang’s Return as CEO&nbsp;&nbsp;Bloomberg",
+      "category": "财经",
+      "published_at": "2026-12-10T21:12:58+00:00",
+      "why_relevant": "英伟达回吐9520亿美元涨幅",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Nvidia Set to Erase $952 Billion Jump From Huang’s Return as CEO&nbsp;&nbsp;Bloomberg",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-11T07:31:48.870863+08:00",
+          "content_sha256": "c6956efb1ebf2f89b6f30992953969916740fbd5b8e71b8363da4f1d939cd639",
+          "excerpt": "Nvidia Set to Erase $952 Billion Jump From Huang’s Return as CEO&nbsp;&nbsp;Bloomberg",
+          "sentence_hash": "17e51a867928b197ddfbbe81847b7f6155c59a0280e0413441bdd143dbb67e1e",
+          "anchors": [
+            "$952 Billion",
+            "952 Billion"
+          ]
+        }
+      ],
+      "entities": [
+        "nvidia set",
+        "bloomberg",
+        "return",
+        "billion jump from huang",
+        "ceo",
+        "erase"
+      ],
+      "numbers": [
+        "$952 Billion",
+        "952 Billion"
+      ],
+      "dates": [],
+      "unknowns": [
+        "正文未抓到",
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": false,
+        "has_multiple_sources": false,
+        "fact_count": 1,
+        "anchor_count": 8
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_fdf9e955dcddfdac1b0d1b49",
+      "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+      "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC World",
+      "summary": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
+      "category": "国际",
+      "published_at": "2026-12-10T18:01:01+00:00",
+      "why_relevant": "加拿大筹建首个对外情报机构",
+      "relevance_score": 6.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "\"All our rivals and adversaries have foreign spy agencies, and they use them against us,\" he said, adding that work on the new service started last year and some intelligence gathering has already begun.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-11T07:31:48.872423+08:00",
+          "content_sha256": "ad754a6a19e3320b14c8ed117bc7e0ad02e0a3475b5c68ebd9d82035dc8a65e4",
+          "excerpt": "\"All our rivals and adversaries have foreign spy agencies, and they use them against us,\" he said, adding that work on the new service started last year and some intelligence gathering has already begun.",
+          "sentence_hash": "b7ca5b815e93df10e96c730c569908148baba71bb5590642e01c231d3071490d",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Canada is the only G7 country without a dedicated foreign human intelligence service, and has in the past relied on allies such as the UK's MI6 and the CIA in the US.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-11T07:31:48.872448+08:00",
+          "content_sha256": "ad754a6a19e3320b14c8ed117bc7e0ad02e0a3475b5c68ebd9d82035dc8a65e4",
+          "excerpt": "Canada is the only G7 country without a dedicated foreign human intelligence service, and has in the past relied on allies such as the UK's MI6 and the CIA in the US.",
+          "sentence_hash": "fd51571f78175238ba8b7d59ff45e88da6da8f55d0f2831c12f1a88520065f7a",
+          "anchors": [
+            "all"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "A bill that formally establishes the service and its activities will be introduced in the new year, Carney said.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-11T07:31:48.872470+08:00",
+          "content_sha256": "ad754a6a19e3320b14c8ed117bc7e0ad02e0a3475b5c68ebd9d82035dc8a65e4",
+          "excerpt": "A bill that formally establishes the service and its activities will be introduced in the new year, Carney said.",
+          "sentence_hash": "c06d7bf5fb460b74983e31ea338f46163538ee0fb5298921b47e2a519a9ad728",
+          "anchors": [
+            "all"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Canadian government officials have said they expect it to be fully set up and running by 2030.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-11T07:31:48.872486+08:00",
+          "content_sha256": "ad754a6a19e3320b14c8ed117bc7e0ad02e0a3475b5c68ebd9d82035dc8a65e4",
+          "excerpt": "Canadian government officials have said they expect it to be fully set up and running by 2030.",
+          "sentence_hash": "3b7ae5ee2efbc1f71d1fb40358c342137b42519ef6af8e8f2e16c849eb91db5a",
+          "anchors": [
+            "cia"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Carney did not elaborate on the work the agency will undertake, calling it \"necessarily secret\", but said its activities will be governed by law and subject to independent scrutiny.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-11T07:31:48.872506+08:00",
+          "content_sha256": "ad754a6a19e3320b14c8ed117bc7e0ad02e0a3475b5c68ebd9d82035dc8a65e4",
+          "excerpt": "Carney did not elaborate on the work the agency will undertake, calling it \"necessarily secret\", but said its activities will be governed by law and subject to independent scrutiny.",
+          "sentence_hash": "b61f0bd9f26eb0c9079afd09985dca9c46bd8558277051f94d6daab8baece98e",
+          "anchors": [
+            "but",
+            "all"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The prime minister said a gap in the country's intelligence-gathering capabilities has been identified for decades, and that closing it fits within his government's push to strengthen Canada's sovereignty.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-11T07:31:48.872527+08:00",
+          "content_sha256": "ad754a6a19e3320b14c8ed117bc7e0ad02e0a3475b5c68ebd9d82035dc8a65e4",
+          "excerpt": "The prime minister said a gap in the country's intelligence-gathering capabilities has been identified for decades, and that closing it fits within his government's push to strengthen Canada's sovereignty.",
+          "sentence_hash": "fa7b0ed419695702b5835236e812b51963a361683dd35b94caed8edc30311aa7",
+          "anchors": [
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "canadian",
+        "nato",
+        "published\ncanada",
+        "all",
+        "australia",
+        "cia",
+        "but",
+        "uk",
+        "canadians",
+        "thursday",
+        "since president donald trump",
+        "five eyes",
+        "new zealand",
+        "pentagon",
+        "carney",
+        "part",
+        "canada",
+        "prime minister mark carney",
+        "european union",
+        "us"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 20
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_5eeb3ca3f48f03b9223bc7ad",
+      "title": "Gold set for biggest intraday drop in over one month as Fed outlook weighs",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORldfMC1ycDBqODdPN3NQRTZYLVJnenY5YmxJcm1sUTN2aU50blFYUWxpSWRQUldWT0ZEWEJpMEI2eDBRSGxuc3k5NEx4TTFVTVZyNjhURHlaNmxZUjZxdnBUc3ppQ2tGTkpWWVVqNjFia2I4S0dmLWFBS3ZTM0V6QWtpcG92V29QV2lLTFhFZUtYWlJObWRJdXlNN3JCQTBuRmNR?oc=5",
+      "publisher": "Reuters Business",
+      "summary": "Gold set for biggest intraday drop in over one month as Fed outlook weighs&nbsp;&nbsp;Reuters",
+      "category": "财经",
+      "published_at": "2026-12-10T19:26:31+00:00",
+      "why_relevant": "金价创月内最大盘中跌幅",
+      "relevance_score": 6.0,
+      "confirmed_facts": [],
+      "entities": [
+        "fed",
+        "gold",
+        "reuters"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "正文未抓到",
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": false,
+        "has_multiple_sources": false,
+        "fact_count": 0,
+        "anchor_count": 3
+      },
+      "evidence_complete": false
+    }
+  ]
+}

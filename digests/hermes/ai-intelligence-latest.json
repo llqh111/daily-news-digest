@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T23:33:44.111973+00:00",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T23:33:23.726620+00:00",
   "sources": {
     "daily_news_digest": {
       "status": "present",
-      "path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-09-AM.json",
-      "count": "13"
+      "path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-10-AM.json",
+      "count": "12"
     },
     "youtube_digest": {
       "status": "missing",
-      "path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-09.json",
+      "path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-10.json",
       "previous_night_status": "missing",
-      "previous_night_path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-08.json"
+      "previous_night_path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-09.json"
     },
     "llm_wiki": {
       "status": "missing",
@@ -23,240 +23,131 @@
   },
   "items": [
     {
-      "article_id": "a1_b73bc800b016d92238c93cbd",
-      "title": "Far right takes power in German state for first time since World War Two",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC World",
-      "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
-      "category": "国际",
-      "published_at": "2026-12-08T16:56:50+00:00",
-      "why_relevant": "AfD首次掌德国州政权，欧洲政治地震",
+      "article_id": "a1_bf5d0a16a0f70c20a595606a",
+      "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+      "publisher": "CNBC",
+      "summary": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
+      "category": "财经",
+      "published_at": "2026-12-09T22:10:57+00:00",
+      "why_relevant": "Fed加息与2027展望必读",
       "relevance_score": 8.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "Far right takes power in German state for first time since World War Two - Published Lawmakers in Germany's eastern state of Saxony-Anhalt have voted for an AfD leader to become state premier, the first time the far right has won control of a regional government since World War T",
+          "text": "Here's a look at five key takeaways from the day's proceedings: A hawkish hike surprise: While the rate increase was fully baked into the markets, a nod toward two more hikes in 2027 — and a potential third — was at least a little bit of a surprise given recent labor market softn",
           "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.729565+08:00",
-          "content_sha256": "5093203a56a4b8677b84595018708cfb32a5186337fae643b8b80f2d14e09782",
-          "excerpt": "Far right takes power in German state for first time since World War Two - Published Lawmakers in Germany's eastern state of Saxony-Anhalt have voted for an AfD leader to become state premier, the first time the far right has won control of a regional government since World War T",
-          "sentence_hash": "71cfc8c783b1a89de9e3963bf03e9f0305a9fa47889d9a0debed495fdb01c2ed",
+          "captured_at": "2026-12-10T07:32:09.151886+08:00",
+          "content_sha256": "b441e50663e43759f28a3e1e002705c1d788a42f03a005163068970d173b7072",
+          "excerpt": "Here's a look at five key takeaways from the day's proceedings: A hawkish hike surprise: While the rate increase was fully baked into the markets, a nod toward two more hikes in 2027 — and a potential third — was at least a little bit of a surprise given recent labor market softn",
+          "sentence_hash": "3f3b81240b6e512a18d50b0ae1702c66803a32314a7f16e11501d016661bd819",
           "anchors": [
-            "far"
+            "inflation",
+            "from",
+            "ts"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "The AfD won nearly 44% of the vote in September state elections, which left the party just three seats short of an overall majority in the 83-seat state parliament.",
+          "text": "Not only did the Fed hike, it reaffirmed a clear message that presidential pressure does not apply.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.729707+08:00",
-          "content_sha256": "5093203a56a4b8677b84595018708cfb32a5186337fae643b8b80f2d14e09782",
-          "excerpt": "The AfD won nearly 44% of the vote in September state elections, which left the party just three seats short of an overall majority in the 83-seat state parliament.",
-          "sentence_hash": "00cb4d653a583fd460bd6349b008a8e2a7295d4ae437505c396dc0f3c7a6ba62",
+          "captured_at": "2026-12-10T07:32:09.151914+08:00",
+          "content_sha256": "b441e50663e43759f28a3e1e002705c1d788a42f03a005163068970d173b7072",
+          "excerpt": "Not only did the Fed hike, it reaffirmed a clear message that presidential pressure does not apply.",
+          "sentence_hash": "b130ff708f94b2a0538e5fec386a40b7222de948e3f9b82c33f9b32219739d38",
           "anchors": [
-            "44%"
+            "not",
+            "president"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "In Berlin, AfD officials hailed the result as the end of Germany's political firewall â Brandmauer in German â a longstanding policy by mainstream parties not to work with the far right.",
+          "text": "Warsh, meanwhile, seemed unaffected.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.729752+08:00",
-          "content_sha256": "5093203a56a4b8677b84595018708cfb32a5186337fae643b8b80f2d14e09782",
-          "excerpt": "In Berlin, AfD officials hailed the result as the end of Germany's political firewall â Brandmauer in German â a longstanding policy by mainstream parties not to work with the far right.",
-          "sentence_hash": "200d1d1e48845e87771faf916cda4b857b05fe3374c3bfd12317bea68eb6d414",
+          "captured_at": "2026-12-10T07:32:09.151923+08:00",
+          "content_sha256": "b441e50663e43759f28a3e1e002705c1d788a42f03a005163068970d173b7072",
+          "excerpt": "Warsh, meanwhile, seemed unaffected.",
+          "sentence_hash": "cb383247ea93d8d80185585f418cf06658130512b68e448778009f9ae4e44215",
           "anchors": [
-            "far",
-            "mainstream"
+            "while"
           ]
         },
         {
           "fact_id": "f4",
-          "text": "Although the AfD rejects the far-",
+          "text": "\"The president, leaders in Congress, the Treasury secretary, they can express their views on a whole range of matters, including monetary policy.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.729778+08:00",
-          "content_sha256": "5093203a56a4b8677b84595018708cfb32a5186337fae643b8b80f2d14e09782",
-          "excerpt": "Although the AfD rejects the far-",
-          "sentence_hash": "7da65ebe7a99dbe8270b743c0e4dedd3ebef9e5e02863423c1b08d594de3765d",
+          "captured_at": "2026-12-10T07:32:09.151936+08:00",
+          "content_sha256": "b441e50663e43759f28a3e1e002705c1d788a42f03a005163068970d173b7072",
+          "excerpt": "\"The president, leaders in Congress, the Treasury secretary, they can express their views on a whole range of matters, including monetary policy.",
+          "sentence_hash": "a54938aa75c382c3f89ce0fec115874b1327d55f477effaf597fa92a5132f921",
           "anchors": [
-            "far"
-          ]
-        }
-      ],
-      "entities": [
-        "the af",
-        "in berlin",
-        "cdu",
-        "mainstream",
-        "federal republic",
-        "for merz",
-        "nobody",
-        "anhalt",
-        "magdeburg",
-        "although",
-        "dpa",
-        "chancellor friedrich merz",
-        "world war two",
-        "asked",
-        "alternative",
-        "quite",
-        "october",
-        "published\nlawmakers",
-        "christian democrats",
-        "bbc",
-        "siegmund",
-        "ulrich siegmund",
-        "german",
-        "brandmauer",
-        "alice weidel",
-        "saxony",
-        "green party",
-        "september",
-        "tobias rausch",
-        "sebastian",
-        "germany",
-        "social democrats",
-        "bundestag",
-        "lars klingbeil",
-        "felix banaszak",
-        "far",
-        "germans",
-        "weidel"
-      ],
-      "numbers": [
-        "44%"
-      ],
-      "dates": [],
-      "unknowns": [
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": true,
-        "fact_count": 4,
-        "anchor_count": 39
-      },
-      "evidence_complete": true,
-      "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-09-AM.json",
-      "source_artifact_date": "2026-12-09",
-      "freshness_label": "today"
-    },
-    {
-      "article_id": "a1_f9041a42090b71f14d4dd080",
-      "title": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOUhCU2hGa1gxM3N1OE9QNG9yYjNZc19MdC16dUI3OUpaN1QtTXFRRWQwZ0lmQkRhTm9uU0xSdXlhVzVONlJ3Z00ya092UEctaXRoSng1Uk0wYnNOcHZmdjBiRWtfWDljb1hPX0h5Mk03a250eWtmRWV1YWVsejZxQk5DWmp3YnppMGFUYVMxZV9qQQ?oc=5",
-      "publisher": "AP",
-      "summary": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows&nbsp;&nbsp;AP News",
-      "category": "国际",
-      "published_at": "2026-12-08T02:33:00+00:00",
-      "why_relevant": "英伟达对华非公开条件，芯片地缘关键",
-      "relevance_score": 8.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress A transcript of the testimony provided to the US Congress by Nvidia's top lawyer has been published - revealing more about a \"non-public\" agreement with Chinese regulators, and what he knew about his boss's ",
-          "source_id": "source:backfill",
-          "captured_at": "2026-12-09T07:32:03.732064+08:00",
-          "content_sha256": "eba4152f8b1983babfc6b744bfe0aee6df4880ac1dda6909815371c4c81ea4c1",
-          "excerpt": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress A transcript of the testimony provided to the US Congress by Nvidia's top lawyer has been published - revealing more about a \"non-public\" agreement with Chinese regulators, and what he knew about his boss's ",
-          "sentence_hash": "7c65166c22a59207b5e19257db9770897cd8dcf36734f9befd9c7a6518369b68",
-          "anchors": [
-            "ai"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "Tim Teter was questioned for hours on 2 December behind closed doors by a pair of committees on the same week that Nvidia chief executive Jensen Huang faced lawmakers himself.",
-          "source_id": "source:backfill",
-          "captured_at": "2026-12-09T07:32:03.732327+08:00",
-          "content_sha256": "eba4152f8b1983babfc6b744bfe0aee6df4880ac1dda6909815371c4c81ea4c1",
-          "excerpt": "Tim Teter was questioned for hours on 2 December behind closed doors by a pair of committees on the same week that Nvidia chief executive Jensen Huang faced lawmakers himself.",
-          "sentence_hash": "879ba04e6b58576c4e1cc532a41e36cb1c9f8f57c93c07ddbb0a32466197d388",
-          "anchors": [
-            "ai"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "Among other issues, the committees have been trying to get to the bottom of the question of whether and how the company's highly sought-after technology ended up in the hands of Beijing, as the US and China remain in fierce competition for supremacy in AI.",
-          "source_id": "source:backfill",
-          "captured_at": "2026-12-09T07:32:03.732581+08:00",
-          "content_sha256": "eba4152f8b1983babfc6b744bfe0aee6df4880ac1dda6909815371c4c81ea4c1",
-          "excerpt": "Among other issues, the committees have been trying to get to the bottom of the question of whether and how the company's highly sought-after technology ended up in the hands of Beijing, as the US and China remain in fierce competition for supremacy in AI.",
-          "sentence_hash": "d1da17c67c4f203e447660a5a113a88857b11c469e47f870f68236e1ddc379ae",
-          "anchors": [
-            "ai"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "Nvidia's deal with China included 'weird provision' Teter was questioned by the committees about Nvidia's acquisition of an Israeli firm, Mellanox, that did business in China - a deal that was closed in 2020.",
-          "source_id": "source:backfill",
-          "captured_at": "2026-12-09T07:32:03.732832+08:00",
-          "content_sha256": "eba4152f8b1983babfc6b744bfe0aee6df4880ac1dda6909815371c4c81ea4c1",
-          "excerpt": "Nvidia's deal with China included 'weird provision' Teter was questioned by the committees about Nvidia's acquisition of an Israeli firm, Mellanox, that did business in China - a deal that was closed in 2020.",
-          "sentence_hash": "3d44dfe95f387c8cb8417574a1d59ef0ce2dbaf42eee14d606bd198fadec9b1e",
-          "anchors": [
-            "us"
+            "president",
+            "they"
           ]
         },
         {
           "fact_id": "f5",
-          "text": "Teter said one of the provisions of the deal had been that the US firm keep the business of Mellanox in Israel.",
-          "source_id": "source:backfill",
-          "captured_at": "2026-12-09T07:32:03.733072+08:00",
-          "content_sha256": "eba4152f8b1983babfc6b744bfe0aee6df4880ac1dda6909815371c4c81ea4c1",
-          "excerpt": "Teter said one of the provisions of the deal had been that the US firm keep the business of Mellanox in Israel.",
-          "sentence_hash": "82f350eddcd60e5c65a42ef2447fbfea4d699b04f6c7c916dcda4fa65b0d6b19",
+          "text": "Warsh said the economy is expanding \"at a strong pace,\" though he did note rising uncertainty \"owing in part to geopolitical developments.\" Except for inflation: Indeed, inflation remains economic Public Enemy No.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.151961+08:00",
+          "content_sha256": "b441e50663e43759f28a3e1e002705c1d788a42f03a005163068970d173b7072",
+          "excerpt": "Warsh said the economy is expanding \"at a strong pace,\" though he did note rising uncertainty \"owing in part to geopolitical developments.\" Except for inflation: Indeed, inflation remains economic Public Enemy No.",
+          "sentence_hash": "50f196fff645033109acfc2487f3a8c5a9829f47b3efa17c9642a0ac4da751f4",
           "anchors": [
-            "ai",
-            "us"
+            "not",
+            "inflation",
+            "ts"
           ]
         },
         {
           "fact_id": "f6",
-          "text": "Otherwise, he explained, Chinese regulators had been concerned that \"all of a sudden Mellanox would be controlled by the US and they couldn't access whatever they were accessing from Mellanox before\".",
-          "source_id": "source:backfill",
-          "captured_at": "2026-12-09T07:32:03.733325+08:00",
-          "content_sha256": "eba4152f8b1983babfc6b744bfe0aee6df4880ac1dda6909815371c4c81ea4c1",
-          "excerpt": "Otherwise, he explained, Chinese regulators had been concerned that \"all of a sudden Mellanox would be controlled by the US and they couldn't access whatever they were accessing from Mellanox before\".",
-          "sentence_hash": "01b9317050e9a56628385db839ea857d121812e849248b9cea389f880b7bbc45",
+          "text": "Inflation \"erodes people's sense of well-being, making it among the most regressive and unfair burdens for our fellow Americans.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.151976+08:00",
+          "content_sha256": "b441e50663e43759f28a3e1e002705c1d788a42f03a005163068970d173b7072",
+          "excerpt": "Inflation \"erodes people's sense of well-being, making it among the most regressive and unfair burdens for our fellow Americans.",
+          "sentence_hash": "cb18c43252258f2ef3da2f31aa16a3a55e7d9d4c235ec6e0d8554703b32ac700",
           "anchors": [
-            "ai"
+            "well"
           ]
         }
       ],
       "entities": [
-        "teter",
-        "jensen huang",
-        "december",
-        "john moolenaar",
-        "huang",
-        "china",
-        "among",
-        "congress",
-        "ai",
-        "moonelaar",
-        "israel",
-        "tim teter",
-        "beijing",
-        "moolenaar",
-        "us",
-        "mellanox",
-        "asked",
-        "chinese communist party",
-        "alice huang",
-        "alic",
-        "israeli",
-        "singapore",
-        "but",
-        "megaspeed",
-        "otherwise",
-        "chinese",
-        "nvidia",
+        "traitors",
+        "near",
+        "while",
+        "they",
+        "from",
+        "lombard",
+        "except",
+        "dario perkins",
+        "not",
+        "the federal reserve",
+        "ts",
+        "public enemy no",
+        "treasury",
+        "wednesday",
+        "chairman kevin warsh",
+        "natalie harp",
         "here",
-        "republican"
+        "even",
+        "cut",
+        "fed board",
+        "cnbc",
+        "president",
+        "congress",
+        "warsh",
+        "governors",
+        "fed",
+        "americans",
+        "well",
+        "communication",
+        "president donald trump",
+        "indeed",
+        "inflation",
+        "the fed",
+        "sorry",
+        "fomc"
       ],
       "numbers": [],
       "dates": [],
@@ -267,353 +158,390 @@
         "has_fulltext": true,
         "has_multiple_sources": true,
         "fact_count": 6,
-        "anchor_count": 29
+        "anchor_count": 35
       },
       "evidence_complete": true,
       "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-09-AM.json",
-      "source_artifact_date": "2026-12-09",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-10-AM.json",
+      "source_artifact_date": "2026-12-10",
       "freshness_label": "today"
     },
     {
-      "article_id": "a1_8739dfa27e32aa6031405683",
-      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-      "publisher": "The Verge",
-      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research [&#8230;]",
-      "category": "科技",
-      "published_at": "2026-12-08T21:31:00+00:00",
-      "why_relevant": "Anthropic禁止Claude攻破密码学，影响AI开发者",
-      "relevance_score": 8.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography — the backbone of internet security.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.734753+08:00",
-          "content_sha256": "9a309e9309e7b3529dca6cc39b8929b73e31050bb85d9b042c8d2605e47961ba",
-          "excerpt": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography — the backbone of internet security.",
-          "sentence_hash": "1d705e70df306e782f7e2101f1f2f317760eb3e5fa6af9e5146412f2fb58e4ba",
-          "anchors": [
-            "cryptography"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "In its announcement, Anthropic says it’s updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.734789+08:00",
-          "content_sha256": "9a309e9309e7b3529dca6cc39b8929b73e31050bb85d9b042c8d2605e47961ba",
-          "excerpt": "In its announcement, Anthropic says it’s updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography.",
-          "sentence_hash": "375fb3d17941467f0ed07b71c0675073ab216e194b8ffb5abdceee5ba0d0c7df",
-          "anchors": [
-            "cryptography",
-            "us"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "Anthropic blocks Claude from cybersecurity research that could crack encryption The safeguards prevent people from using Claude to find new ways to break cryptography.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.734819+08:00",
-          "content_sha256": "9a309e9309e7b3529dca6cc39b8929b73e31050bb85d9b042c8d2605e47961ba",
-          "excerpt": "Anthropic blocks Claude from cybersecurity research that could crack encryption The safeguards prevent people from using Claude to find new ways to break cryptography.",
-          "sentence_hash": "b4f891a4025bfb9dfe041ab3deb4cf868b12d568feb07b9ee86abdd17c9c7153",
-          "anchors": [
-            "cryptography",
-            "us"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "The safeguards will prevent users from using Claude to research “new ways to break widely used cryptography, such as attacks on today’s standard algorithms, their post-quantum replacements, or the design of secure communication protocols,” according to Anthropic.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.734858+08:00",
-          "content_sha256": "9a309e9309e7b3529dca6cc39b8929b73e31050bb85d9b042c8d2605e47961ba",
-          "excerpt": "The safeguards will prevent users from using Claude to research “new ways to break widely used cryptography, such as attacks on today’s standard algorithms, their post-quantum replacements, or the design of secure communication protocols,” according to Anthropic.",
-          "sentence_hash": "2e03fe1eacde22fe3606e50ad5ff60a98385ca2d8f5cc161b0b0151b51945e26",
-          "anchors": [
-            "cryptography",
-            "us"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "They apply across Claude Opus 5.5, Fable 5.2, and Mythos 5.2.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.734877+08:00",
-          "content_sha256": "9a309e9309e7b3529dca6cc39b8929b73e31050bb85d9b042c8d2605e47961ba",
-          "excerpt": "They apply across Claude Opus 5.5, Fable 5.2, and Mythos 5.2.",
-          "sentence_hash": "376e43b5669e5dc437742dbfd984e157475f65fc91b9fbb338fe2ae77583e49a",
-          "anchors": [
-            "us"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "Cryptography involves using math and algorithms to secure information on the web, underpinning technologies like encrypted messaging and cryptocurrency.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.734901+08:00",
-          "content_sha256": "9a309e9309e7b3529dca6cc39b8929b73e31050bb85d9b042c8d2605e47961ba",
-          "excerpt": "Cryptography involves using math and algorithms to secure information on the web, underpinning technologies like encrypted messaging and cryptocurrency.",
-          "sentence_hash": "5e987f9ef0df2e03b36855e8f1493d9fc7b307ec838b17c6d4257835d8f687bd",
-          "anchors": [
-            "us"
-          ]
-        }
-      ],
-      "entities": [
-        "microsoft",
-        "anthropic",
-        "us",
-        "claude opus",
-        "cryptography",
-        "claude",
-        "last",
-        "ai",
-        "fable",
-        "google",
-        "amazon",
-        "open",
-        "apple",
-        "mythos",
-        "they"
-      ],
-      "numbers": [],
-      "dates": [],
-      "unknowns": [
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": false,
-        "fact_count": 6,
-        "anchor_count": 15
-      },
-      "evidence_complete": true,
-      "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-09-AM.json",
-      "source_artifact_date": "2026-12-09",
-      "freshness_label": "today"
-    },
-    {
-      "article_id": "a1_b153d6c6921eb96c9727da2c",
-      "title": "Pakistan attacks Afghan site after terror attack on mine project",
-      "url": "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-world-4025-xml-mrss",
-      "publisher": "DW",
-      "summary": "Pakistan says it has killed dozens of militants in an overnight strike in Afghanistan's Nimroz province. The attack comes after Islamabad blamed an assault on a mining site in Balochistan on Afghanistan-based militants.",
+      "article_id": "a1_f6880bdd9bde556534c06b0f",
+      "title": "China unveils 0.1nm X-ray machine for advanced chip production, reverse engineering",
+      "url": "https://www.scmp.com/news/china/science/article/3377388/china-unveils-01nm-x-ray-machine-advanced-chip-production-reverse-engineering",
+      "publisher": "SCMP",
+      "summary": "Chinese scientists have developed an X-ray inspection system that can probe hidden nanoscale structures without damaging them, with a reported measurement precision of 0.1 nanometres.\nThe technology could help improve advanced chip manufacturing and may have applications in semiconductor reverse engineering.\nOne-tenth of a nanometre is equivalent to one angstrom, a unit commonly used to describe distances at the atomic scale.\nLed by researchers at the Shanghai Advanced Research Institute of the.",
       "category": "国际",
-      "published_at": "2026-12-08T12:49:00+00:00",
-      "why_relevant": "巴基斯坦空袭阿富汗，南亚局势升级",
+      "published_at": "2026-12-09T22:00:14+00:00",
+      "why_relevant": "国产0.1nm X射线检测突破",
       "relevance_score": 7.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "Pakistan attacks Afghan site after terror attack on mine project December 8, 2026 Pakistan said on Tuesday that it carried out airstrikes in Afghanistan's southwestern Nimroz province overnight, hitting a compound allegedly linked to Saturday's deadly attack on the Reko Diq minin",
+          "text": "Advertisement China unveils 0.1nm X-ray machine for advanced chip production, reverse engineering Scientists develop an atomic-scale inspection system capable of probing hidden nanoscale structures without damaging them 3-MIN READ3-MIN Listen Chao Kongin Beijing Chinese scientist",
           "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.737250+08:00",
-          "content_sha256": "8e0947e80f68f73be0de1c1373a2e011b21e44a80b1b8fefbb50844c0baab25f",
-          "excerpt": "Pakistan attacks Afghan site after terror attack on mine project December 8, 2026 Pakistan said on Tuesday that it carried out airstrikes in Afghanistan's southwestern Nimroz province overnight, hitting a compound allegedly linked to Saturday's deadly attack on the Reko Diq minin",
-          "sentence_hash": "92c22c301f70d5abfd705eecc7411baaa122c4a3d2416b5b7e97c222cf74e388",
+          "captured_at": "2026-12-10T07:32:09.152248+08:00",
+          "content_sha256": "83fd25ee6a8b445a490f7ea89b1260ec61cc21450d5815bceaf3c4837aad13c2",
+          "excerpt": "Advertisement China unveils 0.1nm X-ray machine for advanced chip production, reverse engineering Scientists develop an atomic-scale inspection system capable of probing hidden nanoscale structures without damaging them 3-MIN READ3-MIN Listen Chao Kongin Beijing Chinese scientist",
+          "sentence_hash": "db98b23693f9304fd3bd7eebd5685c3f2b3e2d3725a759431585e485d804075b",
           "anchors": [
-            "December 8"
+            "scientists"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "While Islamabad claimed more than 36 militants had been killed in the strikes, Afghan authorities said the attack had struck a security post, killing three members of their forces.",
+          "text": "One-tenth of a nanometre is equivalent to one angstrom, a unit commonly used to describe distances at the atomic scale.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.737286+08:00",
-          "content_sha256": "8e0947e80f68f73be0de1c1373a2e011b21e44a80b1b8fefbb50844c0baab25f",
-          "excerpt": "While Islamabad claimed more than 36 militants had been killed in the strikes, Afghan authorities said the attack had struck a security post, killing three members of their forces.",
-          "sentence_hash": "bb75924e2ab65c3485c680376abb245c4db92980d3b03a43a95bf1972c9be316",
+          "captured_at": "2026-12-10T07:32:09.152257+08:00",
+          "content_sha256": "83fd25ee6a8b445a490f7ea89b1260ec61cc21450d5815bceaf3c4837aad13c2",
+          "excerpt": "One-tenth of a nanometre is equivalent to one angstrom, a unit commonly used to describe distances at the atomic scale.",
+          "sentence_hash": "b6b3c11fbd0cc74e567feb48a56217120f346f46be2ddf74497e65fb0cff12ca",
           "anchors": [
-            "three"
+            "one"
           ]
         }
       ],
       "entities": [
-        "attaullah tarar",
-        "afghan",
-        "december",
-        "tarar",
-        "abdul qahar balkhi",
-        "nimroz",
-        "taliban",
-        "pakistani",
-        "afghanistan",
-        "according",
-        "while islamabad",
-        "balochistan",
-        "saturday",
-        "tuesday",
-        "south africans",
-        "pakistanis",
-        "the pakistani",
-        "on sunday",
-        "australian",
-        "india",
-        "pakistan",
-        "sudais baloch",
-        "islamabad",
-        "afghan taliban",
-        "reko diq",
-        "three",
-        "foreign ministry"
+        "listen\nchao kongin beijing\nchinese",
+        "min",
+        "advertisement\nchina",
+        "one",
+        "scientists"
       ],
       "numbers": [],
-      "dates": [
-        "December 8"
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
       ],
-      "unknowns": [],
       "coverage": {
         "has_fulltext": true,
         "has_multiple_sources": true,
         "fact_count": 2,
-        "anchor_count": 28
+        "anchor_count": 5
       },
       "evidence_complete": true,
       "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-09-AM.json",
-      "source_artifact_date": "2026-12-09",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-10-AM.json",
+      "source_artifact_date": "2026-12-10",
       "freshness_label": "today"
     },
     {
-      "article_id": "a1_e228956e0c682a4b38de9da9",
-      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC World",
-      "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
+      "article_id": "a1_b2f21324e1fc5627125ab8f5",
+      "title": "One killed in drone attack that Colombian president says targeted him",
+      "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "summary": "Abelardo de la Espriella claimed that a drone intended for his helicopter crashed, leaving a woman dead.",
       "category": "国际",
-      "published_at": "2026-12-08T17:18:43+00:00",
-      "why_relevant": "爱沙尼亚质疑北约2030年前防御能力",
+      "published_at": "2026-12-09T22:26:58+00:00",
+      "why_relevant": "哥伦比亚总统遇无人机袭击",
       "relevance_score": 7.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "Martin Herem, a former head of Estonia's armed forces, said that if Ukraine and Russia agreed a ceasefire before 2030, then that could be a potentially \"scary moment\" for Estonia and the military alliance.",
+          "text": "One killed in drone attack that Colombian president says targeted him Abelardo de la Espriella claimed that a drone intended for his helicopter crashed, leaving a woman dead.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.740104+08:00",
-          "content_sha256": "011dfa49cf316cd518e9cde4d6efd528332cfe57df03c308494ad084f69a1022",
-          "excerpt": "Martin Herem, a former head of Estonia's armed forces, said that if Ukraine and Russia agreed a ceasefire before 2030, then that could be a potentially \"scary moment\" for Estonia and the military alliance.",
-          "sentence_hash": "dcac9e4c113d199b345d6de9ebe5b0f411beec8dfe06d1bf7d599d5b90dd1706",
+          "captured_at": "2026-12-10T07:32:09.153225+08:00",
+          "content_sha256": "25fde0ee1053690e83344866facd2c93b8b39fe9686d488704bbb46d7eb07974",
+          "excerpt": "One killed in drone attack that Colombian president says targeted him Abelardo de la Espriella claimed that a drone intended for his helicopter crashed, leaving a woman dead.",
+          "sentence_hash": "6ae3bbd53631fa97cb17c5e98972ab45cea406b9479610c24b87f942d05e0d5c",
           "anchors": [
-            "armed forces"
+            "one",
+            "his"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "The government says defence spending will by then have risen to 3% of its national income, or GDP.",
+          "text": "Colombian President Abelardo de la Espriella has claimed that the presidential helicopter was targeted in a deadly drone attack in the southern region of Narino.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.740161+08:00",
-          "content_sha256": "011dfa49cf316cd518e9cde4d6efd528332cfe57df03c308494ad084f69a1022",
-          "excerpt": "The government says defence spending will by then have risen to 3% of its national income, or GDP.",
-          "sentence_hash": "de331568ffa189fb26033f33f88ee472c05620b1cf7a5c15fc4064781f2a1e35",
+          "captured_at": "2026-12-10T07:32:09.153238+08:00",
+          "content_sha256": "25fde0ee1053690e83344866facd2c93b8b39fe9686d488704bbb46d7eb07974",
+          "excerpt": "Colombian President Abelardo de la Espriella has claimed that the presidential helicopter was targeted in a deadly drone attack in the southern region of Narino.",
+          "sentence_hash": "2983829e916c7a1a0cb62f9e5f091c0711b66edc1f2386a239198fd2ffae7e13",
           "anchors": [
-            "3%"
+            "one"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "He said Russia was already using 200 long-range Geran drones, around 200 glide bombs and 9,000 smaller FPV drones a day in its war with Ukraine.",
+          "text": "In a social media post on Wednesday, the right-wing president explained that the drone was intended to strike his helicopter and security detail, which were together at a helipad in the city of Pasto.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.740216+08:00",
-          "content_sha256": "011dfa49cf316cd518e9cde4d6efd528332cfe57df03c308494ad084f69a1022",
-          "excerpt": "He said Russia was already using 200 long-range Geran drones, around 200 glide bombs and 9,000 smaller FPV drones a day in its war with Ukraine.",
-          "sentence_hash": "443cd1249f6ec59a3589b50cdbd531f84731c126396384918780a45a7bc3b201",
+          "captured_at": "2026-12-10T07:32:09.153250+08:00",
+          "content_sha256": "25fde0ee1053690e83344866facd2c93b8b39fe9686d488704bbb46d7eb07974",
+          "excerpt": "In a social media post on Wednesday, the right-wing president explained that the drone was intended to strike his helicopter and security detail, which were together at a helipad in the city of Pasto.",
+          "sentence_hash": "0aeffb65771d818e78c328ba22bbacab8260d9eb60e9b2778c67993a1fb6e75e",
           "anchors": [
-            "around"
+            "one",
+            "his"
           ]
         },
         {
           "fact_id": "f4",
-          "text": "In a table-top exercise, simulating a hypothetical Russian invasion of Estonia in July 2029, it concluded that Estonian and Nato forces could halt a Russian advance within 72 hours.",
+          "text": "But instead, he said, the drone missed and crashed “a short distance from the helipad”, killing one person and wounding another.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.740262+08:00",
-          "content_sha256": "011dfa49cf316cd518e9cde4d6efd528332cfe57df03c308494ad084f69a1022",
-          "excerpt": "In a table-top exercise, simulating a hypothetical Russian invasion of Estonia in July 2029, it concluded that Estonian and Nato forces could halt a Russian advance within 72 hours.",
-          "sentence_hash": "d309e04bbc3311137afb873f7bc977ccbc3c2b5f86b279db8d266a58e987cc84",
+          "captured_at": "2026-12-10T07:32:09.153262+08:00",
+          "content_sha256": "25fde0ee1053690e83344866facd2c93b8b39fe9686d488704bbb46d7eb07974",
+          "excerpt": "But instead, he said, the drone missed and crashed “a short distance from the helipad”, killing one person and wounding another.",
+          "sentence_hash": "ceef869920995c82ce185241d87c4e5bccec4a44bf77c07ff55074b8649e6674",
           "anchors": [
-            "July 20"
+            "one"
           ]
         },
         {
           "fact_id": "f5",
-          "text": "The IISS wargame assumed that Britain would send a brigade of more than 4,000 troops to defend its Baltic ally ahead of any attack.",
+          "text": "“Today, in Pasto, Narino, a terrorist attack was carried out that, according to initial investigations, appears to have been directed against my security and the aircraft assigned for my transportation,” he wrote in his post.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.740296+08:00",
-          "content_sha256": "011dfa49cf316cd518e9cde4d6efd528332cfe57df03c308494ad084f69a1022",
-          "excerpt": "The IISS wargame assumed that Britain would send a brigade of more than 4,000 troops to defend its Baltic ally ahead of any attack.",
-          "sentence_hash": "14bc43a6bd7117a46d8234e57a751c921588d46cb3f5d8b251c4ec753a61b8f2",
+          "captured_at": "2026-12-10T07:32:09.153277+08:00",
+          "content_sha256": "25fde0ee1053690e83344866facd2c93b8b39fe9686d488704bbb46d7eb07974",
+          "excerpt": "“Today, in Pasto, Narino, a terrorist attack was carried out that, according to initial investigations, appears to have been directed against my security and the aircraft assigned for my transportation,” he wrote in his post.",
+          "sentence_hash": "401fe43db13d351a2940d9d4222c3861372f8bfddef294a28d3a9e7e35b562f8",
           "anchors": [
-            "any",
-            "4,000 troops"
+            "his"
           ]
         },
         {
           "fact_id": "f6",
-          "text": "Around 100 British Army engineers are currently helping Estonia build their new defensive lines.",
+          "text": "“Sadly, this criminal act claimed the life of a woman and left another person in critical condition.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-09T07:32:03.740336+08:00",
-          "content_sha256": "011dfa49cf316cd518e9cde4d6efd528332cfe57df03c308494ad084f69a1022",
-          "excerpt": "Around 100 British Army engineers are currently helping Estonia build their new defensive lines.",
-          "sentence_hash": "27dee2f5f75d40b15b04fdceb0443b3b2a5fb77822155b3509247c20d3c76e46",
+          "captured_at": "2026-12-10T07:32:09.153288+08:00",
+          "content_sha256": "25fde0ee1053690e83344866facd2c93b8b39fe9686d488704bbb46d7eb07974",
+          "excerpt": "“Sadly, this criminal act claimed the life of a woman and left another person in critical condition.",
+          "sentence_hash": "09cbda2f2e52b9a909b00cf46d040c1fd0d55d5d4b7e37f280af17ab9776620f",
           "anchors": [
-            "currently"
+            "his"
           ]
         }
       ],
       "entities": [
-        "ukraine",
-        "geran",
-        "gdp",
-        "london",
-        "herem",
-        "defence secretary wes streeting",
-        "estonian",
-        "armed forces",
-        "baltic",
-        "international institute",
-        "any",
-        "britain",
-        "russian",
-        "russia",
-        "july",
-        "british army",
-        "speaking",
-        "british",
-        "nato",
-        "uk",
-        "currently",
-        "published\nestonia",
-        "they",
-        "fpv",
-        "however",
-        "iiss",
-        "estonia",
-        "europe",
-        "martin herem",
-        "around",
-        "strategic studies"
+        "colombian president abelardo",
+        "pueblo",
+        "pasto",
+        "his",
+        "abelardo",
+        "today",
+        "the associated press",
+        "espriella",
+        "narino",
+        "wednesday",
+        "august",
+        "one",
+        "colombia",
+        "gustavo petro",
+        "but",
+        "during",
+        "sadly",
+        "since",
+        "colombian",
+        "november",
+        "there",
+        "defensoria"
       ],
-      "numbers": [
-        "3%",
-        "4,000 troops"
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
       ],
-      "dates": [
-        "July 20"
-      ],
-      "unknowns": [],
       "coverage": {
         "has_fulltext": true,
-        "has_multiple_sources": false,
+        "has_multiple_sources": true,
         "fact_count": 6,
-        "anchor_count": 34
+        "anchor_count": 22
       },
       "evidence_complete": true,
       "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-09-AM.json",
-      "source_artifact_date": "2026-12-09",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-10-AM.json",
+      "source_artifact_date": "2026-12-10",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_6c255a9757a1cfd35fd832ac",
+      "title": "‘Not passing the buck’: Rubio distances from Nvidia scandal, defends Xi-Trump diplomacy",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377495/not-passing-buck-rubio-distances-nvidia-scandal-defends-xi-trump-diplomacy",
+      "publisher": "SCMP",
+      "summary": "United States Secretary of State Marco Rubio spent much of his year-end briefing on Wednesday trying to distance himself from the Nvidia scandal and the alleged flow of restricted AI chips to China, even as he defended direct talks between US President Donald Trump and Chinese President Xi Jinping ahead of their meeting in Miami next week.\n“I am 100 per cent confident that, to the extent I have, the National Security Council and the State Department have fulfilled its obligations in informing...",
+      "category": "国际",
+      "published_at": "2026-12-09T22:10:58+00:00",
+      "why_relevant": "Rubio切割Nvidia丑闻",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Advertisement ‘Not passing the buck’: Rubio distances from Nvidia scandal, defends Xi-Trump diplomacy US Secretary of State claims any future tech probe must deliver ‘a full and fulsome investigation’ during end-of-year press conference 4-MIN READ4-MIN Listen Khushboo Razdanin Ot",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.154075+08:00",
+          "content_sha256": "213074d0101c4fda938016030edefbde331a60e521f9c69de3fd742c207b943d",
+          "excerpt": "Advertisement ‘Not passing the buck’: Rubio distances from Nvidia scandal, defends Xi-Trump diplomacy US Secretary of State claims any future tech probe must deliver ‘a full and fulsome investigation’ during end-of-year press conference 4-MIN READ4-MIN Listen Khushboo Razdanin Ot",
+          "sentence_hash": "5e33be1cd15ff03b6ea0535a9179aceca4da91fde6092b1821c74705f8afa000",
+          "anchors": [
+            "us",
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "“I am 100 per cent confident that, to the extent I have, the National Security Council and the State Department have fulfilled its obligations in informing our system accurately about both the opportunities and the dangers involved in any commercial relations, both in respect to ",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.154094+08:00",
+          "content_sha256": "213074d0101c4fda938016030edefbde331a60e521f9c69de3fd742c207b943d",
+          "excerpt": "“I am 100 per cent confident that, to the extent I have, the National Security Council and the State Department have fulfilled its obligations in informing our system accurately about both the opportunities and the dangers involved in any commercial relations, both in respect to ",
+          "sentence_hash": "4e9dec4d49e8dff0044e4f322bc59327a8290dfb52647eb685cbe4be917d4929",
+          "anchors": [
+            "min",
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Rubio repeatedly pointed to ongoing congressional and Justice Department investigations, including a recently announced indictment, saying he would not prejudge their findings.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.154105+08:00",
+          "content_sha256": "213074d0101c4fda938016030edefbde331a60e521f9c69de3fd742c207b943d",
+          "excerpt": "Rubio repeatedly pointed to ongoing congressional and Justice Department investigations, including a recently announced indictment, saying he would not prejudge their findings.",
+          "sentence_hash": "4ed8d14cf1dc4fa51b48562e846b87e7c618a64f2c9f509a3cbad962793ee443",
+          "anchors": [
+            "not",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "He said the facts would become clearer in the coming weeks and months.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.154113+08:00",
+          "content_sha256": "213074d0101c4fda938016030edefbde331a60e521f9c69de3fd742c207b943d",
+          "excerpt": "He said the facts would become clearer in the coming weeks and months.",
+          "sentence_hash": "8d3261f7feb72f967436b0c2d45fa461a3c483f58559ce79c110dc48c0319c8c",
+          "anchors": [
+            "min",
+            "ai"
+          ]
+        }
+      ],
+      "entities": [
+        "advertisement",
+        "nvidia",
+        "state marco rubio",
+        "state department",
+        "us",
+        "state",
+        "rubio",
+        "secretary",
+        "chinese president xi jinping",
+        "not",
+        "president donald trump",
+        "wednesday",
+        "min",
+        "national security council",
+        "china",
+        "listen\nkhushboo razdanin ottawa\nunited states secretary",
+        "ai",
+        "trump",
+        "miami",
+        "justice department"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 4,
+        "anchor_count": 20
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-10-AM.json",
+      "source_artifact_date": "2026-12-10",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_de76b5b63f5c99544d066798",
+      "title": "US House passes Chinese car ban after lengthy negotiations",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377496/us-house-passes-chinese-car-ban-after-lengthy-negotiations",
+      "publisher": "SCMP",
+      "summary": "The US House of Representatives on Wednesday passed legislation to bar Chinese-linked connected vehicles from the American market, following months of negotiations over how broadly the restrictions should apply.\nThe Connected Vehicle Security Act of 2026, a bipartisan bill sponsored by Republican congressman John Moolenaar and Democratic congresswoman Debbie Dingell, would ban the import, manufacture and sale of vehicles and connected technology linked to China and other US adversaries from...",
+      "category": "国际",
+      "published_at": "2026-12-09T23:15:17+00:00",
+      "why_relevant": "美众院通过中国车禁令",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Advertisement US House passes Chinese car ban after lengthy negotiations Bipartisan bill would restrict connected vehicles from 2027, with exemptions that could shield foreign carmakers such as Mercedes-Benz 3-MIN READ3-MIN Listen The US House of Representatives on Wednesday pass",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.154406+08:00",
+          "content_sha256": "8be14916f9a97076923c9d88fb3b181219258d21df6da88a883e5ab886207cf4",
+          "excerpt": "Advertisement US House passes Chinese car ban after lengthy negotiations Bipartisan bill would restrict connected vehicles from 2027, with exemptions that could shield foreign carmakers such as Mercedes-Benz 3-MIN READ3-MIN Listen The US House of Representatives on Wednesday pass",
+          "sentence_hash": "e0adcd86f76190f06a8e02de1bccf36f97220af8b8e78a602042d0c8385f3a18",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The Connected Vehicle Security Act of 2026, a bipartisan bill sponsored by Republican congressman John Moolenaar and Democratic congresswoman Debbie Dingell, would ban the import, manufacture and sale of vehicles and connected technology linked to China and other US adversaries f",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.154422+08:00",
+          "content_sha256": "8be14916f9a97076923c9d88fb3b181219258d21df6da88a883e5ab886207cf4",
+          "excerpt": "The Connected Vehicle Security Act of 2026, a bipartisan bill sponsored by Republican congressman John Moolenaar and Democratic congresswoman Debbie Dingell, would ban the import, manufacture and sale of vehicles and connected technology linked to China and other US adversaries f",
+          "sentence_hash": "dcb1988597d94b70ad12f5c46ea6939b10cca8d5e372db17fd02bcb72dc393c1",
+          "anchors": [
+            "bipartisan"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Moolenaar, chairman of the House Select Committee on China, said Chinese vehicles posed national security risks.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-10T07:32:09.154433+08:00",
+          "content_sha256": "8be14916f9a97076923c9d88fb3b181219258d21df6da88a883e5ab886207cf4",
+          "excerpt": "Moolenaar, chairman of the House Select Committee on China, said Chinese vehicles posed national security risks.",
+          "sentence_hash": "ab9ee2cb6b277edc94e21856cbf2c69641c106e3a7f8d3755ae714ab914193b7",
+          "anchors": [
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "moolenaar",
+        "advertisement",
+        "house",
+        "john moolenaar",
+        "us",
+        "commerce department",
+        "american",
+        "benz",
+        "mercedes",
+        "debbie dingell",
+        "wednesday",
+        "republican",
+        "min",
+        "democratic",
+        "china",
+        "house select committee",
+        "chinese",
+        "representatives",
+        "listen\nthe",
+        "bipartisan",
+        "the connected vehicle security act"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 3,
+        "anchor_count": 21
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-10-AM.json",
+      "source_artifact_date": "2026-12-10",
       "freshness_label": "today"
     }
   ]
