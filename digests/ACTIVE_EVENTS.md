@@ -1,6 +1,78 @@
 # 活跃事件总览
 
-> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-11 07:33。
+> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-12 07:33。
+
+## Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
+- 状态：更新中；首见 2026-12-12；最近更新 2026-12-12
+- 最新事实：Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires - Published Both Ukraine and Russia have signalled their support for proposed ceasefires over the Christmas and New Year period, after the countries' leaders held separate phone calls with US Pre
+- 事件 ID：`evt_20261212_d7d710d08448`
+
+## OpenAI says GPT-6.3 Astra now natively understands video and audio
+- 状态：更新中；首见 2026-12-12；最近更新 2026-12-12
+- 最新事实：OpenAI says GPT-6.3 Astra now natively understands video and audio OpenAI’s latest flagship AI model processes audio and video together instead of as still images and text transcripts to have more information about what is happening.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261212_afabb5ccc9fb`
+
+## How Congress is overplaying Washington’s hand in US-China tech war
+- 状态：更新中；首见 2026-12-12；最近更新 2026-12-12
+- 最新事实：How Congress is overplaying Washington’s hand in US-China tech war Ahead of the G20, a bipartisan rush to pass strict chip curbs in the wake of the Nvidia scandal risks boxing in the Trump administration and alienating key allies Even though Huang was reinstated in his job, he is
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261212_cbf09fb7f408`
+
+## Why a US-led push against China’s trade machine is unlikely at the G20
+- 状态：更新中；首见 2026-12-12；最近更新 2026-12-12
+- 最新事实：In FocusWhy a US-led push against China’s trade machine is unlikely at the G20 Any attempt to rally allies against Beijing could harm bilateral negotiations, though the EU may prove a wild card, analysts say G20 leaders are preparing to gather in Miami for a summit that will test
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261212_b6a107790d56`
+
+## US shipped more than half a billion in cash to Venezuela after Maduro seizure
+- 状态：更新中；首见 2026-12-12；最近更新 2026-12-12
+- 最新事实：The US government shipped more than half a billion dollars in cash to Venezuela’s central bank from July to September 2026 after taking control of the country’s oil revenues following the capture of President Nicolás Maduro.
+- 事件 ID：`evt_20261212_f528be71e9d9`
+
+## In potential boon for AI firms, funding bill would give Trump control over US Copyright Office
+- 状态：更新中；首见 2026-12-12；最近更新 2026-12-12
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261212_a023c7529c33`
+
+## datasette-llama-server 0.1a0
+- 状态：更新中；首见 2026-12-12；最近更新 2026-12-12
+- 最新事实：9th December 2026 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well.
+- 事件 ID：`evt_20261212_82563386a79e`
+
+## Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week
+- 状态：更新中；首见 2026-12-12；最近更新 2026-12-12
+- 最新事实：The tech-heavy index was up 1.09% to end at 23,587.96, while the S&P 500 added 0.28% to end at 7,066.17.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261212_cf4785389170`
+
+## More inflation data, AI earnings next week as hopes of a year-end rally dim
+- 状态：更新中；首见 2026-12-12；最近更新 2026-12-12
+- 最新事实：There's still some inflation data and key artificial intelligence earnings that can shape the near-term direction for the stock market, though traders are losing hope for a year-end rally.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261212_39e6d1d3c337`
+
+## Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens
+- 状态：更新中；首见 2026-12-12；最近更新 2026-12-12
+- 最新事实：It's been 18 days since President Donald Trump took credit for Jensen Huang's reinstatement as Nvidia's CEO, telling CNBC on Nov.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261212_0d1631378bb2`
+
+## Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine
+- 状态：更新中；首见 2026-12-12；最近更新 2026-12-12
+- 最新事实：Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine - Published Twenty-nine people were killed in Russian attacks across Ukraine on Friday, officials said, including strikes on two buses and a car bomb in Kyiv that killed three senior military officers.
+- 事件 ID：`evt_20261212_b5f56a5e7541`
+
+## hindsightai/hindsight
+- 状态：更新中；首见 2026-12-12；最近更新 2026-12-12
+- 最新事实：Hindsight™ is an agent memory system built to create smarter agents that learn over time.
+- 事件 ID：`evt_20261212_ba648c7bfe09`
+
+## KKKKhazix/khazix-skills
+- 状态：更新中；首见 2026-12-12；最近更新 2026-12-12
+- 最新事实：Reload to refresh your session.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261212_baccdbedc355`
 
 ## China, US unlikely to reach Miami consensus on military crisis communication, sources say
 - 状态：更新中；首见 2026-12-11；最近更新 2026-12-11
@@ -1993,76 +2065,4 @@
 - 状态：更新中；首见 2026-11-12；最近更新 2026-11-12
 - 最新事实：Judge rules Trump’s $10bn BBC defamation suit can proceed The BBC denies defamation charge as Trump celebrates “huge victory” in court decision.
 - 事件 ID：`evt_20261112_103f0aeca150`
-
-## ZhuLinsen/daily_stock_analysis
-- 状态：更新中；首见 2026-11-11；最近更新 2026-11-11
-- 最新事实：🤖 基于 AI 大模型的 A股/港股/美股/日股/韩股/台股自选股智能分析系统，每日自动分析并推送「决策仪表盘」到企业微信/飞书/Telegram/Discord/Slack/邮箱 💖 赞助商 (Sponsors) 感谢 Modelflare 赞助本项目！由美国 Havenbyte LLC 运营，满血稳定不掺水，低成本接入 GPT、Claude、Gemini、Grok 及 40+ 图片/视频模型。指定 OpenAI 分组提供 65% / 75% / 85% 每日缓存命中率保障；单笔充值 US$20 解锁 GPT 0.015x，US$50 解锁 Claud
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261111_33ed0fbd061d`
-
-## Anthropic Investors Shop IPO Shares Early, and at a Big Premium
-- 状态：更新中；首见 2026-11-11；最近更新 2026-11-11
-- 最新事实：19 for an initial public offering that could value the AI giant on a fully diluted basis at over $1.4 trillion.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261111_e5bb97f7b36a`
-
-## Fed’s Bowman Warns of Stock Correction If AI Bets Don’t Pan Out
-- 状态：更新中；首见 2026-11-11；最近更新 2026-11-11
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261111_d39630e0bfc8`
-
-## Nvidia selloff deepens, adding to AI jitters
-- 状态：更新中；首见 2026-11-11；最近更新 2026-11-11
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261111_0d188e45a5a0`
-
-## Why the Cyberpocalypse Might Hit China Harder
-- 状态：更新中；首见 2026-11-11；最近更新 2026-11-11
-- 最新事实：In August, researchers at a California security firm used an OpenAI model to find a software bug in PHP, a programming language that undergird some seventy per cent of the world’s websites, including Wikipedia and WordPress.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261111_042813924f21`
-
-## CoreWeave raises revenue forecast as AI demand defies growing doubts
-- 状态：更新中；首见 2026-11-11；最近更新 2026-11-11
-- 最新事实：CoreWeave raises revenue forecast as AI demand defies growing doubts&nbsp;&nbsp;Reuters
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261111_40ade84cbce5`
-
-## anthropics/claude-quickstarts
-- 状态：更新中；首见 2026-11-11；最近更新 2026-11-11
-- 最新事实：If you don't have one yet, you can sign up for free at console.anthropic.com.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261111_553663066fe5`
-
-## llm-gemini 0.36
-- 状态：更新中；首见 2026-11-11；最近更新 2026-11-11
-- 最新事实：10th November 2026 Gemini 4 Carbon was announced two weeks ago for "a subset of cyber defenders", but today it's available to everyone else.
-- 事件 ID：`evt_20261111_139d2aff3de3`
-
-## US yields climb, stocks fall as inflation data boosts chances for larger Fed rate hike
-- 状态：更新中；首见 2026-11-11；最近更新 2026-11-11
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261111_de6c1633abd9`
-
-## Japan watches for signs of change in Trump's foreign policy priorities
-- 状态：更新中；首见 2026-11-11；最近更新 2026-11-11
-- 最新事实：Japan watches for signs of change in Trump's foreign policy priorities November 10, 2026 With just a week to go before the leaders of the United States, China and Russia are expected to meet on the sidelines of the Asia-Pacific Economic Cooperation (APEC) summit, Japan is closely
-- 事件 ID：`evt_20261111_8b5ffe287e1d`
-
-## garrytan/gbrain
-- 状态：更新中；首见 2026-11-11；最近更新 2026-11-11
-- 最新事实：Give the agent you already use a memory you control.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261111_1369677cd714`
-
-## US House Republicans reject effort to impeach Pentagon chief Pete Hegseth
-- 状态：更新中；首见 2026-11-11；最近更新 2026-11-11
-- 最新事实：US House Republicans reject effort to impeach Pentagon chief Pete Hegseth Defence Secretary has been accused of spearheading war on Iran without required congressional approval.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261111_ac442590f19c`
-
-## Russia expels Moldovan diplomat in tit-for-tat move
-- 状态：更新中；首见 2026-11-11；最近更新 2026-11-11
-- 最新事实：Russia expels Moldovan diplomat in tit-for-tat move Relations between Moscow and Chisinau have worsened since the 2022 Ukraine war.
-- 事件 ID：`evt_20261111_8ceb588449f7`
 

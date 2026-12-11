@@ -1,115 +1,434 @@
 {
   "schema_version": 1,
   "source": "daily-news-digest",
-  "run_key": "2026-12-11-AM",
-  "date": "2026-12-11",
+  "run_key": "2026-12-12-AM",
+  "date": "2026-12-12",
   "session": "AM",
-  "delivered_at": "2026-12-11T07:33:23.713761+08:00",
+  "delivered_at": "2026-12-12T07:33:40.782790+08:00",
   "delivery_successful": true,
-  "exported_at": "2026-12-10T23:33:23.716100+00:00",
+  "exported_at": "2026-12-11T23:33:40.785279+00:00",
   "quality": {
     "schema_version": 2,
-    "total_items": 12,
+    "total_items": 13,
     "items_with_unsupported_numbers": 0,
     "unsupported_ratio": 0.0,
-    "items_without_fulltext": 5,
+    "items_without_fulltext": 1,
     "items_with_headline_only_numbers": 0,
     "rewrite": {
       "triggered": true,
       "status": "complete",
       "mode": "evidence_items",
       "judge_status": "complete",
-      "judge_score": 6.0,
+      "judge_score": 7.0,
       "judge_model": "deepseek-flash",
       "items": [
         {
-          "article_id": "a1_15389a7393c6643b55605e49",
-          "status": "accepted"
-        },
-        {
-          "article_id": "a1_75bec526bb363f4f2cab23ad",
-          "status": "accepted"
-        },
-        {
-          "article_id": "a1_971790274c4be07fcd47c451",
-          "status": "accepted"
-        },
-        {
-          "article_id": "a1_1ab2cdb19a6f8817628e3e6b",
+          "article_id": "a1_dd2191c6b5fb42c320711408",
           "status": "source_fallback"
         },
         {
-          "article_id": "a1_b52c59b52e615a08fcf56201",
-          "status": "source_fallback"
-        },
-        {
-          "article_id": "a1_fdf9e955dcddfdac1b0d1b49",
-          "status": "source_fallback"
-        },
-        {
-          "article_id": "a1_1053fa7a5349bf187b96c54c",
+          "article_id": "a1_54d66f0e0d9d25fdc1932891",
           "status": "source_fallback"
         }
       ],
       "unmapped_judge_issues": [
-        "【a1_2e52b8 / a1_d68c38 / a1_5eeb3c / a1_3822e / a1_6d0f89】财经与部分国际快讯共5条都是“仅标题或摘要”的空模板，只写“本条不作影响判断”，等于没内容；而且美联储三条（股跌、美元涨、金价跌）讲同一件事，应合并成一条，现在既重复又零密度；开篇“1分钟看懂”已把“美联储紧缩压住股票与黄金、美元走强”说完，正文再列三条空壳，属于二次重复。"
+        "a1_a7dba 是占位式快讯：只有原标题，深层逻辑写「未生成 AI 分析」，后市写「不作影响判断」，既无事实补充也无读者影响，应按分领域速览重写或删除。",
+        "a1_3ce 与头牌 a1_dd 重复：同样讲俄乌节日停火窗口、29 人死亡、扎波罗热客车 20 死、基辅 3 名军官被炸；速览不应复述头牌已展开的事实，应改为增量信息（如换俘执行、乌方追加窗口的进展）。",
+        "a1_7f61 与头牌 a1_372 主题高度重叠：都在讲 G20 前美国拉盟友对华施压不现实/国会绑住白宫；建议合并，或让 a1_7f61 改做关税、规则落地的具体增量。",
+        "分领域速览多条超出 80–110 字体例且不是严格两句话：a1_7f61、a1_54d、a1_ee9、a1_3aef、a1_7ba 等加入第三层评论/风险提示，需压成「事实一句+影响一句」；a1_54d 还缺中国/读者影响。",
+        "a1_dd、a1_4cc 头牌正文约 270–290 字，超出 200–260 字；a1_dd 的「对中国出口制造与中欧班列是温和利好」也偏泛，未说明具体品类、线路或时间窗口。"
       ]
     }
   },
   "items": [
     {
-      "article_id": "a1_15389a7393c6643b55605e49",
-      "title": "China, US unlikely to reach Miami consensus on military crisis communication, sources say",
-      "url": "https://www.scmp.com/news/china/military/article/3377543/china-us-unlikely-reach-miami-consensus-military-crisis-communication-sources-say",
-      "publisher": "SCMP",
-      "summary": "Washington and Beijing are in discussions to finalise a draft agreement on military crisis communication and prevention but it is unlikely their leaders will reach a consensus during talks in Miami next week, according to sources.\nOne person with direct knowledge of the discussions said the defence-focused memorandum of understanding (MOU) may not be ready to announce when US President Donald Trump and Chinese leader Xi Jinping meet on the sidelines of the Group of 20 (G20) summit, and it was...",
+      "article_id": "a1_dd2191c6b5fb42c320711408",
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC World",
+      "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
       "category": "国际",
-      "published_at": "2026-12-10T22:00:13+00:00",
-      "why_relevant": "中美军事危机沟通，迈阿密难达共识",
-      "relevance_score": 8.0,
+      "published_at": "2026-12-11T22:08:16+00:00",
+      "why_relevant": "俄乌均释停火信号，重大地缘进展",
+      "relevance_score": 9.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "Advertisement ExclusiveChina, US unlikely to reach Miami consensus on military crisis communication, sources say But two sides are said to be holding intense negotiations to finalise a draft agreement and a breakthrough cannot be ruled out 3-MIN READ3-MIN 1 Listen Nayan Sethin Mi",
+          "text": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires - Published Both Ukraine and Russia have signalled their support for proposed ceasefires over the Christmas and New Year period, after the countries' leaders held separate phone calls with US Pre",
           "source_id": "source:primary",
-          "captured_at": "2026-12-11T07:31:48.861637+08:00",
-          "content_sha256": "f96e493c57d8eb00c05bb725ddd68eab3f9cdf640288e04e5b5779194c468dcb",
-          "excerpt": "Advertisement ExclusiveChina, US unlikely to reach Miami consensus on military crisis communication, sources say But two sides are said to be holding intense negotiations to finalise a draft agreement and a breakthrough cannot be ruled out 3-MIN READ3-MIN 1 Listen Nayan Sethin Mi",
-          "sentence_hash": "c13ee4ae58360b4ce7b27043dd854c4c1937a77f089d4998113013c85b4b6893",
+          "captured_at": "2026-12-12T07:32:00.237394+08:00",
+          "content_sha256": "f77adfacc436459d1b76ec8078ae84a5fb2ef673f75f39d81b4baef95463d6bf",
+          "excerpt": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires - Published Both Ukraine and Russia have signalled their support for proposed ceasefires over the Christmas and New Year period, after the countries' leaders held separate phone calls with US Pre",
+          "sentence_hash": "5fe8955e71b4d47470071fa14956fb72e08cd1e9124673590d575a89ceeb869a",
           "anchors": [
-            "us",
-            "but"
+            "us"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "One person with direct knowledge of the discussions said the defence-focused memorandum of understanding (MOU) may not be ready to announce when US President Donald Trump and Chinese leader Xi Jinping meet on the sidelines of the Group of 20 (G20) summit, and it was more likely t",
+          "text": "Trump said Russia's President Vladimir Putin had agreed to two ceasefire periods in late December and early January, while the Kremlin said Putin had suggested the proposal.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-11T07:31:48.861676+08:00",
-          "content_sha256": "f96e493c57d8eb00c05bb725ddd68eab3f9cdf640288e04e5b5779194c468dcb",
-          "excerpt": "One person with direct knowledge of the discussions said the defence-focused memorandum of understanding (MOU) may not be ready to announce when US President Donald Trump and Chinese leader Xi Jinping meet on the sidelines of the Group of 20 (G20) summit, and it was more likely t",
-          "sentence_hash": "789d9a3a8de8ad24c88cde1030776865477f98118a7b57625c63ba21d680a4f9",
+          "captured_at": "2026-12-12T07:32:00.237438+08:00",
+          "content_sha256": "f77adfacc436459d1b76ec8078ae84a5fb2ef673f75f39d81b4baef95463d6bf",
+          "excerpt": "Trump said Russia's President Vladimir Putin had agreed to two ceasefire periods in late December and early January, while the Kremlin said Putin had suggested the proposal.",
+          "sentence_hash": "0aac3acb8bfb28f9a25ec00249722797385d75a4245b2bfb48d4077fb66238f8",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Trump also discussed a prisoner exchange with both leaders, which he said would see 3,404 prisoners return home, 1,702 from each country.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.237478+08:00",
+          "content_sha256": "f77adfacc436459d1b76ec8078ae84a5fb2ef673f75f39d81b4baef95463d6bf",
+          "excerpt": "Trump also discussed a prisoner exchange with both leaders, which he said would see 3,404 prisoners return home, 1,702 from each country.",
+          "sentence_hash": "cfa00e29191b5c4c078706b30ade7625b2b5dd1a8f5c7aa08d936460ebbad260",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "The ceasefires proposal came on the same day that 29 people were killed in separate attacks across Ukraine, according to local officials.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.237514+08:00",
+          "content_sha256": "f77adfacc436459d1b76ec8078ae84a5fb2ef673f75f39d81b4baef95463d6bf",
+          "excerpt": "The ceasefires proposal came on the same day that 29 people were killed in separate attacks across Ukraine, according to local officials.",
+          "sentence_hash": "6942fe77bbf7d82c26c259e35493c34e484b6f6f48dd91ae7215027f76fd53b3",
+          "anchors": [
+            "29 people"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "That figure included Russian strikes on two passenger buses in the southern city of Zaporizhzhia, and a car bomb in Kyiv that killed three senior military figures and another person.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.237545+08:00",
+          "content_sha256": "f77adfacc436459d1b76ec8078ae84a5fb2ef673f75f39d81b4baef95463d6bf",
+          "excerpt": "That figure included Russian strikes on two passenger buses in the southern city of Zaporizhzhia, and a car bomb in Kyiv that killed three senior military figures and another person.",
+          "sentence_hash": "7963f99582237e750dc394cbb76150aca0a59aae3dd98da969b142be9798d5c2",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Zelensky earlier branded one of the bus strikes - which killed 20 people and injured 11 more - \"absolutely insane, savage\".",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.237570+08:00",
+          "content_sha256": "f77adfacc436459d1b76ec8078ae84a5fb2ef673f75f39d81b4baef95463d6bf",
+          "excerpt": "Zelensky earlier branded one of the bus strikes - which killed 20 people and injured 11 more - \"absolutely insane, savage\".",
+          "sentence_hash": "54dce16926da64e98b4b6d4e22bb7978aaefe34da6888601a2321fe79b4b3bc5",
+          "anchors": [
+            "us",
+            "20 people"
+          ]
+        }
+      ],
+      "entities": [
+        "published\nboth ukraine",
+        "volodymyr zelensky",
+        "president vladimir putin",
+        "zaporizhzhia",
+        "kyiv",
+        "russian",
+        "still",
+        "trump",
+        "yuri ushakov",
+        "moments",
+        "january",
+        "putin",
+        "us",
+        "ukrainians",
+        "russia",
+        "kremlin",
+        "orthodox christmas",
+        "american",
+        "christmas",
+        "december",
+        "ukraine",
+        "truth social",
+        "the orthodox church",
+        "zelensky",
+        "president donald trump",
+        "new year"
+      ],
+      "numbers": [
+        "20 people",
+        "29 people"
+      ],
+      "dates": [
+        "January 2"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 29
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_4cc7672c801f76337d7e089f",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "publisher": "The Verge",
+      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major [&#8230;]",
+      "category": "科技",
+      "published_at": "2026-12-11T19:00:00+00:00",
+      "why_relevant": "旗舰模型原生音视频，行业风向标",
+      "relevance_score": 9.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "OpenAI says GPT-6.3 Astra now natively understands video and audio OpenAI’s latest flagship AI model processes audio and video together instead of as still images and text transcripts to have more information about what is happening.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.239962+08:00",
+          "content_sha256": "9d5d5c264aa268f8603b75ec99210d89cedd8ec579ab43e05f589a12a49dde1c",
+          "excerpt": "OpenAI says GPT-6.3 Astra now natively understands video and audio OpenAI’s latest flagship AI model processes audio and video together instead of as still images and text transcripts to have more information about what is happening.",
+          "sentence_hash": "4ef7e39d7449c3b2bb905cd382dff330ee4c14c996049ac3138e3cb02321524d",
+          "anchors": [
+            "now"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The result is major gains in performance for creative tasks, giving it the ability to detect changes in a speaker’s tone of voice while better understanding how sounds align with action.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.240005+08:00",
+          "content_sha256": "9d5d5c264aa268f8603b75ec99210d89cedd8ec579ab43e05f589a12a49dde1c",
+          "excerpt": "The result is major gains in performance for creative tasks, giving it the ability to detect changes in a speaker’s tone of voice while better understanding how sounds align with action.",
+          "sentence_hash": "2b1f414e38553a1edee179117e0059b1567f3424fd9809125733070567418d8b",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "“That makes video faster and less expensive to analyze,” Mia Glaese, OpenAI’s vice president of research, said during a press briefing.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.240045+08:00",
+          "content_sha256": "9d5d5c264aa268f8603b75ec99210d89cedd8ec579ab43e05f589a12a49dde1c",
+          "excerpt": "“That makes video faster and less expensive to analyze,” Mia Glaese, OpenAI’s vice president of research, said during a press briefing.",
+          "sentence_hash": "06ee9d1aad1f658a1b46087accd13877d8059a27e2f2219a534e1773216724a7",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "The model’s improvements in performance and efficiency extend across coding, 3D modeling, and engineering, as well, with OpenAI saying GPT-6.3 Astra outperforms Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1, a benchmark that measures agentic performance across multi-st",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.240131+08:00",
+          "content_sha256": "9d5d5c264aa268f8603b75ec99210d89cedd8ec579ab43e05f589a12a49dde1c",
+          "excerpt": "The model’s improvements in performance and efficiency extend across coding, 3D modeling, and engineering, as well, with OpenAI saying GPT-6.3 Astra outperforms Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1, a benchmark that measures agentic performance across multi-st",
+          "sentence_hash": "827c3e240818ef2a6d9790a5af6a74d901d3be61fa6da3bf05e34d3e9aa06e0e",
+          "anchors": [
+            "bench"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "“It lets the model work independently on complex tasks for extended periods of time, often over 24 hours when needed,” OpenAI technical staff member Thibault Sottiaux said.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.240175+08:00",
+          "content_sha256": "9d5d5c264aa268f8603b75ec99210d89cedd8ec579ab43e05f589a12a49dde1c",
+          "excerpt": "“It lets the model work independently on complex tasks for extended periods of time, often over 24 hours when needed,” OpenAI technical staff member Thibault Sottiaux said.",
+          "sentence_hash": "98df8fa59fa08ff468cd38adacdb7001cf1ad5ce3032a8c47952d1eeea910492",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "OpenAI and Anthropic said their unreleased models found weaknesses in cryptography, and are backing a push to post-quantum standards.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.240207+08:00",
+          "content_sha256": "9d5d5c264aa268f8603b75ec99210d89cedd8ec579ab43e05f589a12a49dde1c",
+          "excerpt": "OpenAI and Anthropic said their unreleased models found weaknesses in cryptography, and are backing a push to post-quantum standards.",
+          "sentence_hash": "c2bd67875bd6f318f21177eb787f1e85285d67101b3d846d5eb9a41ff44852f0",
+          "anchors": [
+            "ai"
+          ]
+        }
+      ],
+      "entities": [
+        "codex",
+        "api",
+        "meanwhile",
+        "there",
+        "claude fable",
+        "anthropic",
+        "ai",
+        "now",
+        "astra",
+        "open",
+        "gpt",
+        "mia glaese",
+        "similar",
+        "gemini",
+        "bench",
+        "thibault sottiaux",
+        "responses",
+        "neon",
+        "terminal"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 19
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_372e9c2033201977004db3d4",
+      "title": "How Congress is overplaying Washington’s hand in US-China tech war",
+      "url": "https://www.scmp.com/opinion/world-opinion/article/3377621/how-congress-overplaying-washingtons-hand-us-china-tech-war",
+      "publisher": "SCMP",
+      "summary": "The Group of 20 summit in Miami early next week is sandwiched between Capitol Hill hearings that have implications for US-China relations, with Nvidia CEO Jensen Huang testifying yet again this week and Commerce Secretary Howard Lutnick due to face questioning later next week.\nEven though Huang was reinstated in his job, he is still being dragged over the congressional coals for the extent to which his company’s advanced artificial intelligence (AI) technology found its way into Chinese hands...",
+      "category": "国际",
+      "published_at": "2026-12-11T21:30:06+00:00",
+      "why_relevant": "国会听证叠加G20，中美科技战主线",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "How Congress is overplaying Washington’s hand in US-China tech war Ahead of the G20, a bipartisan rush to pass strict chip curbs in the wake of the Nvidia scandal risks boxing in the Trump administration and alienating key allies Even though Huang was reinstated in his job, he is",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.241194+08:00",
+          "content_sha256": "572097f672f69a60bfa869f5240cd9669dd59a081ccd1c17d77a4ff6e634fc11",
+          "excerpt": "How Congress is overplaying Washington’s hand in US-China tech war Ahead of the G20, a bipartisan rush to pass strict chip curbs in the wake of the Nvidia scandal risks boxing in the Trump administration and alienating key allies Even though Huang was reinstated in his job, he is",
+          "sentence_hash": "44230328afd10b7ea3d212c0a75ecc9dfa155aac9afa7920c1906bcf83fdb28d",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Lutnick’s fate is in the balance, as the Commerce Department comes under scrutiny for failing to curb Nvidia chip flows to China.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.241227+08:00",
+          "content_sha256": "572097f672f69a60bfa869f5240cd9669dd59a081ccd1c17d77a4ff6e634fc11",
+          "excerpt": "Lutnick’s fate is in the balance, as the Commerce Department comes under scrutiny for failing to curb Nvidia chip flows to China.",
+          "sentence_hash": "b9dde85836422b63fd857289623acfda695311ec8011c338139dffc6d7b78122",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "The national security furore over critical technology will surely constrain US President Donald Trump’s ability to make deals with China at the G20.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.241255+08:00",
+          "content_sha256": "572097f672f69a60bfa869f5240cd9669dd59a081ccd1c17d77a4ff6e634fc11",
+          "excerpt": "The national security furore over critical technology will surely constrain US President Donald Trump’s ability to make deals with China at the G20.",
+          "sentence_hash": "6753bebefcb5860e0271cd24d2869e1377866c6aaf55257895c5ecf5715b782b",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "In other words, even though the summit is being held at the Trump National Doral golf resort, he is not going to have home advantage.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.241279+08:00",
+          "content_sha256": "572097f672f69a60bfa869f5240cd9669dd59a081ccd1c17d77a4ff6e634fc11",
+          "excerpt": "In other words, even though the summit is being held at the Trump National Doral golf resort, he is not going to have home advantage.",
+          "sentence_hash": "b619656e13250f84fcc34f1c24ef867effc0629030a462ce4c56a6e23ce191b1",
+          "anchors": [
+            "even"
+          ]
+        }
+      ],
+      "entities": [
+        "lutnick",
+        "nvidia",
+        "washington",
+        "ahead",
+        "huang",
+        "china",
+        "trump national doral",
+        "us",
+        "even",
+        "chinese",
+        "commerce department",
+        "how congress",
+        "ai",
+        "president donald trump",
+        "trump"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 4,
+        "anchor_count": 15
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_7f61f6274662d33a3e0ed524",
+      "title": "Why a US-led push against China’s trade machine is unlikely at the G20",
+      "url": "https://www.scmp.com/economy/global-economy/article/3377753/why-us-led-push-against-chinas-trade-machine-unlikely-g20",
+      "publisher": "SCMP",
+      "summary": "G20 leaders are preparing to gather in Miami for a summit that will test how well the world’s major powers can manage their differences over trade and technology. In the first of a four-part series, Ji Siqi examines why Washington and Beijing might prioritise stability, despite their long-standing tensions.\nAs President Xi Jinping heads to the United States for the second time this year for the annual G20 summit, the palm trees and ocean breezes of Miami, Florida await him.\nTalks with US...",
+      "category": "国际",
+      "published_at": "2026-12-11T22:00:15+00:00",
+      "why_relevant": "G20对华贸易施压前景分析",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "In FocusWhy a US-led push against China’s trade machine is unlikely at the G20 Any attempt to rally allies against Beijing could harm bilateral negotiations, though the EU may prove a wild card, analysts say G20 leaders are preparing to gather in Miami for a summit that will test",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.242341+08:00",
+          "content_sha256": "1e355ea10f3327e6e54bc1e7f7b63a7b1f37abfedb59fb3bd90f2eb816bcdf11",
+          "excerpt": "In FocusWhy a US-led push against China’s trade machine is unlikely at the G20 Any attempt to rally allies against Beijing could harm bilateral negotiations, though the EU may prove a wild card, analysts say G20 leaders are preparing to gather in Miami for a summit that will test",
+          "sentence_hash": "8e938c380592c366271ac67bdd362644bfefecab9e580beeaaa01d47f79cb42c",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Talks with US President Donald Trump are also in the offing, though the tenor of those discussions remains uncertain as Washington has sent out mixed signals in the run-up to the high-profile meeting, intended to address some of the biggest issues facing bilateral ties.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.242392+08:00",
+          "content_sha256": "1e355ea10f3327e6e54bc1e7f7b63a7b1f37abfedb59fb3bd90f2eb816bcdf11",
+          "excerpt": "Talks with US President Donald Trump are also in the offing, though the tenor of those discussions remains uncertain as Washington has sent out mixed signals in the run-up to the high-profile meeting, intended to address some of the biggest issues facing bilateral ties.",
+          "sentence_hash": "65f160056fbbbf2b1bb91e084d0cdd12fad4fa95efcdde957f6287047495d48c",
           "anchors": [
             "us"
           ]
         }
       ],
       "entities": [
-        "group",
-        "president donald trump",
-        "one",
-        "xi jinping",
-        "min",
-        "china",
-        "but",
-        "however",
-        "advertisement\nexclusive",
-        "miami",
+        "as president xi jinping",
+        "eu",
         "beijing",
-        "chinese",
-        "mou",
-        "listen\nnayan sethin miami\nwashington",
-        "us"
+        "in focus",
+        "washington",
+        "miami",
+        "any",
+        "talks",
+        "china",
+        "us",
+        "ji siqi",
+        "florida",
+        "united states",
+        "president donald trump"
       ],
       "numbers": [],
       "dates": [],
@@ -120,38 +439,462 @@
         "has_fulltext": true,
         "has_multiple_sources": true,
         "fact_count": 2,
-        "anchor_count": 15
+        "anchor_count": 14
       },
       "evidence_complete": true
     },
     {
-      "article_id": "a1_75bec526bb363f4f2cab23ad",
-      "title": "Israel’s Gadi Eisenkot ousts Netanyahu, takes power with fragile new government",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3377653/israels-gadi-eisenkot-ousts-netanyahu-takes-power-fragile-new-government",
-      "publisher": "SCMP",
-      "summary": "Former Israeli army chief Gadi Eisenkot ousted Benjamin Netanyahu ⁠as prime minister on Thursday, winning parliamentary approval for a fragile minority government that ends the veteran leader’s grip on power but faces daunting challenges at home and abroad.\nEisenkot, 66, won by a 58-50 vote with 11 abstentions in the 120-seat parliament that points to the deep fractures running through Israeli politics and underscores the fragility of his new coalition at a critical moment for a country beset by",
+      "article_id": "a1_54d66f0e0d9d25fdc1932891",
+      "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+      "publisher": "The Guardian",
+      "summary": "Money, reportedly shipped in airplanes, is from Venezuelan oil sales after US took over financial managementThe US government shipped more than half a billion dollars in cash to Venezuela’s central bank from July to September 2026 after taking control of the country’s oil revenues following the capture of President Nicolás Maduro. A person familiar with the operation said the cash was shipped on pallets loaded in airplanes.The Trump administration has taken over the financial management of virtu",
       "category": "国际",
-      "published_at": "2026-12-10T20:43:49+00:00",
-      "why_relevant": "以色列变天，内塔尼亚胡下台",
-      "relevance_score": 8.0,
+      "published_at": "2026-12-11T12:00:06+00:00",
+      "why_relevant": "美向委内瑞拉运送超5亿现金",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "The US government shipped more than half a billion dollars in cash to Venezuela’s central bank from July to September 2026 after taking control of the country’s oil revenues following the capture of President Nicolás Maduro.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.244709+08:00",
+          "content_sha256": "57cce3fbf83959fa02a64759fcfad282d3a2de68cc76450a30d737381f9eee0f",
+          "excerpt": "The US government shipped more than half a billion dollars in cash to Venezuela’s central bank from July to September 2026 after taking control of the country’s oil revenues following the capture of President Nicolás Maduro.",
+          "sentence_hash": "70653d418e70045714e92496e48c8fcee0389d3991f6fa46259e838d8d31bf5e",
+          "anchors": [
+            "September 20"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Earlier this year, 12 House Democrats warned oil companies that “the Trump Administration has not provided Congress or the American public with a full explanation of the legal authority it claims under US or international law to exert control over Venezuelan state property”.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.244783+08:00",
+          "content_sha256": "57cce3fbf83959fa02a64759fcfad282d3a2de68cc76450a30d737381f9eee0f",
+          "excerpt": "Earlier this year, 12 House Democrats warned oil companies that “the Trump Administration has not provided Congress or the American public with a full explanation of the legal authority it claims under US or international law to exert control over Venezuelan state property”.",
+          "sentence_hash": "b7648f6342d7b884aa89b33198a03f41ccb439b21b8ebe1825e2805799233b7d",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "The money shipped to Caracas came from those oil sales, which are kept in an account called the US Treasury Venezuela Custody Account.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.244811+08:00",
+          "content_sha256": "57cce3fbf83959fa02a64759fcfad282d3a2de68cc76450a30d737381f9eee0f",
+          "excerpt": "The money shipped to Caracas came from those oil sales, which are kept in an account called the US Treasury Venezuela Custody Account.",
+          "sentence_hash": "5f4537d6d80cdb1127a068ebe7c2558ef49193f3692fbd66f8150be8f74a951f",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "There has been little public attention paid to the cash deliveries to Venezuela, just a fraction of the $12bn collected by the US.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.244837+08:00",
+          "content_sha256": "57cce3fbf83959fa02a64759fcfad282d3a2de68cc76450a30d737381f9eee0f",
+          "excerpt": "There has been little public attention paid to the cash deliveries to Venezuela, just a fraction of the $12bn collected by the US.",
+          "sentence_hash": "8ae73732bf43027f5404e120067107e558b6e191257e2727efc7e4aab0e92719",
+          "anchors": [
+            "us",
+            "$12"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "But former US officials who investigated cash shipments to Iraq and Afghanistan say currency is impossible to track after it has been disbursed to bank customers.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.244886+08:00",
+          "content_sha256": "57cce3fbf83959fa02a64759fcfad282d3a2de68cc76450a30d737381f9eee0f",
+          "excerpt": "But former US officials who investigated cash shipments to Iraq and Afghanistan say currency is impossible to track after it has been disbursed to bank customers.",
+          "sentence_hash": "6abfd633bb990647ee14651ee14d1b02d4d819d97fe5252f3d07a8a211f5cf75",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "John Sopko, the former special inspector general for Afghanistan reconstruction, said once the currency was distributed by Venezuelan banks, he was skeptical the US government could actually confirm customer details.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.244927+08:00",
+          "content_sha256": "57cce3fbf83959fa02a64759fcfad282d3a2de68cc76450a30d737381f9eee0f",
+          "excerpt": "John Sopko, the former special inspector general for Afghanistan reconstruction, said once the currency was distributed by Venezuelan banks, he was skeptical the US government could actually confirm customer details.",
+          "sentence_hash": "0899cea68e83073bc2febf1c59a9b7c9ee02ab8eff202bd8c6765cc713c1f16a",
+          "anchors": [
+            "us",
+            "but"
+          ]
+        }
+      ],
+      "entities": [
+        "congress",
+        "you",
+        "earlier",
+        "there",
+        "guardian",
+        "president nicol",
+        "john sopko",
+        "january",
+        "unlike iraq",
+        "venezuela",
+        "the trump",
+        "us",
+        "afghanistan",
+        "most",
+        "banco central de venezuela",
+        "trump administration",
+        "april",
+        "treasury venezuela custody account",
+        "september",
+        "american",
+        "maduro",
+        "house democrats",
+        "iraq",
+        "caracas",
+        "july",
+        "venezuelan",
+        "but",
+        "trump"
+      ],
+      "numbers": [
+        "$12"
+      ],
+      "dates": [
+        "September 20"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 30
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_a7dba10ff164a6b65e84f9a6",
+      "title": "In potential boon for AI firms, funding bill would give Trump control over US Copyright Office",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUjFyaTR1aE51WjMzc2lvVU5FUGt5dmRadTVsSVMxM2RLeDk3d1NLTUtqY3BoblNmLW4yQ3VVckZtUFJzdkpDYWlQeGJkaEFkWEVwVVNkSHlVWHJkSHJKb0hmeHlfTGI2Q2RERkVTVUlUSXpTUnJrMk9vZkRfZjM3alAxLWUtSmhaRFNzYk1ZSGlfU2V5Z1VEdEYxLU9OM042aGZ1b3k5dmZkMnZ3WnJOVTY4eEFyY1ltdGhtYXNHTWlsUGdiYWJWdEpucmc?oc=5",
+      "publisher": "Reuters",
+      "summary": "In potential boon for AI firms, funding bill would give Trump control over US Copyright Office&nbsp;&nbsp;Reuters",
+      "category": "国际",
+      "published_at": "2026-12-11T22:09:29+00:00",
+      "why_relevant": "版权局归属牵动AI版权格局",
+      "relevance_score": 7.0,
       "confirmed_facts": [],
       "entities": [
-        "former israeli",
-        "west bank",
-        "netanyahu",
-        "iran",
-        "israel",
-        "united states",
-        "thursday",
-        "lebanon",
-        "western",
-        "israeli",
-        "gaza",
-        "benjamin netanyahu",
-        "eisenkot",
-        "gadi eisenkot"
+        "us",
+        "copyright office",
+        "reuters",
+        "ai",
+        "trump"
       ],
       "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "正文未抓到",
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": false,
+        "has_multiple_sources": true,
+        "fact_count": 0,
+        "anchor_count": 5
+      },
+      "evidence_complete": false
+    },
+    {
+      "article_id": "a1_8631cb0d3db1a8ffd3174c0b",
+      "title": "datasette-llama-server 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+      "publisher": "Simon Willison",
+      "summary": "Release: datasette-llama-server 0.1a0\n        The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well.\nThe server also provides HTTP API endpoints for loading new models and checking on the server status... which enabled this new Datasette plugin.\nInstall datasette-llama-server and Datasette gains a new page for managing a llama-server",
+      "category": "科技",
+      "published_at": "2026-12-09T22:49:53+00:00",
+      "why_relevant": "llama.cpp本地推理服务实用发布",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "9th December 2026 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.246368+08:00",
+          "content_sha256": "d9940fff016745c2e55b9b8196a2526f7990c4f67a24fda0769a8369121ead06",
+          "excerpt": "9th December 2026 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well.",
+          "sentence_hash": "387c720d17b50bb47dc24db4c21a77e18043d69db665c35d2dd918e76fb61f84",
+          "anchors": [
+            "December 20",
+            "at"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The server also provides HTTP API endpoints for loading new models and checking on the server status...",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.246397+08:00",
+          "content_sha256": "d9940fff016745c2e55b9b8196a2526f7990c4f67a24fda0769a8369121ead06",
+          "excerpt": "The server also provides HTTP API endpoints for loading new models and checking on the server status...",
+          "sentence_hash": "cb44c19291a02e361b8f12c1664e0ddd6f17aa44779d8ecb0d1589f5662a4efc",
+          "anchors": [
+            "at"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "which enabled this new Datasette plugin.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.246413+08:00",
+          "content_sha256": "d9940fff016745c2e55b9b8196a2526f7990c4f67a24fda0769a8369121ead06",
+          "excerpt": "which enabled this new Datasette plugin.",
+          "sentence_hash": "7e4ed77e94aefc08abf73377813373a0653f497554cda8fc7087ea1c8d87b47d",
+          "anchors": [
+            "at"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Install datasette-llama-server and Datasette gains a new page for managing a llama-server subprocess, including selecting which models are loading and even installing new ones from Hugging Face: There's a full demo of the plugin in the latest Datasette Advent calendar video.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.246449+08:00",
+          "content_sha256": "d9940fff016745c2e55b9b8196a2526f7990c4f67a24fda0769a8369121ead06",
+          "excerpt": "Install datasette-llama-server and Datasette gains a new page for managing a llama-server subprocess, including selecting which models are loading and even installing new ones from Hugging Face: There's a full demo of the plugin in the latest Datasette Advent calendar video.",
+          "sentence_hash": "c4c409a9a1893befa71718f4633cc55085779c89b7e63b8f91dd0ba74da6f656",
+          "anchors": [
+            "datasette",
+            "install",
+            "ai",
+            "at"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Recent articles - dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026 - A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026 - Lenny's Podcast: Coding is solved—now what do we do?",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.246491+08:00",
+          "content_sha256": "d9940fff016745c2e55b9b8196a2526f7990c4f67a24fda0769a8369121ead06",
+          "excerpt": "Recent articles - dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026 - A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026 - Lenny's Podcast: Coding is solved—now what do we do?",
+          "sentence_hash": "387e15db0c21c6f43225892bb99bdbfde9ba5d48fba496abe00620f68ee0f46d",
+          "anchors": [
+            "December 20",
+            "script",
+            "at"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "- 29th November 2026 - Code-driven AI illustrations are more useful than images from dedicated image models - 28th November 2026",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.246520+08:00",
+          "content_sha256": "d9940fff016745c2e55b9b8196a2526f7990c4f67a24fda0769a8369121ead06",
+          "excerpt": "- 29th November 2026 - Code-driven AI illustrations are more useful than images from dedicated image models - 28th November 2026",
+          "sentence_hash": "aaec25e228c78da983f81cd1a7586e8fd35a201549cabaf1dd9704b98382d8eb",
+          "anchors": [
+            "November 20",
+            "at"
+          ]
+        }
+      ],
+      "entities": [
+        "hugging face",
+        "http",
+        "install",
+        "api",
+        "there",
+        "datasette",
+        "bluesky",
+        "cohere transcribe",
+        "gguf",
+        "ai",
+        "code",
+        "lenny",
+        "coding",
+        "november",
+        "ui",
+        "podcast",
+        "script",
+        "open",
+        "datasette advent",
+        "java",
+        "december",
+        "at",
+        "protocol",
+        "recent",
+        "lite"
+      ],
+      "numbers": [],
+      "dates": [
+        "December 20",
+        "November 20"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 27
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_7ba35c35e22700556cf21404",
+      "title": "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week",
+      "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
+      "publisher": "CNBC",
+      "summary": "The Nasdaq Composite rose on Friday as investors clawed back some losses following a sell-off in the previous session.",
+      "category": "财经",
+      "published_at": "2026-12-11T21:20:43+00:00",
+      "why_relevant": "纳指反弹，全周仍然收跌",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "The tech-heavy index was up 1.09% to end at 23,587.96, while the S&P 500 added 0.28% to end at 7,066.17.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.249261+08:00",
+          "content_sha256": "aeca5a43c48b5895aba60ff5619e63512a18e7fd52e201e801a2c48e4cecb50a",
+          "excerpt": "The tech-heavy index was up 1.09% to end at 23,587.96, while the S&P 500 added 0.28% to end at 7,066.17.",
+          "sentence_hash": "f254f541667696e3f3539b9b2d34839e73ccdef38b21917d14073af5e72e4c71",
+          "anchors": [
+            "0.28%",
+            "1.09%"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The Dow Jones Industrial Average shed 154.71 points, or 0.31%, to close at 48,993.88.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.249295+08:00",
+          "content_sha256": "aeca5a43c48b5895aba60ff5619e63512a18e7fd52e201e801a2c48e4cecb50a",
+          "excerpt": "The Dow Jones Industrial Average shed 154.71 points, or 0.31%, to close at 48,993.88.",
+          "sentence_hash": "4a420f6eb53e52f76b1fcbd2fc740d0e70114af633fd3e4d5f112c61f1ec5045",
+          "anchors": [
+            "1%",
+            "0.31%"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Chipmaker Micron Technology gained 6%, while \"Magnificent Seven\" members Meta Platforms and Amazon advanced nearly 6% and 1%, respectively.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.249332+08:00",
+          "content_sha256": "aeca5a43c48b5895aba60ff5619e63512a18e7fd52e201e801a2c48e4cecb50a",
+          "excerpt": "Chipmaker Micron Technology gained 6%, while \"Magnificent Seven\" members Meta Platforms and Amazon advanced nearly 6% and 1%, respectively.",
+          "sentence_hash": "0c301b52cf855e708cc54c5624ed5a43731a3992b3eca5e6697b59eaf0e68e60",
+          "anchors": [
+            "1%",
+            "ai",
+            "6%",
+            "even"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Shares of AI company Anthropic increased 4%.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.249351+08:00",
+          "content_sha256": "aeca5a43c48b5895aba60ff5619e63512a18e7fd52e201e801a2c48e4cecb50a",
+          "excerpt": "Shares of AI company Anthropic increased 4%.",
+          "sentence_hash": "a9e05ee8f34cf6ff82d8e3994961a07a0a918a8b12c0af6a937a19a00d9552d6",
+          "anchors": [
+            "4%"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "That's a reversal from Thursday, when the major U.S.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.249371+08:00",
+          "content_sha256": "aeca5a43c48b5895aba60ff5619e63512a18e7fd52e201e801a2c48e4cecb50a",
+          "excerpt": "That's a reversal from Thursday, when the major U.S.",
+          "sentence_hash": "3eea265f292c5dea080faa7a7e1853836ce246cda2bbde59d2c8362a5d5d65c2",
+          "anchors": [
+            "major"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The market also suffered as November's consumer price index report showed that inflation remained stubborn, with the headline reading up 3.7% on an annual rate.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.249422+08:00",
+          "content_sha256": "aeca5a43c48b5895aba60ff5619e63512a18e7fd52e201e801a2c48e4cecb50a",
+          "excerpt": "The market also suffered as November's consumer price index report showed that inflation remained stubborn, with the headline reading up 3.7% on an annual rate.",
+          "sentence_hash": "62569b8403db7f496ed1f11a9eaf45f539143cd6f931d01aefd6dddbb2ffd8a4",
+          "anchors": [
+            "3.7%",
+            "ai"
+          ]
+        }
+      ],
+      "entities": [
+        "shares",
+        "amazon",
+        "strike",
+        "hours ago\ninvestors",
+        "chipmaker micron technology",
+        "the amplify cybersecurity",
+        "anthropic",
+        "even",
+        "federal reserve",
+        "pointing",
+        "ai",
+        "global",
+        "november",
+        "both",
+        "sean conlon",
+        "the nasdaq",
+        "thursday",
+        "oil",
+        "key",
+        "getty images\nthe nasdaq composite",
+        "friday",
+        "savvy wealth",
+        "nvidia",
+        "etf",
+        "traders",
+        "meta platforms",
+        "january",
+        "hours ago\nnasdaq",
+        "cybersecurity",
+        "anshul sharma",
+        "hack",
+        "the dow jones industrial average",
+        "dec",
+        "magnificent seven",
+        "the first trust nasdaq cybersecurity",
+        "new york city",
+        "dow",
+        "spencer platt",
+        "new york stock exchange",
+        "the nasdaq composite",
+        "cibr",
+        "palo alto networks",
+        "markets",
+        "major",
+        "bug",
+        "nscale",
+        "mobil",
+        "exxon",
+        "chevron",
+        "crowd"
+      ],
+      "numbers": [
+        "6%",
+        "16%",
+        "4%",
+        "3.7%",
+        "35%",
+        "0.31%",
+        "0.28%",
+        "18%",
+        "10%",
+        "3%",
+        "2%",
+        "1%",
+        "1.09%"
+      ],
       "dates": [],
       "unknowns": [
         "缺少明确时间"
@@ -159,301 +902,597 @@
       "coverage": {
         "has_fulltext": true,
         "has_multiple_sources": true,
-        "fact_count": 0,
-        "anchor_count": 14
-      },
-      "evidence_complete": false
-    },
-    {
-      "article_id": "a1_971790274c4be07fcd47c451",
-      "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
-      "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
-      "publisher": "Hacker News",
-      "summary": "Article URL: https://maccus.fr/en/deepseek-ipo-250-billion/\nComments URL: https://news.ycombinator.com/item?id=50842707\nPoints: 322\n# Comments: 190",
-      "category": "科技",
-      "published_at": "2026-12-10T19:11:45+00:00",
-      "why_relevant": "DeepSeek拟2500亿美元估值沪IPO",
-      "relevance_score": 8.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "On December 10, 2026, at 09:11 UTC, Reuters published an exclusive about DeepSeek, the Hangzhou-based Chinese AI company whose R1 model shook global markets in January 2025.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-11T07:31:48.864339+08:00",
-          "content_sha256": "8b0ea99542e2da46cfaf8c1f271e9d1c02babdf655ecee18885924a493318aaf",
-          "excerpt": "On December 10, 2026, at 09:11 UTC, Reuters published an exclusive about DeepSeek, the Hangzhou-based Chinese AI company whose R1 model shook global markets in January 2025.",
-          "sentence_hash": "8891418401942ac79157ab0ee0dd6b48b99b9ffce3694f8ddd188c8440863646",
-          "anchors": [
-            "market",
-            "December 10",
-            "January 20"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "Two people with knowledge of the matter told the news agency that DeepSeek is seeking a valuation of around $250 billion in an initial public offering (IPO), its first sale of shares on a stock exchange.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-11T07:31:48.864373+08:00",
-          "content_sha256": "8b0ea99542e2da46cfaf8c1f271e9d1c02babdf655ecee18885924a493318aaf",
-          "excerpt": "Two people with knowledge of the matter told the news agency that DeepSeek is seeking a valuation of around $250 billion in an initial public offering (IPO), its first sale of shares on a stock exchange.",
-          "sentence_hash": "3becdaa20aa842c3f302b2c315ee6e0e7001520432153bbe0c4831a70deb37a5",
-          "anchors": [
-            "$250 billion",
-            "250 billion",
-            "seek"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "The same two people said the company aims to file its listing application in Shanghai by February 6, 2027, and to start trading around mid-2027.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-11T07:31:48.864395+08:00",
-          "content_sha256": "8b0ea99542e2da46cfaf8c1f271e9d1c02babdf655ecee18885924a493318aaf",
-          "excerpt": "The same two people said the company aims to file its listing application in Shanghai by February 6, 2027, and to start trading around mid-2027.",
-          "sentence_hash": "eb7716629e8a8f83adf4acb40748a3b8836bd5401bbfb1ec3a367ef0c458b1a2",
-          "anchors": [
-            "ai",
-            "February 6",
-            "two",
-            "star"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "The plan the two people describe The people told Reuters that DeepSeek has discussed the valuation target internally in recent days.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-11T07:31:48.864428+08:00",
-          "content_sha256": "8b0ea99542e2da46cfaf8c1f271e9d1c02babdf655ecee18885924a493318aaf",
-          "excerpt": "The plan the two people describe The people told Reuters that DeepSeek has discussed the valuation target internally in recent days.",
-          "sentence_hash": "5e9035ac995effb41783a0d3a8612f2c760e8ff26fa664338c4d22be9d9dcab3",
-          "anchors": [
-            "two"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "This one is a target: as of December 10, no share price had been set and no IPO document filed.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-11T07:31:48.864453+08:00",
-          "content_sha256": "8b0ea99542e2da46cfaf8c1f271e9d1c02babdf655ecee18885924a493318aaf",
-          "excerpt": "This one is a target: as of December 10, no share price had been set and no IPO document filed.",
-          "sentence_hash": "10696b874818b2d0a1f24250f86fa3501301d2962d8ad1853e6527a899932bfc",
-          "anchors": [
-            "December 10"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "The February 6 date the people gave coincides with the start of the Lunar New Year, China’s biggest annual holiday.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-11T07:31:48.864477+08:00",
-          "content_sha256": "8b0ea99542e2da46cfaf8c1f271e9d1c02babdf655ecee18885924a493318aaf",
-          "excerpt": "The February 6 date the people gave coincides with the start of the Lunar New Year, China’s biggest annual holiday.",
-          "sentence_hash": "a2baf1d3b85cdc5f5711548c68151939157da906ead4d3702ae5e191769db2ec",
-          "anchors": [
-            "star",
-            "February 6"
-          ]
-        }
-      ],
-      "entities": [
-        "ai",
-        "anthropic",
-        "hangzhou",
-        "the february",
-        "on december",
-        "shanghai stock exchange",
-        "reuters",
-        "deep",
-        "seek",
-        "january",
-        "chinese",
-        "lunar new year",
-        "nasdaq",
-        "american",
-        "they",
-        "star",
-        "new york",
-        "in june",
-        "according",
-        "hong kong",
-        "july",
-        "market",
-        "china",
-        "shanghai",
-        "ipo",
-        "december",
-        "october",
-        "two",
-        "june",
-        "february",
-        "utc"
-      ],
-      "numbers": [
-        "600 billion",
-        "$52 billion",
-        "$7.4 billion",
-        "250 billion",
-        "7.4 billion",
-        "$250 billion",
-        "$90 billion",
-        "90 billion",
-        "52 billion",
-        "100 billion",
-        "350.88 billion"
-      ],
-      "dates": [
-        "February 6",
-        "December 10",
-        "October 20",
-        "January 20"
-      ],
-      "unknowns": [],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": false,
         "fact_count": 6,
-        "anchor_count": 46
+        "anchor_count": 63
       },
       "evidence_complete": true
     },
     {
-      "article_id": "a1_1ab2cdb19a6f8817628e3e6b",
-      "title": "Garry’s Mod Successor s&box Ditches Valve’s Source 2 Renderer, Delivers Over 3x Higher FPS Without Sacrificing Visual Quality",
-      "url": "https://wccftech.com/garrys-mod-successor-sbox-ditches-valves-source-2-renderer-delivers-over-3x-higher-fps-without-sacrificing-visual-quality/",
-      "publisher": "Wccftech",
-      "summary": "\"We finally fixed our shitty performance.\" That's how Facepunch Studios, the developers behind the immensely popular Garry's Mod and Rust, announced the arrival of an entirely new rendering backend for s&#38;box, dubbed Borealis. The open-source, GPU-driven Vulkan renderer replaces Valve's Source 2 renderer altogether, with some of the developer's own benchmarks demonstrating staggering performance gains of over 3x without compromising visual fidelity. Originally launched on Steam on April 28, 2",
-      "category": "科技",
-      "published_at": "2026-12-10T16:37:23+00:00",
-      "why_relevant": "s&box弃Source 2新渲染，帧率翻三倍",
-      "relevance_score": 8.0,
+      "article_id": "a1_30c507199d2e7b86d3d7bbdf",
+      "title": "More inflation data, AI earnings next week as hopes of a year-end rally dim",
+      "url": "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html",
+      "publisher": "CNBC",
+      "summary": "Anything next week that revives some optimism could do much to lift the stock market, after this week's brutal sell-off.",
+      "category": "财经",
+      "published_at": "2026-12-11T20:26:08+00:00",
+      "why_relevant": "下周通胀数据与AI财报前瞻",
+      "relevance_score": 7.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "The open-source, GPU-driven Vulkan renderer replaces Valve's Source 2 renderer altogether, with some of the developer's own benchmarks demonstrating staggering performance gains of over 3x without compromising visual fidelity.",
+          "text": "There's still some inflation data and key artificial intelligence earnings that can shape the near-term direction for the stock market, though traders are losing hope for a year-end rally.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-11T07:31:48.866297+08:00",
-          "content_sha256": "9bbc2dcd292dda5eed1ebd7d7f89c7597582a4f024f6274abd067aa72da0d59d",
-          "excerpt": "The open-source, GPU-driven Vulkan renderer replaces Valve's Source 2 renderer altogether, with some of the developer's own benchmarks demonstrating staggering performance gains of over 3x without compromising visual fidelity.",
-          "sentence_hash": "348af1dfcb4ab82bd156430300fe724d9d54b911cf1975a3bfd5f22c87f9fb94",
+          "captured_at": "2026-12-12T07:32:00.251783+08:00",
+          "content_sha256": "29683493d85809e6140f3b8686ea40f9a241fc69a7652fe4edf81bb75a68984c",
+          "excerpt": "There's still some inflation data and key artificial intelligence earnings that can shape the near-term direction for the stock market, though traders are losing hope for a year-end rally.",
+          "sentence_hash": "142c0c1aff8e6d56b44883e4bbe17642ed766a8209fd3065b81719a1f3a579d6",
           "anchors": [
-            "source",
-            "with"
+            "nt",
+            "still"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "Originally launched on Steam on April 28, 2026, s&box is the spiritual successor to Garry's Mod, allowing players to create, share, monetize, and enjoy a seemingly endless variety of community-made games.",
+          "text": "It's expected to show pricing pressures stayed flat last month, following a 0.3% increase in the prior report, according to FactSet consensus estimates.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-11T07:31:48.866330+08:00",
-          "content_sha256": "9bbc2dcd292dda5eed1ebd7d7f89c7597582a4f024f6274abd067aa72da0d59d",
-          "excerpt": "Originally launched on Steam on April 28, 2026, s&box is the spiritual successor to Garry's Mod, allowing players to create, share, monetize, and enjoy a seemingly endless variety of community-made games.",
-          "sentence_hash": "ae9569b0ab850ba5c6a6d1d12b44561c8609800a329f960882d0c46bb89873fb",
+          "captured_at": "2026-12-12T07:32:00.251828+08:00",
+          "content_sha256": "29683493d85809e6140f3b8686ea40f9a241fc69a7652fe4edf81bb75a68984c",
+          "excerpt": "It's expected to show pricing pressures stayed flat last month, following a 0.3% increase in the prior report, according to FactSet consensus estimates.",
+          "sentence_hash": "76c1f23bc87ec53f60639ccf84170387d86247a4bba3c76ffdd0e358a49b7047",
           "anchors": [
-            "April 28"
+            "0.3%",
+            "nt"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "However, the ambitious platform has historically struggled with performance, something Facepunch is now looking to rectify.",
+          "text": "The previous yearly increase was 6.52%.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-11T07:31:48.866350+08:00",
-          "content_sha256": "9bbc2dcd292dda5eed1ebd7d7f89c7597582a4f024f6274abd067aa72da0d59d",
-          "excerpt": "However, the ambitious platform has historically struggled with performance, something Facepunch is now looking to rectify.",
-          "sentence_hash": "e15962fb3a8afd7d5ed8efbed623f5a9b01488496a18fdc2849b718a8423df44",
+          "captured_at": "2026-12-12T07:32:00.251846+08:00",
+          "content_sha256": "29683493d85809e6140f3b8686ea40f9a241fc69a7652fe4edf81bb75a68984c",
+          "excerpt": "The previous yearly increase was 6.52%.",
+          "sentence_hash": "88298fc6ce37d0bf7861350c79da26344be3fbaee959a5d3631eab12ab94482a",
           "anchors": [
-            "with"
+            "6.52%"
           ]
         },
         {
           "fact_id": "f4",
-          "text": "This isn't necessarily Valve's fault, as the company can optimize its technology around the specific requirements of its own games, whereas s&box must accommodate virtually anything its community throws at it.",
+          "text": "But the bar is high for investors after a hawkish \"dot plot\" out of the Federal Reserve this week raised the stakes for future inflation readings.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-11T07:31:48.866390+08:00",
-          "content_sha256": "9bbc2dcd292dda5eed1ebd7d7f89c7597582a4f024f6274abd067aa72da0d59d",
-          "excerpt": "This isn't necessarily Valve's fault, as the company can optimize its technology around the specific requirements of its own games, whereas s&box must accommodate virtually anything its community throws at it.",
-          "sentence_hash": "05c3580089ce63bb61ccdeaccb358bf2b33dec44fa55e12484304397aa03fc9a",
+          "captured_at": "2026-12-12T07:32:00.251874+08:00",
+          "content_sha256": "29683493d85809e6140f3b8686ea40f9a241fc69a7652fe4edf81bb75a68984c",
+          "excerpt": "But the bar is high for investors after a hawkish \"dot plot\" out of the Federal Reserve this week raised the stakes for future inflation readings.",
+          "sentence_hash": "9071df0ee1693f9fc231941c2f8d62c717d50a340665deb44a109db7cbb115e3",
           "anchors": [
-            "mod"
+            "ai"
           ]
         },
         {
           "fact_id": "f5",
-          "text": "In one particularly impressive demonstration featuring the iconic Construct map, a system equipped with an AMD Ryzen 9 7950X CPU and a Radeon RX 7900 XTX GPU achieved a 3.5x average FPS improvement.",
+          "text": "Fed funds futures were last pricing in two quarter-point hikes in 2027, reflecting what the central bank itself has penciled in.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-11T07:31:48.866432+08:00",
-          "content_sha256": "9bbc2dcd292dda5eed1ebd7d7f89c7597582a4f024f6274abd067aa72da0d59d",
-          "excerpt": "In one particularly impressive demonstration featuring the iconic Construct map, a system equipped with an AMD Ryzen 9 7950X CPU and a Radeon RX 7900 XTX GPU achieved a 3.5x average FPS improvement.",
-          "sentence_hash": "b278570b54c994c6160f57f6f46e2e904ee67a1803cedd2af77c536647fac510",
+          "captured_at": "2026-12-12T07:32:00.251901+08:00",
+          "content_sha256": "29683493d85809e6140f3b8686ea40f9a241fc69a7652fe4edf81bb75a68984c",
+          "excerpt": "Fed funds futures were last pricing in two quarter-point hikes in 2027, reflecting what the central bank itself has penciled in.",
+          "sentence_hash": "7bc2550294eb1c08cac4ca8450ece98c44ec4b40ee39efb5771f72a46e1d6162",
           "anchors": [
-            "with"
+            "nt"
           ]
         },
         {
           "fact_id": "f6",
-          "text": "The instantaneous frame rate jumped from 169 FPS with Source 2 (CPU-bound) to a whopping 673 FPS with Borealis (GPU-bound).",
+          "text": "Any suggestion that the Fed will have to tighten financial conditions even further — as eight of the 18 participants projected this week — is likely to receive a grim response.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-11T07:31:48.866451+08:00",
-          "content_sha256": "9bbc2dcd292dda5eed1ebd7d7f89c7597582a4f024f6274abd067aa72da0d59d",
-          "excerpt": "The instantaneous frame rate jumped from 169 FPS with Source 2 (CPU-bound) to a whopping 673 FPS with Borealis (GPU-bound).",
-          "sentence_hash": "652f591d9651fb08e41a32587291dd0c7bbd36fbe6196aaa97cfe425797a68e7",
+          "captured_at": "2026-12-12T07:32:00.251943+08:00",
+          "content_sha256": "29683493d85809e6140f3b8686ea40f9a241fc69a7652fe4edf81bb75a68984c",
+          "excerpt": "Any suggestion that the Fed will have to tighten financial conditions even further — as eight of the 18 participants projected this week — is likely to receive a grim response.",
+          "sentence_hash": "3831bdc6c83c447d6254029e00d4c9d540c85c2dcb846936dfbeeb03e3c5ec12",
           "anchors": [
-            "with"
+            "nt",
+            "even"
           ]
         }
       ],
       "entities": [
-        "with",
-        "steam deck",
-        "steam",
-        "driven vulkan renderer shifts",
-        "interested",
-        "upscaling",
-        "meanwhile",
-        "borealis",
-        "aurora borealis",
-        "rx",
-        "radeon",
-        "vulkan",
-        "source",
-        "facepunch",
-        "nearly quadrupling",
-        "however",
-        "nvidia",
-        "facepunch studios",
-        "gpu",
-        "amd",
-        "april",
-        "valve",
-        "rust",
-        "intel xe",
-        "originally",
-        "super resolution",
-        "one demonstration\nin",
-        "construct",
-        "garry",
-        "fsr",
-        "ryzen",
-        "code entirely",
-        "going free",
-        "xtx",
-        "after",
-        "bottleneck from",
-        "mod",
-        "facepunch wants",
+        "oracle",
+        "there",
+        "ppi",
+        "wells fargo",
+        "the november",
         "even",
-        "eliminate its reliance",
-        "dlss",
-        "play next week\nbeyond",
-        "fps",
-        "cpu"
+        "federal reserve",
+        "ai",
+        "both",
+        "thursday",
+        "street",
+        "any",
+        "wholesale",
+        "ceo",
+        "nt",
+        "fed",
+        "citi",
+        "but",
+        "dram",
+        "still",
+        "nand",
+        "ken mahoney",
+        "fact",
+        "anything",
+        "micron technology",
+        "set",
+        "meeting",
+        "michael turrin",
+        "this fed",
+        "mahoney asset management",
+        "micron",
+        "monday",
+        "atif malik",
+        "higher",
+        "dow jones industrial average"
       ],
       "numbers": [
-        "42%",
-        "6.5 million"
+        "$709.77 ",
+        "$1,000 ",
+        "0.3%",
+        "$1,300 ",
+        "160%",
+        "6.52%",
+        "$96.76",
+        "60%",
+        "$250 "
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 44
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_e969f08904c39895a64296c3",
+      "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+      "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+      "publisher": "CNBC",
+      "summary": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.",
+      "category": "财经",
+      "published_at": "2026-12-11T22:29:18+00:00",
+      "why_relevant": "英伟达财报延期，危机升级",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "It's been 18 days since President Donald Trump took credit for Jensen Huang's reinstatement as Nvidia's CEO, telling CNBC on Nov.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.253869+08:00",
+          "content_sha256": "b1105444e1e3e06dc6f51e4d5fc62b130e09d44bacded8431cb874e60342d7d1",
+          "excerpt": "It's been 18 days since President Donald Trump took credit for Jensen Huang's reinstatement as Nvidia's CEO, telling CNBC on Nov.",
+          "sentence_hash": "b3dca83aa7f0f7a50542763488c7b41792a545e8cb0e9ee5faa0da31178fa122",
+          "anchors": [
+            "since"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "23, that, \"I've been speaking to the board directly and indirectly, and I felt very strongly about it.\" That narrative now faces intensifying scrutiny in Washington, D.C., and consternation on Wall Street, with Nvidia's stock trading near its lowest for the year and down 47% from",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.253919+08:00",
+          "content_sha256": "b1105444e1e3e06dc6f51e4d5fc62b130e09d44bacded8431cb874e60342d7d1",
+          "excerpt": "23, that, \"I've been speaking to the board directly and indirectly, and I felt very strongly about it.\" That narrative now faces intensifying scrutiny in Washington, D.C., and consternation on Wall Street, with Nvidia's stock trading near its lowest for the year and down 47% from",
+          "sentence_hash": "7f7572aed497d0f5cd38229e4ef8b9a1e16d54533cc8c62a64e4eb039723293b",
+          "anchors": [
+            "47%",
+            "the board"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "At the end of another bruising week for the chipmaker that included its delayed quarterly report and Huang's closed-door questioning by the House Intelligence Committee, Rep.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.253953+08:00",
+          "content_sha256": "b1105444e1e3e06dc6f51e4d5fc62b130e09d44bacded8431cb874e60342d7d1",
+          "excerpt": "At the end of another bruising week for the chipmaker that included its delayed quarterly report and Huang's closed-door questioning by the House Intelligence Committee, Rep.",
+          "sentence_hash": "6358af8a30043c2d6853a4e7bc3b5bfde5ac499d7e2493a4b157b834c470514b",
+          "anchors": [
+            "rep"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "The stock slid 8% for the week to close at $127.53, just $2 above where it traded before Huang's surprise rehiring was announced.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.254014+08:00",
+          "content_sha256": "b1105444e1e3e06dc6f51e4d5fc62b130e09d44bacded8431cb874e60342d7d1",
+          "excerpt": "The stock slid 8% for the week to close at $127.53, just $2 above where it traded before Huang's surprise rehiring was announced.",
+          "sentence_hash": "7d186b7eb1ff4939d39f061b2ce570cbc2619c8b951351816a282c5bb1412b2b",
+          "anchors": [
+            "$2 ",
+            "8%",
+            "$127.53"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Trump said, when asked by CNBC's Eamon Javers if he called into the board meeting about Huang's reinstatement, \"Basically, I was represented at the board.\" 'Senior White House staff' Since that time, there have been differing accounts of what actually took place.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.254068+08:00",
+          "content_sha256": "b1105444e1e3e06dc6f51e4d5fc62b130e09d44bacded8431cb874e60342d7d1",
+          "excerpt": "Trump said, when asked by CNBC's Eamon Javers if he called into the board meeting about Huang's reinstatement, \"Basically, I was represented at the board.\" 'Senior White House staff' Since that time, there have been differing accounts of what actually took place.",
+          "sentence_hash": "f48008452e19020ec13406cb63dc461e1958d815b70ca4f65653ed8d887a566c",
+          "anchors": [
+            "rep",
+            "the board",
+            "there"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Huang said Vance reached out to him to say that the administration was supportive of him coming back as CEO and would make assurances to the board that Huang's return \"does not pose a national security risk,\" and that Huang's contact had not been \"unlawful.\" Nvidia's delayed quar",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.254125+08:00",
+          "content_sha256": "b1105444e1e3e06dc6f51e4d5fc62b130e09d44bacded8431cb874e60342d7d1",
+          "excerpt": "Huang said Vance reached out to him to say that the administration was supportive of him coming back as CEO and would make assurances to the board that Huang's return \"does not pose a national security risk,\" and that Huang's contact had not been \"unlawful.\" Nvidia's delayed quar",
+          "sentence_hash": "2a6319eb899741da23b43844610cc2f6dfbbc59cc67c956960bff65ca991fb01",
+          "anchors": [
+            "the board",
+            "there"
+          ]
+        }
+      ],
+      "entities": [
+        "since",
+        "jd",
+        "there",
+        "waters",
+        "washington",
+        "cnbc",
+        "usg",
+        "vance",
+        "nov",
+        "wall street",
+        "rep",
+        "white house",
+        "vice president",
+        "maxine waters",
+        "eamon javers",
+        "directors",
+        "exchan",
+        "ceo",
+        "friday",
+        "house intelligence committee",
+        "exchange commission",
+        "the board",
+        "former securities",
+        "october",
+        "nvidia",
+        "democrat",
+        "huang",
+        "calif",
+        "securities",
+        "basically",
+        "jensen huang",
+        "wednesday",
+        "house financial services committee",
+        "senior white house",
+        "president donald trump",
+        "trump"
+      ],
+      "numbers": [
+        "$2 ",
+        "8%",
+        "$127.53",
+        "47%"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 40
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_3ceffe34151fc264e19859a4",
+      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC World",
+      "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+      "category": "国际",
+      "published_at": "2026-12-11T22:21:56+00:00",
+      "why_relevant": "俄袭巴士致29死，乌战局升级",
+      "relevance_score": 6.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine - Published Twenty-nine people were killed in Russian attacks across Ukraine on Friday, officials said, including strikes on two buses and a car bomb in Kyiv that killed three senior military officers.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.256385+08:00",
+          "content_sha256": "aa209de5c0f1e0fe924440789569f6b0bab12e982809b4baee1d286fbfbbd5b9",
+          "excerpt": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine - Published Twenty-nine people were killed in Russian attacks across Ukraine on Friday, officials said, including strikes on two buses and a car bomb in Kyiv that killed three senior military officers.",
+          "sentence_hash": "7ad4dadfcb0766cd5d384773830b3562291317af03d5d7da870d170413ddef5c",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "One attack on a passenger bus in the southern city of Zaporizhzhia left 20 people dead and 11 injured, a local official said.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.256421+08:00",
+          "content_sha256": "aa209de5c0f1e0fe924440789569f6b0bab12e982809b4baee1d286fbfbbd5b9",
+          "excerpt": "One attack on a passenger bus in the southern city of Zaporizhzhia left 20 people dead and 11 injured, a local official said.",
+          "sentence_hash": "3373adac22fda5cab8113852a3ba83b454fc46c55ebf8602784f68e4b78375b3",
+          "anchors": [
+            "us",
+            "20 people",
+            "11 injured"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Earlier on Wednesday, five people were killed when a minibus was hit in the same city.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.256450+08:00",
+          "content_sha256": "aa209de5c0f1e0fe924440789569f6b0bab12e982809b4baee1d286fbfbbd5b9",
+          "excerpt": "Earlier on Wednesday, five people were killed when a minibus was hit in the same city.",
+          "sentence_hash": "efb7d62f703de13611230becdcc2555fd8957c2944a80a5e2887e8f6ec50656e",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "The US, Russia and Ukraine later floated the possibility of two ceasefires over the Christmas and New Year period, after separate phone calls with US President Donald Trump.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.256482+08:00",
+          "content_sha256": "aa209de5c0f1e0fe924440789569f6b0bab12e982809b4baee1d286fbfbbd5b9",
+          "excerpt": "The US, Russia and Ukraine later floated the possibility of two ceasefires over the Christmas and New Year period, after separate phone calls with US President Donald Trump.",
+          "sentence_hash": "6c8d8b4e8da94a3ef8173c3c105754bbcdb6fab912652009369c2b9386926919",
+          "anchors": [
+            "one",
+            "us",
+            "later"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Trump said on Truth Social that Russian President Vladimir Putin had agreed to a ceasefire from 31 December through to 2 January, and then from 6 January through to 8 January - the Orthodox Christmas period in Russia.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.256520+08:00",
+          "content_sha256": "aa209de5c0f1e0fe924440789569f6b0bab12e982809b4baee1d286fbfbbd5b9",
+          "excerpt": "Trump said on Truth Social that Russian President Vladimir Putin had agreed to a ceasefire from 31 December through to 2 January, and then from 6 January through to 8 January - the Orthodox Christmas period in Russia.",
+          "sentence_hash": "d5afcabcfcee39c20b01e0078c9d3dffc6fcaa29d3dec86d18d503549f6d9ced",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "\"The dates are being discussed from 24 to 26 December, from 31 December to 2 January 2, and from 6 to 8 January,\" the Ukrainian president said.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.256567+08:00",
+          "content_sha256": "aa209de5c0f1e0fe924440789569f6b0bab12e982809b4baee1d286fbfbbd5b9",
+          "excerpt": "\"The dates are being discussed from 24 to 26 December, from 31 December to 2 January 2, and from 6 to 8 January,\" the Ukrainian president said.",
+          "sentence_hash": "5d9705b6b9884793b767dc831736c345a9e6594ecc25f1deb4d5940864ada1d1",
+          "anchors": [
+            "us",
+            "January 2"
+          ]
+        }
+      ],
+      "entities": [
+        "yuri ushakov",
+        "maj viktor romaniuk",
+        "us",
+        "ukrainians",
+        "bbc",
+        "mykhailo semikin",
+        "balkovyi",
+        "february",
+        "christmas",
+        "december",
+        "lt col bogdan kalyniuk",
+        "truth social",
+        "ukrainian president volodymyr zelensky",
+        "ukrainian",
+        "later",
+        "zelensky",
+        "one",
+        "friday",
+        "president zelensky",
+        "brig gen serhiy sirchenko",
+        "new year",
+        "saturday",
+        "zaporizhzhia",
+        "still",
+        "earlier",
+        "published\ntwenty",
+        "russian",
+        "kyiv",
+        "russian president vladimir putin",
+        "january",
+        "putin",
+        "russia",
+        "kremlin",
+        "orthodox christmas",
+        "american",
+        "ukraine",
+        "help",
+        "verify",
+        "wednesday",
+        "the orthodox church",
+        "dnipro",
+        "president donald trump",
+        "trump"
+      ],
+      "numbers": [
+        "20 people",
+        "11 injured"
       ],
       "dates": [
-        "April 28"
+        "January 2",
+        "February 20"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 47
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_ee9e0879a25eaf60c8ebc5d3",
+      "title": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "publisher": "GitHub Trending",
+      "summary": "Hindsight: Agent Memory That Learnshttps://hindsight.ai/oss \n  \n Documentation • Integrations • Cookbook • Benchmarks • Paper • Hindsight Cloud \n        \n     \n \n \nWhat is Hindsight? \nHindsight™ is an agent memory system built to create smarter agents that learn over time. Most agent memory systems focus on recalling conversation history. Hindsight is focused on making agents that learn, not just remember. \n\n  \nIt eliminates the shortcomings of alternative techniques such as RAG and knowledge gr",
+      "category": "科技",
+      "published_at": "",
+      "why_relevant": "Agent记忆框架，贴合agentic热点",
+      "relevance_score": 6.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Hindsight™ is an agent memory system built to create smarter agents that learn over time.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.258858+08:00",
+          "content_sha256": "e26278b095821b978546fee1258977cd75a876f694e1ae57708547f32273d61b",
+          "excerpt": "Hindsight™ is an agent memory system built to create smarter agents that learn over time.",
+          "sentence_hash": "19484932aa1c7f6eec4eadd676c1852bb030c4b80bf85db4f473c39bbc9c8539",
+          "anchors": [
+            "mem"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Most agent memory systems focus on recalling conversation history.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.258887+08:00",
+          "content_sha256": "e26278b095821b978546fee1258977cd75a876f694e1ae57708547f32273d61b",
+          "excerpt": "Most agent memory systems focus on recalling conversation history.",
+          "sentence_hash": "8356a3f123a12ac79768bdc3baa20bdb6bf08b3d55dee24bbdfa96bf9baa43a2",
+          "anchors": [
+            "mem"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Hindsight is focused on making agents that learn, not just remember.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.258909+08:00",
+          "content_sha256": "e26278b095821b978546fee1258977cd75a876f694e1ae57708547f32273d61b",
+          "excerpt": "Hindsight is focused on making agents that learn, not just remember.",
+          "sentence_hash": "19ca71fda4d37a5ac044eeb67da2e82697f61f1c379c6d218e640e44bf1eb8ee",
+          "anchors": [
+            "mem"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "hindsight-learning-demo.mp4 It eliminates the shortcomings of alternative techniques such as RAG and knowledge graph and delivers state-of-the-art performance on long term memory tasks.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.258942+08:00",
+          "content_sha256": "e26278b095821b978546fee1258977cd75a876f694e1ae57708547f32273d61b",
+          "excerpt": "hindsight-learning-demo.mp4 It eliminates the shortcomings of alternative techniques such as RAG and knowledge graph and delivers state-of-the-art performance on long term memory tasks.",
+          "sentence_hash": "535599df83f003b313efc2317763f0b05f6fdd04cc2ee4dc23ee1d060b17e142",
+          "anchors": [
+            "hindsight",
+            "long",
+            "mem",
+            "live"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "🆕 Vectorize is now Hindsight AI: the company behind Hindsight now goes by its name, at hindsight.ai.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.258975+08:00",
+          "content_sha256": "e26278b095821b978546fee1258977cd75a876f694e1ae57708547f32273d61b",
+          "excerpt": "🆕 Vectorize is now Hindsight AI: the company behind Hindsight now goes by its name, at hindsight.ai.",
+          "sentence_hash": "8b11a58bc226ed695415c4a86a3c5b4ab58136f45993a7700e8c9dd0fd1d276e",
+          "anchors": [
+            "hindsight",
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The project stays MIT licensed, now at github.com/hindsightai.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-12T07:32:00.258995+08:00",
+          "content_sha256": "e26278b095821b978546fee1258977cd75a876f694e1ae57708547f32273d61b",
+          "excerpt": "The project stays MIT licensed, now at github.com/hindsightai.",
+          "sentence_hash": "595192d92ff76012da9d17fb5622c407eefa76f861f1c4b5a69e53c64d921f1f",
+          "anchors": [
+            "git",
+            "hindsight",
+            "ai",
+            "pro"
+          ]
+        }
+      ],
+      "entities": [
+        "other",
+        "the washington post",
+        "vectorize",
+        "use cases",
+        "artificial intelligence",
+        "claude code",
+        "git",
+        "memory performance",
+        "contents",
+        "quick start",
+        "ai",
+        "hindsight",
+        "eval",
+        "open",
+        "max",
+        "rag",
+        "mcp",
+        "live",
+        "virginia tech sanghani center",
+        "wrapper",
+        "install",
+        "long",
+        "data analytics",
+        "fortune",
+        "works",
+        "existing",
+        "core concepts",
+        "january",
+        "claude pro",
+        "most",
+        "hub copilot",
+        "mem",
+        "accuracy",
+        "pro",
+        "your agent",
+        "read",
+        "resources\nhindsight",
+        "chat",
+        "production",
+        "mit",
+        "using",
+        "adding hindsight",
+        "running",
+        "llm",
+        "plus",
+        "cursor"
+      ],
+      "numbers": [],
+      "dates": [
+        "January 20"
       ],
       "unknowns": [],
       "coverage": {
@@ -465,580 +1504,433 @@
       "evidence_complete": true
     },
     {
-      "article_id": "a1_2e52b843ebf929a54516f689",
-      "title": "Stocks slide and dollar surges after Fed signals further rate rises",
-      "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
-      "publisher": "FT",
-      "summary": "Wall Street indices fall after central bank lifts borrowing costs and data confirms stubbornly high US inflation",
-      "category": "财经",
-      "published_at": "2026-12-10T21:07:25+00:00",
-      "why_relevant": "美联储鹰派信号，美股美元剧震",
-      "relevance_score": 8.0,
-      "confirmed_facts": [],
-      "entities": [
-        "wall street",
-        "us"
-      ],
-      "numbers": [],
-      "dates": [],
-      "unknowns": [
-        "正文未抓到",
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": false,
-        "has_multiple_sources": true,
-        "fact_count": 0,
-        "anchor_count": 2
-      },
-      "evidence_complete": false
-    },
-    {
-      "article_id": "a1_b52c59b52e615a08fcf56201",
-      "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-      "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC World",
-      "summary": "Nine people were still missing following the attack on Wednesday, local authorities said.",
-      "category": "国际",
-      "published_at": "2026-12-10T19:23:11+00:00",
-      "why_relevant": "乌军袭塔甘罗格致14死",
-      "relevance_score": 7.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "Another nine people were still unaccounted for and 69 were hospitalised after Wednesday's strike, according to Rostov region Governor Yuri Slyusar, in one of the deadliest carried out by Ukraine against Russia since the start of the war.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-11T07:31:48.868172+08:00",
-          "content_sha256": "f18383052d34d203c4f5c3c9a752687fd80453782ad98ce9fd643b7fe1fae4d0",
-          "excerpt": "Another nine people were still unaccounted for and 69 were hospitalised after Wednesday's strike, according to Rostov region Governor Yuri Slyusar, in one of the deadliest carried out by Ukraine against Russia since the start of the war.",
-          "sentence_hash": "bcabad79352c594de728cc78e1089379697730a0cfba656f6f9d5ac58796911d",
-          "anchors": [
-            "according",
-            "un"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "\"Throughout the day today, search and rescue operations to clear the ârubble âhave â been under way at the site âof the tragedy âin â Taganrog,\" Slyusar said on Thursday.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-11T07:31:48.868201+08:00",
-          "content_sha256": "f18383052d34d203c4f5c3c9a752687fd80453782ad98ce9fd643b7fe1fae4d0",
-          "excerpt": "\"Throughout the day today, search and rescue operations to clear the ârubble âhave â been under way at the site âof the tragedy âin â Taganrog,\" Slyusar said on Thursday.",
-          "sentence_hash": "d796ec465a1ce80ec6217370c53c0f27684d87ed458f6c18c6629881dc6b807c",
-          "anchors": [
-            "un"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "The attack in Taganrog is one of the deadliest since Russia launched its full-scale invasion of Ukraine in 2022.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-11T07:31:48.868262+08:00",
-          "content_sha256": "f18383052d34d203c4f5c3c9a752687fd80453782ad98ce9fd643b7fe1fae4d0",
-          "excerpt": "The attack in Taganrog is one of the deadliest since Russia launched its full-scale invasion of Ukraine in 2022.",
-          "sentence_hash": "78b58ec0d43695b3a39b8057f5e7ee726a007e56d29d3e66a9244cedd64d1539",
-          "anchors": [
-            "un"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "In late 2023, 25 people were killed when Ukraine shelled the border city of Belgorod, while a strike on the town of Nizhnekamsk left 13 dead last August.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-11T07:31:48.868286+08:00",
-          "content_sha256": "f18383052d34d203c4f5c3c9a752687fd80453782ad98ce9fd643b7fe1fae4d0",
-          "excerpt": "In late 2023, 25 people were killed when Ukraine shelled the border city of Belgorod, while a strike on the town of Nizhnekamsk left 13 dead last August.",
-          "sentence_hash": "bd965ee5bbf1b98b313ccf2a80d8b56ba0337e897113724f3abecd708b51fe8f",
-          "anchors": [
-            "25 people",
-            "13 dead"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "As the fifth anniversary of Russia's full-scale invasion of Ukraine approaches, civilian casualties are mounting.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-11T07:31:48.868303+08:00",
-          "content_sha256": "f18383052d34d203c4f5c3c9a752687fd80453782ad98ce9fd643b7fe1fae4d0",
-          "excerpt": "As the fifth anniversary of Russia's full-scale invasion of Ukraine approaches, civilian casualties are mounting.",
-          "sentence_hash": "aa63e43e7e99e2d94a87f98051840c02bd68205d29c39920b30833a030f0ea10",
-          "anchors": [
-            "un"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "Independent estimates suggest Ukraine controls almost 25% of the Zaporizhzhia region, and the Ukrainian military said Gerasimov had \"systematically and consistently\" misled Putin.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-11T07:31:48.868338+08:00",
-          "content_sha256": "f18383052d34d203c4f5c3c9a752687fd80453782ad98ce9fd643b7fe1fae4d0",
-          "excerpt": "Independent estimates suggest Ukraine controls almost 25% of the Zaporizhzhia region, and the Ukrainian military said Gerasimov had \"systematically and consistently\" misled Putin.",
-          "sentence_hash": "ca9cce14ac1fb68f33814ef7608aa3147a0aeab4221cab423cd56c12ed7772b6",
-          "anchors": [
-            "25%"
-          ]
-        }
-      ],
-      "entities": [
-        "but russian",
-        "putin",
-        "on thursday",
-        "ukrainian",
-        "aero",
-        "august",
-        "thursday",
-        "nizhnekamsk",
-        "another",
-        "governor yuri slyusar",
-        "published\nfourteen",
-        "gerasimov",
-        "the ukrainian",
-        "zaporizhzhia",
-        "belgorod",
-        "july",
-        "according",
-        "throughout",
-        "altant",
-        "ukraine",
-        "wednesday",
-        "un",
-        "every",
-        "bbc",
-        "president vladimir putin",
-        "rostov",
-        "russia",
-        "kyiv",
-        "tv",
-        "november",
-        "valery gerasimov",
-        "taganrog mechanical college",
-        "russian",
-        "independent",
-        "slyusar",
-        "taganrog"
-      ],
-      "numbers": [
-        "25 people",
-        "25%",
-        "13 dead"
-      ],
-      "dates": [],
-      "unknowns": [
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": false,
-        "fact_count": 6,
-        "anchor_count": 39
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_3822ea90bb21045d71658930",
-      "title": "Microsoft issues emergency fix for critical flaw under active attack",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc?oc=5",
-      "publisher": "Reuters",
-      "summary": "Microsoft issues emergency fix for critical flaw under active attack&nbsp;&nbsp;Reuters",
-      "category": "国际",
-      "published_at": "2026-12-10T20:55:51+00:00",
-      "why_relevant": "微软紧急修复在野利用严重漏洞",
-      "relevance_score": 7.0,
-      "confirmed_facts": [],
-      "entities": [
-        "reuters",
-        "microsoft"
-      ],
-      "numbers": [],
-      "dates": [],
-      "unknowns": [
-        "正文未抓到",
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": false,
-        "has_multiple_sources": false,
-        "fact_count": 0,
-        "anchor_count": 2
-      },
-      "evidence_complete": false
-    },
-    {
-      "article_id": "a1_6d0f89d1bbe22c3ec689b2c7",
-      "title": "US racks up $587 billion deficit for first two months of fiscal 2027",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZURmcHZ1MDZuMHBMVmpZbk5EYUFBaFF0eFBHRllYSzV0djBWM0lraUpPeXFfZUozZS0xZW1wQlEwdjBKSnVseGplTF9FbXI5YlFub0ItMm1UT1VHRWVsYS1kN25tRTZkNHVEdGIxV0o5em12dkhiN2ptX0JYLXFVTGpVUEUzSnNjTGNVSFd0dzFsazZDQm9TTE1LZE1tYTB2ZkhIVnpodGhSbDg?oc=5",
-      "publisher": "Reuters",
-      "summary": "US racks up $587 billion deficit for first two months of fiscal 2027&nbsp;&nbsp;Reuters",
-      "category": "国际",
-      "published_at": "2026-12-10T20:51:39+00:00",
-      "why_relevant": "美两月赤字5870亿，财政恶化",
-      "relevance_score": 7.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "US racks up $587 billion deficit for first two months of fiscal 2027&nbsp;&nbsp;Reuters",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-11T07:31:48.868698+08:00",
-          "content_sha256": "a4dc748e716b23774f4886a0d5c35aeddda681b068a0bbf63289c67379cd16a9",
-          "excerpt": "US racks up $587 billion deficit for first two months of fiscal 2027&nbsp;&nbsp;Reuters",
-          "sentence_hash": "d13ef454c443b86ee3d54594e1e6c082907f2a1ae0f4e4a24d379501b2bc8f00",
-          "anchors": [
-            "$587 billion",
-            "587 billion"
-          ]
-        }
-      ],
-      "entities": [
-        "us",
-        "reuters"
-      ],
-      "numbers": [
-        "$587 billion",
-        "587 billion"
-      ],
-      "dates": [],
-      "unknowns": [
-        "正文未抓到",
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": false,
-        "has_multiple_sources": true,
-        "fact_count": 1,
-        "anchor_count": 4
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_1053fa7a5349bf187b96c54c",
-      "title": "MiniMax-AI/minimax-code",
-      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "article_id": "a1_3aef2518ab365e85188ac4e6",
+      "title": "KKKKhazix/khazix-skills",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
       "publisher": "GitHub Trending",
-      "summary": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraintshttps://code.minimax.cn/about \n  \n   \n   \n   \n   \nMiniMax Code \nOpen-source agentic coding harness and local runtime — terminal TUI, headless CLI, TypeScript & Python SDKs, ACP server, and the Bunny multi-workline coordinator. \n Download MCode · Install CLI · Technical Report · Capabilities · SDKs & ACP · Bunny (Preview) · Documentation · Contributing  \nEnglish · 简体中文 \n       \nMiniMax Code (mcode, v0.8.5) pairs an interact",
+      "summary": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents \n 中文 · English \n 🧰 Khazix Skills \n 我自己每天在用的一些 AI Skill，都开源在这里 \n    \n    \n \n都是在自己项目里跑通了一段时间，确实省事，才搬出来开源的。没什么花活，就是几个挺实用的东西。 \n这里的每个 Skill 都是 Agent 能直接加载的结构化指令集，遵循 Agent Skills 开放标准。Claude Code、Codex、Qoder、Kimi Code、iFlow、CodeBuddy、Cursor 等 40+ 支持该标准的 Agent 都能装。 \n \n📋 目录 \n \n  \n   \n   名字 \n   一句话 \n   讲解 \n   \n  \n  \n   \n   🎭 agent-cast（多模型协作） \n   让你正在用的 AI 助手，随时",
       "category": "科技",
       "published_at": "",
-      "why_relevant": "国产开源agentic编程工具，值得关注",
-      "relevance_score": 7.0,
+      "why_relevant": "中文Claude Code技能合集，实用",
+      "relevance_score": 6.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "Open-source agentic coding harness and local runtime — terminal TUI, headless CLI, TypeScript & Python SDKs, ACP server, and the Bunny multi-workline coordinator.",
+          "text": "Reload to refresh your session.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-11T07:31:48.870397+08:00",
-          "content_sha256": "a54db9bdd87d053a1ce47ef8395207d3bb8538bc6075f097cfe2b8574dc5d08d",
-          "excerpt": "Open-source agentic coding harness and local runtime — terminal TUI, headless CLI, TypeScript & Python SDKs, ACP server, and the Bunny multi-workline coordinator.",
-          "sentence_hash": "dd666c8388c90304dff8c4929d4678c598fd311a5e4ae970d2e2812ca2f4c483",
+          "captured_at": "2026-12-12T07:32:00.261405+08:00",
+          "content_sha256": "1377972c6973c4997c6976d6c0d5d1bb4173cf156d3851721dfb1a2b35143719",
+          "excerpt": "Reload to refresh your session.",
+          "sentence_hash": "f7b76adb65faa30ee4d91a426ef45ca4a7da6c50603c01b1a691a5a355be499e",
           "anchors": [
-            "agent"
+            "you"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "Download MCode · Install CLI · Technical Report · Capabilities · SDKs & ACP · Bunny (Preview) · Documentation · Contributing English · 简体中文 MiniMax Code (mcode, v0.8.5) pairs an interactive terminal coding agent with an in-process agentic runtime.",
+          "text": "Reload to refresh your session.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-11T07:31:48.870445+08:00",
-          "content_sha256": "a54db9bdd87d053a1ce47ef8395207d3bb8538bc6075f097cfe2b8574dc5d08d",
-          "excerpt": "Download MCode · Install CLI · Technical Report · Capabilities · SDKs & ACP · Bunny (Preview) · Documentation · Contributing English · 简体中文 MiniMax Code (mcode, v0.8.5) pairs an interactive terminal coding agent with an in-process agentic runtime.",
-          "sentence_hash": "601a696aee7f018f965defb9fc465e2c20846c96515320cb37a99339e4ff7dbb",
+          "captured_at": "2026-12-12T07:32:00.261444+08:00",
+          "content_sha256": "1377972c6973c4997c6976d6c0d5d1bb4173cf156d3851721dfb1a2b35143719",
+          "excerpt": "Reload to refresh your session.",
+          "sentence_hash": "f7b76adb65faa30ee4d91a426ef45ca4a7da6c50603c01b1a691a5a355be499e",
           "anchors": [
-            "agent",
-            "简体中文",
-            "code"
+            "you"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "Use it with a MiniMax account / Token Plan or bring your own API key across OpenAI, Anthropic, and Google Gemini protocols—from an interactive terminal, CI pipelines, Node.js and Python applications, or Agent Client Protocol (ACP) editors.",
+          "text": "Reload to refresh your session.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-11T07:31:48.870486+08:00",
-          "content_sha256": "a54db9bdd87d053a1ce47ef8395207d3bb8538bc6075f097cfe2b8574dc5d08d",
-          "excerpt": "Use it with a MiniMax account / Token Plan or bring your own API key across OpenAI, Anthropic, and Google Gemini protocols—from an interactive terminal, CI pipelines, Node.js and Python applications, or Agent Client Protocol (ACP) editors.",
-          "sentence_hash": "25ffea0b258b3b9bc0be15d9d45c2f621a0cb915473ef6f652517cbb1589b352",
+          "captured_at": "2026-12-12T07:32:00.261476+08:00",
+          "content_sha256": "1377972c6973c4997c6976d6c0d5d1bb4173cf156d3851721dfb1a2b35143719",
+          "excerpt": "Reload to refresh your session.",
+          "sentence_hash": "f7b76adb65faa30ee4d91a426ef45ca4a7da6c50603c01b1a691a5a355be499e",
           "anchors": [
-            "mini"
+            "you"
           ]
         },
         {
           "fact_id": "f4",
-          "text": "Read the Technical Report on arXiv → · Explore the runtime architecture → · What's new in 0.8.5 → · Watch recorded demos → MiniMax Code: Harness Engineering for Agent Efficiency — arXiv:2612.13801 · arXiv PDF · GitHub PDF · 简体中文 PDF Agent harnesses are often dismissed as thin wra",
+          "text": "Dismiss alert 帮我安装这个 skill：https://github.com/KKKKhazix/khazix-skills/tree/main/<skill-name> 把 <skill-name> 换成你想装的那个，比如 agent-cast、leader、neat-freak。Agent 会自己 clone 到对应目录，不用你操心路径。",
           "source_id": "source:primary",
-          "captured_at": "2026-12-11T07:31:48.870546+08:00",
-          "content_sha256": "a54db9bdd87d053a1ce47ef8395207d3bb8538bc6075f097cfe2b8574dc5d08d",
-          "excerpt": "Read the Technical Report on arXiv → · Explore the runtime architecture → · What's new in 0.8.5 → · Watch recorded demos → MiniMax Code: Harness Engineering for Agent Efficiency — arXiv:2612.13801 · arXiv PDF · GitHub PDF · 简体中文 PDF Agent harnesses are often dismissed as thin wra",
-          "sentence_hash": "60d4241e401d3d6ebc6843bf4890f717cbeb5e49e7729a37b5db64b01c5bb4b8",
+          "captured_at": "2026-12-12T07:32:00.261542+08:00",
+          "content_sha256": "1377972c6973c4997c6976d6c0d5d1bb4173cf156d3851721dfb1a2b35143719",
+          "excerpt": "Dismiss alert 帮我安装这个 skill：https://github.com/KKKKhazix/khazix-skills/tree/main/<skill-name> 把 <skill-name> 换成你想装的那个，比如 agent-cast、leader、neat-freak。Agent 会自己 clone 到对应目录，不用你操心路径。",
+          "sentence_hash": "c4ec832363977323accae463b353052db2a5c7eb12f784682a3473db90b234f7",
           "anchors": [
-            "ci",
-            "简体中文",
-            "res",
-            "token"
+            "skill",
+            "到对应目录",
+            "那个",
+            "agent",
+            "skills",
+            "换成你想装的",
+            "不用你操心路",
+            "git",
+            "比如",
+            "会自己",
+            "目录",
+            "帮我安装这个",
+            "ai",
+            "khazix"
           ]
         },
         {
           "fact_id": "f5",
-          "text": "Because an agent that saves compute by exhausting its user merely shifts the bill into a human attention tax, we formulate whole-system efficiency—accepted work per unit of scarce resource under a non-inferiority quality gate—across three human-centered layers: Token Efficiency (",
+          "text": "装的时候把整个 Skill 文件夹一起放进去，别只复制单个 SKILL.md——里面还带着配套脚本和参考资料，光看文字干不了活。另外，扫硬盘、联网调研、生成文件这些能力都需要 Agent 有读写文件和上网权限，纯网页聊天框用不了；具体用哪个模型或搜索工具都行，不挑厂商。",
           "source_id": "source:primary",
-          "captured_at": "2026-12-11T07:31:48.870604+08:00",
-          "content_sha256": "a54db9bdd87d053a1ce47ef8395207d3bb8538bc6075f097cfe2b8574dc5d08d",
-          "excerpt": "Because an agent that saves compute by exhausting its user merely shifts the bill into a human attention tax, we formulate whole-system efficiency—accepted work per unit of scarce resource under a non-inferiority quality gate—across three human-centered layers: Token Efficiency (",
-          "sentence_hash": "778073452ed1ce01e59a1dcc15cd3b9347d633ebcc4c35483de507e7ef915a56",
+          "captured_at": "2026-12-12T07:32:00.261599+08:00",
+          "content_sha256": "1377972c6973c4997c6976d6c0d5d1bb4173cf156d3851721dfb1a2b35143719",
+          "excerpt": "装的时候把整个 Skill 文件夹一起放进去，别只复制单个 SKILL.md——里面还带着配套脚本和参考资料，光看文字干不了活。另外，扫硬盘、联网调研、生成文件这些能力都需要 Agent 有读写文件和上网权限，纯网页聊天框用不了；具体用哪个模型或搜索工具都行，不挑厂商。",
+          "sentence_hash": "ae9014fc30a815166e0463ff0d693062c3e4efeaa8113214e8d2a17ffc67539f",
           "anchors": [
-            "use",
-            "res",
-            "agent",
-            "ci",
-            "read"
+            "上网权限",
+            "文件",
+            "不挑厂商",
+            "装的时候把整",
+            "生成文件这些",
+            "工具",
+            "扫硬盘",
+            "具体用哪个模",
+            "有读写文件和",
+            "联网调研",
+            "纯网页聊天框",
+            "了活",
+            "进去",
+            "文件夹一起放",
+            "用不了",
+            "能力都需要",
+            "需要",
+            "套脚本和参考",
+            "里面还带着配",
+            "资料",
+            "型或搜索工具",
+            "别只复制单个",
+            "光看文字干不",
+            "另外",
+            "都行"
           ]
         },
         {
           "fact_id": "f6",
-          "text": "Engineered across all three layers, MiniMax Code stands on the Pareto frontier—matching Claude Code's frontier quality using 57% fewer tokens (less than half the token cost per task), with no harness scoring higher on fewer tokens—and is open-sourced under the MIT license.",
+          "text": "手动安装就把整个目录放进 Agent 读取的 skills 目录： 工具 所有项目可用 只在某个项目里用 Claude Code ~/.claude/skills/<skill-name>/ .claude/skills/<skill-name>/ Codex、Gemini CLI、GitHub Copilot 等 ~/.agents/skills/<skill-name>/ .agents/skills/<skill-name>/ 也可以把全部七个 Skill 当成一个插件装，以后跟着版本更新。Claude Code 里输入： /plugin mark",
           "source_id": "source:primary",
-          "captured_at": "2026-12-11T07:31:48.870648+08:00",
-          "content_sha256": "a54db9bdd87d053a1ce47ef8395207d3bb8538bc6075f097cfe2b8574dc5d08d",
-          "excerpt": "Engineered across all three layers, MiniMax Code stands on the Pareto frontier—matching Claude Code's frontier quality using 57% fewer tokens (less than half the token cost per task), with no harness scoring higher on fewer tokens—and is open-sourced under the MIT license.",
-          "sentence_hash": "f8609c83408e475fa6862766cddaa79c801e9d97d4f31fb2799db408390b9d80",
+          "captured_at": "2026-12-12T07:32:00.261717+08:00",
+          "content_sha256": "1377972c6973c4997c6976d6c0d5d1bb4173cf156d3851721dfb1a2b35143719",
+          "excerpt": "手动安装就把整个目录放进 Agent 读取的 skills 目录： 工具 所有项目可用 只在某个项目里用 Claude Code ~/.claude/skills/<skill-name>/ .claude/skills/<skill-name>/ Codex、Gemini CLI、GitHub Copilot 等 ~/.agents/skills/<skill-name>/ .agents/skills/<skill-name>/ 也可以把全部七个 Skill 当成一个插件装，以后跟着版本更新。Claude Code 里输入： /plugin mark",
+          "sentence_hash": "3cc5f62d0dc5cb63a848dfbd354fd6760a9f97bd059d1d5a0cb8091f868b5b9a",
           "anchors": [
-            "open",
-            "57%",
-            "token"
+            "在终端运行",
+            "skill",
+            "或在终端运行",
+            "想省心就在",
+            "agent",
+            "skills",
+            "手动安装就把",
+            "读取的",
+            "也可以把全部",
+            "只在某个项目",
+            "整个目录放进",
+            "七个",
+            "里用",
+            "所有项目可用",
+            "当成一个插件",
+            "工具",
+            "里选",
+            "里输入",
+            "录默认不自动",
+            "khazix",
+            "打开",
+            "更新",
+            "第三方插件目",
+            "update",
+            "mini",
+            "以后跟着版本",
+            "目录"
           ]
         }
       ],
       "entities": [
-        "quick",
-        "watch",
-        "pdf",
-        "mit",
-        "res",
-        "assembly",
-        "pareto",
-        "java",
-        "preview",
-        "optional",
-        "ci",
-        "简体中文",
-        "engineered",
-        "explore",
-        "google gemini",
-        "cli",
-        "trigger",
-        "inspect",
-        "attention efficiency",
-        "download",
-        "harness engineering",
-        "use",
-        "install",
-        "documentation",
-        "mini apps",
-        "tui",
-        "hub",
-        "script",
-        "python",
-        "capabilities",
-        "git",
-        "anthropic",
-        "agent efficiency",
-        "instead",
-        "token plan",
-        "token efficiency",
-        "bunny",
-        "leverage efficiency",
-        "mini",
-        "xiv",
+        "什么不能做",
+        "为准",
+        "注意要叫来配",
         "agent",
+        "buddy",
+        "不挑厂商",
+        "或者改完代码",
+        "换优先顺序",
+        "时到完成",
+        "一个以前还能",
+        "插件和手动复",
+        "真能跑一整夜",
+        "解法",
+        "installed",
+        "狂奔了八小时",
+        "的独立副本干",
+        "长程任务跑偏",
+        "都是",
+        "个工具都在",
+        "随时调用电脑",
+        "里分发",
+        "对不对",
+        "自己验证",
+        "接进来做二次",
+        "套脚本和参考",
+        "模型的意见",
+        "合出一份给你",
+        "的协作单位一",
+        "失败自己重试",
+        "别两边都装",
+        "临场补救的问",
+        "另外",
+        "然后安全带回",
+        "它越勤奋",
+        "人和",
+        "工具过来配合",
+        "主助手回代码",
+        "都能用",
+        "直在变大",
         "claude code",
-        "because",
-        "code",
-        "cache",
+        "你只管开口",
+        "会带",
+        "python",
+        "卡壳或拿不准",
+        "合的工具必须",
+        "核实后再处理",
+        "单程票",
+        "智谱",
+        "把人送上月球",
+        "你睡醒时它已",
+        "个工具的自动",
+        "现在维护的就",
+        "次复制粘贴",
+        "了活",
+        "grok build",
+        "它自己拆任务",
+        "hub copilot",
+        "harness",
+        "打开",
+        "claw",
+        "说说换它会怎",
+        "让你正在用的",
+        "自动带上未提",
+        "问问",
+        "型或搜索工具",
+        "本机已安装的",
+        "几点说明",
+        "seek harness",
+        "自己调工具",
+        "看一眼就能纠",
+        "别只复制单个",
+        "光看文字干不",
+        "自己写",
+        "hermes agent",
+        "一起独立出方",
+        "来做",
+        "给它一个干净",
+        "换模型",
+        "个目标",
+        "gpt",
+        "你只管验收",
+        "那个",
+        "里选",
+        "这个最省钱的",
+        "扫硬盘",
+        "里输入",
+        "提过的",
+        "一笔删掉了",
+        "怎么交代",
+        "用到谁直接叫",
+        "需要时叫另一",
+        "you",
+        "三件套不在这",
+        "max code",
+        "多模型协作",
+        "用不了",
+        "上实机跑通过",
+        "或者会漏掉里",
+        "版并登录",
+        "想直接下压缩",
+        "的部分",
+        "粘进目标模式",
+        "关键不在",
+        "自己审",
+        "以后跟着版本",
+        "怎么看",
+        "不碰当前文件",
+        "年的今天是一",
+        "在终端运行",
+        "配并过了三端",
+        "是下面这七个",
+        "有些第三方市",
+        "git",
+        "读取的",
+        "装的时候把整",
+        "首次自动扫描",
+        "无需提前折腾",
+        "ai",
+        "别让一个模型",
+        "release",
+        "随时扩展",
+        "把你脑子里那",
+        "平时怎么用",
+        "完整版都以这",
+        "肯尼迪那句登",
+        "短任务跑偏你",
+        "kimi code",
+        "具体用哪个模",
+        "个仓库和",
+        "linux",
+        "独立跑几个小",
+        "看看我的方案",
+        "时听听另一个",
+        "编程助手",
+        "内置",
+        "里面还带着配",
+        "这个方案也让",
+        "只需",
+        "都行",
+        "cursor",
+        "或者把你自己",
+        "skill",
+        "上网权限",
+        "想省心就在",
+        "交改动和新建",
+        "自演进管理器",
+        "enable",
+        "审一遍",
+        "也可以把全部",
+        "这块交给",
+        "改动",
+        "reload",
+        "帮忙挑毛病",
         "open",
-        "scripts",
+        "所有项目可用",
+        "审一下刚才的",
+        "开箱即用",
+        "立目录里写",
+        "告诉",
+        "录默认不自动",
         "acp",
-        "default",
-        "technical report",
-        "type",
-        "agent client protocol",
-        "web",
-        "store",
-        "node",
-        "token",
-        "byok",
-        "contributing\nenglish",
-        "api",
-        "max",
-        "read",
-        "max code"
-      ],
-      "numbers": [
-        "57%"
-      ],
-      "dates": [],
-      "unknowns": [
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": false,
-        "fact_count": 6,
-        "anchor_count": 63
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_d68c3874988d9bf92ea77158",
-      "title": "Nvidia Set to Erase $952 Billion Jump From Huang’s Return as CEO",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdkFqZ3p1WEREaWUwb3AtUDFiWkpTWnBZdjRtbVU2eG5nQWlRMDdydHMwUnprZHgtOWs2M1VFa1VQOEp2QmFwSXl1VkZqUTdBRGFKMHQ2ZjVCOF9VYnVfOHE2N2wtTnJqd3UxaWhRTlNiSHJaeDdtd1NaeWx5QVNXUC1qOWJ1eXpPTjZEcVgxS3NSNGhvUTB4Q1FrR1NlUXU1c200YWZYVkRvTUQ5bmR6ZzBjWjE?oc=5",
-      "publisher": "Bloomberg",
-      "summary": "Nvidia Set to Erase $952 Billion Jump From Huang’s Return as CEO&nbsp;&nbsp;Bloomberg",
-      "category": "财经",
-      "published_at": "2026-12-10T21:12:58+00:00",
-      "why_relevant": "英伟达回吐9520亿美元涨幅",
-      "relevance_score": 7.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "Nvidia Set to Erase $952 Billion Jump From Huang’s Return as CEO&nbsp;&nbsp;Bloomberg",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-11T07:31:48.870863+08:00",
-          "content_sha256": "c6956efb1ebf2f89b6f30992953969916740fbd5b8e71b8363da4f1d939cd639",
-          "excerpt": "Nvidia Set to Erase $952 Billion Jump From Huang’s Return as CEO&nbsp;&nbsp;Bloomberg",
-          "sentence_hash": "17e51a867928b197ddfbbe81847b7f6155c59a0280e0413441bdd143dbb67e1e",
-          "anchors": [
-            "$952 Billion",
-            "952 Billion"
-          ]
-        }
-      ],
-      "entities": [
-        "nvidia set",
-        "bloomberg",
-        "return",
-        "billion jump from huang",
-        "ceo",
-        "erase"
-      ],
-      "numbers": [
-        "$952 Billion",
-        "952 Billion"
-      ],
-      "dates": [],
-      "unknowns": [
-        "正文未抓到",
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": false,
-        "has_multiple_sources": false,
-        "fact_count": 1,
-        "anchor_count": 8
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_fdf9e955dcddfdac1b0d1b49",
-      "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
-      "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC World",
-      "summary": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
-      "category": "国际",
-      "published_at": "2026-12-10T18:01:01+00:00",
-      "why_relevant": "加拿大筹建首个对外情报机构",
-      "relevance_score": 6.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "\"All our rivals and adversaries have foreign spy agencies, and they use them against us,\" he said, adding that work on the new service started last year and some intelligence gathering has already begun.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-11T07:31:48.872423+08:00",
-          "content_sha256": "ad754a6a19e3320b14c8ed117bc7e0ad02e0a3475b5c68ebd9d82035dc8a65e4",
-          "excerpt": "\"All our rivals and adversaries have foreign spy agencies, and they use them against us,\" he said, adding that work on the new service started last year and some intelligence gathering has already begun.",
-          "sentence_hash": "b7ca5b815e93df10e96c730c569908148baba71bb5590642e01c231d3071490d",
-          "anchors": [
-            "us"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "Canada is the only G7 country without a dedicated foreign human intelligence service, and has in the past relied on allies such as the UK's MI6 and the CIA in the US.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-11T07:31:48.872448+08:00",
-          "content_sha256": "ad754a6a19e3320b14c8ed117bc7e0ad02e0a3475b5c68ebd9d82035dc8a65e4",
-          "excerpt": "Canada is the only G7 country without a dedicated foreign human intelligence service, and has in the past relied on allies such as the UK's MI6 and the CIA in the US.",
-          "sentence_hash": "fd51571f78175238ba8b7d59ff45e88da6da8f55d0f2831c12f1a88520065f7a",
-          "anchors": [
-            "all"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "A bill that formally establishes the service and its activities will be introduced in the new year, Carney said.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-11T07:31:48.872470+08:00",
-          "content_sha256": "ad754a6a19e3320b14c8ed117bc7e0ad02e0a3475b5c68ebd9d82035dc8a65e4",
-          "excerpt": "A bill that formally establishes the service and its activities will be introduced in the new year, Carney said.",
-          "sentence_hash": "c06d7bf5fb460b74983e31ea338f46163538ee0fb5298921b47e2a519a9ad728",
-          "anchors": [
-            "all"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "Canadian government officials have said they expect it to be fully set up and running by 2030.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-11T07:31:48.872486+08:00",
-          "content_sha256": "ad754a6a19e3320b14c8ed117bc7e0ad02e0a3475b5c68ebd9d82035dc8a65e4",
-          "excerpt": "Canadian government officials have said they expect it to be fully set up and running by 2030.",
-          "sentence_hash": "3b7ae5ee2efbc1f71d1fb40358c342137b42519ef6af8e8f2e16c849eb91db5a",
-          "anchors": [
-            "cia"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "Carney did not elaborate on the work the agency will undertake, calling it \"necessarily secret\", but said its activities will be governed by law and subject to independent scrutiny.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-11T07:31:48.872506+08:00",
-          "content_sha256": "ad754a6a19e3320b14c8ed117bc7e0ad02e0a3475b5c68ebd9d82035dc8a65e4",
-          "excerpt": "Carney did not elaborate on the work the agency will undertake, calling it \"necessarily secret\", but said its activities will be governed by law and subject to independent scrutiny.",
-          "sentence_hash": "b61f0bd9f26eb0c9079afd09985dca9c46bd8558277051f94d6daab8baece98e",
-          "anchors": [
-            "but",
-            "all"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "The prime minister said a gap in the country's intelligence-gathering capabilities has been identified for decades, and that closing it fits within his government's push to strengthen Canada's sovereignty.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-11T07:31:48.872527+08:00",
-          "content_sha256": "ad754a6a19e3320b14c8ed117bc7e0ad02e0a3475b5c68ebd9d82035dc8a65e4",
-          "excerpt": "The prime minister said a gap in the country's intelligence-gathering capabilities has been identified for decades, and that closing it fits within his government's push to strengthen Canada's sovereignty.",
-          "sentence_hash": "fa7b0ed419695702b5835236e812b51963a361683dd35b94caed8edc30311aa7",
-          "anchors": [
-            "us"
-          ]
-        }
-      ],
-      "entities": [
-        "canadian",
-        "nato",
-        "published\ncanada",
-        "all",
-        "australia",
-        "cia",
-        "but",
-        "uk",
-        "canadians",
-        "thursday",
-        "since president donald trump",
-        "five eyes",
-        "new zealand",
-        "pentagon",
-        "carney",
-        "part",
-        "canada",
-        "prime minister mark carney",
-        "european union",
-        "us"
+        "deep",
+        "有读写文件和",
+        "就能让",
+        "联网调研",
+        "安全返回",
+        "制选一种就行",
+        "进去",
+        "目标",
+        "帮忙查查漏洞",
+        "回来怎么核实",
+        "以前老教程里",
+        "接一块活在独",
+        "找谁",
+        "命令行工具",
+        "gemini",
+        "update",
+        "经朝错误方向",
+        "codex",
+        "文件",
+        "以及通过",
+        "你的目标写得",
+        "四个字",
+        "skills",
+        "手动安装就把",
+        "自己拍板",
+        "各出各的思路",
+        "任务书",
+        "code",
+        "浪费得越彻底",
+        "插件装出来的",
+        "到对应目录",
+        "里用",
+        "工具",
+        "最终决定权还",
+        "比如",
+        "识别",
+        "在后半句",
+        "但当",
+        "测试",
+        "纯网页聊天框",
+        "你给它一个目",
+        "月宣言",
+        "上装的其他",
+        "面的脚本和资",
+        "变成一份目标",
+        "前缀",
+        "现两份一样的",
+        "帮我安装这个",
+        "qwen code",
+        "验收没问题再",
+        "登月",
+        "自己的场景",
+        "过去是一轮对",
+        "互不干扰",
+        "能调",
+        "只在某个项目",
+        "dismiss",
+        "整个目录放进",
+        "开发",
+        "七个",
+        "当成一个插件",
+        "改思考深度",
+        "题就变得致命",
+        "windows",
+        "顺带说一句",
+        "主助手核对完",
+        "点两个模型就",
+        "独立出一份",
+        "已做跨平台适",
+        "主助手自己会",
+        "你全程只做一",
+        "零外部依赖",
+        "免得列表里出",
+        "么做",
+        "为什么是",
+        "文件夹一起放",
+        "先装好命令行",
+        "goal",
+        "跑一整夜",
+        "资料",
+        "清楚的需求",
+        "mini",
+        "包或看历史版",
+        "目录",
+        "按轻重列出问",
+        "个模型过来配",
+        "或在终端运行",
+        "在你正在用的",
+        "往哪走",
+        "后来是一个任",
+        "releases",
+        "生成文件这些",
+        "主助手手里",
+        "合进来",
+        "协议接入的",
+        "地球",
+        "antigravity",
+        "场同步慢",
+        "多出来的",
+        "和风险",
+        "就行",
+        "办妥",
+        "默认设置随时",
+        "换成你想装的",
+        "不用你操心路",
+        "cli",
+        "会自己",
+        "句模模糊糊",
+        "marketplaces",
+        "能力都需要",
+        "目标里最重要",
+        "需要",
+        "khazix",
+        "也支持自定义",
+        "更新",
+        "光有网页版不",
+        "第三方插件目",
+        "会并行独立看",
+        "自己都还没想"
       ],
       "numbers": [],
       "dates": [],
@@ -1047,41 +1939,11 @@
       ],
       "coverage": {
         "has_fulltext": true,
-        "has_multiple_sources": true,
+        "has_multiple_sources": false,
         "fact_count": 6,
-        "anchor_count": 20
+        "anchor_count": 280
       },
       "evidence_complete": true
-    },
-    {
-      "article_id": "a1_5eeb3ca3f48f03b9223bc7ad",
-      "title": "Gold set for biggest intraday drop in over one month as Fed outlook weighs",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORldfMC1ycDBqODdPN3NQRTZYLVJnenY5YmxJcm1sUTN2aU50blFYUWxpSWRQUldWT0ZEWEJpMEI2eDBRSGxuc3k5NEx4TTFVTVZyNjhURHlaNmxZUjZxdnBUc3ppQ2tGTkpWWVVqNjFia2I4S0dmLWFBS3ZTM0V6QWtpcG92V29QV2lLTFhFZUtYWlJObWRJdXlNN3JCQTBuRmNR?oc=5",
-      "publisher": "Reuters Business",
-      "summary": "Gold set for biggest intraday drop in over one month as Fed outlook weighs&nbsp;&nbsp;Reuters",
-      "category": "财经",
-      "published_at": "2026-12-10T19:26:31+00:00",
-      "why_relevant": "金价创月内最大盘中跌幅",
-      "relevance_score": 6.0,
-      "confirmed_facts": [],
-      "entities": [
-        "fed",
-        "gold",
-        "reuters"
-      ],
-      "numbers": [],
-      "dates": [],
-      "unknowns": [
-        "正文未抓到",
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": false,
-        "has_multiple_sources": false,
-        "fact_count": 0,
-        "anchor_count": 3
-      },
-      "evidence_complete": false
     }
   ]
 }
