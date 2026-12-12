@@ -46,8 +46,19 @@ def grade(r):
         if not resolved:
             r.update(grade="C", title_zh="", blocks=[fact], reason="unresolved_dispute")
         elif "analysis" in kept and r.get("reviewed") and kept["analysis"]["independent_bodies"]:
-            r.update(grade="A", reason="reviewed_analysis")
-            r["blocks"].append(kept["analysis"])
+            analysis = kept["analysis"]
+            block_ids = {c.get("fact_id") for c in r["blocks"] if c.get("fact_id")}
+            traceable = (
+                not r.get("analysis_v2")
+                or (
+                    bool(analysis.get("fact_ids"))
+                    and bool(analysis.get("falsify"))
+                    and set(analysis["fact_ids"]) <= block_ids
+                )
+            )
+            if traceable:
+                r.update(grade="A", reason="reviewed_analysis")
+                r["blocks"].append(analysis)
     if r["disputed"] and not r.get("reviewed"):
         r.update(grade="C", blocks=[fact], title_zh="", reason="review_unavailable")
     if r.get("facts_v2") and r["disputed"] and r["grade"] == "C" and fact["kind"] != "statement":
@@ -96,6 +107,11 @@ def arrange(selected, reserves, mobile, strict):
     eligible = [r for r in main if r["grade"] != "D"]
     problems = _coverage_problems(eligible)
     ensure_main_news_coverage(eligible if strict else main)
+    _assign_sections(main, mobile)
+    return main, problems
+
+
+def _assign_sections(main, mobile):
     counts = Counter()
     for r in sorted(main, key=lambda r: r["score"], reverse=True):
         cat = r["category"]
@@ -116,7 +132,6 @@ def arrange(selected, reserves, mobile, strict):
                 r["section"] = GAME
     order = [HEAD, CATEGORIES["国际"], CATEGORIES["科技"], GAME, CATEGORIES["财经"]]
     main.sort(key=lambda r: (order.index(r["section"]), r["grade"], -r["score"]))
-    return main, problems
 
 
 def used(r):
@@ -178,6 +193,14 @@ def audit(text, rows, overview):
                 not r["blocks"] or r["blocks"][0].get("role") != "core"
                 or r["blocks"][0] != r["kept"].get("fact")
             ))
+            or (r.get("analysis_v2") and any(
+                c["kind"] == "inference" and (
+                    not c.get("fact_ids")
+                    or not c.get("falsify")
+                    or not set(c["fact_ids"]) <= {b.get("fact_id") for b in r["blocks"] if b["kind"] != "inference"}
+                )
+                for c in used(r)
+            ))
             or urls != links(r)
             or (name == HEAD and r["grade"] != "A")
             or any(
@@ -221,8 +244,7 @@ def audit(text, rows, overview):
     return layout
 
 
-def render(main, extras, target=16000):
-    rows = main + sorted(extras, key=lambda r: EXTRA.index(r["section"]))
+def _overview(main):
     # Use verified headlines: the first surviving paragraph may be background.
     eligible = sorted((r for r in main if r["grade"] in ("A", "B") and r["delta"] != "修正"),
                       key=lambda r: (r["grade"], -r["score"]))
@@ -230,7 +252,18 @@ def render(main, extras, target=16000):
     for r in eligible:
         first.setdefault(r["category"], r)
     ordered = [*first.values(), *(r for r in eligible if first[r["category"]] is not r)]
-    overview = [r["kept"]["title"] for r in ordered[:5]]
+    return [r["kept"]["title"] for r in ordered[:5]]
+
+
+def _optional(row):
+    required = set(row["kept"].get("analysis", {}).get("fact_ids", [])) if row["grade"] == "A" else set()
+    return [c for c in row["blocks"][1:] if c["slot"] in ("detail", "next")
+            and c.get("fact_id") not in required]
+
+
+def render(main, extras, target=16000, *, mobile=False):
+    rows = main + sorted(extras, key=lambda r: EXTRA.index(r["section"]))
+    overview = _overview(main)
     while True:
         parts = []
         if overview:
@@ -242,13 +275,16 @@ def render(main, extras, target=16000):
             break
         if len(rows) > len(main):
             rows.pop()
-        elif compress := next(
-            (r for r in reversed(main) if any(c["slot"] in ("detail", "next") for c in r["blocks"][1:])), None
-        ):
-            compress["blocks"] = [
-                compress["blocks"][0],
-                *[c for c in compress["blocks"][1:] if c["slot"] not in ("detail", "next")],
-            ]
+        elif compress := next((r for r in reversed(main) if _optional(r)), None):
+            remove = _optional(compress)
+            compress["blocks"] = [c for c in compress["blocks"] if c not in remove]
+        elif downgrade := next((r for r in reversed(main) if r["grade"] == "A" and r.get("analysis_v2")), None):
+            downgrade["kept"].pop("analysis")
+            downgrade.update(grade="B", reason="verified_body", analysis_status="size_removed",
+                             blocks=[c for c in downgrade["blocks"] if c["kind"] != "inference"])
+            _assign_sections(main, mobile)
+            rows = list(main)
+            overview = _overview(main)
         elif overview and len(text.encode()) > 18000:
             overview.pop()
         else:

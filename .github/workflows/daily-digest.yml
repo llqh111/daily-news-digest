@@ -88,6 +88,8 @@ jobs:
           AM_MODEL_LIMIT: "30"
           AM_P1: "1"
           AM_FACTS_V2: ${{ inputs.mode == 'preview' && '1' || vars.AM_FACTS_V2 || '0' }}
+          AM_ANALYSIS_V2: ${{ inputs.mode == 'preview' && '1' || vars.AM_ANALYSIS_V2 || '0' }}
+          AM_RANK_V2: ${{ vars.AM_RANK_V2 || '0' }}
           AM_MOBILE: "1"
           AM_TRACK: "1"
           AM_EXTRAS: "1"

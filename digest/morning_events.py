@@ -4,19 +4,32 @@ import hashlib
 import re
 from collections import Counter
 from datetime import date, timedelta
+from urllib.parse import urlsplit
 
 from .config import _PERSONAL_RE, CATEGORY_QUOTA
 from .evidence import build_article_id, normalize_url
-from .morning_facts import clean, source
+from .morning_facts import clean, passages, source
+from .numeric_evidence import numerical_claims
 from .scoring import title_keywords
 from .triage import assign_article_tiers, triage_with_deepseek
+
+RANK_WEIGHTS = {
+    "public": 0.25,
+    "personal": 0.20,
+    "novelty": 0.20,
+    "evidence": 0.15,
+    "decision": 0.10,
+    "depth_potential": 0.10,
+}
 
 GROUP = """将同一事件用相同的 subject,action,object,time_scope 四个字段标识。区分提案、生效、不同产品和日期。
 另给稳定的 thread（主体加具体产品或政策，用于跨期追踪）、disputed 布尔值、major 布尔值。
 不同报道只在主体动作对象时间均确定时归并。不确定留空。disputed 仅表示本项事实被不同来源明确否认或相互矛盾，题材敏感或存在不同评论不等于事实冲突。"""
 RANK = """按实际材料终选，返回 public(影响范围、实际后果和紧迫性0到10), personal(PC游戏MOD、AI编程、
-Agent、本地模型、前沿技术和投资实际用途0到10), new(新增事实), why(为什么值得读), disputed(布尔),
-promotion(只有宣传或热度的布尔值), use(具体用途，没有则空)。
+Agent、本地模型、前沿技术和投资实际用途0到10), novelty(相对已送达记录prior新增的动作、数字或更正0到10，纯重复给0),
+decision(有证据支持的具体用途或可改变的选择0到10，缺少用途记0), depth_potential(是否包含有意义的对照、限制或机制0到10),
+new(新增事实), why(为什么值得读), disputed(布尔), promotion(只有宣传或热度的布尔值),
+pure_repeat(相对prior无新增事实的布尔值), use(具体用途，没有则空)。
 评级依据为实际新增事实和可影响的具体决定，不因出现热门词加分。8分以上限重大公共事件或明确改变读者当前操作的更新。
 只在本项事实有明确冲突时标 disputed，不因事件本身引发争论而标记。广告、折扣码、无关体育娱乐和没有任何新增事实的导流内容标 promotion。
 每项必填 same_event（同事件所有报道统一填写本次输入里最小编号字符串，单独事件填自身编号）。
@@ -88,6 +101,58 @@ def score(value):
     return max(0, min(10, value)) if type(value) in (float, int) else 0
 
 
+def _valid_dim(value):
+    return type(value) in (float, int) and 0 <= value <= 10
+
+
+def evidence_quality_score(row):
+    """Programmatic 0-10 evidence quality from readable body, verifiable detail and source independence."""
+    sources = list(row["sources"].values())
+    if not sources:
+        return 0.0
+    levels = [s["content_level"] for s in sources]
+    total = 5.0 if "fulltext" in levels else (2.0 if "summary" in levels else 0.0)
+    fulltexts = [s for s in sources if s["content_level"] == "fulltext"]
+    if fulltexts:
+        longest = max(fulltexts, key=lambda s: len(s["text"]))
+        if len(passages(longest["text"])) >= 2:
+            total += 1.5
+        elif len(longest["text"]) >= 200:
+            total += 0.75
+        if any(numerical_claims(s["text"]) for s in fulltexts):
+            total += 1.0
+        origins = []
+        for src in fulltexts:
+            host = (urlsplit(src["url"]).hostname or "").removeprefix("www.")
+            group = clean(src.get("origin_group")).casefold()
+            digest = src.get("content_hash")
+            if not host or not digest or group in ("", "unknown", "未知"):
+                continue
+            if any(host != h and group != g and digest != d and src["text"] != text
+                   for h, g, d, text in origins):
+                total += 2.5
+                break
+            origins.append((host, group, digest, src["text"]))
+    return round(min(10.0, max(0.0, total)), 2)
+
+
+def prior_by_thread(history, day):
+    if not isinstance(history, dict) or not day:
+        return {}
+    latest = {}
+    for old in history.get("updates", []) or []:
+        if not isinstance(old, dict) or not old.get("thread"):
+            continue
+        try:
+            age = (date.fromisoformat(day) - date.fromisoformat(old["day"])).days
+        except (ValueError, KeyError, TypeError):
+            continue
+        thread = old["thread"]
+        if 0 < age <= 180 and old["day"] > latest.get(thread, {}).get("day", ""):
+            latest[thread] = old
+    return {k: v for k, v in latest.items() if clean(v.get("url")) and clean(v.get("fact"))}
+
+
 def prepare(a, day):
     sources = {}
     for i, doc in enumerate([a, *a.get("peers", [])[:2]]):
@@ -145,7 +210,7 @@ def _consolidate(ordered, numbered, ranks):
     """Keep the strongest draft candidate when a topic spans classification batches."""
     groups, kept, members = {}, [], {}
     for key, row in numbered.items():
-        target = str(ranks.get(key, {}).get("same_event", ""))
+        target = str(ranks[key].get("same_event", "")) if isinstance(ranks.get(key), dict) else ""
         if target in numbered and target != key:
             groups[row["event_id"]] = numbered[target]["event_id"]
     for row in ordered:
@@ -174,19 +239,43 @@ def _consolidate(ordered, numbered, ranks):
     return kept
 
 
-def choose(rows, budget, flex):
+def choose(rows, budget, flex, *, history=None, day=None, rank_v2=False, report_meta=None):
     numbered = {str(i): r for i, r in enumerate(rows, 1)}
-    ranks = budget.ask(
-        "rank", RANK, {
-            k: dict(title=r["article"]["title"], category=r["category"],
-                    published=str(r["article"].get("published") or ""),
-                    sources=[[s["publisher"], s["content_level"], s["text"][:600]]
-                             for s in r["sources"].values()])
-            for k, r in numbered.items()
-        }
-    )
+    previous = prior_by_thread(history, day)
+    has_history = bool(previous)
+    before_failures = len(budget.failures)
+    rank_payload = {}
     for k, r in numbered.items():
-        d = ranks.get(k, {})
+        item = dict(
+            title=r["article"]["title"],
+            category=r["category"],
+            published=str(r["article"].get("published") or ""),
+            sources=[[s["publisher"], s["content_level"], s["text"][:600]] for s in r["sources"].values()],
+        )
+        if old := previous.get(r["thread"]):
+            item["prior"] = dict(day=old["day"], fact=old.get("fact", ""))
+            r["prior_preview"] = dict(day=old["day"], event_id=old.get("event_id"), fact=old.get("fact", ""))
+        rank_payload[k] = item
+    ranks = budget.ask("rank", RANK, rank_payload)
+    had_unknown = bool(ranks.keys() - numbered.keys()) or any(
+        len(f) >= 2 and f[0] == "rank" and f[1] == "unknown_id_or_format"
+        for f in budget.failures[before_failures:]
+    )
+    v2_dims = ("public", "personal", "novelty", "decision", "depth_potential")
+    schema_ok = bool(numbered) and all(
+        isinstance(ranks.get(k), dict) and all(_valid_dim(ranks[k].get(dim)) for dim in v2_dims)
+        for k in numbered
+    )
+    fallback = (
+        "missing_history" if not has_history
+        else "unknown_id" if had_unknown
+        else "invalid_rank_schema" if not schema_ok
+        else None
+    )
+    if not fallback and not any(r["thread"] in previous for r in rows):
+        fallback = "missing_history"
+    for k, r in numbered.items():
+        d = ranks.get(k) if isinstance(ranks.get(k), dict) else {}
         a = r["article"]
         r.update(
             new=clean(d.get("new"))[:140],
@@ -218,24 +307,127 @@ def choose(rows, budget, flex):
         )
     ordered = sorted((r for r in rows if r["decision"] == "candidate"), key=lambda r: r["rank"], reverse=True)
     ordered = _consolidate(ordered, numbered, ranks)
+    for k, r in numbered.items():
+        d = ranks.get(k, {})
+        r["evidence_quality"] = evidence_quality_score(r)
+        r["depth"] = max(["headline", "summary", "fulltext"].index(s["content_level"])
+                         for s in r["sources"].values())
+        if fallback is None and r["thread"] in previous:
+            pub = float(d["public"])
+            per = float(d["personal"])
+            nov = float(d["novelty"])
+            ev = r["evidence_quality"]
+            dec = float(d["decision"]) if r["use"] else 0.0
+            dep = float(d["depth_potential"])
+            weighted = round(
+                pub * RANK_WEIGHTS["public"]
+                + per * RANK_WEIGHTS["personal"]
+                + nov * RANK_WEIGHTS["novelty"]
+                + ev * RANK_WEIGHTS["evidence"]
+                + dec * RANK_WEIGHTS["decision"]
+                + dep * RANK_WEIGHTS["depth_potential"],
+                4,
+            )
+            pure_repeat = bool(previous.get(r["thread"]) and (d.get("pure_repeat") is True or nov == 0))
+            r["rank_v2_scores"] = dict(
+                public=pub, personal=per, novelty=nov, evidence=ev,
+                decision=dec, depth_potential=dep, weighted=weighted,
+                novelty_status="known", pure_repeat=pure_repeat,
+            )
+            r["rank_v2_score"] = weighted
+            r["rank_v2_key"] = (
+                -int(r["depth"] > 0), -int(pub >= 8), -weighted, -r["depth"], -ev, r["event_id"],
+            )
+        else:
+            r["rank_v2_scores"] = dict(
+                evidence=r["evidence_quality"], novelty_status="unknown", fallback=fallback or "missing_history",
+            )
+            r["rank_v2_score"] = None
+            r["rank_v2_key"] = None
     for cat, quota in CATEGORY_QUOTA.items():
         for pos, row in enumerate(r for r in ordered if r["category"] == cat):
             row["fixed_quota_pick"] = pos < quota
-    selected, reserves = [], []
+    baseline_selected = []
     for cat, limit in ({"国际": 3, "财经": 2, "科技": 1} if flex else CATEGORY_QUOTA).items():
-        selected.extend([r for r in ordered if r["category"] == cat][:limit])
+        baseline_selected.extend([r for r in ordered if r["category"] == cat][:limit])
     if flex:
-        selected.extend([r for r in ordered if r not in selected][: 13 - len(selected)])
+        baseline_selected.extend([r for r in ordered if r not in baseline_selected][: 13 - len(baseline_selected)])
     else:
         alternate = []
         for cat, floor in {"国际": 3, "财经": 2, "科技": 1}.items():
             alternate.extend([r for r in ordered if r["category"] == cat][:floor])
         alternate.extend([r for r in ordered if r not in alternate][: 13 - len(alternate)])
     for row in ordered:
-        row["flex_quota_pick"] = row in (selected if flex else alternate)
-    selected.sort(key=lambda r: r["rank"], reverse=True)
+        row["flex_quota_pick"] = row in (baseline_selected if flex else alternate)
+    if fallback is None:
+        v2_pool = [r for r in ordered if not r["rank_v2_scores"].get("pure_repeat")]
+        # Keep incomparable stories in their baseline slots within each category.
+        comparable = {
+            cat: iter(sorted((r for r in v2_pool if r["category"] == cat and r["rank_v2_key"]),
+                             key=lambda r: r["rank_v2_key"]))
+            for cat in CATEGORY_QUOTA
+        }
+        v2_ordered = [next(comparable[r["category"]]) if r["rank_v2_key"] else r for r in v2_pool]
+        v2_selected = []
+        for cat, limit in CATEGORY_QUOTA.items():
+            v2_selected.extend([r for r in v2_ordered if r["category"] == cat][:limit])
+    else:
+        v2_ordered = ordered
+        v2_selected = list(baseline_selected)
+    for row in ordered:
+        row["baseline_pick"] = row in baseline_selected
+        row["rank_v2_pick"] = row in v2_selected
+    baseline_ids = {r["event_id"] for r in baseline_selected}
+    v2_ids = {r["event_id"] for r in v2_selected}
+    displaced = []
     for cat in CATEGORY_QUOTA:
-        reserves.extend([r for r in ordered if r not in selected and r["category"] == cat and r["depth"]][:2])
+        out_rows = [r for r in baseline_selected if r["category"] == cat and r["event_id"] not in v2_ids]
+        in_rows = [r for r in v2_selected if r["category"] == cat and r["event_id"] not in baseline_ids]
+        for idx in range(max(len(out_rows), len(in_rows))):
+            out_r = out_rows[idx] if idx < len(out_rows) else None
+            in_r = in_rows[idx] if idx < len(in_rows) else None
+            reason = (
+                "pure_repeat" if (out_r and out_r["rank_v2_scores"].get("pure_repeat"))
+                else "higher_weighted_score" if (out_r and in_r)
+                else "unfilled_slot" if in_r
+                else "filtered_out"
+            )
+            displaced.append(dict(
+                category=cat,
+                displaced_event_id=out_r["event_id"] if out_r else None,
+                displaced_title=out_r["article"]["title"] if out_r else None,
+                displaced_public=out_r["public"] if out_r else None,
+                displaced_rank_v2=out_r["rank_v2_score"] if out_r else None,
+                replaced_by_event_id=in_r["event_id"] if in_r else None,
+                replaced_by_title=in_r["article"]["title"] if in_r else None,
+                replaced_by_public=in_r["public"] if in_r else None,
+                replaced_by_rank_v2=in_r["rank_v2_score"] if in_r else None,
+                reason=reason,
+            ))
+    major_baseline = [r["event_id"] for r in baseline_selected if r["public"] >= 8 or r["article"].get("major")]
+    major_v2 = [r["event_id"] for r in v2_selected if r["public"] >= 8 or r["article"].get("major")]
+    if report_meta is not None:
+        report_meta["ranking_comparison"] = dict(
+            active_mode="rank_v2" if (rank_v2 and fallback is None) else "baseline",
+            fallback=fallback,
+            baseline_ids=[r["event_id"] for r in baseline_selected],
+            rank_v2_ids=[r["event_id"] for r in v2_selected],
+            displaced=displaced,
+            major_baseline=major_baseline,
+            major_rank_v2=major_v2,
+            major_dropped_by_v2=[eid for eid in major_baseline if eid not in major_v2],
+            major_added_by_v2=[eid for eid in major_v2 if eid not in major_baseline],
+        )
+    use_v2 = bool(rank_v2 and fallback is None)
+    selected = list(v2_selected if use_v2 else baseline_selected)
+    if use_v2:
+        selected = [r for r in v2_ordered if r in selected]
+    else:
+        selected.sort(key=lambda r: r["rank"], reverse=True)
+    reserves = []
+    reserve_pool = v2_ordered if use_v2 else ordered
+    for cat in CATEGORY_QUOTA:
+        reserves.extend([r for r in reserve_pool if r not in selected and r["category"] == cat and r["depth"]][:2])
     for i, r in enumerate(selected):
         r.update(lead=i < 4, decision="selected")
     for r in reserves:
@@ -246,7 +438,8 @@ def choose(rows, budget, flex):
     return selected, reserves
 
 
-def investigate(articles, day, budget, p1, flex, search, frozen=False):
+def investigate(articles, day, budget, p1, flex, search, frozen=False, *,
+                history=None, rank_v2=False, report_meta=None, enrich=None):
     from .backfill import backfill_reference_depth
     from .fetch import attach_fulltexts
 
@@ -304,8 +497,11 @@ def investigate(articles, day, budget, p1, flex, search, frozen=False):
                 events[int(k)]["peers"].pop(0)
     budget.phase("writing", 22)
     rows = [prepare(a, day) for a in events[:39]]
+    if enrich:
+        enrich(rows)
     if p1:
-        selected, reserves = choose(rows, budget, flex)
+        selected, reserves = choose(rows, budget, flex, history=history, day=day,
+                                    rank_v2=rank_v2, report_meta=report_meta)
     else:
         selected, reserves = rows, []
         for r in rows:

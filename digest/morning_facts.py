@@ -299,6 +299,171 @@ def independent_count(refs, sources, kind):
 SLOTS = ("fact", "title", "detail", "analysis")
 ROLES = {"fact": "core", "backup": "core", "title": "title", "detail": "context",
          "limit": "limit", "next": "next", "analysis": "inference"}
+ANALYSIS_DOMAINS = {
+    "AI、编程、开源": dict(
+        focus="能完成什么工作，迁移需要什么，在哪些条件下有收益",
+        avoid="厂商自测当成独立实测、总吞吐当成单次性能",
+    ),
+    "游戏和硬件": dict(
+        focus="测试配置、分辨率、帧率口径、真实使用限制",
+        avoid="用理论峰值代表普通玩家体验",
+    ),
+    "国际": dict(
+        focus="当前处于哪个程序阶段，下一个已知节点是什么",
+        avoid="提案写成生效、临时措施写成长期安排",
+    ),
+    "财经": dict(
+        focus="数据与哪一时期或预期相比，有哪些可验证的条件",
+        avoid="无来源的预测、将相关性当因果",
+    ),
+    "科研": dict(
+        focus="样本、方法、结论和适用范围",
+        avoid="动物实验推及人群、观察研究写成因果",
+    ),
+}
+_GAME_HW_RE = re.compile(
+    r"game|gaming|mod\b|steam|gpu|geforce|radeon|xbox|fps|rtx|playstation|nintendo|switch|游戏|显卡|主机|帧率|分辨率",
+    re.I,
+)
+_SCIENCE_RE = re.compile(
+    r"\b(?:study|research|clinical|trial|paper|journal|nature|science|arxiv|patients|mice|cell)\b|研究|论文|临床|样本|实验",
+    re.I,
+)
+ANALYZE = """每项是一条已核实核心事实的新闻，只使用给定 verified_facts 和 sources，不得引入未经核实的新事实。
+返回按编号索引的 JSON 对象：
+{"1":{"analysis":"有条件的解释。","fact_ids":["id1"],"falsify":"可能推翻该解释的条件。"}}
+analysis 约40至80字，围绕 domain 和 focus 解释原文中具体变化、对照、限制或后续节点，必须含“如果、若、可能、取决于、前提、尚需、有望、或将”之一。
+严格避开 avoid 中的误区。fact_ids 必须是给定 verified_facts 中存在的 fact_id 非空列表。
+falsify 必填，说明什么新证据或条件变化会推翻该解释。
+若原文明示未来核对条件和日期，可另给 condition（analysis 中的原样短语）及 review_date（YYYY-MM-DD）。
+若材料不足以支撑有意义解释，返回空对象 {}。禁止链接、Markdown 和外部推测。"""
+
+
+def analysis_domain(row):
+    cat = row.get("category", "")
+    if cat == "国际":
+        return "国际"
+    if cat == "财经":
+        return "财经"
+    text = row["article"]["title"] + " " + row["kept"].get("fact", {}).get("text", "")
+    if _GAME_HW_RE.search(text):
+        return "游戏和硬件"
+    if _SCIENCE_RE.search(text):
+        return "科研"
+    return "AI、编程、开源"
+
+
+def select_analysis_candidates(rows, limit=4):
+    eligible = []
+    for r in rows:
+        if r.get("extra") or r.get("decision") == "reserve" or r.get("delta") in ("仅重复", "待核实"):
+            continue
+        fact, title = r["kept"].get("fact"), r["kept"].get("title")
+        if not (fact and fact["independent_bodies"] and title and title["independent_bodies"]
+                and title["text"] != fact["text"]):
+            continue
+        if r["disputed"] and min(fact["independent_bodies"], title["independent_bodies"]) < 2:
+            continue
+        extras = [s for s in ("detail", "limit", "next")
+                  if (c := r["kept"].get(s)) and c["independent_bodies"]]
+        key = (
+            -len(extras),
+            -int(bool({"limit", "next"} & set(extras))),
+            -int(fact["independent_bodies"] >= 2),
+            -r.get("score", 0),
+            r["event_id"],
+        )
+        eligible.append((key, r))
+    eligible.sort(key=lambda item: item[0])
+    chosen, counts = [], Counter()
+    for _, r in eligible:
+        cat = r.get("category", "")
+        if counts[cat] >= 2:
+            continue
+        chosen.append(r)
+        counts[cat] += 1
+        if len(chosen) >= limit:
+            break
+    return chosen
+
+
+def analyze_candidates(rows, budget, limit=4):
+    candidates = select_analysis_candidates(rows, limit=limit)
+    if not candidates:
+        return []
+    for r in candidates:
+        r["analysis_candidate"] = True
+        r["analysis_domain"] = analysis_domain(r)
+    if budget.rejected or budget.left() < 10 or budget.counts["calls"] + 3 > budget.limit:
+        for r in candidates:
+            r["analysis_status"] = "rejected" if budget.rejected else "budget_exhausted"
+        return candidates
+    payload, valid_ids = {}, {}
+    for i, r in enumerate(candidates, 1):
+        key = str(i)
+        domain = r["analysis_domain"]
+        verified_facts = [
+            dict(fact_id=c["fact_id"], role=c["role"], text=c["text"],
+                 refs=[ref["passage"] for ref in c["evidence_refs"]])
+            for slot in ("fact", "detail", "limit", "next")
+            if (c := r["kept"].get(slot)) and c["independent_bodies"]
+        ]
+        valid_ids[key] = {f["fact_id"] for f in verified_facts}
+        payload[key] = dict(
+            domain=domain,
+            focus=ANALYSIS_DOMAINS[domain]["focus"],
+            avoid=ANALYSIS_DOMAINS[domain]["avoid"],
+            verified_facts=verified_facts,
+            sources={f"{sid}.{pid}": text for sid, parts in writing_input(r).items()
+                     for pid, text in parts.items()},
+        )
+    drafts = budget.ask("analysis", ANALYZE, payload)
+    to_verify, meta = [], {}
+    for i, r in enumerate(candidates, 1):
+        key = str(i)
+        item = drafts.get(key)
+        if not isinstance(item, dict) or not clean(item.get("analysis")):
+            r["analysis_status"] = "skipped_no_material"
+            continue
+        text = clean(item.get("analysis"))
+        falsify = clean(item.get("falsify"))[:140]
+        raw_ids = item.get("fact_ids")
+        valid_list = isinstance(raw_ids, list) and all(isinstance(fid, str) for fid in raw_ids)
+        fact_ids = list(dict.fromkeys(fid for fid in raw_ids if fid in valid_ids[key])) if valid_list else []
+        if not valid_list or not fact_ids or len(fact_ids) != len(list(dict.fromkeys(raw_ids))):
+            bad = dict(text=text[:241], kind="inference", slot="analysis",
+                       claim_id=r["article_id"] + ":analysis.a1", status="missing",
+                       role="inference", fact_id=r["article_id"] + ":analysis.a1",
+                       fact_ids=[], event_id=r["event_id"], quantities=[],
+                       evidence_refs=[], reason="invalid_fact_ids", reason_code="invalid_fact_ids")
+            r["claims"].append(bad)
+            r["issues"].append(issue(r, bad))
+            r["analysis_status"] = "invalid_fact_ids"
+            continue
+        if not falsify:
+            bad = dict(text=text[:241], kind="inference", slot="analysis",
+                       claim_id=r["article_id"] + ":analysis.a1", status="missing",
+                       role="inference", fact_id=r["article_id"] + ":analysis.a1",
+                       fact_ids=fact_ids, event_id=r["event_id"], quantities=[],
+                       evidence_refs=[], reason="missing_falsify", reason_code="missing_falsify")
+            r["claims"].append(bad)
+            r["issues"].append(issue(r, bad))
+            r["analysis_status"] = "missing_falsify"
+            continue
+        to_verify.append((r, dict(analysis=text, condition=clean(item.get("condition")),
+                                  review_date=clean(item.get("review_date")))))
+        meta[r["event_id"]] = (fact_ids, falsify)
+    if to_verify:
+        check_batch(to_verify, budget, ".a1")
+        for r, _ in to_verify:
+            claim = r["kept"].get("analysis")
+            if claim:
+                fact_ids, falsify = meta[r["event_id"]]
+                claim.update(fact_ids=fact_ids, falsify=falsify, domain=r["analysis_domain"])
+                r["analysis_status"] = "verified"
+            else:
+                r["analysis_status"] = "verify_rejected"
+    return candidates
 
 EXTRACT = """每项是一条独立新闻，仅使用该项原文，返回按编号索引的 JSON 对象。值为短中文句，不含链接或标记。
 {"1":{"title":"事实标题","fact":"主体＋发生的新动作和对象。","backup":"更短的独立核心句。","detail":"背景或对照。",
@@ -467,39 +632,61 @@ def material(row):
     return {sid: s["text"] for sid, s in row["sources"].items() if s["content_level"] != "headline"}
 
 
-def edit(rows, budget, challenge=True, *, facts_v2=False):
+def edit(rows, budget, challenge=True, *, facts_v2=False, analysis_v2=False, before_analysis=None):
+    analysis_v2 = bool(analysis_v2 and facts_v2)
     if facts_v2:
         for row in rows:
             row["facts_v2"] = True
+            if analysis_v2:
+                row["analysis_v2"] = True
     for i in range(0, len(rows), 5):
         group = {str(j): r for j, r in enumerate(rows[i : i + 5], 1) if material(r)}
         if facts_v2 and (budget.limit - budget.counts["calls"] < 2 or budget.left() < 6):
             for r in rows[i:]:
                 r["extraction"] = "budget_exhausted"
             break
-        drafts = budget.ask("draft", EXTRACT if facts_v2 else WRITE, {
+        prompt = EXTRACT if facts_v2 else WRITE
+        if analysis_v2:
+            prompt += " 本阶段不要输出 analysis 字段，留待后续深读分析。"
+        drafts = budget.ask("draft", prompt, {
             k: [dict(source=s["publisher"], level=s["content_level"], text=s["text"])
                 for s in r["sources"].values() if s["content_level"] != "headline"]
             for k, r in group.items()
         })
-        check_batch([(r, drafts.get(k, {})) for k, r in group.items()], budget)
+        batch_entries = []
+        for k, r in group.items():
+            d = dict(drafts.get(k, {}))
+            if analysis_v2:
+                d.pop("analysis", None)
+            batch_entries.append((r, d))
+        check_batch(batch_entries, budget)
         if budget.left() < 3 or budget.rejected:
             break
     budget.phase("review", 28)
     if facts_v2:
         repair(rows, budget)
+    if analysis_v2:
+        if before_analysis:
+            before_analysis()
+        analyze_candidates(rows, budget)
     targets = {
         str(i): r for i, r in enumerate(rows, 1) if ("analysis" in r["kept"] or r["disputed"]) and r["kept"]
     }
     for i in range(0, len(targets), 3):
         batch = dict(list(targets.items())[i : i + 3])
+        challenge_payload = {}
+        for k, r in batch.items():
+            # Adversarial reviewer sees only evidence and sentences, never selection scores.
+            entry = dict(sources=material(r), sentences={slot: c["text"] for slot, c in r["kept"].items()})
+            if analysis_v2 and "analysis" in r["kept"]:
+                domain = r.get("analysis_domain") or analysis_domain(r)
+                entry.update(avoid=ANALYSIS_DOMAINS[domain]["avoid"],
+                             falsify=r["kept"]["analysis"].get("falsify", ""))
+            challenge_payload[k] = entry
         reviews = budget.ask(
             "challenge",
             CHALLENGE if challenge else CHALLENGE.replace("反方", "事实"),
-            {
-                k: dict(sources=material(r), sentences={slot: c["text"] for slot, c in r["kept"].items()})
-                for k, r in batch.items()
-            },
+            challenge_payload,
         )
         for key, r in batch.items():
             result = reviews.get(key, {})
@@ -520,6 +707,8 @@ def edit(rows, budget, challenge=True, *, facts_v2=False):
                     if facts_v2:
                         c["reason_code"] = "challenge_removed" if valid else "invalid_challenge"
                         r["issues"].append(issue(r, c))
+                    if analysis_v2 and slot == "analysis":
+                        r["analysis_status"] = "challenge_removed" if valid else "invalid_challenge"
             r["review"] = dict(
                 valid=valid, reason=clean(result.get("reason"))[:140], removed=remove if valid else []
             )
@@ -529,7 +718,8 @@ def edit(rows, budget, challenge=True, *, facts_v2=False):
         for row in rows:
             core = row["kept"].get("fact")
             if core:
-                for slot in ("analysis", "title"):
+                slots = ("title",) if analysis_v2 else ("analysis", "title")
+                for slot in slots:
                     if claim := row["kept"].get(slot):
                         claim["fact_ids"] = [core["fact_id"]]
 

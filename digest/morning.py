@@ -9,12 +9,12 @@ from datetime import datetime
 from pathlib import Path
 
 from .config import DEEPSEEK_MODEL, TZ
-from .evidence import build_evidence_card, normalize_url
+from .evidence import build_article_id, build_evidence_card, normalize_url
 from .fetch import fetch_all_feeds
 from .morning_budget import Budget, active, save
 from .morning_events import investigate, prepare, record, token, track
 from .morning_facts import edit, source
-from .morning_layout import EXTRA, HEAD, arrange, grade, render, used
+from .morning_layout import EXTRA, HEAD, _incident_keys, arrange, grade, render, used
 from .numeric_evidence import numerical_claims
 from .quality import validate_main_digest_evidence
 from .storage import load_sent_github_repos, load_sent_links
@@ -62,20 +62,64 @@ def extra_candidates(budget):
             budget.failures.append([section, type(exc).__name__])
 
 
-def supplements(candidates, selected, day):
+def _merge_source(row, extra_src):
+    """Merge a colliding supplement source into the main row, keeping the fuller body as s0."""
+    urls = {normalize_url(s["url"]) for s in row["sources"].values()}
+    order = {"headline": 0, "summary": 1, "fulltext": 2}
+    url = normalize_url(extra_src["url"])
+    existing = next((key for key, src in row["sources"].items() if normalize_url(src["url"]) == url), None)
+    if existing and order[extra_src["content_level"]] > order[row["sources"][existing]["content_level"]]:
+        row["sources"][existing] = dict(extra_src, source_id=existing)
+    if url not in urls:
+        if order[extra_src["content_level"]] > order[row["sources"]["s0"]["content_level"]]:
+            old_s0 = row["sources"]["s0"]
+            row["sources"]["s0"] = dict(extra_src, source_id="s0")
+            if len(row["sources"]) < 3:
+                sid = next(key for key in ("s1", "s2") if key not in row["sources"])
+                row["sources"][sid] = dict(old_s0, source_id=sid)
+        elif len(row["sources"]) < 3:
+            sid = next(key for key in ("s1", "s2") if key not in row["sources"])
+            row["sources"][sid] = dict(extra_src, source_id=sid)
+    if "depth" in row:
+        row["depth"] = max(order[s["content_level"]] for s in row["sources"].values())
+    row.setdefault("merged_supplements", []).append(extra_src["url"])
+
+
+def supplements(candidates, selected, day, *, merge=True):
     from .backfill import _same_event
 
-    seen = {normalize_url(s["url"]) for r in selected for s in r["sources"].values()}
-    titles = [r["article"]["title"] for r in selected]
+    seen_url = {normalize_url(s["url"]): r for r in selected for s in r["sources"].values()}
+    seen_extra_urls = set()
+    extra_titles = []
     for a in candidates:
-        if (
-            not source(a, 0)
-            or normalize_url(a["link"]) in seen
-            or any(_same_event(a["title"], t) for t in titles)
-        ):
+        extra_src = source(a, 0)
+        if not extra_src:
             continue
-        seen.add(normalize_url(a["link"]))
-        titles.append(a["title"])
+        norm_url = normalize_url(a["link"])
+        if norm_url in seen_extra_urls or any(_same_event(a["title"], t) for t in extra_titles):
+            continue
+        matched = seen_url.get(norm_url) or next(
+            (r for r in selected if _same_event(a["title"], r["article"]["title"])), None
+        )
+        if matched is not None:
+            if merge:
+                primary = matched["sources"]["s0"]
+                _merge_source(matched, extra_src)
+                if primary is not matched["sources"]["s0"]:
+                    # Keep the archived evidence card and the rendered primary source aligned.
+                    article = matched["article"].copy()
+                    for field in ("backfill", "backfill_source", "canonical_url", "published"):
+                        article.pop(field, None)
+                    article.update(title=a["title"], link=a["link"], source=extra_src["publisher"],
+                                   published=a.get("published"), summary=a.get("summary", ""),
+                                   fulltext=a.get("fulltext", ""))
+                    matched["article"] = article
+                    matched["article_id"] = build_article_id(article, day)
+                    matched["article_ids"] = list(dict.fromkeys([matched["article_id"], *matched["article_ids"]]))
+            seen_url[norm_url] = matched
+            continue
+        seen_extra_urls.add(norm_url)
+        extra_titles.append(a["title"])
         key = token(a["title"])
         r = prepare(dict(a, event_id="ev_" + key, thread=key, disputed=False), day)
         r.update(extra=True, section=a["extra"], decision="supplement")
@@ -127,7 +171,7 @@ def archive_article(r, day):
 
 
 def report_row(r):
-    data = {k: v for k, v in r.items() if k not in ("article", "sources", "kept", "blocks", "prior")}
+    data = {k: v for k, v in r.items() if k not in ("article", "sources", "kept", "blocks", "prior", "rank_v2_key")}
     data.update(
         primary_article_id=r["article_id"],
         sources=[{k: v for k, v in s.items() if k != "text"} for s in r["sources"].values()],
@@ -158,21 +202,55 @@ def build(
     comparison=None,
     long_preview=None,
     facts_v2=False,
+    analysis_v2=False,
+    rank_v2=False,
 ):
+    analysis_v2 = bool(analysis_v2 and facts_v2)
     history = deepcopy(history)
-    rows, selected, reserves = investigate(candidates, day, budget, p1, flex, search, frozen)
-    additional = list(supplements(extras or [], rows, day))
-    edit(selected + reserves + additional, budget, p1, facts_v2=facts_v2)
-    due = track(selected + reserves, history, day, budget) if tracking else []
+    report_meta = {}
+    extras = list(extras or [])
+
+    def enrich(pool):
+        # Merge before scoring. Only actual writing candidates can suppress a sidebar item.
+        list(supplements(extras, pool, day))
+
+    rows, selected, reserves = investigate(
+        candidates, day, budget, p1, flex, search, frozen,
+        history=history, rank_v2=rank_v2, report_meta=report_meta, enrich=enrich if extras else None,
+    )
+    additional = list(supplements(extras, selected + reserves, day, merge=False))
+    due = []
+
+    def check_history():
+        due.extend(track(selected + reserves, history, day, budget))
+
+    edit(selected + reserves + additional, budget, p1, facts_v2=facts_v2, analysis_v2=analysis_v2,
+         before_analysis=check_history if tracking and analysis_v2 else None)
+    if tracking and not analysis_v2:
+        check_history()
     main, problems = arrange(selected, reserves, mobile, strict or facts_v2)
     for r in additional:
         grade(r)
-    extras_ready = [r for r in additional if r["grade"] == "C"]
+    main_incidents = {k for r in main for k in _incident_keys(r)}
+    main_urls = {normalize_url(s["url"]) for r in main for s in r["sources"].values()}
+    extras_ready = []
+    duplicate_supplements = 0
+    for r in additional:
+        if r["grade"] != "C":
+            continue
+        if (
+            normalize_url(r["sources"]["s0"]["url"]) in main_urls
+            or bool(_incident_keys(r) & main_incidents)
+        ):
+            r.update(decision="duplicate_supplement", grade="X")
+            duplicate_supplements += 1
+            continue
+        extras_ready.append(r)
     if long_preview:
-        expanded, _, _ = render(deepcopy(main), deepcopy(extras_ready), target=18000)
+        expanded, _, _ = render(deepcopy(main), deepcopy(extras_ready), target=18000, mobile=mobile)
         long_preview.mkdir(parents=True, exist_ok=True)
         (long_preview / (day + "-AM-long.md")).write_text(expanded, encoding="utf8")
-    text, shown, layout = render(main, extras_ready)
+    text, shown, layout = render(main, extras_ready, mobile=mobile)
     if tracking:
         record(main, history, day)
     articles = [archive_article(r, day) for r in main]
@@ -188,7 +266,7 @@ def build(
         from .morning_compare import pair
 
         try:
-            pair(day, main, render(main, [])[0], comparison)
+            pair(day, main, render(deepcopy(main), [], mobile=mobile)[0], comparison)
             report["blind_pair"] = "created"
         except Exception as exc:
             report["blind_pair"] = type(exc).__name__
@@ -220,9 +298,22 @@ def build(
             rejected_claims=Counter(c["reason_code"] for r in selected + reserves + additional
                                     for c in r["claims"] if "reason_code" in c),
         )
+    if analysis_v2:
+        metrics.update(
+            analysis_candidates=sum(bool(r.get("analysis_candidate")) for r in selected + reserves),
+            analysis_kept=sum("analysis" in r["kept"] and r["grade"] == "A" for r in main),
+            analysis_statuses=Counter(
+                r["analysis_status"] for r in selected + reserves if r.get("analysis_status")
+            ),
+        )
+    metrics.update(
+        merged_supplements=sum(len(r.get("merged_supplements", [])) for r in rows),
+        duplicate_supplements_dropped=duplicate_supplements,
+    )
     report.update(
         schema_version=3,
         metrics=metrics,
+        ranking_comparison=report_meta.get("ranking_comparison"),
         uninvestigated_disputes=sum(r["disputed"] and r["decision"] == "investigation_cap" for r in rows),
         layout_contract=layout,
         coverage_problems=problems,
@@ -241,8 +332,10 @@ def build(
         run=dict(
             run_key=day + "-AM",
             pipeline_version=3,
-            prompt_version="AM-7" if facts_v2 else "AM-6",
+            prompt_version="AM-8" if analysis_v2 else ("AM-7" if facts_v2 else "AM-6"),
             facts_v2=facts_v2,
+            analysis_v2=analysis_v2,
+            rank_v2=rank_v2,
             model=DEEPSEEK_MODEL,
             counters=budget.counts,
             timings=budget.timings,
@@ -274,6 +367,7 @@ def generate(sent, day, shadow):
             json.loads(HISTORY.read_text(encoding="utf8")) if enabled("TRACK") and HISTORY.exists() else {}
         )
         extras = list(extra_candidates(budget)) if enabled("EXTRAS") else []
+        facts_v2 = enabled("FACTS_V2")
         result = build(
             candidates,
             day,
@@ -284,7 +378,9 @@ def generate(sent, day, shadow):
             mobile=enabled("MOBILE"),
             tracking=enabled("TRACK"),
             strict=not shadow or enabled("STRICT"),
-            facts_v2=enabled("FACTS_V2"),
+            facts_v2=facts_v2,
+            analysis_v2=facts_v2 and enabled("ANALYSIS_V2"),
+            rank_v2=enabled("RANK_V2"),
             search=enabled("SEARCH"),
             extras=extras,
             long_preview=output if shadow and enabled("MOBILE") else None,
@@ -331,6 +427,8 @@ if __name__ == "__main__":
         reasons=Counter(s["reason"] for s in report["stories"]),
         claim_status=Counter(c["status"] for s in report["events"] for c in s["claims"]),
         repair=Counter(s["status"] for s in report["rewrite"]["items"]),
+        ranking={k: v for k, v in (report.get("ranking_comparison") or {}).items()
+                 if k in ("active_mode", "fallback")},
     ), ensure_ascii=False))
     if report["coverage_problems"]:
         raise SystemExit("Preview did not pass live coverage")
