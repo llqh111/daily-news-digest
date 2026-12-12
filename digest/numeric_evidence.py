@@ -16,6 +16,7 @@ _UNIT = (
     r"US dollars?\b|dollars?\b|USD\b|yuan\b|CNY\b|RMB\b|人民币|美元|元|"
     r"percentage points?\b|percent\b|百分点|%|people\b|persons?\b|civilians?\b|dead\b|killed\b|"
     r"injured\b|wounded\b|casualties\b|victims?\b|troops\b|soldiers\b|jobs\b|人|"
+    r"passengers?\b|customers?\b|名?(?:乘客|客户|旅客)|"
     r"drones?\b|aircraft\b|架|barrels?\b|桶|tons?\b|tonnes?\b|吨|hectares?\b|公顷"
 )
 _CLAIM = re.compile(
@@ -61,7 +62,7 @@ def numerical_claims(text: str, *, include_spans: bool = False) -> list[dict]:
             dimension = "percentage_points"
         elif unit == "%" or unit == "percent":
             dimension = "percent"
-        elif re.fullmatch(r"people|persons?|civilians?|dead|killed|injured|wounded|casualties|victims?|troops|soldiers|jobs|人", unit):
+        elif re.fullmatch(r"people|persons?|civilians?|dead|killed|injured|wounded|casualties|victims?|troops|soldiers|jobs|人|passengers?|customers?|名?(?:乘客|客户|旅客)", unit):
             dimension = "people"
         elif re.fullmatch(r"drones?|aircraft|架", unit):
             dimension = "aircraft"

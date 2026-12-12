@@ -27,6 +27,8 @@ def grade(r):
     if not fact:
         if conflict:
             r.update(grade="X", reason="evidence_conflict")
+        elif title and title["independent_bodies"] and not r["disputed"]:
+            r.update(title_zh=title["text"], reason="verified_title_only")
         return
     r.update(grade="C", blocks=[fact], reason="verified_brief")
     if r.get("extra"):
@@ -47,12 +49,23 @@ def grade(r):
     r["unknowns"] = ["缺独立正文复核"] if fact["independent_bodies"] < 2 else []
 
 
+def _incident_keys(row):
+    """Find a second account of the same incident even when headlines differ."""
+    text = " ".join(c["text"] for c in row["blocks"])
+    actions = set(re.findall(r"枪击|袭击|爆炸|地震|坠机|火灾|洪灾|停电", text))
+    places = re.findall(r"[一-鿿]{6}(?:中心|机场|车站|工厂|医院|学校|大楼|港口)", text)
+    return {(place, action) for place in places for action in actions}
+
+
 def arrange(selected, reserves, mobile, strict):
     for r in selected + reserves:
         grade(r)
-    main = []
+    main, incidents = [], {}
     for r in selected:
-        if r["grade"] in ("D", "X"):
+        duplicate = next((incidents[k] for k in sorted(_incident_keys(r)) if k in incidents), None)
+        if duplicate:
+            r.update(decision="duplicate", duplicate_of=duplicate["event_id"])
+        if duplicate or r["grade"] in ("D", "X"):
             alt = next(
                 (
                     a
@@ -60,15 +73,20 @@ def arrange(selected, reserves, mobile, strict):
                     if a["category"] == r["category"]
                     and a["grade"] in ("A", "B", "C")
                     and a["decision"] == "reserve"
+                    and not _incident_keys(a).intersection(incidents)
                 ),
                 None,
             )
             if alt:
-                r["decision"] = "replaced"
+                if not duplicate:
+                    r["decision"] = "replaced"
                 alt["decision"] = "promoted"
                 r = alt
+            elif duplicate:
+                continue
         if r["grade"] != "X":
             main.append(r)
+            incidents.update(dict.fromkeys(_incident_keys(r), r))
     eligible = [r for r in main if r["grade"] != "D"]
     problems = _coverage_problems(eligible)
     ensure_main_news_coverage(eligible if strict else main)
@@ -110,6 +128,8 @@ def block(r):
     primary = r["sources"]["s0"]
     citation = " · ".join(f"{r['sources'][i]['publisher']}（{url}）" for i, url in zip(r["source_ids"], urls))
     if r["grade"] == "D":
+        if r["title_zh"]:
+            return f"- 📡 {r['title_zh']}（仅标题通过核验） · 来源：{citation}"
         return f"- 📡 {primary['title']}（仅据标题） · 来源：{citation}"
     facts = [("编辑判断 · " if c["kind"] == "inference" else "") + c["text"] for c in r["blocks"]]
     if r["delta"] == "修正":

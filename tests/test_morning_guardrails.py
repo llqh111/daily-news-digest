@@ -43,6 +43,9 @@ def test_local_direction_and_numeric_owner():
     assert not ok("Alpha销量为20台。", "Alpha sold 10 units. Beta sold 20 units.")
     assert ok("Alpha销量为10台。", "Alpha sold 10 units. Beta sold 20 units.")
     assert ok("支持492个3D模型。", "The engine supports 492 different 3D models.")
+    quote = "Alpha reported 500,000 passengers affected. Beta reported 100 customers affected."
+    assert ok("Alpha称50万名乘客受影响。", quote)
+    assert not ok("Beta称50万名乘客受影响。", quote)
 
 
 def test_cross_category_duplicate_keeps_best_and_does_not_merge_next_action():
@@ -81,6 +84,32 @@ def test_missing_rank_labels_still_link_incident_reports_across_batches():
         rows.append(prepare(dict(title=title, category="国际", event_id=str(i), thread=thread,
                                  source="News", link=f"https://a.test/{i}", disputed=False), "2026-12-12"))
     assert _consolidate(rows, {}, {}) == [rows[0], rows[3], rows[5]]
+
+
+def test_verified_title_alone_is_still_excluded_from_coverage():
+    from digest.morning_layout import block, used
+
+    row = sample("Alpha launches core package. " * 8)
+    title = dict(text="Alpha发布核心包", independent_bodies=1, evidence_refs=[dict(source_id="s0")])
+    row["kept"]["title"] = title
+    grade(row)
+    assert row["grade"] == "D" and used(row) == [title]
+    assert "Alpha发布核心包（仅标题通过核验）" in block(row)
+
+
+def test_incident_requires_both_venue_and_event(monkeypatch):
+    from digest import morning_layout
+
+    monkeypatch.setattr(morning_layout, "ensure_main_news_coverage", lambda rows: None)
+    rows = []
+    for i, text in enumerate(["北方国际会展中心发生火灾", "警方称北方国际会展中心火灾已扑灭",
+                              "北方国际会展中心发生停电", "南方国际会展中心发生火灾"]):
+        row = sample("Alpha launches core package. " * 8)
+        row.update(event_id=str(i), decision="selected")
+        row["kept"]["fact"] = dict(text=text, independent_bodies=1)
+        rows.append(row)
+    main, _ = morning_layout.arrange(rows, [], False, True)
+    assert [r["event_id"] for r in main] == ["0", "2", "3"]
 
 
 def test_bad_challenge_is_not_approval():
