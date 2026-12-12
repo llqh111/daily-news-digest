@@ -81,7 +81,7 @@ jobs:
         if: inputs.mode != 'verify'
         env:
           AM_MODE: ${{ inputs.mode == 'preview' && 'shadow' || vars.DIGEST_AM_MODE || 'live' }}
-          AM_MODEL_LIMIT: "30"
+          AM_MODEL_LIMIT: ${{ inputs.mode == 'preview' && '16' || '30' }}
           AM_P1: "1"
           AM_MOBILE: "1"
           AM_TRACK: "1"

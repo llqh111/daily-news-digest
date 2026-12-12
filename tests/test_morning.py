@@ -36,23 +36,18 @@ def fixture(i):
 def draft(text):
     name = text.split()[0]
 
-    def claim(sentence, kind="fact"):
-        return dict(subject=name, kind=kind, text=sentence, refs={"s0": text.split(". ")[0]})
-
-    return dict(
-        fact=claim(name + "发布软件更新。"),
-        title=claim(name + "新版发布"),
-        analysis=claim("如果" + name + "继续更新，可能需要重新测试。", "inference"),
-    )
+    return dict(fact=name + "发布软件更新。", title=name + "新版发布",
+                analysis="如果" + name + "继续更新，可能需要重新测试。")
 
 
 class Fake(Budget):
     def ask(self, name, prompt, payload):
         self.counts[name] += 1
         if name == "draft":
-            return {k: draft(v["s0"]["1"]) for k, v in payload.items()}
+            return {k: draft(v[0]["text"]) for k, v in payload.items()}
         if name == "verify":
-            return {k: dict(status="supported") for k in payload}
+            return {k: {slot: dict(status="supported", refs=["s0.1"]) for slot in v["draft"]}
+                    for k, v in payload.items()}
         if name == "challenge":
             return {k: dict(remove=[], type="style") for k in payload}
         if name == "rank":
@@ -95,8 +90,8 @@ def test_eight_repairs_preserve_verified_fact():
     b = Fake(50)
     for r in rows:
         d = draft(r["sources"]["s0"]["text"])
-        d["title"]["refs"] = {"unknown": "not present"}
-        d["analysis"]["text"] = "计费变更将在6至12个月出现"
+        d["title"] = "新版本提高99%"
+        d["analysis"] = "计费变更将在6至12个月出现"
         facts.check_batch([(r, d)], b)
     rows[-1]["disputed"] = True
     facts.repair(rows, b)
@@ -360,3 +355,46 @@ def test_insufficient_judgment_can_be_reopened():
                                    reviewed_at="2026-12-11", result="材料不足")])
     assert track([r], history, DAY, Later(4))[0]["result"] == "成立"
     assert not track([r], history, DAY, Later(4))
+
+
+def test_successful_live_receipt_roundtrip(tmp_path, monkeypatch):
+    from digest import events, storage
+    from digest.quality_replay import replay
+    from digest.weekly import collect_weekly_items
+    from digest.config import TZ
+
+    class AM(datetime):
+        @classmethod
+        def now(cls, tz=None):
+            return cls(2026, 12, 12, 8, tzinfo=tz)
+
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr("socket.socket.connect", lambda *_: pytest.fail("network"))
+    monkeypatch.setattr(storage, "SENT_LOG_FILE", str(tmp_path / "sent_articles.json"))
+    for mod in (main, events, storage):
+        monkeypatch.setattr(mod, "datetime", AM)
+    monkeypatch.setattr(sys, "argv", ["main.py"])
+    monkeypatch.setenv("AM_MODE", "live")
+    monkeypatch.setattr(main, "SERVERCHAN_SENDKEY", "")
+    monkeypatch.setattr(main, "export_run", lambda *args: None)
+    monkeypatch.setattr(main, "build_bundle", lambda *args: None)
+    path = str(tmp_path / "digests/events.json")
+    monkeypatch.setattr(main, "update_event_archive",
+                        lambda rows, persist: events.update_event_archive(rows, persist=persist, path=path))
+    monkeypatch.setattr(main, "save_event_archive", lambda data: events.save_event_archive(data, path))
+    monkeypatch.setattr(main, "save_active_events_overview",
+                        lambda data: events.save_active_events_overview(data, path=path))
+    calls = []
+    result = make()
+    monkeypatch.setattr(morning, "generate", lambda *args, **kw: result)
+    monkeypatch.setattr(main, "push_to_telegram", lambda text: calls.append(text) or True)
+    monkeypatch.setattr(main, "send_failure_alert", lambda *_: pytest.fail("unexpected alert"))
+    main.main()
+    monkeypatch.setattr(sys, "argv", ["main.py", "--force"])
+    main.main()
+    assert calls == [result["summary"]]
+    assert replay(tmp_path, DAY + "-AM")["replayed"]["total_items"] == 13
+    assert len(collect_weekly_items(tmp_path, AM.now(TZ))) == 13
+    assert (tmp_path / "digests/meta/morning-history.json").exists()
+    assert json.loads((tmp_path / "digests/quality/2026-12-12-AM.json").read_text(
+        encoding="utf8"))["run"]["outcome"] == "delivered"

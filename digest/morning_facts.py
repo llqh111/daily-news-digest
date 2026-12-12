@@ -60,13 +60,11 @@ def source(article, index):
     )
 
 
-def consistent(c, quote, *, translated=False):
+def consistent(c, quote):
     text = c["text"]
-    if not safe(text) or not re.search("[一-鿿]", text) or not c["subject"]:
+    if not safe(text) or not re.search("[一-鿿]", text):
         return False
-    if any(c[k].casefold() not in quote.casefold() for k in ("time_scope", "baseline", "conditions")):
-        return False
-    if c["subject"].casefold() not in quote.casefold() and not translated:
+    if any(c.get(k, "").casefold() not in quote.casefold() for k in ("subject", "time_scope", "baseline", "conditions")):
         return False
     # Compare monetary amounts and percentages after unit conversion, then
     # check uncovered numbers (years, durations and model identifiers) separately.
@@ -126,38 +124,23 @@ def writing_input(row):
     return {sid: passages(text) for sid, text in material(row).items()}
 
 
-WRITE = """每个编号是一条独立新闻，输入为来源编号→段落编号→原文。逐条生成中文报道。
-只返回 JSON。以下仅为字段示例，替换为实际编号和内容：
-{"1":{"fact":{"text":"据甲公司公告，甲公司发布了新版软件。","kind":"statement","subject":"Alpha","refs":{"s0":"1"}},
-"title":{"text":"甲公司宣布软件升级","kind":"statement","subject":"Alpha","refs":{"s0":"1"}}}}
-每条先写 fact（独立可读的核心事实，保留归因、时间和条件）、title（精炼的事实标题）。
-有材料则增加 detail（有增量的事实细节）、analysis（有条件的编辑判断），四个字段都用相同的句对象。
-kind 必须为 fact、statement 或 inference。只有 analysis 用 inference，必须含若、可能或取决于。
-subject 直接摘录本段中出现的原文主体，大小写外原样复制，不能翻译。refs 只填写能独立支持整句的段落编号，
-例如 {"s0":"2","s1":"3"}。每个来源最多选一段，不复制引文，不拼接不同段的信息。
-声明、测试和摘要必须在句中写明谁表示、宣布、称或报告。缺证据时缩窄表述，不能编造。
-每个来源按段落编号。fact 50到90汉字，交代一项变化、背景和条件；title 15到30字；
-有正文时尽量用另一段具体材料写 detail 60到100字，补上时间线、机制、对照或实测条件。
-analysis 50到90字，指出具体人群、影响和判断边界。材料薄则写短。不要机械凑长度或重复。
-只有一段摘要时优先写一条信息密集的 fact，不必写分析。
-时间、基准和适用条件写入中文句，附加字段仅在可逐字摘录时给出。预测不得引入新数字。
-AI写任务条件、成本和迁移，游戏硬件区分平均和瞬时及配置，开源写用途、许可和维护，国际区分意向和行动，
-财经比较实际与预期，科研健康说明样本与相关性局限。禁止链接、Markdown、内部编号。
-国际报道区分提案、签署和生效，保留消息归属。技术产品区分发布、自测和独立实测，
-成本缺少价格和任务口径就不估算。硬件区分配置与瓶颈；投资报道不能从涨跌推断交易建议。
-只有原文明示了可复核条件与未来日期时，analysis 可附 condition（句中原文）与 review_date（YYYY-MM-DD）。
-分析只解释对读者有用的变化、边界或下一项值得核对的具体条件，避免套话。"""
-VERIFY = """独立逐句核对原句。每个编号独立返回 {"status":"supported","reason":"依据","origin":"","independent":false,"disputed":false} 结构。
-quote 是首选证据。若有 alternatives，必须在候选中定位一段能直接支持陈述的原文，
-返回 passage 字段（段落编号字符串）。若 subject 是译名，返回 anchor 字段（原文中对应主体的连续原词）；
-主体不符时必须拒绝。每条只返回一个独立段落编号，不拼接不同报道。
-status 只允许 supported/partial/conflict/missing。判断中英文主体是否同一，金额数量按单位换算后核对。
-允许保守的中文意译及省略不影响结论的细节，不允许添写信息。disputed 仅指核心事实存在争议，不能因单一来源就判定争议。
-字段说明：reason 为核查原因，
-origin:可确认的原始机构名或空字符串, independent:布尔值, disputed:布尔值。
-标题仅用于检查同一事件，不作正文证明。逐一检查对象、主体、时间、动作、数字单位、方向、基准、适用条件、归因。声明只证明某方说过；
-推断必须有条件与依据。只有自采或独立实测可标 independent，转载、引用、声明及不明出处一律否。
-相关写成因果、精确预测缺依据、厂商宣称写成事实均不得通过。"""
+WRITE = """每个编号是一条独立新闻。用中文写给关注国际、投资、PC游戏和AI编程的读者。只用该编号的材料。
+返回 {"1":{"title":"简洁事实标题","fact":"核心事实","detail":"具体补充","analysis":"条件性判断"}}，所有值为纯文本，不返回编号引文。
+每段必须可由一处连续原文支持。先给主语和新变化。fact 独立可读，交代动作、归因、时间与条件，约60至100字。
+title 15至30字。detail 从另一处正文补充机制、实测、前因或对照，约60至100字，不能重复核心事实。
+analysis 约60至90字，写具体人群、影响和边界，必须包含“如果、若、可能、取决于”之一。证据不够就省略该段。
+厂商自测、企业声明和匿名消息必须注明是谁声称什么。仅摘要只写一句事实。禁止虚构时间、价格、因果、效果、市场预测。
+国际区分意向和正式行动。技术写新能力与使用限制，开源写实际用途，硬件区分平均值和瞬时值及测试配置。
+金融保留统计口径，不从涨跌推导操作建议。科研区分相关性和因果。禁止链接、Markdown和内部编号。
+若有原文明示的未来复核条件，可额外写 condition（分析句中的条件）及 review_date（YYYY-MM-DD）。"""
+VERIFY = """独立逐句核对每个编号中的中文稿与该编号的 sources。不要相信草稿，不能引用其他编号。
+返回示例 {"1":{"fact":{"status":"supported","refs":["s0.1"],"kind":"fact"},"title":{"status":"partial","refs":[]}}}。
+逐一给出 fact、title、detail、analysis 中存在的字段。status 只允许 supported、partial、conflict、missing。
+refs 是能独立支持该段全部内容的原文段落键列表，逐字复制键，例如 s0.1。多个来源各自完整支持时可列多个键。
+检查主体、动作、数字单位、时间、基准、适用条件、归因。数字口径一致允许中英单位换算。标题可省略次要细节。
+声明只证明某方说过，写成事实不通过；须归因的陈述标 kind 为 statement。推断须注明条件且确有依据，预测缺证不得通过。
+事实被不同报道明确否认时标 disputed 为 true。仅限确认来源为独立采访或独立实测时，在该段增加
+independent 字典，键为段落号、值为具体原始机构名；转载、共同引用、来源不明不填。"""
 CHALLENGE = """独立反方审稿，找最强反例、替代解释、缺失比较条件，指出应删改内容。
 每条返回 {remove:[需要删除的句键],reason:具体理由,type:fact/conflict/inference/style,disputed:布尔值}。
 无问题返回 remove 空数组，文风问题不删事实。不得补写事实。"""
@@ -190,113 +173,57 @@ def independent_count(refs, sources, kind):
     return min(1, bodies) if kind == "statement" else max(int(bool(bodies)), len(groups))
 
 
+SLOTS = ("fact", "title", "detail", "analysis")
+
+
+def review_input(row, draft):
+    sources = {f"{sid}.{pid}": text for sid, parts in writing_input(row).items()
+               for pid, text in parts.items()}
+    return dict(sources=sources, draft={k: clean(draft.get(k)) for k in SLOTS if clean(draft.get(k))},
+                publishers={k: s["publisher"] for k, s in row["sources"].items()})
+
+
 def check_batch(entries, budget, revision=""):
-    probes, checks = {}, []
-    for row, draft in entries:
-        indexed = writing_input(row)
-        for slot in ("fact", "title", "detail", "analysis"):
-            item = draft.get(slot)
-            if not isinstance(item, dict):
-                continue
-            c = {
-                k: clean(item.get(k))[:320]
-                for k in (
-                    "kind",
-                    "subject",
-                    "predicate",
-                    "object",
-                    "time_scope",
-                    "baseline",
-                    "conditions",
-                    "condition",
-                    "review_date",
-                )
-            }
-            c.update(
-                text=clean(item.get("text"))[:241],
-                claim_id=row["article_id"] + ":" + slot + revision,
-                slot=slot,
-                status="missing",
-                evidence_refs=[],
-            )
+    # Each review only has access to its own row's captured passages.
+    payload = {str(i): review_input(row, draft) for i, (row, draft) in enumerate(entries, 1)}
+    results = budget.ask("verify", VERIFY, {k: v for k, v in payload.items() if v["draft"]})
+    for i, (row, draft) in enumerate(entries, 1):
+        key = str(i)
+        for slot, text in payload[key]["draft"].items():
+            review = results.get(key, {}).get(slot)
+            if not isinstance(review, dict):
+                review = {}
+            kind = "inference" if slot == "analysis" else (
+                "statement" if review.get("kind") == "statement" else "fact")
+            status = review.get("status")
+            row["disputed"] |= review.get("disputed") is True or status == "conflict"
+            c = dict(text=text[:241], kind=kind, slot=slot, claim_id=row["article_id"] + ":" + slot + revision,
+                     status=status if status in ("partial", "conflict") else "missing",
+                     condition=clean(draft.get("condition"))[:120], review_date=clean(draft.get("review_date"))[:10],
+                     numbers=numerical_claims(text), evidence_refs=[], reason=clean(review.get("reason"))[:140])
             row["claims"].append(c)
-            c["numbers"] = numerical_claims(c["text"])
-            if (
-                len(c["text"]) > 240
-                or c["kind"] not in ("statement", "fact", "inference")
-                or (slot == "analysis") != (c["kind"] == "inference")
-                or not isinstance(item.get("refs"), dict)
-            ):
+            refs = review.get("refs")
+            if status != "supported" or not isinstance(refs, list) or len(text) > 240:
+                budget.counts["not_supported"] += 1
                 continue
-            for sid, value in item["refs"].items():
-                src = row["sources"].get(sid)
-                if sid not in indexed:
-                    budget.counts["unknown_source"] += 1
+            origins = review.get("independent")
+            for ref in refs:
+                if not isinstance(ref, str) or ref not in payload[key]["sources"]:
+                    budget.counts["bad_reference"] += 1
                     continue
-                # Never trust generated quotations. Bind a valid ID to captured text.
-                # If a reference drifts, let the independent reviewer choose among
-                # numerically compatible passages of this SAME source only.
-                quote = indexed[sid].get(str(value), clean(value))
-                direct = 8 <= len(quote) <= 320 and quote in src["text"] and consistent(c, quote)
-                options = {}
-                if not direct:
-                    options = {pid: excerpt for pid, excerpt in indexed[sid].items()
-                               if consistent(c, excerpt, translated=True)}
-                    if not options:
-                        budget.counts["claim_mismatch"] += 1
-                        continue
-                    # Prefer passages containing the original subject or requested ID.
-                    ordered = sorted(options, key=lambda pid: (
-                        c["subject"].casefold() not in options[pid].casefold(), pid != str(value)))
-                    options = {pid: options[pid] for pid in ordered[:4]}
-                    quote = ""
-                key = str(len(probes) + 1)
-                probes[key] = dict(
-                    text=c["text"], kind=c["kind"], quote=quote, original_title=row["sources"]["s0"]["title"],
-                    subject=c["subject"], publisher=src["publisher"], source_title=src["title"],
-                    level=src["content_level"]
-                )
-                if options:
-                    probes[key]["alternatives"] = options
-                checks.append((key, row, c, sid, quote))
-    results = budget.ask("verify", VERIFY, probes)
-    for key, row, c, sid, quote in checks:
-        review = results.get(key, {})
-        status = review.get("status")
-        if not quote and status == "supported":
-            quote = probes[key]["alternatives"].get(str(review.get("passage")), "")
-            anchor = clean(review.get("anchor"))
-            paired = len(anchor) >= 2 and anchor.casefold() in quote.casefold()
-            if not quote or not consistent(c, quote, translated=paired):
-                status = "missing"
-                budget.counts["unbound_reference"] += 1
-            else:
-                budget.counts["rebound_reference"] += 1
-        budget.counts["supported" if status == "supported" else "not_supported"] += 1
-        row["disputed"] |= review.get("disputed") is True or status == "conflict"
-        if status == "conflict":
-            c["status"] = "conflict"
-        elif status == "partial" and c["status"] == "missing":
-            c["status"] = "partial"
-        elif status == "supported":
-            if c["status"] != "conflict":
+                quote = payload[key]["sources"][ref]
+                sid = ref.split(".")[0]
+                if not consistent(c, quote):
+                    budget.counts["claim_mismatch"] += 1
+                    continue
+                origin = clean(origins.get(ref))[:120] if isinstance(origins, dict) else ""
+                c["evidence_refs"].append(dict(source_id=sid, passage=ref, quote=quote,
+                                               origin=origin, independent=bool(origin)))
+            if c["evidence_refs"]:
                 c["status"] = "supported"
-            c["evidence_refs"].append(
-                dict(
-                    source_id=sid,
-                    quote=quote,
-                    anchor=clean(review.get("anchor")) if clean(review.get("anchor")) in quote else "",
-                    origin=clean(review.get("origin"))[:120],
-                    independent=review.get("independent") is True,
-                )
-            )
-        if status != "supported":
-            c["reason"] = clean(review.get("reason"))[:140]
-    for row, _ in entries:
-        for c in row["claims"]:
-            if c["status"] == "supported":
-                c["independent_bodies"] = independent_count(c["evidence_refs"], row["sources"], c["kind"])
-                row["kept"].setdefault(c["slot"], c)
+                c["independent_bodies"] = independent_count(c["evidence_refs"], row["sources"], kind)
+                row["kept"].setdefault(slot, c)
+                budget.counts["supported"] += 1
 
 
 def material(row):
@@ -304,9 +231,13 @@ def material(row):
 
 
 def edit(rows, budget, challenge=True):
-    for i in range(0, len(rows), 4):
-        group = {str(j): r for j, r in enumerate(rows[i : i + 4], 1) if material(r)}
-        drafts = budget.ask("draft", WRITE, {k: writing_input(r) for k, r in group.items()})
+    for i in range(0, len(rows), 5):
+        group = {str(j): r for j, r in enumerate(rows[i : i + 5], 1) if material(r)}
+        drafts = budget.ask("draft", WRITE, {
+            k: [dict(source=s["publisher"], level=s["content_level"], text=s["text"])
+                for s in r["sources"].values() if s["content_level"] != "headline"]
+            for k, r in group.items()
+        })
         check_batch([(r, drafts.get(k, {})) for k, r in group.items()], budget)
         if budget.left() < 3 or budget.rejected:
             break
@@ -355,7 +286,7 @@ def repair(rows, budget):
                         claim_id=c["claim_id"],
                         type=c["status"],
                         severity="high" if c["slot"] in ("fact", "title") else "medium",
-                        reason=c.get("reason", "invalid_output"),
+                        reason=c.get("reason") or c["status"],
                         action="delete",
                     )
                 )
@@ -384,7 +315,7 @@ def repair(rows, budget):
         drafts = budget.ask(
             "repair",
             WRITE + " 仅修订 slots 指定句。优先从第一段摘取明确主体及动作，保守翻译，避免推论。",
-            {key: dict(slots=sorted(slots), sources=writing_input(r),
+            {key: dict(slots=sorted(slots), sources=material(r),
                        issues=[x["reason"] for x in r["issues"]]) for key, (r, slots) in batch.items()},
         )
         check_batch([(r, {k: v for k, v in drafts.get(key, {}).items() if k in slots})
