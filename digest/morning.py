@@ -212,7 +212,11 @@ def build(
     if facts_v2:
         metrics.update(
             core_origins=Counter(r.get("core_origin", "missing") for r in main if r["grade"] != "D"),
-            missing_core=sum("fact" not in r["kept"] for r in selected),
+            initial_missing_core=sum("fact" not in r["kept"] for r in selected),
+            missing_core=sum("fact" not in r["kept"] for r in main),
+            effective_events=sum(r["grade"] in ("A", "B", "C") for r in main),
+            events_with_rejections=sum(any("reason_code" in c for c in r["claims"])
+                                       for r in selected + reserves + additional),
             rejected_claims=Counter(c["reason_code"] for r in selected + reserves + additional
                                     for c in r["claims"] if "reason_code" in c),
         )

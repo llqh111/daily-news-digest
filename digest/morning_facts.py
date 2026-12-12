@@ -144,6 +144,11 @@ def consistent(c, quote):
     return mismatch(c, quote) is None
 
 
+def vote_counts(text):
+    return [{"value": int(value), "unit": "vote", "side": "for" if side == "赞成" else "against"}
+            for value, side in re.findall(r"(\d+)\s*票\s*(赞成|反对)", text)]
+
+
 def mismatch(c, quote):
     text = c["text"]
     if not safe(text) or not re.search("[一-鿿]", text):
@@ -175,10 +180,21 @@ def mismatch(c, quote):
             return "basis_mismatch"
     if reason := _quantity_error(c, quote):
         return reason
+    votes = vote_counts(text)
+    if votes:
+        pairs = re.findall(r"\b(\d+)\s*[-–]\s*(\d+)\s+vote\b", quote, re.I)
+        if pairs and not any(all(int(pair[0 if v["side"] == "for" else 1]) == v["value"] for v in votes)
+                             for pair in pairs):
+            return "vote_mismatch"
+        explicit = vote_counts(quote)
+        if explicit and any(v not in explicit for v in votes):
+            return "vote_mismatch"
     if c["kind"] == "inference" and not re.search(r"如果|若|可能|前提|取决于|尚需|有望|或将", text):
         return "unqualified_inference"
-    if re.search(r"导致|致使|造成", text) and not re.search(
-        "导致|致使|造成|cause|led to|resulted in", quote, re.I
+    # A backdrop, chronological sequence or association cannot establish causation.
+    if re.search(r"导致|致使|造成|由于|因为|(?<![原基动诱成归])因(?!素|此|应|子|而|果)", text) and not re.search(
+        r"导致|致使|造成|因为|由于|因[^。，；]{1,40}而|\b(?:causes?|caused|because|due to|"
+        r"led to|resulted (?:in|from)|triggered|prompted|driven by|owing to)\b", quote, re.I
     ):
         return "causation_mismatch"
     if c["kind"] == "statement" and not re.search("称|表示|据|报告|宣布|披露|指出|介绍|发布|报道|显示|说|预计|通报", text):
@@ -291,6 +307,7 @@ EXTRACT = """每项是一条独立新闻，仅使用该项原文，返回按编�
 backup 是可单独刊用的最简核心事实，保留主语、动作、必要限定和归因，去掉非必要数字。title 只概括核心事件。
 每项补充最多三句，detail、limit、next 各一句，只写核心句以外的已知增量。每句仅含一个事实，必须可由同一来源的一处原文完整证明。
 票数、截止日期、对照数据应分句。保留统计口径，区分企业自述和独立实测，区分相关与因果、提案与生效。
+背景或先后关系不能写成因果，标题同样适用。不要用不同措辞重复核心句。
 仅当原文有明确对照或限制时，可写一句以若、如果、取决于、可能等限定的 analysis，不作外部预测。
 原文明示未来核对条件和日期时，可另给 condition（分析句中的原样短语）及 review_date（YYYY-MM-DD）。
 摘要只写有明确归因的 fact 和 backup。证据不足的字段省略。不得将其它编号的信息移入本条。"""
@@ -338,7 +355,8 @@ def check_batch(entries, budget, revision=""):
                      numbers=numerical_claims(text), evidence_refs=[], reason=clean(review.get("reason"))[:140])
             row["claims"].append(c)
             if v2:
-                c.update(role=ROLES[slot], fact_id=c["claim_id"], fact_ids=[c["claim_id"]])
+                c.update(role=ROLES[slot], fact_id=c["claim_id"], fact_ids=[c["claim_id"]],
+                         event_id=row["event_id"], quantities=c["numbers"] + vote_counts(text))
                 for field in ("action", "time_scope", "baseline", "conditions"):
                     if value := clean(review.get(field)):
                         c[field] = value
@@ -353,6 +371,8 @@ def check_batch(entries, budget, revision=""):
                 c["subject"] = anchor
             refs = review.get("refs")
             if v2 and status == "supported":
+                c["requested_refs"] = [ref for ref in refs if isinstance(ref, str)
+                                       and ref in payload[key]["sources"]] if isinstance(refs, list) else []
                 if len(text) > 240:
                     c["reason_code"] = "too_long"
                 elif not isinstance(refs, list) or not refs or any(
@@ -428,14 +448,19 @@ def check_batch(entries, budget, revision=""):
             kept = row["kept"]
             if not revision:
                 row["extraction"] = "received" if payload[key]["draft"] else "empty_draft"
-            backup = kept.pop("backup", None)
-            if backup and not any(c["slot"] == "fact" and c["status"] == "conflict" for c in row["claims"]):
-                if "fact" not in kept or backup["independent_bodies"] > kept["fact"]["independent_bodies"]:
-                    backup["slot"] = "fact"
-                    kept["fact"] = backup
-                    row["core_origin"] = "backup"
-            if "fact" in kept:
-                row.setdefault("core_origin", "repair" if revision else "primary")
+            select_core(row, revision)
+
+
+def select_core(row, revision=""):
+    kept = row["kept"]
+    backup = kept.pop("backup", None)
+    if backup and not any(c["slot"] == "fact" and c["status"] == "conflict" for c in row["claims"]):
+        if "fact" not in kept or backup["independent_bodies"] > kept["fact"]["independent_bodies"]:
+            backup["slot"] = "fact"
+            kept["fact"] = backup
+            row["core_origin"] = "backup"
+    if "fact" in kept:
+        row.setdefault("core_origin", "repair" if revision else "primary")
 
 
 def material(row):

@@ -1,6 +1,6 @@
 from digest.morning_budget import Budget
 from digest.morning_events import prepare
-from digest.morning_facts import check_batch, edit
+from digest.morning_facts import check_batch, edit, mismatch
 from digest.morning_layout import grade, used
 
 
@@ -40,6 +40,30 @@ def test_background_cannot_stand_in_for_news():
     row = run(Judge(fact="测试在五月开始。"))
     assert row["grade"] == "D" and not row["blocks"]
     assert row["claims"][0]["reason"] == "incomplete_core"
+
+
+def test_background_is_not_a_cause_in_title_or_body():
+    row = example()
+    row["facts_v2"] = True
+    row["sources"]["s0"]["text"] = "Talks stalled against a backdrop of new restrictions, sources said."
+
+    class Reviewer(Judge):
+        def ask(self, name, prompt, payload):
+            return {"1": {k: dict(status="supported", core=True, refs=["s0.1"])
+                          for k in payload["1"]["draft"]}}
+
+    check_batch([(row, dict(title="磋商因新限制停滞", fact="磋商因新限制而停滞。",
+                            backup="消息人士称磋商已停滞。"))], Reviewer())
+    grade(row)
+    assert row["grade"] == "C" and row["core_origin"] == "backup"
+    assert [c["text"] for c in used(row)] == ["消息人士称磋商已停滞。"]
+    assert mismatch(dict(kind="fact", text="磋商因限制而停滞。"), "Talks stalled because of restrictions.") is None
+
+
+def test_vote_direction_not_just_presence_of_digits():
+    quote = "In an 82-14 vote the Senate approved the bill."
+    assert mismatch(dict(kind="fact", text="参议院以82票赞成、14票反对通过法案。"), quote) is None
+    assert mismatch(dict(kind="fact", text="参议院以14票赞成、82票反对通过法案。"), quote) == "vote_mismatch"
 
 
 def test_independent_core_and_details_survive_wrong_number():
