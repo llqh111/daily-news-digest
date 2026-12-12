@@ -66,6 +66,23 @@ def test_cross_category_duplicate_keeps_best_and_does_not_merge_next_action():
     assert rows[1]["decision"] == rows[2]["decision"] == "selected"
 
 
+def test_missing_rank_labels_still_link_incident_reports_across_batches():
+    from digest.morning_events import _consolidate
+
+    rows = []
+    for i, (thread, title) in enumerate([
+        ("a", "Huge blast at explosives factory leaves dozens injured"),
+        ("b", "Moment huge blast rips through explosives factory"),
+        ("b", "Explosion at explosives factory injures dozens"),
+        ("c", "Introducing Example‑6.3 Astra"),
+        ("d", "Example-6.3 Astra"),
+        ("d", "Example-6.4 Astra"),
+    ]):
+        rows.append(prepare(dict(title=title, category="国际", event_id=str(i), thread=thread,
+                                 source="News", link=f"https://a.test/{i}", disputed=False), "2026-12-12"))
+    assert _consolidate(rows, {}, {}) == [rows[0], rows[3], rows[5]]
+
+
 def test_bad_challenge_is_not_approval():
     class Reviewer(Budget):
         def ask(self, name, prompt, payload):

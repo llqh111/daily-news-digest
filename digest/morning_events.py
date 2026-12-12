@@ -1,6 +1,7 @@
 """Two-pass AM selection and as-of history. Only delivered updates enter history."""
 
 import hashlib
+import re
 from collections import Counter
 from datetime import date, timedelta
 
@@ -18,7 +19,8 @@ Agent、本地模型、前沿技术和投资实际用途0到10), new(新增事�
 promotion(只有宣传或热度的布尔值), use(具体用途，没有则空)。
 评级依据为实际新增事实和可影响的具体决定，不因出现热门词加分。8分以上限重大公共事件或明确改变读者当前操作的更新。
 只在本项事实有明确冲突时标 disputed，不因事件本身引发争论而标记。广告、折扣码、无关体育娱乐和没有任何新增事实的导流内容标 promotion。
-跨栏目检查同一个事件的多篇报道，额外返回 same_event（本次输入中同事件的代表编号字符串，非重复留空）。
+每项必填 same_event（同事件所有报道统一填写本次输入里最小编号字符串，单独事件填自身编号）。
+例如第2、5、9项是同一事故的初报、伤亡更新和现场视频，三项都填 "2"。跨栏目转载、发布与转述同一发布也归并。
 同一主体的不同动作或时间不合并。"""
 DELTA = """比较过去成功送达事实和本次核实事实，区分新增、修正、仅重复、待核实。
 返回 delta 和被修正的原句 old。只有证据明确推翻原说法时才返回修正。"""
@@ -112,21 +114,48 @@ def prepare(a, day):
     )
 
 
+def _duplicate_title(a, b, aligned):
+    def normalize(title):
+        title = title.casefold().replace("‑", "-")
+        title = re.sub(r"\b(?:blasts?|explosions?)\b", "blast", title)
+        title = re.sub(r"\binjur(?:ed|es|ies)\b", "injured", title)
+        return title
+
+    left, right = (normalize(r["article"]["title"]) for r in (a, b))
+    # Preserve version numbers, which title_keywords otherwise discards.
+    if re.findall(r"\d+(?:\.\d+)+", left) != re.findall(r"\d+(?:\.\d+)+", right):
+        return False
+    if re.sub(r"^(?:introducing|announcing) ", "", left) == re.sub(r"^(?:introducing|announcing) ", "", right):
+        return True
+    words = title_keywords(left) & title_keywords(right)
+    if aligned and len(words) >= 2:
+        return True
+    # The same thread can cover proposals, votes and enactment. Require a
+    # shared action as well as overlap before using it without a model vote.
+    if a["thread"] == b["thread"] and len(words) >= 3 and words & {
+        "blast", "earthquake", "crash", "outage", "passes", "approves", "signs", "launches"
+    }:
+        return True
+    return len(words) >= 4 and bool(words & {"blast", "earthquake", "outage", "crash"}) and bool(
+        words & {"factory", "facility", "airport", "hospital", "station", "plant"}
+    )
+
+
 def _consolidate(ordered, numbered, ranks):
     """Keep the strongest draft candidate when a topic spans classification batches."""
-    groups, kept = {}, []
+    groups, kept, members = {}, [], {}
     for key, row in numbered.items():
         target = str(ranks.get(key, {}).get("same_event", ""))
         if target in numbered and target != key:
             groups[row["event_id"]] = numbered[target]["event_id"]
     for row in ordered:
-        words = title_keywords(row["article"]["title"])
         group = groups.get(row["event_id"], row["event_id"])
         for other in kept:
-            shared = words & title_keywords(other["article"]["title"])
-            aligned = group == groups.get(other["event_id"], other["event_id"])
-            if not aligned or len(shared) < 2:
+            cluster = members[other["event_id"]]
+            if not any(_duplicate_title(row, peer, group == groups.get(peer["event_id"], peer["event_id"]))
+                       for peer in cluster):
                 continue
+            cluster.append(row)
             row.update(decision="duplicate", duplicate_of=other["event_id"])
             other["disputed"] |= row["disputed"]
             # A second report is only a lead. It must still pass per-claim verification.
@@ -141,6 +170,7 @@ def _consolidate(ordered, numbered, ranks):
             break
         else:
             kept.append(row)
+            members[row["event_id"]] = [row]
     return kept
 
 
