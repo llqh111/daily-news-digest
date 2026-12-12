@@ -182,3 +182,39 @@ def test_repair_batches_leave_capacity_for_verification():
     assert budget.counts["calls"] == 4
     assert sum("fact" in r["kept"] for r in rows) == 8
     assert sum(r["repair"] == "budget_exhausted" for r in rows) == 5
+
+
+def test_adjacent_passages_merge_verbatim_and_challenge_prompt_has_json_example():
+    from digest.morning_facts import CHALLENGE, passages
+
+    class SpanReviewer(Budget):
+        def ask(self, name, prompt, payload):
+            return {"1": dict(fact=dict(status="supported", refs=self.refs))}
+
+    assert '{"1":' in CHALLENGE and '"remove"' in CHALLENGE
+    body = (
+        "Alpha launches core package 1 with 12 million users in early beta testing. "
+        + ("Detailed architecture notes explain how the runtime schedules tasks safely. " * 8)
+        + "Pricing starts at 49 dollars per month for enterprise deployments. "
+        + ("Additional migration guidelines cover backward compatibility and audit logs. " * 8)
+        + "Benchmarks report 3 times faster throughput under peak load."
+    )
+    chunks = passages(body)
+    assert len(chunks) >= 3 and len(chunks["1"]) <= 650
+
+    a = article(1)
+    a["fulltext"] = body
+    reviewer = SpanReviewer(2)
+    reviewer.refs = ["s0.1", "s0.2"]
+    r = prepare(a, "2026-12-12")
+    check_batch([(r, dict(fact="Alpha发布核心包，早期测试用户达1200万，企业版月费49美元。"))], reviewer)
+    assert "fact" in r["kept"]
+    quote = r["kept"]["fact"]["evidence_refs"][0]["quote"]
+    assert quote in r["sources"]["s0"]["text"]
+    assert r["kept"]["fact"]["evidence_refs"][0]["passage"] == "s0.1+s0.2"
+
+    # Non-adjacent passages (s0.1 and s0.3) must not be merged.
+    reviewer.refs = ["s0.1", "s0.3"]
+    r2 = prepare(a, "2026-12-12")
+    check_batch([(r2, dict(fact="Alpha早期测试用户达1200万，峰值吞吐提升3倍。"))], reviewer)
+    assert "fact" not in r2["kept"]

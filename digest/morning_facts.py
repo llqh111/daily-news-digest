@@ -106,13 +106,13 @@ def passages(text):
     chunks = []
     start = 0
     while start < len(text):
-        end = min(start + 320, len(text))
+        end = min(start + 650, len(text))
         if end < len(text):
             breaks = list(re.finditer(r"[。！？]|[.!?](?=\s)", text[start:end]))
-            if breaks and breaks[-1].end() > 80:
+            if breaks and breaks[-1].end() > 200:
                 end = start + breaks[-1].end()
             else:
-                space = text.rfind(" ", start + 180, end)
+                space = text.rfind(" ", start + 400, end)
                 if space > start:
                     end = space
         chunks.append(text[start:end].strip())
@@ -136,14 +136,14 @@ analysis 约60至90字，写具体人群、影响和边界，必须包含“如�
 VERIFY = """独立逐句核对每个编号中的中文稿与该编号的 sources。不要相信草稿，不能引用其他编号。
 返回示例 {"1":{"fact":{"status":"supported","refs":["s0.1"],"kind":"fact"},"title":{"status":"partial","refs":[]}}}。
 逐一给出 fact、title、detail、analysis 中存在的字段。status 只允许 supported、partial、conflict、missing。
-refs 是能独立支持该段全部内容的原文段落键列表，逐字复制键，例如 s0.1。多个来源各自完整支持时可列多个键。
+refs 是能支持该段全部内容的原文段落键列表，逐字复制键，例如 ["s0.1"]；跨相邻两段时可列相邻键如 ["s0.1","s0.2"]。多个来源各自支持时可列多个键。
 检查主体、动作、数字单位、时间、基准、适用条件、归因。数字口径一致允许中英单位换算。标题可省略次要细节。
 声明只证明某方说过，写成事实不通过；须归因的陈述标 kind 为 statement。推断须注明条件且确有依据，预测缺证不得通过。
 事实被不同报道明确否认时标 disputed 为 true。仅限确认来源为独立采访或独立实测时，在该段增加
 independent 字典，键为段落号、值为具体原始机构名；转载、共同引用、来源不明不填。"""
-CHALLENGE = """独立反方审稿，找最强反例、替代解释、缺失比较条件，指出应删改内容。
-每条返回 {remove:[需要删除的句键],reason:具体理由,type:fact/conflict/inference/style,disputed:布尔值}。
-无问题返回 remove 空数组，文风问题不删事实。不得补写事实。"""
+CHALLENGE = """独立反方审稿，每个编号是一条独立新闻，找最强反例、替代解释、缺失比较条件，指出应删改内容。
+返回示例 {"1":{"remove":["analysis"],"reason":"缺少对照条件","type":"inference","disputed":false}}。
+remove 只允许填输入 sentences 中存在的键名，无问题返回 []；type 仅限 fact、conflict、inference、style；文风问题不删事实，不得补写事实。"""
 
 
 def independent_count(refs, sources, kind):
@@ -207,18 +207,43 @@ def check_batch(entries, budget, revision=""):
                 budget.counts["not_supported"] += 1
                 continue
             origins = review.get("independent")
+            matched_sids, unmatched = set(), {}
             for ref in refs:
                 if not isinstance(ref, str) or ref not in payload[key]["sources"]:
                     budget.counts["bad_reference"] += 1
                     continue
                 quote = payload[key]["sources"][ref]
-                sid = ref.split(".")[0]
+                sid, pid = ref.split(".", 1)
                 if not consistent(c, quote):
-                    budget.counts["claim_mismatch"] += 1
+                    unmatched.setdefault(sid, []).append((int(pid), ref, quote))
                     continue
                 origin = clean(origins.get(ref))[:120] if isinstance(origins, dict) else ""
                 c["evidence_refs"].append(dict(source_id=sid, passage=ref, quote=quote,
                                                origin=origin, independent=bool(origin)))
+                matched_sids.add(sid)
+            for sid, items in unmatched.items():
+                if sid in matched_sids:
+                    continue
+                items.sort()
+                merged = False
+                full = row["sources"][sid]["text"]
+                for (p1, r1, q1), (p2, r2, q2) in zip(items, items[1:]):
+                    if p2 != p1 + 1:
+                        continue
+                    s_pos = full.find(q1)
+                    e_pos = full.find(q2, s_pos + len(q1)) if s_pos >= 0 else -1
+                    if s_pos >= 0 and e_pos >= 0 and (e_pos + len(q2) - s_pos) <= 1400:
+                        span = full[s_pos : e_pos + len(q2)]
+                        if consistent(c, span):
+                            origin = ""
+                            if isinstance(origins, dict):
+                                origin = clean(origins.get(r1) or origins.get(r2))[:120]
+                            c["evidence_refs"].append(dict(source_id=sid, passage=f"{r1}+{r2}", quote=span,
+                                                           origin=origin, independent=bool(origin)))
+                            merged = True
+                            break
+                if not merged:
+                    budget.counts["claim_mismatch"] += len(items)
             if c["evidence_refs"]:
                 c["status"] = "supported"
                 c["independent_bodies"] = independent_count(c["evidence_refs"], row["sources"], kind)
@@ -245,8 +270,8 @@ def edit(rows, budget, challenge=True):
     targets = {
         str(i): r for i, r in enumerate(rows, 1) if ("analysis" in r["kept"] or r["disputed"]) and r["kept"]
     }
-    for i in range(0, len(targets), 4):
-        batch = dict(list(targets.items())[i : i + 4])
+    for i in range(0, len(targets), 3):
+        batch = dict(list(targets.items())[i : i + 3])
         reviews = budget.ask(
             "challenge",
             CHALLENGE if challenge else CHALLENGE.replace("反方", "事实"),
