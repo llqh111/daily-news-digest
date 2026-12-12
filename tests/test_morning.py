@@ -100,9 +100,9 @@ def test_eight_repairs_preserve_verified_fact():
         facts.check_batch([(r, d)], b)
     rows[-1]["disputed"] = True
     facts.repair(rows, b)
-    assert b.counts["repair"] == 3
+    assert b.counts["repair"] == 2
     assert rows[-1]["repair"] == "invalid_output"
-    assert sum(r["repair"] == "budget_exhausted" for r in rows) == 5
+    assert all(r["repair"] == "invalid_output" for r in rows)
     for r in rows:
         grade(r)
         assert r["grade"] == "C" and len(r["blocks"]) == 1

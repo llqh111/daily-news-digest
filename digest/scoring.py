@@ -12,6 +12,7 @@
 from __future__ import annotations
 
 import logging
+from collections import Counter
 import re
 from datetime import datetime, timezone
 
@@ -89,6 +90,61 @@ def score_importance(title: str, summary: str, published: datetime | None,
         score += ENTITY_DENSITY_BONUS
 
     return score
+
+
+def morning_score(title, summary, published, source):
+    """Bound keyword influence in AM only. Preserve freshness, trust and headline evidence."""
+    raw = score_importance(title, summary, published, source)
+    combined = f"{title} {summary}".lower()
+    headline = title.lower()
+    adjusted = raw
+    for pattern, weight in ((_HIGH_SIGNAL_RE, 3), (_MEDIUM_SIGNAL_RE, 1), (_PERSONAL_RE, 4)):
+        all_hits = set(pattern.findall(combined))
+        title_hits = set(pattern.findall(headline))
+        adjusted -= weight * len(all_hits)
+        # First title hit carries the full weight, one more adds half.
+        # All summary-only hits together can add at most half a hit.
+        adjusted += weight * (int(bool(title_hits)) + 0.5 * int(len(title_hits) > 1)
+                              + 0.5 * int(bool(all_hits - title_hits)))
+    if re.search(r"\b(?:promo codes?|coupon codes?|discount codes?)\b", headline):
+        adjusted -= 8
+    return adjusted
+
+
+def morning_candidates(ranked, room):
+    """Keep direct reporting and first-party sources in contention before evidence review."""
+    if len(ranked) <= room:
+        return ranked
+    picks, seen = [], set()
+    counts = Counter()
+    references = 0
+
+    def take(article):
+        nonlocal references
+        if id(article) not in seen and len(picks) < room:
+            picks.append(article)
+            seen.add(id(article))
+            counts[article["source"]] += 1
+            references += int(bool(article.get("reference")))
+
+    # Reserve one competitive first-party item. A trust score alone cannot
+    # turn an old or irrelevant announcement into a mandatory story.
+    cutoff = ranked[room - 1]["score"]
+    for article in ranked:
+        if (not article.get("reference") and SOURCE_TRUST.get(article["source"], 0) >= 3
+                and article["score"] >= max(4, cutoff - 2)):
+            take(article)
+            break
+    for a in ranked:
+        cap = 2 if a["source"] == "GitHub Trending" else max(2, room // 3)
+        if counts[a["source"]] >= cap or (a.get("reference") and references >= room // 3):
+            continue
+        if a["score"] >= max(0, cutoff - 3):
+            take(a)
+    # Thin days: fill remaining places in score order, never force unrelated stories.
+    for a in ranked:
+        take(a)
+    return sorted(picks, key=lambda a: a["score"], reverse=True)
 
 
 def extract_proper_nouns(title: str) -> set[str]:
@@ -218,7 +274,7 @@ def cluster_and_boost(articles: list[dict]) -> list[dict]:
     return reps
 
 
-def enforce_category_balance(articles: list[dict]) -> list[dict]:
+def enforce_category_balance(articles: list[dict], *, morning=False) -> list[dict]:
     """粗筛候选选稿（真正解耦版）：纯分类分桶，桶与桶之间零竞争。
 
     为什么这样改（旧版仍残留的耦合）：
@@ -244,7 +300,8 @@ def enforce_category_balance(articles: list[dict]) -> list[dict]:
     picked: list[dict] = []
     for cat, quota in CATEGORY_QUOTA.items():
         room = quota * CANDIDATE_PER_CATEGORY_MULT
-        take = buckets.get(cat, [])[:room]
+        ranked = buckets.get(cat, [])
+        take = morning_candidates(ranked, room) if morning else ranked[:room]
         picked.extend(take)
         if take:
             log.info(f"  分桶候选 → {cat} 取 {len(take)}/{room} 条（本类内竞争）")

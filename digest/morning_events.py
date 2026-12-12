@@ -11,10 +11,12 @@ from .triage import assign_article_tiers, triage_with_deepseek
 
 GROUP = """将同一事件用相同的 subject,action,object,time_scope 四个字段标识。区分提案、生效、不同产品和日期。
 另给稳定的 thread（主体加具体产品或政策，用于跨期追踪）、disputed 布尔值、major 布尔值。
-不同报道只在主体动作对象时间均确定时归并。不确定留空。"""
+不同报道只在主体动作对象时间均确定时归并。不确定留空。disputed 仅表示本项事实被不同来源明确否认或相互矛盾，题材敏感或存在不同评论不等于事实冲突。"""
 RANK = """按实际材料终选，返回 public(影响范围、实际后果和紧迫性0到10), personal(PC游戏MOD、AI编程、
 Agent、本地模型、前沿技术和投资实际用途0到10), new(新增事实), why(为什么值得读), disputed(布尔),
-promotion(只有宣传或热度的布尔值), use(具体用途，没有则空)。"""
+promotion(只有宣传或热度的布尔值), use(具体用途，没有则空)。
+评级依据为实际新增事实和可影响的具体决定，不因出现热门词加分。8分以上限重大公共事件或明确改变读者当前操作的更新。
+只在本项事实有明确冲突时标 disputed，不因事件本身引发争论而标记。广告、折扣码、无关体育娱乐和没有任何新增事实的导流内容标 promotion。"""
 DELTA = """比较过去成功送达事实和本次核实事实，区分新增、修正、仅重复、待核实。
 返回 delta 和被修正的原句 old。只有证据明确推翻原说法时才返回修正。"""
 REVIEW = """按条件核对到期判断，只能使用给定证据，返回 result(成立/未成立/部分成立/材料不足)，
@@ -110,7 +112,13 @@ def prepare(a, day):
 def choose(rows, budget, flex):
     numbered = {str(i): r for i, r in enumerate(rows, 1)}
     ranks = budget.ask(
-        "rank", RANK, {k: [s["text"][:600] for s in r["sources"].values()] for k, r in numbered.items()}
+        "rank", RANK, {
+            k: dict(title=r["article"]["title"], category=r["category"],
+                    published=str(r["article"].get("published") or ""),
+                    sources=[[s["publisher"], s["content_level"], s["text"][:600]]
+                             for s in r["sources"].values()])
+            for k, r in numbered.items()
+        }
     )
     for k, r in numbered.items():
         d = ranks.get(k, {})
@@ -128,7 +136,8 @@ def choose(rows, budget, flex):
         )
         if d.get("promotion") is True or ("github trending" in a["source"].lower() and not r["use"]):
             r["decision"] = "tool_only"
-        if not r["new"] or not r["why"]:
+        has_update = bool(r["new"] and r["why"])
+        if not has_update:
             r["new"] = a["title"]
             r["why"] = "材料有限，按原始重要性评分候补"
             r["personal"] = 0
@@ -136,10 +145,10 @@ def choose(rows, budget, flex):
         r["rank"] = (
             r["depth"] > 0,
             r["public"] >= 8,
-            r["score"],
-            bool(r["new"]),
-            bool(r["use"]),
+            has_update,
+            r["score"] + (1 if r["depth"] == 2 else 0),
             r["depth"],
+            bool(r["use"]),
             str(a.get("published") or ""),
         )
     ordered = sorted((r for r in rows if r["decision"] == "candidate"), key=lambda r: r["rank"], reverse=True)

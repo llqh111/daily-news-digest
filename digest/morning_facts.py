@@ -60,13 +60,13 @@ def source(article, index):
     )
 
 
-def consistent(c, quote):
+def consistent(c, quote, *, translated=False):
     text = c["text"]
     if not safe(text) or not re.search("[一-鿿]", text) or not c["subject"]:
         return False
-    if any(
-        c[k].casefold() not in quote.casefold() for k in ("subject", "time_scope", "baseline", "conditions")
-    ):
+    if any(c[k].casefold() not in quote.casefold() for k in ("time_scope", "baseline", "conditions")):
+        return False
+    if c["subject"].casefold() not in quote.casefold() and not translated:
         return False
     # Compare monetary amounts and percentages after unit conversion, then
     # check uncovered numbers (years, durations and model identifiers) separately.
@@ -94,13 +94,13 @@ def consistent(c, quote):
         return False
     if re.search("下降|下跌", text) and re.search(r"上涨|上升|rose|increased", quote, re.I):
         return False
-    if c["kind"] == "inference" and not re.search(r"如果|若|可能|前提|取决于|尚需", text):
+    if c["kind"] == "inference" and not re.search(r"如果|若|可能|前提|取决于|尚需|有望|或将", text):
         return False
     if re.search(r"导致|致使|造成", text) and not re.search(
         "导致|致使|造成|cause|led to|resulted in", quote, re.I
     ):
         return False
-    return c["kind"] != "statement" or bool(re.search("称|表示|据|报告|宣布|披露", text))
+    return c["kind"] != "statement" or bool(re.search("称|表示|据|报告|宣布|披露|指出|介绍|发布|报道|显示|说|预计|通报", text))
 
 
 def passages(text):
@@ -136,6 +136,10 @@ kind 必须为 fact、statement 或 inference。只有 analysis 用 inference，
 subject 直接摘录本段中出现的原文主体，大小写外原样复制，不能翻译。refs 只填写能独立支持整句的段落编号，
 例如 {"s0":"2","s1":"3"}。每个来源最多选一段，不复制引文，不拼接不同段的信息。
 声明、测试和摘要必须在句中写明谁表示、宣布、称或报告。缺证据时缩窄表述，不能编造。
+每个来源按段落编号。fact 50到90汉字，交代一项变化、背景和条件；title 15到30字；
+有正文时尽量用另一段具体材料写 detail 60到100字，补上时间线、机制、对照或实测条件。
+analysis 50到90字，指出具体人群、影响和判断边界。材料薄则写短。不要机械凑长度或重复。
+只有一段摘要时优先写一条信息密集的 fact，不必写分析。
 时间、基准和适用条件写入中文句，附加字段仅在可逐字摘录时给出。预测不得引入新数字。
 AI写任务条件、成本和迁移，游戏硬件区分平均和瞬时及配置，开源写用途、许可和维护，国际区分意向和行动，
 财经比较实际与预期，科研健康说明样本与相关性局限。禁止链接、Markdown、内部编号。
@@ -144,6 +148,9 @@ AI写任务条件、成本和迁移，游戏硬件区分平均和瞬时及配置
 只有原文明示了可复核条件与未来日期时，analysis 可附 condition（句中原文）与 review_date（YYYY-MM-DD）。
 分析只解释对读者有用的变化、边界或下一项值得核对的具体条件，避免套话。"""
 VERIFY = """独立逐句核对原句。每个编号独立返回 {"status":"supported","reason":"依据","origin":"","independent":false,"disputed":false} 结构。
+quote 是首选证据。若有 alternatives，必须在候选中定位一段能直接支持陈述的原文，
+返回 passage 字段（段落编号字符串）。若 subject 是译名，返回 anchor 字段（原文中对应主体的连续原词）；
+主体不符时必须拒绝。每条只返回一个独立段落编号，不拼接不同报道。
 status 只允许 supported/partial/conflict/missing。判断中英文主体是否同一，金额数量按单位换算后核对。
 允许保守的中文意译及省略不影响结论的细节，不允许添写信息。disputed 仅指核心事实存在争议，不能因单一来源就判定争议。
 字段说明：reason 为核查原因，
@@ -223,26 +230,48 @@ def check_batch(entries, budget, revision=""):
                 continue
             for sid, value in item["refs"].items():
                 src = row["sources"].get(sid)
-                # Accept either a local passage ID or a verbatim legacy quote.
-                quote = indexed.get(sid, {}).get(str(value), clean(value))
-                if (not src or sid not in indexed or not 8 <= len(quote) <= 320
-                        or quote not in src["text"]):
-                    budget.counts["bad_reference"] += 1
+                if sid not in indexed:
+                    budget.counts["unknown_source"] += 1
                     continue
-                if not consistent(c, quote):
-                    budget.counts["claim_mismatch"] += 1
-                    continue
+                # Never trust generated quotations. Bind a valid ID to captured text.
+                # If a reference drifts, let the independent reviewer choose among
+                # numerically compatible passages of this SAME source only.
+                quote = indexed[sid].get(str(value), clean(value))
+                direct = 8 <= len(quote) <= 320 and quote in src["text"] and consistent(c, quote)
+                options = {}
+                if not direct:
+                    options = {pid: excerpt for pid, excerpt in indexed[sid].items()
+                               if consistent(c, excerpt, translated=True)}
+                    if not options:
+                        budget.counts["claim_mismatch"] += 1
+                        continue
+                    # Prefer passages containing the original subject or requested ID.
+                    ordered = sorted(options, key=lambda pid: (
+                        c["subject"].casefold() not in options[pid].casefold(), pid != str(value)))
+                    options = {pid: options[pid] for pid in ordered[:4]}
+                    quote = ""
                 key = str(len(probes) + 1)
                 probes[key] = dict(
                     text=c["text"], kind=c["kind"], quote=quote, original_title=row["sources"]["s0"]["title"],
                     subject=c["subject"], publisher=src["publisher"], source_title=src["title"],
                     level=src["content_level"]
                 )
+                if options:
+                    probes[key]["alternatives"] = options
                 checks.append((key, row, c, sid, quote))
     results = budget.ask("verify", VERIFY, probes)
     for key, row, c, sid, quote in checks:
         review = results.get(key, {})
         status = review.get("status")
+        if not quote and status == "supported":
+            quote = probes[key]["alternatives"].get(str(review.get("passage")), "")
+            anchor = clean(review.get("anchor"))
+            paired = len(anchor) >= 2 and anchor.casefold() in quote.casefold()
+            if not quote or not consistent(c, quote, translated=paired):
+                status = "missing"
+                budget.counts["unbound_reference"] += 1
+            else:
+                budget.counts["rebound_reference"] += 1
         budget.counts["supported" if status == "supported" else "not_supported"] += 1
         row["disputed"] |= review.get("disputed") is True or status == "conflict"
         if status == "conflict":
@@ -256,6 +285,7 @@ def check_batch(entries, budget, revision=""):
                 dict(
                     source_id=sid,
                     quote=quote,
+                    anchor=clean(review.get("anchor")) if clean(review.get("anchor")) in quote else "",
                     origin=clean(review.get("origin"))[:120],
                     independent=review.get("independent") is True,
                 )
@@ -331,24 +361,34 @@ def repair(rows, budget):
                 )
         if material(r) and (r["issues"] or not r["kept"].get("fact")):
             queue.append(r)
-    queue.sort(key=lambda r: ("fact" in r["kept"], not r["disputed"], not r["lead"], -r["score"]))
-    attempts = 0
+    queue.sort(key=lambda r: (bool(r.get("extra")), r["decision"] == "reserve",
+                              "fact" in r["kept"], not r["disputed"], not r["lead"], -r["score"]))
+    # Three repair batches. Prioritize missing core facts. Each correction
+    # must have room for independent verification before it can be used.
+    pending = []
     for r in queue:
         slots = {"fact"} - r["kept"].keys()
         slots.update(c["slot"] for c in r["claims"] if c["status"] != "supported" and c["slot"] != "analysis")
         if not slots:
             r["repair"] = "removed_analysis"
             continue
-        if attempts >= 3 or budget.left() < 3 or budget.rejected or budget.counts["calls"] >= budget.limit:
-            r["repair"] = "rejected" if budget.rejected else "budget_exhausted"
+        if "fact" in slots and "title" not in r["kept"] and not r.get("extra"):
+            slots.add("title")
+        pending.append((r, slots))
+    for start in range(0, len(pending), 4):
+        batch = {str(i): item for i, item in enumerate(pending[start:start + 4], 1)}
+        if start >= 12 or budget.left() < 6 or budget.rejected or budget.counts["calls"] + 2 > budget.limit:
+            for r, _ in batch.values():
+                r["repair"] = "rejected" if budget.rejected else "budget_exhausted"
             continue
-        attempts += 1
-        draft = budget.ask(
+        drafts = budget.ask(
             "repair",
-            WRITE + " 仅修订指定句，按问题收窄。",
-            {"1": dict(slots=sorted(slots), sources=writing_input(r), issues=[x["reason"] for x in r["issues"]])},
-        ).get("1", {})
-        check_batch([(r, {k: draft[k] for k in slots if k in draft})], budget, ".r1")
-        r["repair"] = (
-            "accepted" if slots <= r["kept"].keys() else "evidence_conflict" if draft else "invalid_output"
+            WRITE + " 仅修订 slots 指定句。优先从第一段摘取明确主体及动作，保守翻译，避免推论。",
+            {key: dict(slots=sorted(slots), sources=writing_input(r),
+                       issues=[x["reason"] for x in r["issues"]]) for key, (r, slots) in batch.items()},
         )
+        check_batch([(r, {k: v for k, v in drafts.get(key, {}).items() if k in slots})
+                     for key, (r, slots) in batch.items()], budget, ".r1")
+        for key, (r, slots) in batch.items():
+            r["repair"] = ("accepted" if slots <= r["kept"].keys()
+                           else "evidence_conflict" if drafts.get(key) else "invalid_output")

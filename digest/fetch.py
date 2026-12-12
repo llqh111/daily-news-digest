@@ -36,6 +36,7 @@ from .config import (
 )
 from .scoring import (
     score_importance,
+    morning_score,
     cluster_and_boost,
     merge_similar_clusters,
     enforce_category_balance,
@@ -171,7 +172,9 @@ def fetch_all_feeds(skip_links: set[str] | None = None, *, retain_candidates=Fal
                 "category": feed_info["category"],
                 "reference": feed_info.get("reference", False),
                 "published": published,
-                "score": score_importance(title, summary, published, feed_info["name"]),
+                "score": (morning_score if retain_candidates else score_importance)(
+                    title, summary[:500] if retain_candidates else summary, published, feed_info["name"]
+                ),
             })
             count += 1
 
@@ -194,7 +197,7 @@ def fetch_all_feeds(skip_links: set[str] | None = None, *, retain_candidates=Fal
             log.info(f"语义去重：向量层额外合并 {before - len(reps)} 簇 → {len(reps)} 条")
 
     # 分类分桶选候选：每类只在自己桶内按分数取满配额，跨类零竞争（个人雷达/金融 +4 不挤别类）
-    top = enforce_category_balance(reps)
+    top = enforce_category_balance(reps, morning=True) if retain_candidates else enforce_category_balance(reps)
     log.info(f"粗筛后保留 {len(top)} 条候选")
     if top:
         log.info(f"  分数区间：{top[0]['score']:.1f} ~ {top[-1]['score']:.1f}")

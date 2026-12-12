@@ -229,7 +229,7 @@ def build(
         run=dict(
             run_key=day + "-AM",
             pipeline_version=3,
-            prompt_version="AM-2",
+            prompt_version="AM-3",
             model=DEEPSEEK_MODEL,
             counters=budget.counts,
             timings=budget.timings,
@@ -309,6 +309,8 @@ if __name__ == "__main__":
         counts=report["run"]["counters"], timings=report["run"]["timings"],
         failures=[x[:2] for x in report["run"]["failures"]],
         grades=Counter(s["grade"] for s in report["stories"]),
+        main_grades=Counter(s["grade"] for s in report["stories"] if not s.get("extra")),
+        overview=len(report["layout_contract"]["overview"]),
         metrics=report["metrics"], coverage=report["coverage_problems"],
         chars=report["layout_contract"]["chinese_chars"],
         disputes=report["disputes"],
