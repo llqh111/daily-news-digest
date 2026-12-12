@@ -554,3 +554,54 @@ def test_invalid_blind_pairs_never_pass(tmp_path):
             json.dumps(dict(winner=version, reason="check")))
     result = summarize_v2(tmp_path, "ranking")
     assert result["valid"] == 0 and not result["preference_passed"]
+
+
+def test_budget_thinking_mode_fenced_json_and_relaxed_limit(tmp_path, monkeypatch):
+    from digest import ai
+    from digest.morning_budget import _parse_json_object
+
+    # 1. Fenced JSON & prose-wrapped JSON parse cleanly
+    assert _parse_json_object('```json\n{"1": {"ok": true}}\n```') == {"1": {"ok": True}}
+    assert _parse_json_object('Result:\n{"1": {"ok": true}}\nDone.') == {"1": {"ok": True}}
+
+    # 2. Selective thinking mode: enabled on high-judgment steps, off on draft/retry/AM_THINKING=0
+    seen = []
+    responses = iter([
+        "not json",
+        '```json\n{"1": {"status": "supported"}}\n```',
+        '{"1": {"fact": "ok"}}',
+        '{"1": {"status": "supported"}}',
+    ])
+
+    def fake_call(system_prompt, user_prompt, **kwargs):
+        seen.append(kwargs["thinking_enabled"])
+        return {"choices": [{"message": {"content": next(responses)}}]}
+
+    monkeypatch.setattr(ai, "_call_deepseek_once", fake_call)
+    monkeypatch.delenv("AM_THINKING", raising=False)
+    b = Budget(60)
+    # verify attempt 0 -> thinking=True (fails JSON) -> attempt 1 retry -> thinking=False (fenced JSON succeeds)
+    assert b.ask("verify", "check", {"1": "x"}) == {"1": {"status": "supported"}}
+    # draft -> thinking=False
+    assert b.ask("draft", "write", {"1": "x"}) == {"1": {"fact": "ok"}}
+    # AM_THINKING=0 disables thinking on verify
+    monkeypatch.setenv("AM_THINKING", "0")
+    assert b.ask("verify", "check", {"1": "x"}) == {"1": {"status": "supported"}}
+    assert seen == [True, False, False, False]
+
+    # 3. AM_MODEL_LIMIT above 30 is honored up to MAX_AM_MODEL_LIMIT (120)
+    captured = {}
+
+    def fake_build(candidates, day, budget, history, **kwargs):
+        captured["limit"] = budget.limit
+        return dict(summary="ok", report=dict(run=dict(model_limit=budget.limit)))
+
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(morning, "fetch_all_feeds", lambda **kw: [])
+    monkeypatch.setattr(morning, "build", fake_build)
+    monkeypatch.setenv("AM_MODEL_LIMIT", "60")
+    morning.generate(set(), DAY, shadow=True)
+    assert captured["limit"] == 60
+    monkeypatch.setenv("AM_MODEL_LIMIT", "999")
+    morning.generate(set(), DAY, shadow=True)
+    assert captured["limit"] == morning.MAX_AM_MODEL_LIMIT

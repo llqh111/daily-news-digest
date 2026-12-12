@@ -20,6 +20,7 @@ from .quality import validate_main_digest_evidence
 from .storage import load_sent_github_repos, load_sent_links
 
 HISTORY = Path("digests/meta/morning-history.json")
+MAX_AM_MODEL_LIMIT = 120
 
 
 def enabled(key):
@@ -337,6 +338,7 @@ def build(
             analysis_v2=analysis_v2,
             rank_v2=rank_v2,
             model=DEEPSEEK_MODEL,
+            model_limit=budget.limit,
             counters=budget.counts,
             timings=budget.timings,
             failures=budget.failures,
@@ -354,7 +356,7 @@ def build(
 
 
 def generate(sent, day, shadow):
-    budget = Budget(min(30, int(os.getenv("AM_MODEL_LIMIT", "0"))))
+    budget = Budget(min(MAX_AM_MODEL_LIMIT, int(os.getenv("AM_MODEL_LIMIT", "0"))))
     if enabled("FLEX") and not enabled("P1"):
         raise ValueError("AM_FLEX requires AM_P1")
     if budget.limit <= 0:

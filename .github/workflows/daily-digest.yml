@@ -22,7 +22,7 @@ on:
           - weekly
           - preview
           - verify
-        default: daily
+        default: preview
       preview_cert:
         description: '可选，仅预演使用。Base64 编码的公开 PEM 证书，用于加密取回试稿'
         required: false
@@ -85,7 +85,7 @@ jobs:
         if: inputs.mode != 'verify'
         env:
           AM_MODE: ${{ inputs.mode == 'preview' && 'shadow' || vars.DIGEST_AM_MODE || 'live' }}
-          AM_MODEL_LIMIT: "30"
+          AM_MODEL_LIMIT: ${{ vars.AM_MODEL_LIMIT || '60' }}
           AM_P1: "1"
           AM_FACTS_V2: ${{ inputs.mode == 'preview' && '1' || vars.AM_FACTS_V2 || '0' }}
           AM_ANALYSIS_V2: ${{ inputs.mode == 'preview' && '1' || vars.AM_ANALYSIS_V2 || '0' }}
