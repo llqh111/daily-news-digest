@@ -1,3 +1,4 @@
+import json
 from pathlib import Path
 
 import pytest
@@ -7,7 +8,28 @@ from digest.quality_replay import align, baseline
 
 def test_fixed_window(tmp_path, monkeypatch):
     monkeypatch.setattr("socket.socket.connect", lambda *_: pytest.fail("network"))
-    data = baseline(Path(__file__).parents[1], tmp_path)
+    # Production prunes quality files at 90 days and evidence at 180 days.
+    # Use the permanent digest Markdown with a frozen minimum set of metadata.
+    here = Path(__file__).parent
+    samples = json.loads((here / "fixtures/morning-window.json").read_text(encoding="utf8"))
+    root = tmp_path / "snapshot"
+    docs = root / "digests"
+    (docs / "meta").mkdir(parents=True)
+    (docs / "quality").mkdir()
+    for key, sample in samples.items():
+        filename = key + ".md"
+        (docs / filename).write_bytes((here.parent / "digests" / filename).read_bytes())
+        cards = [
+            dict(article_id=aid, headline=aid, category=category,
+                 coverage=dict(has_fulltext=body, has_multiple_sources=multi),
+                 sources=[dict(url=url) for url in urls])
+            for aid, (category, body, multi, urls) in sample["cards"].items()
+        ]
+        old = dict(items=[dict(article_id=k) for k in sample["items"]],
+                   rewrite=dict(items=[dict(article_id=k) for k in sample["repair"]]))
+        (docs / "quality" / (key + ".json")).write_text(json.dumps(old), encoding="utf8")
+        (docs / "meta" / (key + "-evidence.json")).write_text(json.dumps(dict(items=cards)), encoding="utf8")
+    data = baseline(root, tmp_path)
     assert data["fixed"] == dict(
         items=88, fulltext=72, titles=35, lost=19, multi=46, lead_titles=8, inferred_over_budget=13
     )

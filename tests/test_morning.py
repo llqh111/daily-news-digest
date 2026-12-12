@@ -50,7 +50,7 @@ class Fake(Budget):
     def ask(self, name, prompt, payload):
         self.counts[name] += 1
         if name == "draft":
-            return {k: draft(v["s0"]) for k, v in payload.items()}
+            return {k: draft(v["s0"]["1"]) for k, v in payload.items()}
         if name == "verify":
             return {k: dict(status="supported") for k in payload}
         if name == "challenge":
@@ -284,3 +284,79 @@ def test_shadow_real_adapter_offline(tmp_path, monkeypatch):
     assert (tmp_path / "reports/shadow/2026-12-12-AM.md").read_text(encoding="utf8") == result["summary"]
     assert not (tmp_path / "digests").exists()
     assert not (tmp_path / "sent_articles.json").exists()
+
+
+def test_live_always_requires_verified_coverage(tmp_path, monkeypatch):
+    from digest.triage import SelectionCoverageError
+
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setenv("AM_P1", "1")
+    monkeypatch.setenv("AM_MODEL_LIMIT", "1")
+    monkeypatch.delenv("AM_STRICT", raising=False)
+    monkeypatch.setattr(morning, "fetch_all_feeds", lambda **kw: [fixture(i) for i in range(15)])
+    monkeypatch.setattr("digest.fetch.attach_fulltexts", lambda rows: None)
+    monkeypatch.setattr(Budget, "ask", lambda *args: {})
+    with pytest.raises(SelectionCoverageError, match="主新闻仅 0 条"):
+        morning.generate(set(), DAY, False)
+    preview = morning.generate(set(), DAY, True)
+    assert preview["report"]["coverage_problems"]
+    assert not list(tmp_path.rglob("*receipt*"))
+
+
+def test_shadow_never_dispatches_weekly(monkeypatch):
+    monkeypatch.setenv("AM_MODE", "shadow")
+    monkeypatch.setattr(sys, "argv", ["main.py", "--weekly", "--force"])
+    monkeypatch.setattr(main, "run_weekly", lambda: pytest.fail("sent a weekly digest"))
+    main.main()
+
+
+def test_disputed_single_origin_removed_from_overview():
+    from digest.morning_layout import arrange, render
+
+    rows = [prepare(fixture(i), DAY) for i in range(9)]
+    for r in rows:
+        facts.check_batch([(r, draft(r["sources"]["s0"]["text"]))], Fake(30))
+        r.update(reviewed=True, disputed=True)
+    main_rows, _ = arrange(rows, [], False, True)
+    text, _, layout = render(main_rows, [])
+    assert not layout["overview"] and "今日头牌" not in text
+    assert text.count("争议待核") == 9
+    assert all(s["grade"] == "C" for s in layout["manifest"])
+
+
+def test_old_history_cannot_suppress_new_verified_report():
+    row = prepare(fixture(1), DAY)
+    facts.check_batch([(row, draft(row["sources"]["s0"]["text"]))], Fake(5))
+    history = dict(updates=[dict(day="2025-01-01", thread="1", event_id="old",
+                                 fact="旧闻", url="https://old.test/")])
+    track([row], history, DAY, Fake(3))
+    grade(row)
+    assert row["grade"] == "B" and row["delta"] == "新增"
+    assert row["prior_evidence"] == "不可复核"
+
+
+def test_amount_conversion_preserves_unit_and_date():
+    def valid(text, quote):
+        return facts.consistent(dict(subject="Alpha", text=text, kind="fact",
+                                     time_scope="", baseline="", conditions=""), quote)
+
+    assert valid("Alpha成本为10亿美元。", "Alpha costs $1 billion.")
+    assert valid("Alpha营收增长1.5%。", "Alpha revenue grew 1.50%.")
+    assert not valid("Alpha营收增长5%。", "Alpha revenue grew 5.05%.")
+    assert not valid("Alpha成本为10亿元。", "Alpha costs $1 billion.")
+    assert not valid("Alpha在2027年投资10亿美元。", "Alpha invested $1 billion in 2026.")
+
+
+def test_insufficient_judgment_can_be_reopened():
+    class Later(Fake):
+        def ask(self, name, prompt, payload):
+            if name == "judgments":
+                return {"0": dict(result="成立", quote="new evidence", reason="known")}
+            return {}
+
+    r = prepare(fixture(1), DAY)
+    r["kept"]["fact"] = dict(text="新进展", evidence_refs=[dict(quote="new evidence")])
+    history = dict(judgments=[dict(day="2026-12-01", thread="1", review_date="2026-12-10",
+                                   reviewed_at="2026-12-11", result="材料不足")])
+    assert track([r], history, DAY, Later(4))[0]["result"] == "成立"
+    assert not track([r], history, DAY, Later(4))

@@ -44,10 +44,21 @@ def group(articles, budget, expanded):
                 )
             )
     events = {}
+    # Unlabelled alternatives from the same upstream cluster can straddle batches.
+    # Only merge on exact titles when one side has no complete event identity.
+    identities, by_title = {}, {}
+    for k, d in labels.items():
+        identity = tuple(clean(d.get(f)).casefold() for f in ("subject", "action", "object", "time_scope"))
+        if all(identity) and k in numbered:
+            identities[k] = identity
+            by_title.setdefault(clean(numbered[k]["title"]).casefold(), set()).add(identity)
     for k, a in numbered.items():
         d = labels.get(k, {})
-        identity = tuple(clean(d.get(f)).casefold() for f in ("subject", "action", "object", "time_scope"))
-        key = identity if all(identity) else (clean(a["title"]).casefold(),)
+        title = clean(a["title"]).casefold()
+        matches = by_title.get(title, set())
+        key = identities.get(k, (title,))
+        if k not in identities and len(matches) == 1:
+            key = next(iter(matches))
         if not expanded:
             key = (normalize_url(a["link"]),)
         if key not in events:
@@ -62,6 +73,7 @@ def group(articles, budget, expanded):
         else:
             events[key]["peers"].append(a)
             events[key]["disputed"] |= d.get("disputed") is True
+            events[key]["major"] |= d.get("major") is True
     return list(events.values())
 
 

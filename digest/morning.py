@@ -1,11 +1,11 @@
 """Opt-in AM pipeline. The caller owns delivery and receipt persistence."""
 
 import json
-from collections import Counter
-from datetime import datetime
 import os
 import random
+from collections import Counter
 from copy import deepcopy
+from datetime import datetime
 from pathlib import Path
 
 from .config import DEEPSEEK_MODEL, TZ
@@ -15,6 +15,7 @@ from .morning_budget import Budget, active, save
 from .morning_events import investigate, prepare, record, token, track
 from .morning_facts import edit, source
 from .morning_layout import EXTRA, HEAD, arrange, grade, render, used
+from .numeric_evidence import numerical_claims
 from .quality import validate_main_digest_evidence
 from .storage import load_sent_github_repos, load_sent_links
 
@@ -93,9 +94,15 @@ def archive_article(r, day):
         card["sources"][0][key] = r["sources"]["s0"][key]
     for sid in r["source_ids"][1:]:
         s = r["sources"][sid]
+        card.setdefault("number_evidence", []).extend(
+            dict(n, source_id=sid, origin="text", content_level=s["content_level"])
+            for n in numerical_claims(s["text"])
+        )
         card["sources"].append(
             dict(
                 id=sid,
+                source_id=sid,
+                origin_group=s["origin_group"],
                 role="corroboration",
                 url=s["url"],
                 publisher=s["publisher"],
@@ -106,6 +113,7 @@ def archive_article(r, day):
         )
     card["coverage"].update(
         has_multiple_sources=len(card["sources"]) > 1,
+        independent_fact_bodies=r["blocks"][0]["independent_bodies"] if r["blocks"] else 0,
         has_fulltext=any(s["content_level"] == "fulltext" for s in card["sources"]),
     )
     a.update(
@@ -221,7 +229,7 @@ def build(
         run=dict(
             run_key=day + "-AM",
             pipeline_version=3,
-            prompt_version="AM-1",
+            prompt_version="AM-2",
             model=DEEPSEEK_MODEL,
             counters=budget.counts,
             timings=budget.timings,
@@ -292,7 +300,7 @@ def generate(sent, day, shadow):
 
 
 if __name__ == "__main__":
-    # Explicit preflight, independent of the AM scheduling window. No delivery imports.
+    # Explicit preflight, independent of the AM scheduling window. Never enter main().
     if os.getenv("AM_MODE") != "shadow" or enabled("SEARCH"):
         raise SystemExit("Preview requires shadow mode with search disabled")
     result = generate(load_sent_links(), datetime.now(TZ).date().isoformat(), shadow=True)
@@ -304,6 +312,9 @@ if __name__ == "__main__":
         metrics=report["metrics"], coverage=report["coverage_problems"],
         chars=report["layout_contract"]["chinese_chars"],
         disputes=report["disputes"],
+        reasons=Counter(s["reason"] for s in report["stories"]),
+        claim_status=Counter(c["status"] for s in report["events"] for c in s["claims"]),
+        repair=Counter(s["status"] for s in report["rewrite"]["items"]),
     ), ensure_ascii=False))
     if report["coverage_problems"]:
         raise SystemExit("Preview did not pass live coverage")

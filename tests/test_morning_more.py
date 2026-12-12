@@ -36,6 +36,9 @@ def test_blind_ties_count(tmp_path):
         p.write_text(json.dumps(dict(winner=key if i < 9 else "tie", reason="usable", errors=[])))
     result = summarize(tmp_path)
     assert result["ties"] == 5 and result["preference_passed"] and result["win_rate"] == 9 / 14
+    p.write_text(json.dumps(dict(winner="tie", reason="usable", errors=[], major_misses=["miss"])))
+    assert summarize(tmp_path)["major_misses"] == 1
+    assert not summarize(tmp_path)["preference_passed"]
 
 
 def test_mobile_link_escape():

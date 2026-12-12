@@ -64,10 +64,6 @@ def consistent(c, quote):
     text = c["text"]
     if not safe(text) or not re.search("[一-鿿]", text) or not c["subject"]:
         return False
-    if re.search(r"[A-Za-z]{3,}\d*", c["subject"]) and c["subject"].lower() not in text.lower():
-        # Translated subjects must instead be located explicitly in the paired text.
-        if re.search(r"[A-Za-z]{3,}\d*", text):
-            return False
     if any(
         c[k].casefold() not in quote.casefold() for k in ("subject", "time_scope", "baseline", "conditions")
     ):
@@ -107,20 +103,51 @@ def consistent(c, quote):
     return c["kind"] != "statement" or bool(re.search("称|表示|据|报告|宣布|披露", text))
 
 
-WRITE = """每个编号输出 {fact:句, title:句, detail:句, analysis:句}，缺证据省略。
-句格式 {text:简体中文单句,kind:fact/statement/inference,subject:原文主体,predicate:动作,object:对象,
-time_scope:原文时间,baseline:原文比较基准,conditions:原文条件,refs:{s0:连续原句,s1:另一原句}}。
-引文逐字复制，不翻译不改标点，8至320字符，必须单独支持整句。subject 必须是引文中的原文名称，
-时间、基准、条件仅在适用时逐字摘录，否则填空字符串。优先完成 fact 和 title，再补其他字段。fact 是优先保留的独立事实，写明谁何时做了什么，
-声明、测试和摘要明确归因。title 写简短事实标题。detail 只写新增细节。analysis 只写有原文根据的条件性判断，
-不推算日期、价格、因果或效果。可附 condition 和 review_date(YYYY-MM-DD)用于复核。无明确个人用途则省略。
+def passages(text):
+    """Number contiguous passages. IDs are local to one source in one story."""
+    chunks = []
+    start = 0
+    while start < len(text):
+        end = min(start + 320, len(text))
+        if end < len(text):
+            breaks = list(re.finditer(r"[。！？]|[.!?](?=\s)", text[start:end]))
+            if breaks and breaks[-1].end() > 80:
+                end = start + breaks[-1].end()
+            else:
+                space = text.rfind(" ", start + 180, end)
+                if space > start:
+                    end = space
+        chunks.append(text[start:end].strip())
+        start = end
+    return {str(i): value for i, value in enumerate(chunks, 1) if len(value) >= 8}
+
+
+def writing_input(row):
+    return {sid: passages(text) for sid, text in material(row).items()}
+
+
+WRITE = """每个编号是一条独立新闻，输入为来源编号→段落编号→原文。逐条生成中文报道。
+只返回 JSON。以下仅为字段示例，替换为实际编号和内容：
+{"1":{"fact":{"text":"据甲公司公告，甲公司发布了新版软件。","kind":"statement","subject":"Alpha","refs":{"s0":"1"}},
+"title":{"text":"甲公司宣布软件升级","kind":"statement","subject":"Alpha","refs":{"s0":"1"}}}}
+每条先写 fact（独立可读的核心事实，保留归因、时间和条件）、title（精炼的事实标题）。
+有材料则增加 detail（有增量的事实细节）、analysis（有条件的编辑判断），四个字段都用相同的句对象。
+kind 必须为 fact、statement 或 inference。只有 analysis 用 inference，必须含若、可能或取决于。
+subject 直接摘录本段中出现的原文主体，大小写外原样复制，不能翻译。refs 只填写能独立支持整句的段落编号，
+例如 {"s0":"2","s1":"3"}。每个来源最多选一段，不复制引文，不拼接不同段的信息。
+声明、测试和摘要必须在句中写明谁表示、宣布、称或报告。缺证据时缩窄表述，不能编造。
+时间、基准和适用条件写入中文句，附加字段仅在可逐字摘录时给出。预测不得引入新数字。
 AI写任务条件、成本和迁移，游戏硬件区分平均和瞬时及配置，开源写用途、许可和维护，国际区分意向和行动，
 财经比较实际与预期，科研健康说明样本与相关性局限。禁止链接、Markdown、内部编号。
 国际报道区分提案、签署和生效，保留消息归属。技术产品区分发布、自测和独立实测，
 成本缺少价格和任务口径就不估算。硬件区分配置与瓶颈；投资报道不能从涨跌推断交易建议。
+只有原文明示了可复核条件与未来日期时，analysis 可附 condition（句中原文）与 review_date（YYYY-MM-DD）。
 分析只解释对读者有用的变化、边界或下一项值得核对的具体条件，避免套话。"""
-VERIFY = """独立逐句核对原句。每个编号返回 {status:supported/partial/conflict/missing,reason:原因,
-origin:可确认的原始机构名或空字符串, independent:布尔值, disputed:布尔值}。
+VERIFY = """独立逐句核对原句。每个编号独立返回 {"status":"supported","reason":"依据","origin":"","independent":false,"disputed":false} 结构。
+status 只允许 supported/partial/conflict/missing。判断中英文主体是否同一，金额数量按单位换算后核对。
+允许保守的中文意译及省略不影响结论的细节，不允许添写信息。disputed 仅指核心事实存在争议，不能因单一来源就判定争议。
+字段说明：reason 为核查原因，
+origin:可确认的原始机构名或空字符串, independent:布尔值, disputed:布尔值。
 标题仅用于检查同一事件，不作正文证明。逐一检查对象、主体、时间、动作、数字单位、方向、基准、适用条件、归因。声明只证明某方说过；
 推断必须有条件与依据。只有自采或独立实测可标 independent，转载、引用、声明及不明出处一律否。
 相关写成因果、精确预测缺依据、厂商宣称写成事实均不得通过。"""
@@ -159,6 +186,7 @@ def independent_count(refs, sources, kind):
 def check_batch(entries, budget, revision=""):
     probes, checks = {}, []
     for row, draft in entries:
+        indexed = writing_input(row)
         for slot in ("fact", "title", "detail", "analysis"):
             item = draft.get(slot)
             if not isinstance(item, dict):
@@ -195,25 +223,27 @@ def check_batch(entries, budget, revision=""):
                 continue
             for sid, value in item["refs"].items():
                 src = row["sources"].get(sid)
-                quote = clean(value)
-                if (
-                    not src
-                    or src["content_level"] == "headline"
-                    or not 8 <= len(quote) <= 320
-                    or quote not in src["text"]
-                    or not consistent(c, quote)
-                ):
+                # Accept either a local passage ID or a verbatim legacy quote.
+                quote = indexed.get(sid, {}).get(str(value), clean(value))
+                if (not src or sid not in indexed or not 8 <= len(quote) <= 320
+                        or quote not in src["text"]):
+                    budget.counts["bad_reference"] += 1
+                    continue
+                if not consistent(c, quote):
+                    budget.counts["claim_mismatch"] += 1
                     continue
                 key = str(len(probes) + 1)
                 probes[key] = dict(
                     text=c["text"], kind=c["kind"], quote=quote, original_title=row["sources"]["s0"]["title"],
-                    publisher=src["publisher"], source_title=src["title"], level=src["content_level"]
+                    subject=c["subject"], publisher=src["publisher"], source_title=src["title"],
+                    level=src["content_level"]
                 )
                 checks.append((key, row, c, sid, quote))
     results = budget.ask("verify", VERIFY, probes)
     for key, row, c, sid, quote in checks:
         review = results.get(key, {})
         status = review.get("status")
+        budget.counts["supported" if status == "supported" else "not_supported"] += 1
         row["disputed"] |= review.get("disputed") is True or status == "conflict"
         if status == "conflict":
             c["status"] = "conflict"
@@ -246,7 +276,7 @@ def material(row):
 def edit(rows, budget, challenge=True):
     for i in range(0, len(rows), 4):
         group = {str(j): r for j, r in enumerate(rows[i : i + 4], 1) if material(r)}
-        drafts = budget.ask("draft", WRITE, {k: material(r) for k, r in group.items()})
+        drafts = budget.ask("draft", WRITE, {k: writing_input(r) for k, r in group.items()})
         check_batch([(r, drafts.get(k, {})) for k, r in group.items()], budget)
         if budget.left() < 3 or budget.rejected:
             break
@@ -316,7 +346,7 @@ def repair(rows, budget):
         draft = budget.ask(
             "repair",
             WRITE + " 仅修订指定句，按问题收窄。",
-            {"1": dict(slots=sorted(slots), sources=material(r), issues=[x["reason"] for x in r["issues"]])},
+            {"1": dict(slots=sorted(slots), sources=writing_input(r), issues=[x["reason"] for x in r["issues"]])},
         ).get("1", {})
         check_batch([(r, {k: draft[k] for k in slots if k in draft})], budget, ".r1")
         r["repair"] = (
