@@ -87,6 +87,7 @@ jobs:
           AM_MODE: ${{ inputs.mode == 'preview' && 'shadow' || vars.DIGEST_AM_MODE || 'live' }}
           AM_MODEL_LIMIT: "30"
           AM_P1: "1"
+          AM_FACTS_V2: ${{ inputs.mode == 'preview' && '1' || vars.AM_FACTS_V2 || '0' }}
           AM_MOBILE: "1"
           AM_TRACK: "1"
           AM_EXTRAS: "1"

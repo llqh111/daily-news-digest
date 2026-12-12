@@ -2,6 +2,7 @@
 
 import hashlib
 import re
+from collections import Counter
 from datetime import datetime
 from urllib.parse import urlsplit
 
@@ -113,10 +114,10 @@ def _local_quantities(text, default_subject=""):
                 yield None, owner, direction
 
 
-def _local_support(c, quote):
+def _quantity_error(c, quote):
     amounts = list(_local_quantities(c["text"], c.get("subject", "")))
     if not amounts:
-        return True
+        return None
     evidence = list(_local_quantities(quote))
     named = set().union(*(names for _, names, _ in evidence))
     for quantity, owners, direction in amounts:
@@ -126,38 +127,43 @@ def _local_support(c, quote):
         if quantity is None:
             moves = {move for _, names, move in evidence if move and (not known or names & known)}
             if moves and direction not in moves:
-                return False
+                return "direction_mismatch"
             continue
         if not known and owners and named and all(x.isascii() for x in owners | named):
-            return False
-        if not any(
-            value == quantity and (not known or bool(known & names))
-            and not (direction and move and direction != move)
-            for value, names, move in evidence
-        ):
-            return False
-    return True
+            return "subject_mismatch"
+        moves = [move for value, names, move in evidence
+                 if value == quantity and (not known or known & names)]
+        if not moves:
+            return "subject_mismatch" if any(v == quantity for v, _, _ in evidence) else "number_mismatch"
+        if direction and 0 not in moves and direction not in moves:
+            return "direction_mismatch"
+    return None
 
 
 def consistent(c, quote):
+    return mismatch(c, quote) is None
+
+
+def mismatch(c, quote):
     text = c["text"]
     if not safe(text) or not re.search("[一-鿿]", text):
-        return False
-    if any(c.get(k, "").casefold() not in quote.casefold() for k in ("subject", "time_scope", "baseline", "conditions")):
-        return False
+        return "invalid_text"
+    for k in ("subject", "action", "time_scope", "baseline", "conditions"):
+        if c.get(k, "").casefold() not in quote.casefold():
+            return k + "_mismatch"
     # Compare monetary amounts and percentages after unit conversion, then
     # check uncovered numbers (years, durations and model identifiers) separately.
     evidence = {(n["unit"], n["value"]) for n in numerical_claims(quote)}
     residual = _CHINESE_BOUNDARY.sub(" ", text)
     for n in reversed(numerical_claims(text, include_spans=True)):
         if (n["unit"], n["value"]) not in evidence:
-            return False
+            return "unit_or_value_mismatch"
         if "span" in n:
             start, end = n["span"]
             residual = residual[:start] + " " + residual[end:]
     for n in re.findall(r"\d+(?:\.\d+)?", residual):
         if not re.search(r"(?<![\d.])" + re.escape(n) + r"(?!\d|\.\d)", quote):
-            return False
+            return "number_mismatch"
     for label, pattern in [
         ("小时", r"hours?|小时"),
         ("个月", r"months?|个月"),
@@ -166,16 +172,18 @@ def consistent(c, quote):
         ("环比", r"环比|month.over.month|quarter.over.quarter"),
     ]:
         if label in text and not re.search(pattern, quote, re.I):
-            return False
-    if not _local_support(c, quote):
-        return False
+            return "basis_mismatch"
+    if reason := _quantity_error(c, quote):
+        return reason
     if c["kind"] == "inference" and not re.search(r"如果|若|可能|前提|取决于|尚需|有望|或将", text):
-        return False
+        return "unqualified_inference"
     if re.search(r"导致|致使|造成", text) and not re.search(
         "导致|致使|造成|cause|led to|resulted in", quote, re.I
     ):
-        return False
-    return c["kind"] != "statement" or bool(re.search("称|表示|据|报告|宣布|披露|指出|介绍|发布|报道|显示|说|预计|通报", text))
+        return "causation_mismatch"
+    if c["kind"] == "statement" and not re.search("称|表示|据|报告|宣布|披露|指出|介绍|发布|报道|显示|说|预计|通报", text):
+        return "missing_attribution"
+    return None
 
 
 def passages(text):
@@ -273,19 +281,47 @@ def independent_count(refs, sources, kind):
 
 
 SLOTS = ("fact", "title", "detail", "analysis")
+ROLES = {"fact": "core", "backup": "core", "title": "title", "detail": "context",
+         "limit": "limit", "next": "next", "analysis": "inference"}
+
+EXTRACT = """每项是一条独立新闻，仅使用该项原文，返回按编号索引的 JSON 对象。值为短中文句，不含链接或标记。
+{"1":{"title":"事实标题","fact":"主体＋发生的新动作和对象。","backup":"更短的独立核心句。","detail":"背景或对照。",
+"limit":"适用限制。","next":"已明确的下一步。","analysis":"有条件的解释。"}}
+先提取 fact，用25至60字独立说清谁做了什么，注明必要归因、阶段和条件。优先第一段，不能用背景、评论或材料说明代替。
+backup 是可单独刊用的最简核心事实，保留主语、动作、必要限定和归因，去掉非必要数字。title 只概括核心事件。
+每项补充最多三句，detail、limit、next 各一句，只写核心句以外的已知增量。每句仅含一个事实，必须可由同一来源的一处原文完整证明。
+票数、截止日期、对照数据应分句。保留统计口径，区分企业自述和独立实测，区分相关与因果、提案与生效。
+仅当原文有明确对照或限制时，可写一句以若、如果、取决于、可能等限定的 analysis，不作外部预测。
+原文明示未来核对条件和日期时，可另给 condition（分析句中的原样短语）及 review_date（YYYY-MM-DD）。
+摘要只写有明确归因的 fact 和 backup。证据不足的字段省略。不得将其它编号的信息移入本条。"""
+
+CHECK_FACTS = """逐项独立核验 draft 每一个键，不能引用其他编号。返回按编号和原键名索引的 JSON 对象。
+{"1":{"fact":{"status":"supported","core":true,"refs":["s0.1"],"kind":"fact"},
+"backup":{"status":"supported","core":true,"refs":["s0.1"]},"detail":{"status":"partial","refs":[]}}}
+fact、backup 必须分别给布尔值 core，只有脱离标题能明确说明本事件主体、新动作、对象和必要归因时才为 true。
+背景、他人评论、材料说明、只有后续影响都不是核心。title 必须准确概括同一事件，不能夸大。
+status 只能是 supported、partial、conflict、missing。refs 逐字复制 sources 的段落键。
+只引用能独立支持全句的段落，必要时可用同源两个相邻段共同证明。不同来源均独立支持才列多个来源。
+逐句核对主体、动作、时点、数字归属、涨跌、单位、基准及限定。数字只有一个主体时加 subject 填英文或原文主体。
+核心句可加 action 填原文动作，时间、基准、条件分别用 time_scope、baseline、conditions，均只填原文连续片段，缺省时省略。
+宣称和预测必须保留归因并标 kind 为 statement；无明确依据的推断不通过。事实矛盾时加 disputed 为 true。
+仅独立采访或独立实测时增加 independent 字典，键为段落号、值为原始机构名。转载、共同引用和不确定不填。
+不通过时用 reason 简述原因。"""
 
 
 def review_input(row, draft):
     sources = {f"{sid}.{pid}": text for sid, parts in writing_input(row).items()
                for pid, text in parts.items()}
-    return dict(sources=sources, draft={k: clean(draft.get(k)) for k in SLOTS if clean(draft.get(k))},
+    slots = ROLES if row.get("facts_v2") else SLOTS
+    return dict(sources=sources, draft={k: clean(draft.get(k)) for k in slots if clean(draft.get(k))},
                 publishers={k: s["publisher"] for k, s in row["sources"].items()})
 
 
 def check_batch(entries, budget, revision=""):
     # Each review only has access to its own row's captured passages.
     payload = {str(i): review_input(row, draft) for i, (row, draft) in enumerate(entries, 1)}
-    results = budget.ask("verify", VERIFY, {k: v for k, v in payload.items() if v["draft"]})
+    v2 = any(row.get("facts_v2") for row, _ in entries)
+    results = budget.ask("verify", CHECK_FACTS if v2 else VERIFY, {k: v for k, v in payload.items() if v["draft"]})
     for i, (row, draft) in enumerate(entries, 1):
         key = str(i)
         for slot, text in payload[key]["draft"].items():
@@ -301,22 +337,54 @@ def check_batch(entries, budget, revision=""):
                      condition=clean(draft.get("condition"))[:120], review_date=clean(draft.get("review_date"))[:10],
                      numbers=numerical_claims(text), evidence_refs=[], reason=clean(review.get("reason"))[:140])
             row["claims"].append(c)
+            if v2:
+                c.update(role=ROLES[slot], fact_id=c["claim_id"], fact_ids=[c["claim_id"]])
+                for field in ("action", "time_scope", "baseline", "conditions"):
+                    if value := clean(review.get(field)):
+                        c[field] = value
+                if status != "supported":
+                    c["reason_code"] = status if status in ("partial", "missing", "conflict") else "invalid_review"
+                elif c["role"] == "core" and review.get("core") is not True:
+                    c.update(reason="incomplete_core", reason_code="incomplete_core")
+                    budget.counts["not_supported"] += 1
+                    continue
             anchor = clean(review.get("subject"))
-            if c["numbers"] and anchor and anchor.lower() not in ("unknown", "none", "null", "未知"):
+            if (v2 or c["numbers"]) and anchor and anchor.lower() not in ("unknown", "none", "null", "未知"):
                 c["subject"] = anchor
             refs = review.get("refs")
+            if v2 and status == "supported":
+                if len(text) > 240:
+                    c["reason_code"] = "too_long"
+                elif not isinstance(refs, list) or not refs or any(
+                    not isinstance(ref, str) or ref not in payload[key]["sources"] for ref in refs
+                ):
+                    c["reason_code"] = "bad_reference"
+                if "reason_code" in c:
+                    budget.counts["not_supported"] += 1
+                    continue
             if status != "supported" or not isinstance(refs, list) or len(text) > 240:
                 budget.counts["not_supported"] += 1
                 continue
             origins = review.get("independent")
             matched_sids, unmatched = set(), {}
+            failure = "evidence_mismatch"
+            if v2:
+                refs = list(dict.fromkeys(refs))
+                counts = Counter(ref.split(".")[0] for ref in refs)
             for ref in refs:
                 if not isinstance(ref, str) or ref not in payload[key]["sources"]:
                     budget.counts["bad_reference"] += 1
                     continue
                 quote = payload[key]["sources"][ref]
                 sid, pid = ref.split(".", 1)
-                if not consistent(c, quote):
+                if v2 and counts[sid] > 1:
+                    # Preserve both adjacent paragraphs even if all numbers occur in one.
+                    failure = "non_adjacent_reference"
+                    if counts[sid] == 2:
+                        unmatched.setdefault(sid, []).append((int(pid), ref, quote))
+                    continue
+                if error := mismatch(c, quote):
+                    failure = error
                     unmatched.setdefault(sid, []).append((int(pid), ref, quote))
                     continue
                 origin = clean(origins.get(ref))[:120] if isinstance(origins, dict) else ""
@@ -336,7 +404,8 @@ def check_batch(entries, budget, revision=""):
                     e_pos = full.find(q2, s_pos + len(q1)) if s_pos >= 0 else -1
                     if s_pos >= 0 and e_pos >= 0 and (e_pos + len(q2) - s_pos) <= 1400:
                         span = full[s_pos : e_pos + len(q2)]
-                        if consistent(c, span):
+                        failure = mismatch(c, span)
+                        if not failure:
                             origin = ""
                             if isinstance(origins, dict):
                                 origin = clean(origins.get(r1) or origins.get(r2))[:120]
@@ -346,21 +415,44 @@ def check_batch(entries, budget, revision=""):
                             break
                 if not merged:
                     budget.counts["claim_mismatch"] += len(items)
+            if v2 and len({ref["source_id"] for ref in c["evidence_refs"]}) != len(counts):
+                c["evidence_refs"] = []
             if c["evidence_refs"]:
                 c["status"] = "supported"
                 c["independent_bodies"] = independent_count(c["evidence_refs"], row["sources"], kind)
                 row["kept"].setdefault(slot, c)
                 budget.counts["supported"] += 1
+            elif v2:
+                c["reason_code"] = failure or "incomplete_evidence"
+        if v2:
+            kept = row["kept"]
+            if not revision:
+                row["extraction"] = "received" if payload[key]["draft"] else "empty_draft"
+            backup = kept.pop("backup", None)
+            if backup and not any(c["slot"] == "fact" and c["status"] == "conflict" for c in row["claims"]):
+                if "fact" not in kept or backup["independent_bodies"] > kept["fact"]["independent_bodies"]:
+                    backup["slot"] = "fact"
+                    kept["fact"] = backup
+                    row["core_origin"] = "backup"
+            if "fact" in kept:
+                row.setdefault("core_origin", "repair" if revision else "primary")
 
 
 def material(row):
     return {sid: s["text"] for sid, s in row["sources"].items() if s["content_level"] != "headline"}
 
 
-def edit(rows, budget, challenge=True):
+def edit(rows, budget, challenge=True, *, facts_v2=False):
+    if facts_v2:
+        for row in rows:
+            row["facts_v2"] = True
     for i in range(0, len(rows), 5):
         group = {str(j): r for j, r in enumerate(rows[i : i + 5], 1) if material(r)}
-        drafts = budget.ask("draft", WRITE, {
+        if facts_v2 and (budget.limit - budget.counts["calls"] < 2 or budget.left() < 6):
+            for r in rows[i:]:
+                r["extraction"] = "budget_exhausted"
+            break
+        drafts = budget.ask("draft", EXTRACT if facts_v2 else WRITE, {
             k: [dict(source=s["publisher"], level=s["content_level"], text=s["text"])
                 for s in r["sources"].values() if s["content_level"] != "headline"]
             for k, r in group.items()
@@ -369,6 +461,8 @@ def edit(rows, budget, challenge=True):
         if budget.left() < 3 or budget.rejected:
             break
     budget.phase("review", 28)
+    if facts_v2:
+        repair(rows, budget)
     targets = {
         str(i): r for i, r in enumerate(rows, 1) if ("analysis" in r["kept"] or r["disputed"]) and r["kept"]
     }
@@ -398,10 +492,27 @@ def edit(rows, budget, challenge=True):
                     c.update(
                         status="conflict" if valid else "missing", reason=clean(result.get("reason"))[:140]
                     )
+                    if facts_v2:
+                        c["reason_code"] = "challenge_removed" if valid else "invalid_challenge"
+                        r["issues"].append(issue(r, c))
             r["review"] = dict(
                 valid=valid, reason=clean(result.get("reason"))[:140], removed=remove if valid else []
             )
-    repair(rows, budget)
+    if not facts_v2:
+        repair(rows, budget)
+    else:
+        for row in rows:
+            core = row["kept"].get("fact")
+            if core:
+                for slot in ("analysis", "title"):
+                    if claim := row["kept"].get(slot):
+                        claim["fact_ids"] = [core["fact_id"]]
+
+
+def issue(row, claim):
+    return dict(target_id=row["article_id"], claim_id=claim["claim_id"], type=claim["status"],
+                severity="high" if claim["slot"] in ("fact", "title") else "medium",
+                reason=claim.get("reason") or claim.get("reason_code") or claim["status"], action="delete")
 
 
 def repair(rows, budget):
@@ -409,16 +520,7 @@ def repair(rows, budget):
     for r in rows:
         for c in r["claims"]:
             if c["status"] != "supported":
-                r["issues"].append(
-                    dict(
-                        target_id=r["article_id"],
-                        claim_id=c["claim_id"],
-                        type=c["status"],
-                        severity="high" if c["slot"] in ("fact", "title") else "medium",
-                        reason=c.get("reason") or c["status"],
-                        action="delete",
-                    )
-                )
+                r["issues"].append(issue(r, c))
         if material(r) and (r["issues"] or not r["kept"].get("fact")):
             queue.append(r)
     queue.sort(key=lambda r: (bool(r.get("extra")), r["decision"] == "reserve",
@@ -428,7 +530,19 @@ def repair(rows, budget):
     pending = []
     for r in queue:
         slots = {"fact"} - r["kept"].keys()
-        slots.update(c["slot"] for c in r["claims"] if c["status"] != "supported" and c["slot"] != "analysis")
+        if r.get("facts_v2"):
+            if any(c["status"] == "conflict" and c["slot"] == "fact" for c in r["claims"]):
+                r["repair"] = "evidence_conflict"
+                continue
+            if "title" not in r["kept"] and not r.get("extra") and any(
+                s["content_level"] == "fulltext" for s in r["sources"].values()
+            ):
+                slots.add("title")
+            if not slots:
+                r["repair"] = "not_needed"
+                continue
+        else:
+            slots.update(c["slot"] for c in r["claims"] if c["status"] != "supported" and c["slot"] != "analysis")
         if not slots:
             r["repair"] = "removed_analysis"
             continue
@@ -441,14 +555,18 @@ def repair(rows, budget):
             for r, _ in batch.values():
                 r["repair"] = "rejected" if budget.rejected else "budget_exhausted"
             continue
+        v2 = pending[start][0].get("facts_v2")
         drafts = budget.ask(
             "repair",
-            WRITE + " 仅修订 slots 指定句。优先从第一段摘取明确主体及动作，保守翻译，避免推论。",
+            (EXTRACT if v2 else WRITE) + " 仅修订 slots 指定句。优先从第一段摘取明确主体及动作，保守翻译，避免推论。",
             {key: dict(slots=sorted(slots), sources=material(r),
                        issues=[x["reason"] for x in r["issues"]]) for key, (r, slots) in batch.items()},
         )
         check_batch([(r, {k: v for k, v in drafts.get(key, {}).items() if k in slots})
                      for key, (r, slots) in batch.items()], budget, ".r1")
         for key, (r, slots) in batch.items():
+            if v2:
+                r["issues"].extend(issue(r, c) for c in r["claims"]
+                                   if c["claim_id"].endswith(".r1") and c["status"] != "supported")
             r["repair"] = ("accepted" if slots <= r["kept"].keys()
                            else "evidence_conflict" if drafts.get(key) else "invalid_output")

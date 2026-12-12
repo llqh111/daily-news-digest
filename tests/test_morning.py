@@ -225,11 +225,13 @@ def test_long_chunks_and_stale_overview():
         audit("## ⏱️ 1 分钟看懂今天\n\n- 旧稿99%", [], [])
 
 
-def test_shadow_real_adapter_offline(tmp_path, monkeypatch):
+@pytest.mark.parametrize("v2", [False, True])
+def test_shadow_real_adapter_offline(tmp_path, monkeypatch, v2):
     from digest import ai, fetch
 
     monkeypatch.chdir(tmp_path)
     monkeypatch.setenv("AM_MODEL_LIMIT", "24")
+    monkeypatch.setenv("AM_FACTS_V2", "1" if v2 else "0")
     monkeypatch.setenv("AM_P1", "1")
     for flag in ("SEARCH", "EXTRAS", "COMPARE", "TRACK", "FLEX"):
         monkeypatch.delenv("AM_" + flag, raising=False)
@@ -259,7 +261,9 @@ def test_shadow_real_adapter_offline(tmp_path, monkeypatch):
                 k
                 for k, prefix in [
                     ("verify", "独立逐句"),
+                    ("verify", "逐项独立"),
                     ("draft", "每个编号"),
+                    ("draft", "每项是一条独立"),
                     ("challenge", "独立反方"),
                     ("rank", "按实际"),
                 ]
@@ -269,10 +273,20 @@ def test_shadow_real_adapter_offline(tmp_path, monkeypatch):
         )
         resp = Response()
         resp.answer = Fake(99).ask(kind, system, entries) if kind else {k: {} for k in entries}
+        if v2 and kind == "verify":
+            for slots in resp.answer.values():
+                slots["fact"]["core"] = True
         return resp
 
     monkeypatch.setattr(ai.requests, "post", post)
     result = morning.generate(set(), DAY, True)
+    if v2:
+        report = result["report"]
+        assert report["metrics"]["missing_core"] == 0
+        assert all(s["core_origin"] == "primary" for s in report["stories"])
+        # Four per category supplied, finance capped at three.
+        aligned = align(result["summary"], [a["evidence_card"] for a in result["articles"]], report)
+        assert len(aligned) == len(result["articles"]) == 11
     assert result["report"]["run"]["counters"]["calls"] == len(calls)
     assert set(calls) == {"deepseek-flash"}
     assert result["report"]["run"]["counters"]["prompt_tokens"] == len(calls) * 3

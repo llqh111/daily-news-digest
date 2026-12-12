@@ -157,13 +157,14 @@ def build(
     extras=None,
     comparison=None,
     long_preview=None,
+    facts_v2=False,
 ):
     history = deepcopy(history)
     rows, selected, reserves = investigate(candidates, day, budget, p1, flex, search, frozen)
     additional = list(supplements(extras or [], rows, day))
-    edit(selected + reserves + additional, budget, p1)
+    edit(selected + reserves + additional, budget, p1, facts_v2=facts_v2)
     due = track(selected + reserves, history, day, budget) if tracking else []
-    main, problems = arrange(selected, reserves, mobile, strict)
+    main, problems = arrange(selected, reserves, mobile, strict or facts_v2)
     for r in additional:
         grade(r)
     extras_ready = [r for r in additional if r["grade"] == "C"]
@@ -208,6 +209,13 @@ def build(
         claimed=sum(len(used(r)) for r in shown) + len(layout["overview"]),
         independent=sum(r["kept"].get("fact", {}).get("independent_bodies", 0) >= 2 for r in main),
     )
+    if facts_v2:
+        metrics.update(
+            core_origins=Counter(r.get("core_origin", "missing") for r in main if r["grade"] != "D"),
+            missing_core=sum("fact" not in r["kept"] for r in selected),
+            rejected_claims=Counter(c["reason_code"] for r in selected + reserves + additional
+                                    for c in r["claims"] if "reason_code" in c),
+        )
     report.update(
         schema_version=3,
         metrics=metrics,
@@ -229,7 +237,8 @@ def build(
         run=dict(
             run_key=day + "-AM",
             pipeline_version=3,
-            prompt_version="AM-6",
+            prompt_version="AM-7" if facts_v2 else "AM-6",
+            facts_v2=facts_v2,
             model=DEEPSEEK_MODEL,
             counters=budget.counts,
             timings=budget.timings,
@@ -248,7 +257,7 @@ def build(
 
 
 def generate(sent, day, shadow):
-    budget = Budget(int(os.getenv("AM_MODEL_LIMIT", "0")))
+    budget = Budget(min(30, int(os.getenv("AM_MODEL_LIMIT", "0"))))
     if enabled("FLEX") and not enabled("P1"):
         raise ValueError("AM_FLEX requires AM_P1")
     if budget.limit <= 0:
@@ -271,6 +280,7 @@ def generate(sent, day, shadow):
             mobile=enabled("MOBILE"),
             tracking=enabled("TRACK"),
             strict=not shadow or enabled("STRICT"),
+            facts_v2=enabled("FACTS_V2"),
             search=enabled("SEARCH"),
             extras=extras,
             long_preview=output if shadow and enabled("MOBILE") else None,

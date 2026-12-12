@@ -17,7 +17,7 @@ def grade(r):
     kept = r["kept"]
     fact = kept.get("fact")
     conflict = any(c["status"] == "conflict" and c["slot"] == "fact" for c in r["claims"])
-    if not fact and not conflict:
+    if not fact and not conflict and not r.get("facts_v2"):
         fact = kept.get("detail")
     title = kept.get("title")
     r.update(grade="D", blocks=[], title_zh="", reason="no_verified_sentence", source_ids=["s0"])
@@ -25,19 +25,23 @@ def grade(r):
         r.update(grade="X", reason=r["delta"])
         return
     if not fact:
-        if conflict:
+        if conflict or (r.get("facts_v2") and r["disputed"]):
             r.update(grade="X", reason="evidence_conflict")
         elif title and title["independent_bodies"] and not r["disputed"]:
             r.update(title_zh=title["text"], reason="verified_title_only")
         return
     r.update(grade="C", blocks=[fact], reason="verified_brief")
-    if r.get("extra"):
+    if r.get("extra") and not (r.get("facts_v2") and r["disputed"]):
         return
-    if fact["independent_bodies"] and title and title["independent_bodies"] and title["text"] != fact["text"]:
+    if (not r.get("extra") and fact["independent_bodies"] and title
+            and title["independent_bodies"] and title["text"] != fact["text"]):
         r.update(grade="B", title_zh=title["text"], reason="verified_body")
-        detail = kept.get("detail")
-        if detail and detail["text"] != fact["text"] and detail["independent_bodies"]:
-            r["blocks"].append(detail)
+        for slot in ("detail", "limit", "next"):
+            detail = kept.get(slot)
+            if detail and detail["independent_bodies"] and not any(
+                c["text"] == detail["text"] for c in r["blocks"]
+            ):
+                r["blocks"].append(detail)
         resolved = not r["disputed"] or min(c["independent_bodies"] for c in [title, *r["blocks"]]) >= 2
         if not resolved:
             r.update(grade="C", title_zh="", blocks=[fact], reason="unresolved_dispute")
@@ -46,6 +50,8 @@ def grade(r):
             r["blocks"].append(kept["analysis"])
     if r["disputed"] and not r.get("reviewed"):
         r.update(grade="C", blocks=[fact], title_zh="", reason="review_unavailable")
+    if r.get("facts_v2") and r["disputed"] and r["grade"] == "C" and fact["kind"] != "statement":
+        r.update(grade="X", blocks=[], reason="unattributed_dispute")
     r["unknowns"] = ["缺独立正文复核"] if fact["independent_bodies"] < 2 else []
 
 
@@ -168,6 +174,10 @@ def audit(text, rows, overview):
     for (name, urls, item), r in zip(actual, rows):
         if (
             name != r["section"]
+            or (r.get("facts_v2") and r["grade"] != "D" and (
+                not r["blocks"] or r["blocks"][0].get("role") != "core"
+                or r["blocks"][0] != r["kept"].get("fact")
+            ))
             or urls != links(r)
             or (name == HEAD and r["grade"] != "A")
             or any(
@@ -233,11 +243,11 @@ def render(main, extras, target=16000):
         if len(rows) > len(main):
             rows.pop()
         elif compress := next(
-            (r for r in reversed(main) if any(c["slot"] == "detail" for c in r["blocks"][1:])), None
+            (r for r in reversed(main) if any(c["slot"] in ("detail", "next") for c in r["blocks"][1:])), None
         ):
             compress["blocks"] = [
                 compress["blocks"][0],
-                *[c for c in compress["blocks"][1:] if c["slot"] != "detail"],
+                *[c for c in compress["blocks"][1:] if c["slot"] not in ("detail", "next")],
             ]
         elif overview and len(text.encode()) > 18000:
             overview.pop()
