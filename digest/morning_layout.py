@@ -1,0 +1,219 @@
+"""Freeze grades, then derive overview, citations and final delivery audit."""
+
+import re
+from collections import Counter
+
+from .push import _split_by_bytes, _split_for_telegram
+from .quality import DigestLayoutError, validate_digest_layout_contract
+from .quality_replay import CATEGORIES, HEAD, START
+from .triage import _coverage_problems, ensure_main_news_coverage
+
+GAME = "🎮 游戏与硬件"
+OVERVIEW = "⏱️ 1 分钟看懂今天"
+EXTRA = ["💡 信息差侦察", "🔥 GitHub 热榜", "🧬 生物前沿", "📡 信号监测"]
+
+
+def grade(r):
+    kept = r["kept"]
+    fact = kept.get("fact")
+    conflict = any(c["status"] == "conflict" and c["slot"] == "fact" for c in r["claims"])
+    if not fact and not conflict:
+        fact = kept.get("detail")
+    title = kept.get("title")
+    r.update(grade="D", blocks=[], title_zh="", reason="no_verified_sentence", source_ids=["s0"])
+    if r["delta"] in ("仅重复", "待核实"):
+        r.update(grade="X", reason=r["delta"])
+        return
+    if not fact:
+        if conflict:
+            r.update(grade="X", reason="evidence_conflict")
+        return
+    r.update(grade="C", blocks=[fact], reason="verified_brief")
+    if r.get("extra"):
+        return
+    if fact["independent_bodies"] and title and title["independent_bodies"] and title["text"] != fact["text"]:
+        r.update(grade="B", title_zh=title["text"], reason="verified_body")
+        detail = kept.get("detail")
+        if detail and detail["text"] != fact["text"] and detail["independent_bodies"]:
+            r["blocks"].append(detail)
+        resolved = not r["disputed"] or min(c["independent_bodies"] for c in [title, *r["blocks"]]) >= 2
+        if not resolved:
+            r.update(grade="C", title_zh="", blocks=[fact], reason="unresolved_dispute")
+        elif "analysis" in kept and r.get("reviewed") and kept["analysis"]["independent_bodies"]:
+            r.update(grade="A", reason="reviewed_analysis")
+            r["blocks"].append(kept["analysis"])
+    if r["disputed"] and not r.get("reviewed"):
+        r.update(grade="C", blocks=[fact], title_zh="", reason="review_unavailable")
+    r["unknowns"] = ["缺独立正文复核"] if fact["independent_bodies"] < 2 else []
+
+
+def arrange(selected, reserves, mobile, strict):
+    for r in selected + reserves:
+        grade(r)
+    main = []
+    for r in selected:
+        if r["grade"] in ("D", "X"):
+            alt = next(
+                (
+                    a
+                    for a in reserves
+                    if a["category"] == r["category"]
+                    and a["grade"] in ("A", "B", "C")
+                    and a["decision"] == "reserve"
+                ),
+                None,
+            )
+            if alt:
+                r["decision"] = "replaced"
+                alt["decision"] = "promoted"
+                r = alt
+        if r["grade"] != "X":
+            main.append(r)
+    eligible = [r for r in main if r["grade"] != "D"]
+    problems = _coverage_problems(eligible)
+    ensure_main_news_coverage(eligible if strict else main)
+    counts = Counter()
+    for r in sorted(main, key=lambda r: r["score"], reverse=True):
+        cat = r["category"]
+        if r["grade"] == "A" and sum(counts.values()) < 4 and counts[cat] < 2:
+            r["section"] = HEAD
+            counts[cat] += 1
+        else:
+            r["section"] = CATEGORIES[cat]
+            if (
+                mobile
+                and cat == "科技"
+                and re.search(
+                    r"game|gaming|mod\b|steam|gpu|geforce|radeon|xbox|fps|游戏|显卡",
+                    r["article"]["title"],
+                    re.I,
+                )
+            ):
+                r["section"] = GAME
+    order = [HEAD, CATEGORIES["国际"], CATEGORIES["科技"], GAME, CATEGORIES["财经"]]
+    main.sort(key=lambda r: (order.index(r["section"]), r["grade"], -r["score"]))
+    return main, problems
+
+
+def used(r):
+    return ([r["kept"]["title"]] if r["title_zh"] else []) + r["blocks"]
+
+
+def links(r):
+    ids = list(dict.fromkeys(["s0"] + [ref["source_id"] for c in used(r) for ref in c["evidence_refs"]]))
+    r["source_ids"] = ids
+    return [r["sources"][i]["url"] for i in ids]
+
+
+def block(r):
+    urls = links(r)
+    primary = r["sources"]["s0"]
+    citation = " · ".join(f"{r['sources'][i]['publisher']}（{url}）" for i, url in zip(r["source_ids"], urls))
+    if r["grade"] == "D":
+        return f"- 📡 {primary['title']}（仅据标题） · 来源：{citation}"
+    facts = [("编辑判断 · " if c["kind"] == "inference" else "") + c["text"] for c in r["blocks"]]
+    if r["delta"] == "修正":
+        facts[0] = f"更正 · 上期曾写「{r['prior']['fact']}」（{r['prior']['url']}）。本期核实，" + facts[0]
+    if r["grade"] == "C":
+        label = "据摘要，" if not r["blocks"][0]["independent_bodies"] else ""
+        if r["disputed"]:
+            label = f"争议待核 · 据{r['sources'][r['blocks'][0]['evidence_refs'][0]['source_id']]['publisher']}，"
+        return f"- 📝 {label}{facts[0]} · 来源：{citation}"
+    return f"**{r['title_zh']}**\n" + "\n".join(facts) + "\n> 📰 来源：" + citation
+
+
+def audit(text, rows, overview):
+    if not text or re.search(r"<!--|article_id:|a1_[0-9a-f]{24}", text):
+        raise DigestLayoutError("internal marker or empty")
+    sections = re.split(r"(?m)^## ", text)[1:]
+    actual, headers = [], []
+    for section in sections:
+        name, _, content = section.partition("\n")
+        headers.append(name)
+        if not content.strip():
+            raise DigestLayoutError("empty section")
+        if name == OVERVIEW:
+            if content.strip().splitlines() != ["- " + c["text"] for c in overview]:
+                raise DigestLayoutError("stale overview")
+            continue
+        for item in content.strip().split("\n\n"):
+            if not START.match(item) or "来源：" not in item:
+                raise DigestLayoutError("orphan block")
+            actual.append((name, re.findall(r"https?://[^\s）]+", item.split("来源：")[-1]), item))
+    if len(actual) != len(rows) or len({r["event_id"] for r in rows}) != len(rows):
+        raise DigestLayoutError("missing or duplicate event")
+    if headers != ([OVERVIEW] if overview else []) + list(dict.fromkeys(r["section"] for r in rows)):
+        raise DigestLayoutError("wrong sections")
+    manifest = []
+    for (name, urls, item), r in zip(actual, rows):
+        if (
+            name != r["section"]
+            or urls != links(r)
+            or (name == HEAD and r["grade"] != "A")
+            or any(
+                c["status"] != "supported" or c["text"] not in item or not c["evidence_refs"] for c in used(r)
+            )
+            or any(
+                ref["quote"] not in r["sources"][ref["source_id"]]["text"]
+                for c in used(r)
+                for ref in c["evidence_refs"]
+            )
+            or item != block(r)
+        ):
+            raise DigestLayoutError("invalid final claim or source")
+        manifest.append(
+            dict(
+                section=name,
+                article_id=r["article_id"],
+                urls=urls,
+                grade=r["grade"],
+                bytes=len(item.encode()),
+                claim_ids=[c["claim_id"] for c in used(r)],
+            )
+        )
+    for c in overview:
+        if not any(r["grade"] in ("A", "B") and c in r["blocks"] for r in rows):
+            raise DigestLayoutError("overview missing body")
+    layout = validate_digest_layout_contract(text, [])
+    layout.update(
+        manifest=manifest,
+        overview=[c["claim_id"] for c in overview],
+        telegram=[len(p) for p in _split_for_telegram(text)],
+        serverchan=[len(p.encode()) for p in _split_by_bytes(text, 31000)],
+        within_long_goal=3500 <= layout["chinese_chars"] <= 5500,
+    )
+    if (
+        not layout["within_target_budget"]
+        or max(layout["telegram"]) > 3500
+        or max(layout["serverchan"]) > 31000
+    ):
+        raise DigestLayoutError("delivery size exceeded")
+    return layout
+
+
+def render(main, extras, target=16000):
+    rows = main + sorted(extras, key=lambda r: EXTRA.index(r["section"]))
+    overview = [r["blocks"][0] for r in main if r["grade"] in ("A", "B") and r["delta"] != "修正"][:5]
+    while True:
+        parts = []
+        if overview:
+            parts.append("## " + OVERVIEW + "\n\n" + "\n".join("- " + c["text"] for c in overview))
+        for name in dict.fromkeys(r["section"] for r in rows):
+            parts.append("## " + name + "\n" + "\n\n".join(block(r) for r in rows if r["section"] == name))
+        text = "\n\n".join(parts)
+        if len(text.encode()) <= target:
+            break
+        if len(rows) > len(main):
+            rows.pop()
+        elif compress := next(
+            (r for r in reversed(main) if any(c["slot"] == "detail" for c in r["blocks"][1:])), None
+        ):
+            compress["blocks"] = [
+                compress["blocks"][0],
+                *[c for c in compress["blocks"][1:] if c["slot"] != "detail"],
+            ]
+        elif overview and len(text.encode()) > 18000:
+            overview.pop()
+        else:
+            break
+    return text, rows, audit(text, rows, overview)

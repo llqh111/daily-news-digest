@@ -1,0 +1,286 @@
+import json
+import sys
+from datetime import datetime
+from pathlib import Path
+
+import pytest
+
+import main
+from digest import morning
+from digest import morning_facts as facts
+from digest.morning_budget import Budget, active, reserve_search
+from digest.morning_events import prepare, track
+from digest.morning_layout import audit, grade
+from digest.push import _split_by_bytes, _split_for_telegram
+from digest.quality import DigestLayoutError
+from digest.quality_replay import align
+
+DAY = "2026-12-12"
+
+
+def fixture(i):
+    title = f"Company{i} launches Project{i} software update"
+    return dict(
+        title=title,
+        link=f"https://news.test/{i}",
+        source="News",
+        score=10 - i / 10,
+        category=["国际", "科技", "财经"][i % 3],
+        fulltext=(title + " in December with 20% growth. ") * 3,
+        event_id=str(i),
+        thread=str(i),
+        disputed=False,
+    )
+
+
+def draft(text):
+    name = text.split()[0]
+
+    def claim(sentence, kind="fact"):
+        return dict(subject=name, kind=kind, text=sentence, refs={"s0": text.split(". ")[0]})
+
+    return dict(
+        fact=claim(name + "发布软件更新。"),
+        title=claim(name + "新版发布"),
+        analysis=claim("如果" + name + "继续更新，可能需要重新测试。", "inference"),
+    )
+
+
+class Fake(Budget):
+    def ask(self, name, prompt, payload):
+        self.counts[name] += 1
+        if name == "draft":
+            return {k: draft(v["s0"]) for k, v in payload.items()}
+        if name == "verify":
+            return {k: dict(status="supported") for k in payload}
+        if name == "challenge":
+            return {k: dict(remove=[], type="style") for k in payload}
+        if name == "rank":
+            return {k: dict(public=8, personal=1, new="新版", why="改进") for k in payload}
+        return {}
+
+
+def make():
+    return morning.build(
+        [fixture(i) for i in range(18)],
+        DAY,
+        Fake(40),
+        {},
+        p1=True,
+        flex=True,
+        strict=True,
+        mobile=True,
+        tracking=True,
+        frozen=True,
+        extras=[dict(fixture(0), extra="🔥 GitHub 热榜")],
+    )
+
+
+def test_pipeline_and_archive():
+    result = make()
+    report = result["report"]
+    assert report["schema_version"] == 3 and report["total_items"] == 13
+    assert len(report["stories"]) == len(result["links"]) == 13
+    assert len(report["layout_contract"]["overview"]) == 5
+    assert len(result["history"]["updates"]) == 13
+    assert len(align(result["summary"], [a["evidence_card"] for a in result["articles"]], report)) == 13
+    assert report["layout_contract"]["utf8_bytes"] == len(result["summary"].encode())
+    assert "article_id" not in result["summary"]
+    assert len([s for s in report["stories"] if s["section"] == "🔥 今日头牌"]) == 4
+    json.dumps(report)
+
+
+def test_eight_repairs_preserve_verified_fact():
+    rows = [prepare(fixture(i), DAY) for i in range(8)]
+    b = Fake(50)
+    for r in rows:
+        d = draft(r["sources"]["s0"]["text"])
+        d["title"]["refs"] = {"unknown": "not present"}
+        d["analysis"]["text"] = "计费变更将在6至12个月出现"
+        facts.check_batch([(r, d)], b)
+    rows[-1]["disputed"] = True
+    facts.repair(rows, b)
+    assert b.counts["repair"] == 3
+    assert rows[-1]["repair"] == "invalid_output"
+    assert sum(r["repair"] == "budget_exhausted" for r in rows) == 5
+    for r in rows:
+        grade(r)
+        assert r["grade"] == "C" and len(r["blocks"]) == 1
+        assert "计费" not in r["blocks"][0]["text"]
+
+
+def test_claim_scope_and_origin():
+    a = fixture(1)
+    assert (
+        facts.source(dict(a, fulltext="Sign in to read " + a["fulltext"]), 0)["content_level"] == "headline"
+    )
+    assert (
+        facts.source(dict(a, fulltext="Different unrelated story. " * 10), 0)["content_level"] == "headline"
+    )
+    c = dict(
+        text="收入增长20%", subject="Company1", time_scope="December", baseline="", conditions="", kind="fact"
+    )
+    assert facts.consistent(c, a["fulltext"])
+    assert not facts.consistent(dict(c, subject="Company2"), a["fulltext"])
+    assert not facts.consistent(dict(c, time_scope="January"), a["fulltext"])
+    sources = {"s0": facts.source(a, 0), "s1": facts.source(dict(a, link="https://second.test/a"), 1)}
+    refs = [dict(source_id=k, origin=k, independent=True) for k in sources]
+    assert facts.independent_count(refs, sources, "fact") == 1
+    sources["s1"]["content_hash"] = "different"
+    assert facts.independent_count(refs, sources, "fact") == 2
+    assert facts.independent_count(refs, sources, "statement") == 1
+    refs[1]["origin"] = "s0"
+    assert facts.independent_count(refs, sources, "fact") == 1
+    sources["s1"]["content_level"] = "headline"
+    assert facts.independent_count(refs, sources, "fact") == 1
+
+
+def test_history_cutoff_and_due():
+    r = prepare(fixture(1), DAY)
+    r["kept"]["fact"] = {"text": "旧事实", "evidence_refs": []}
+    history = {
+        "updates": [
+            dict(thread="1", day=day, event_id=day, fact=fact)
+            for day, fact in [("2026-12-10", "旧事实"), ("2026-12-13", "未来事实")]
+        ],
+        "judgments": [dict(day="2026-12-10", thread="1", review_date=DAY)],
+    }
+    due = track([r], history, DAY, Fake(10))
+    assert due[0]["result"] == "材料不足" and r["delta"] == "仅重复"
+    grade(r)
+    assert r["grade"] == "X"
+
+
+def test_unknown_ids_empty_and_rejection(monkeypatch):
+    from digest import ai
+
+    b = Budget(5)
+    answers = iter(["", '{"1a":{"remove":["fact"]},"2":{"remove":[]}}'])
+    monkeypatch.setattr(
+        ai, "_call_deepseek_once", lambda *a, **kw: {"choices": [{"message": {"content": next(answers)}}]}
+    )
+    assert b.ask("judge", "", {"1": {}, "2": {}}) == {"2": {"remove": []}}
+    assert len(b.failures) == 2
+
+    def reject(*args, **kwargs):
+        raise ai.DeepSeekContentRejected()
+
+    monkeypatch.setattr(ai, "_call_deepseek_once", reject)
+    assert not b.ask("verify", "", {"1": {}}) and b.rejected
+    assert not b.ask("repair", "", {"1": {}}) and not b.counts["repair"]
+
+
+def test_search_month(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    ctx = active.set(Budget(1))
+    try:
+        monkeypatch.delenv("AM_SEARCH_USED", raising=False)
+        assert not reserve_search("exa")
+        monkeypatch.setenv("AM_SEARCH_USED", "799")
+        assert reserve_search("exa") and not reserve_search("tavily")
+        active.set(Budget(1))
+        assert not reserve_search("exa")
+    finally:
+        active.reset(ctx)
+
+
+def test_delivery(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr("digest.storage.SENT_LOG_FILE", str(tmp_path / "sent_articles.json"))
+
+    class AM(datetime):
+        @classmethod
+        def now(cls, tz=None):
+            return cls(2026, 12, 12, 8, tzinfo=tz)
+
+    monkeypatch.setattr(main, "datetime", AM)
+    monkeypatch.setattr(sys, "argv", ["main.py"])
+    calls = []
+    result = make()
+    monkeypatch.setattr(morning, "generate", lambda *args, **kw: result)
+    monkeypatch.setattr(main, "push_to_telegram", lambda *args: calls.append("tg"))
+    monkeypatch.setattr(main, "push_to_wechat", lambda *args: calls.append("wc") or 0)
+    monkeypatch.setattr(main, "SERVERCHAN_SENDKEY", "test")
+    monkeypatch.setattr(main, "send_failure_alert", lambda *args: None)
+    monkeypatch.setenv("AM_MODE", "shadow")
+    main.main()
+    assert not calls
+    monkeypatch.setenv("AM_MODE", "live")
+    with pytest.raises(RuntimeError, match="所有推送渠道"):
+        main.main()
+    assert not Path("sent_articles.json").exists()
+    monkeypatch.setattr(main, "push_to_telegram", lambda *args: calls.append("tg") or True)
+
+    def broken(*args):
+        raise OSError("disk")
+
+    monkeypatch.setattr(main, "save_event_archive", broken)
+    with pytest.raises(OSError):
+        main.main()
+    main.main()
+    assert calls == ["wc", "tg"] * 2
+    assert Path("digests/meta/2026-12-12-AM-receipt.json").exists()
+
+
+def test_long_chunks_and_stale_overview():
+    text = ("中文📡" + "https://news.test/" + "a" * 500 + "\n\n") * 95
+    assert max(len(c.encode()) for c in _split_by_bytes(text, 31000)) <= 31000
+    assert max(map(len, _split_for_telegram(text))) <= 3500
+    with pytest.raises(DigestLayoutError):
+        audit("## ⏱️ 1 分钟看懂今天\n\n- 旧稿99%", [], [])
+
+
+def test_shadow_real_adapter_offline(tmp_path, monkeypatch):
+    from digest import ai, fetch
+
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setenv("AM_MODEL_LIMIT", "24")
+    monkeypatch.setenv("AM_P1", "1")
+    for flag in ("SEARCH", "EXTRAS", "COMPARE", "TRACK", "FLEX"):
+        monkeypatch.delenv("AM_" + flag, raising=False)
+    monkeypatch.setattr(morning, "fetch_all_feeds", lambda **kw: [fixture(i) for i in range(12)])
+    monkeypatch.setattr(fetch, "attach_fulltexts", lambda docs: None)
+    calls = []
+
+    class Response:
+        headers = {"Content-Type": "application/json"}
+
+        def raise_for_status(self):
+            pass
+
+        def json(self):
+            return {
+                "choices": [{"message": {"content": json.dumps(self.answer)}}],
+                "usage": {"prompt_tokens": 3, "completion_tokens": 2},
+            }
+
+    def post(url, **kwargs):
+        data = kwargs["json"]
+        calls.append(data["model"])
+        system, payload = [m["content"] for m in data["messages"]]
+        entries = json.loads(payload)
+        kind = next(
+            (
+                k
+                for k, prefix in [
+                    ("verify", "独立逐句"),
+                    ("draft", "每个编号"),
+                    ("challenge", "独立反方"),
+                    ("rank", "按实际"),
+                ]
+                if system.startswith(prefix)
+            ),
+            None,
+        )
+        resp = Response()
+        resp.answer = Fake(99).ask(kind, system, entries) if kind else {k: {} for k in entries}
+        return resp
+
+    monkeypatch.setattr(ai.requests, "post", post)
+    result = morning.generate(set(), DAY, True)
+    assert result["report"]["run"]["counters"]["calls"] == len(calls)
+    assert set(calls) == {"deepseek-flash"}
+    assert result["report"]["run"]["counters"]["prompt_tokens"] == len(calls) * 3
+    assert (tmp_path / "reports/shadow/2026-12-12-AM.md").read_text(encoding="utf8") == result["summary"]
+    assert not (tmp_path / "digests").exists()
+    assert not (tmp_path / "sent_articles.json").exists()

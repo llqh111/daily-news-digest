@@ -203,6 +203,8 @@ def cluster_and_boost(articles: list[dict]) -> list[dict]:
         rep = max(non_ref or members, key=lambda m: m["score"])
 
         # 记录各家标题 (cluster_titles)
+        if "alternates" in rep:
+            rep["alternates"] = [m for m in members if m is not rep]
         rep["cluster_titles"] = [f"{m['source']}: {m['title']}" for m in members if m != rep][:4]
 
         # 重要性 = 全簇最高分（哪怕来自参考源的权威报道）+ 多源印证加成
@@ -286,6 +288,9 @@ def _merge_group(group: list[dict]) -> dict:
         titles.append(f"{m['source']}: {m['title']}")
         titles.extend(m.get("cluster_titles", []))
 
+    if "alternates" in winner:
+        for other in others:
+            winner["alternates"].extend([other, *other.get("alternates", [])])
     winner["cluster_size"] = winner.get("cluster_size", 1) + added_sources
     winner["cluster_titles"] = titles[:4]
     winner["score"] = best_score + min(added_sources * 1.5, 3)

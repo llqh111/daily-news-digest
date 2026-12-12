@@ -88,7 +88,7 @@ def _fetch_feed_content(feed_info: dict) -> bytes | None:
         return None
 
 
-def fetch_all_feeds(skip_links: set[str] | None = None) -> list[dict]:
+def fetch_all_feeds(skip_links: set[str] | None = None, *, retain_candidates=False) -> list[dict]:
     """抓取所有 RSS 源 → 时间窗口过滤 → 打分 → 同题聚类去重 → 取分数最高的一批候选"""
     if skip_links is None:
         skip_links = set()
@@ -136,7 +136,7 @@ def fetch_all_feeds(skip_links: set[str] | None = None) -> list[dict]:
 
             # 去重
             title_lower = title.lower()
-            if title_lower in seen_titles or (link and link in seen_links):
+            if (not retain_candidates and title_lower in seen_titles) or (link and link in seen_links):
                 continue
 
             # 跳过上次推送过的文章（避免早晚报重复）
@@ -178,6 +178,9 @@ def fetch_all_feeds(skip_links: set[str] | None = None) -> list[dict]:
         log.info(f"  {feed_info['name']}: 抓到 {count} 条")
 
     # 同题聚类：把多家媒体报道的同一事件合并，按「被报道家数」加分，每簇只留代表作
+    if retain_candidates:
+        for article in articles:
+            article["alternates"] = []
     reps = cluster_and_boost(articles)
     merged = len(articles) - len(reps)
     log.info(f"同题聚类：{len(articles)} 条 → {len(reps)} 条（合并掉 {merged} 条重复报道）")

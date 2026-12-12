@@ -281,7 +281,9 @@ def _call_deepseek_once(system_prompt: str, user_prompt: str,
         requests.exceptions.Timeout,
         requests.exceptions.ChunkedEncodingError,
     )
-    MAX_RETRIES = 3
+    from .morning_budget import active
+    budget = active.get()
+    MAX_RETRIES = 1 if budget else 3
 
     for attempt in range(1, MAX_RETRIES + 1):
         try:
@@ -299,15 +301,15 @@ def _call_deepseek_once(system_prompt: str, user_prompt: str,
                     ],
                     "max_tokens": max_tokens,
                     # 这是服务端的流式开关；requests 的 stream=True 只控制客户端读取。
-                    "stream": True,
+                    "stream": not budget,
                     # V4 思考模式开关（v4-flash/v4-pro 通用）。对于只返回推理而
                     # 未返回正文的响应，下一次会显式关闭思考模式重试。
                     "thinking": {
                         "type": "enabled" if thinking_enabled else "disabled"
                     },
                 },
-                timeout=(60, 300),
-                stream=True,
+                timeout=budget.request() if budget else (60, 300),
+                stream=not budget,
             )
             try:
                 resp.raise_for_status()
@@ -321,6 +323,8 @@ def _call_deepseek_once(system_prompt: str, user_prompt: str,
                     detail = detail.replace(DEEPSEEK_API_KEY or "", "[redacted]") if DEEPSEEK_API_KEY else detail
                     exc.args = (f"{exc}: {detail[:500]}",)
                     if getattr(resp, "status_code", None) == 400 and "content exists risk" in detail.lower():
+                        if budget:
+                            budget.rejected = True
                         raise DeepSeekContentRejected(str(exc), response=resp) from exc
                 raise
             ct = resp.headers.get("Content-Type", "")
@@ -335,6 +339,9 @@ def _call_deepseek_once(system_prompt: str, user_prompt: str,
                 except (KeyError, IndexError, TypeError) as exc:
                     raise RuntimeError("DeepSeek 返回无效的正文数据结构") from exc
                 usage = data.get("usage", {"total_tokens": "?"})
+                if budget:
+                    for field in ("prompt_tokens", "completion_tokens"):
+                        budget.counts[field] += usage.get(field, 0)
                 if content.strip():
                     return {
                         "choices": [{"message": {"content": content}}],

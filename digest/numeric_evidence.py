@@ -30,7 +30,7 @@ _MULTIPLIERS = {"hundred": 100, "thousand": 1e3, "k": 1e3, "千": 1e3,
                 "trillion": 1e12, "万亿": 1e12, "亿": 1e8, "万": 1e4}
 
 
-def numerical_claims(text: str) -> list[dict]:
+def numerical_claims(text: str, *, include_spans: bool = False) -> list[dict]:
     """Extract only quantities with a currency, magnitude or recognized unit.
 
     Bare years, model/version numbers and URL digits are deliberately ignored.
@@ -70,7 +70,10 @@ def numerical_claims(text: str) -> list[dict]:
                          "tonne": "tons", "tonnes": "tons", "公顷": "hectares", "hectare": "hectares"}.get(unit, unit)
         else:
             dimension = "number"  # Legacy cards may retain only '3 million'.
-        claims.append({"text": match.group().strip(), "value": value, "unit": dimension})
+        claim = {"text": match.group().strip(), "value": value, "unit": dimension}
+        if include_spans:
+            claim["span"] = match.span()
+        claims.append(claim)
     # A quoted exchange rate has an implicit denominator of one dollar.
     if re.search(r"\bper (?:US )?dollar\b", text, re.IGNORECASE):
         claims.append({"text": "per dollar", "value": 1.0, "unit": "USD"})

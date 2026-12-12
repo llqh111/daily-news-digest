@@ -90,8 +90,8 @@ def update_event_archive(
             "title": article.get("zh") or article.get("title", ""),
             "raw_title": article.get("title", ""),
             "why_relevant": article.get("ai_reason", ""),
-            "facts": _facts(article),
-            "open_questions": _unknowns(article),
+            "facts": article.get("published_facts", _facts(article)),
+            "open_questions": article.get("open_questions", _unknowns(article)),
             "sources": [s.get("url", "") for s in card.get("sources", []) if s.get("url")],
             "evidence_path": f"digests/meta/{day}-{'AM' if 4 <= now.hour < 16 else 'PM'}-evidence.json",
         }

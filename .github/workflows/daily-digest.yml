@@ -14,12 +14,14 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: '运行模式：daily 为日报，weekly 为周度复盘'
+        description: 'daily 日报 / weekly 周报 / preview 晨报试跑不发送 / verify 仅离线测试'
         required: false
         type: choice
         options:
           - daily
           - weekly
+          - preview
+          - verify
         default: daily
       force:
         description: '强制执行（跳过去重检查）'
@@ -76,9 +78,22 @@ jobs:
 
       - name: 📰 运行每日简报
         id: generate
+        if: inputs.mode != 'verify'
+        env:
+          AM_MODE: ${{ inputs.mode == 'preview' && 'shadow' || vars.DIGEST_AM_MODE || 'live' }}
+          AM_MODEL_LIMIT: "30"
+          AM_P1: "1"
+          AM_MOBILE: "1"
+          AM_TRACK: "1"
+          AM_EXTRAS: "1"
+          AM_SEARCH: "0"
+          AM_FLEX: "0"
         timeout-minutes: 35
         run: |
-          if [ "${{ github.event.inputs.mode }}" == "weekly" ]; then
+          if [ "$AM_MODE" = shadow ]; then
+            unset SERVERCHAN_SENDKEY TELEGRAM_BOT_TOKEN TELEGRAM_CHAT_ID EXA_API_KEY TAVILY_API_KEY
+            python -m digest.morning
+          elif [ "${{ github.event.inputs.mode }}" == "weekly" ]; then
             python main.py --weekly
           elif [ "${{ github.event.inputs.force }}" == "true" ]; then
             python main.py --force
@@ -87,7 +102,7 @@ jobs:
           fi
 
       - name: 💾 提交推送记录（避免早晚报重复）
-        if: ${{ always() && (steps.generate.outcome == 'success' || steps.generate.outcome == 'failure') }}
+        if: ${{ always() && inputs.mode != 'preview' && vars.DIGEST_AM_MODE != 'shadow' && (steps.generate.outcome == 'success' || steps.generate.outcome == 'failure') }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"

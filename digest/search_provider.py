@@ -1,7 +1,6 @@
 """搜索源统一抽象层：对外只暴露 web_search()，内部自动 Exa→Tavily 降级。
 
-MVP 注意：月调用计数仅在进程内累计（重启归零），不持久化到文件/Actions cache。
-持久化跨次计数是待加固项——当前靠「进程内硬上限 + API 报错触发降级」兜底。
+晨报试验初始化月账后，两个供应商的请求共享跨运行额度。
 """
 
 from __future__ import annotations
@@ -96,6 +95,7 @@ def web_search(query: str, num: int = 8) -> list[dict]:
     """
     global _call_counter
 
+    from .morning_budget import reserve_search
     # 月调用上限检查（进程内）
     if _call_counter >= config.SEARCH_MONTHLY_CAP:
         log.warning(
@@ -109,6 +109,8 @@ def web_search(query: str, num: int = 8) -> list[dict]:
     # ── 尝试 Exa ──────────────────────────────────
     if exa_key:
         try:
+            if not reserve_search("exa"):
+                return []
             _call_counter += 1
             results = _search_exa(query, num)
             log.info(f"🔍 Exa 搜索完成：query={query!r}，共 {len(results)} 条")
@@ -125,6 +127,8 @@ def web_search(query: str, num: int = 8) -> list[dict]:
     # ── 尝试 Tavily ──────────────────────────────
     if tavily_key:
         try:
+            if not reserve_search("tavily"):
+                return []
             _call_counter += 1
             results = _search_tavily(query, num)
             log.info(f"🔍 Tavily 搜索完成：query={query!r}，共 {len(results)} 条")
