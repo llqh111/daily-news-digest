@@ -143,10 +143,12 @@ RSS_FEEDS = [
     {"name": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/index", "category": "科技"},
     {"name": "The Verge", "url": "https://www.theverge.com/rss/index.xml", "category": "科技"},
     # ── 财经市场 ──
-    {"name": "FT", "url": "https://www.ft.com/world?format=rss", "category": "财经"},
+    {"name": "FT", "url": "https://www.ft.com/world?format=rss", "category": "财经", "reference": True},
     {"name": "Reuters Business", "url": "https://news.google.com/rss/search?q=when:1d+site:reuters.com+(markets+OR+economy+OR+stocks+OR+earnings)&hl=en-US&gl=US&ceid=US:en", "category": "财经", "reference": True},
     {"name": "CNBC", "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114", "category": "财经"},
-    {"name": "CoinDesk", "url": "https://www.coindesk.com/arc/outboundfeeds/rss/", "category": "财经"},
+    {"name": "MarketWatch", "url": "https://feeds.marketwatch.com/marketwatch/topstories/", "category": "财经"},
+    {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/news/rssindex", "category": "财经"},
+    {"name": "Decrypt", "url": "https://decrypt.co/feed", "category": "财经"},
     # ── 2026-06-07 新增补充源 ──
     {"name": "Al Jazeera", "url": "https://www.aljazeera.com/xml/rss/all.xml", "category": "国际"},
     {"name": "The Guardian", "url": "https://www.theguardian.com/world/rss", "category": "国际"},
@@ -170,13 +172,11 @@ RSS_FEEDS = [
     # ── 第2层：高密度垂直源 ──
     {"name": "Stratechery", "url": "https://stratechery.com/feed/", "category": "科技", "window_hours": SLOW_WINDOW_HOURS},
     {"name": "SemiAnalysis", "url": "https://semianalysis.com/feed/", "category": "科技", "window_hours": SLOW_WINDOW_HOURS},
-    {"name": "Import AI", "url": "https://importai.substack.com/feed", "category": "科技", "window_hours": SLOW_WINDOW_HOURS},
     {"name": "Simon Willison", "url": "https://simonwillison.net/atom/everything/", "category": "科技", "window_hours": SLOW_WINDOW_HOURS},
     {"name": "Interconnects", "url": "https://www.interconnects.ai/feed", "category": "科技", "window_hours": SLOW_WINDOW_HOURS},
     {"name": "ChinaTalk", "url": "https://www.chinatalk.media/feed", "category": "国际", "window_hours": SLOW_WINDOW_HOURS},
     {"name": "Pragmatic Engineer", "url": "https://newsletter.pragmaticengineer.com/feed", "category": "科技", "window_hours": SLOW_WINDOW_HOURS},
     # ── 第3层：社区信号 ──
-    {"name": "r/MachineLearning", "url": "https://www.reddit.com/r/MachineLearning/top/.rss?t=day", "category": "科技"},
     {"name": "GitHub Trending", "url": "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml", "category": "科技"},
     # ── 个人雷达专属源 ──
     {"name": "Tom's Hardware", "url": "https://www.tomshardware.com/feeds/all", "category": "科技"},
@@ -346,11 +346,13 @@ SOURCE_TRUST = {
     "Hacker News": 2,
     "Ars Technica": 1,
     "The Verge": 1,
-    # ── 财经：FT/路透财经（+2），CNBC/CoinDesk（+1）──
+    # ── 财经：FT/路透财经（+2），CNBC/MarketWatch/Yahoo Finance/Decrypt（+1）──
     "FT": 2,
     "Reuters Business": 2,
     "CNBC": 1,
-    "CoinDesk": 1,
+    "MarketWatch": 1,
+    "Yahoo Finance": 1,
+    "Decrypt": 1,
     # ── 2026-06-07 新增源 ──
     "Al Jazeera": 2,
     "The Guardian": 2,
@@ -367,11 +369,10 @@ SOURCE_TRUST.update({
     "arXiv cs.AI": 3, "OpenAI 博客": 3, "DeepMind 博客": 3, "Google AI 博客": 3,
     "HuggingFace 博客": 2, "英伟达博客": 2,
     # 第2层 垂直分析
-    "Stratechery": 3, "SemiAnalysis": 3, "Import AI": 3, "Simon Willison": 2,
+    "Stratechery": 3, "SemiAnalysis": 3, "Simon Willison": 2,
     "Interconnects": 2, "ChinaTalk": 2, "Pragmatic Engineer": 2,
     # 第3层 社区
-    "GitHub Trending": 1,  # HN/Reddit 已在原表或按默认
-    "r/MachineLearning": 2,
+    "GitHub Trending": 1,  # HN 已在原表或按默认
     # 个人雷达游戏/硬件源（基础分低，靠 PERSONAL_KEYWORDS +4 拉起来）
     "Tom's Hardware": 1, "Wccftech": 0, "GameDeveloper": 1, "PC Gamer": 0,
 })
