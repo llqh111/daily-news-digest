@@ -132,7 +132,7 @@ def fetch_all_feeds(skip_links: set[str] | None = None, *, retain_candidates=Fal
                 continue
 
             # Google News 代理的标题带「 - 媒体名」后缀，去掉它，免得干扰聚类判断
-            if feed_info.get("reference"):
+            if feed_info["url"].startswith("https://news.google.com/"):
                 title = re.sub(r"\s+-\s+[^-]+$", "", title).strip()
 
             # 去重

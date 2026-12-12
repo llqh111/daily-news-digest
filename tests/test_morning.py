@@ -49,7 +49,7 @@ class Fake(Budget):
             return {k: {slot: dict(status="supported", refs=["s0.1"]) for slot in v["draft"]}
                     for k, v in payload.items()}
         if name == "challenge":
-            return {k: dict(remove=[], type="style") for k in payload}
+            return {k: dict(remove=[], type="style", disputed=False, reason="无需删改") for k in payload}
         if name == "rank":
             return {k: dict(public=8, personal=1, new="新版", why="改进") for k in payload}
         return {}

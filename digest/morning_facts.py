@@ -60,6 +60,68 @@ def source(article, index):
     )
 
 
+_CLAUSE = re.compile(
+    r"[。！？；;，]|\.(?=\s|$)|,(?!\d{3}\b)|\s+(?:while|whereas|but|and)\s+|而(?=[A-Z一-鿿])",
+    re.I,
+)
+_NAME = re.compile(
+    r"(?<![a-zA-Z0-9])(?:[A-Z][A-Za-z0-9-]+|[a-z]+[A-Z][A-Za-z0-9]*)(?![a-zA-Z0-9])"
+    r"|[一-鿿]{1,12}?(?:公司|集团|银行|股份)"
+)
+_GENERIC = set(("the a an at as of for by after with according in on from while whereas "
+                "its it they this that we he she there their his her new total price pricing "
+                "sales revenue earnings profit profits operating net shares users growth "
+                "usd cny rmb percent million billion trillion q1 q2 q3 q4 january february "
+                "march april may june july august september october november december").split())
+_UP = re.compile(r"增长|上涨|上升|攀升|\b(?:rose|grew|gained|increased|climbed|up|rising)\b", re.I)
+_DOWN = re.compile(r"下降|下跌|减少|下滑|\b(?:fell|declined|decreased|dropped|lost|down|falling)\b", re.I)
+
+
+def _local_quantities(text, default_subject=""):
+    """Associate each amount with the nearest explicit names and local direction."""
+    owner = {default_subject.casefold()} if default_subject else set()
+    for clause in _CLAUSE.split(text):
+        clause = _CHINESE_BOUNDARY.sub(" ", clause)
+        start = 0
+        for item in numerical_claims(clause, include_spans=True):
+            if "span" not in item:
+                continue
+            left, end = item["span"]
+            prefix = clause[start:left]
+            names = {m.group().casefold() for m in _NAME.finditer(prefix)} - _GENERIC
+            if names:
+                owner = names
+            upward, downward = bool(_UP.search(prefix)), bool(_DOWN.search(prefix))
+            yield (item["unit"], item["value"]), owner, int(upward) - int(downward)
+            start = end
+        if not start and re.search("[一-鿿]", clause):
+            # Chinese clauses frequently name the company once, then list results.
+            names = {m.group().casefold() for m in _NAME.finditer(clause)} - _GENERIC
+            if names:
+                owner = names
+
+
+def _local_support(c, quote):
+    amounts = list(_local_quantities(c["text"], c.get("subject", "")))
+    if not amounts:
+        return True
+    evidence = list(_local_quantities(quote))
+    named = set().union(*(names for _, names, _ in evidence))
+    for quantity, owners, direction in amounts:
+        # A translated name may have no literal match. Never reassign a known
+        # name's amount to a different named entity elsewhere in the passage.
+        known = owners & named
+        if not known and owners and named and all(x.isascii() for x in owners | named):
+            return False
+        if not any(
+            value == quantity and (not known or bool(known & names))
+            and not (direction and move and direction != move)
+            for value, names, move in evidence
+        ):
+            return False
+    return True
+
+
 def consistent(c, quote):
     text = c["text"]
     if not safe(text) or not re.search("[一-鿿]", text):
@@ -88,9 +150,7 @@ def consistent(c, quote):
     ]:
         if label in text and not re.search(pattern, quote, re.I):
             return False
-    if re.search("增长|上涨|上升", text) and re.search(r"下降|下跌|fell|declined|decreased", quote, re.I):
-        return False
-    if re.search("下降|下跌", text) and re.search(r"上涨|上升|rose|increased", quote, re.I):
+    if not _local_support(c, quote):
         return False
     if c["kind"] == "inference" and not re.search(r"如果|若|可能|前提|取决于|尚需|有望|或将", text):
         return False
@@ -138,12 +198,31 @@ VERIFY = """独立逐句核对每个编号中的中文稿与该编号的 sources
 逐一给出 fact、title、detail、analysis 中存在的字段。status 只允许 supported、partial、conflict、missing。
 refs 是能支持该段全部内容的原文段落键列表，逐字复制键，例如 ["s0.1"]；跨相邻两段时可列相邻键如 ["s0.1","s0.2"]。多个来源各自支持时可列多个键。
 检查主体、动作、数字单位、时间、基准、适用条件、归因。数字口径一致允许中英单位换算。标题可省略次要细节。
+有数字且只有一个主体时，额外返回 subject 字段，填原文中该主体的原名。逐个数字核实所属主体和涨跌方向。
+相邻两段谈论不同主体时，不能把甲的用户量和乙的价格拼成甲的事实。若不能确认归属请返回 partial。
 声明只证明某方说过，写成事实不通过；须归因的陈述标 kind 为 statement。推断须注明条件且确有依据，预测缺证不得通过。
 事实被不同报道明确否认时标 disputed 为 true。仅限确认来源为独立采访或独立实测时，在该段增加
 independent 字典，键为段落号、值为具体原始机构名；转载、共同引用、来源不明不填。"""
 CHALLENGE = """独立反方审稿，每个编号是一条独立新闻，找最强反例、替代解释、缺失比较条件，指出应删改内容。
 返回示例 {"1":{"remove":["analysis"],"reason":"缺少对照条件","type":"inference","disputed":false}}。
-remove 只允许填输入 sentences 中存在的键名，无问题返回 []；type 仅限 fact、conflict、inference、style；文风问题不删事实，不得补写事实。"""
+四个字段都必填。remove 只能列出 sentences 中存在的键名，不得重复。type 限 fact、conflict、inference、style。
+reason 必须是非空理由，disputed 必须是 JSON 布尔值。文风问题不删事实，不得补写事实。
+无问题时返回 {"1":{"remove":[],"reason":"原文支持","type":"style","disputed":false}}。"""
+
+
+def valid_review(result, kept):
+    if not isinstance(result, dict):
+        return False
+    remove = result.get("remove")
+    return (
+        result.get("type") in ("fact", "conflict", "inference", "style")
+        and isinstance(result.get("disputed"), bool)
+        and bool(clean(result.get("reason")))
+        and isinstance(remove, list)
+        and all(isinstance(slot, str) and slot in kept for slot in remove)
+        and len(remove) == len(set(remove))
+        and (result["type"] != "conflict" or result["disputed"])
+    )
 
 
 def independent_count(refs, sources, kind):
@@ -202,6 +281,9 @@ def check_batch(entries, budget, revision=""):
                      condition=clean(draft.get("condition"))[:120], review_date=clean(draft.get("review_date"))[:10],
                      numbers=numerical_claims(text), evidence_refs=[], reason=clean(review.get("reason"))[:140])
             row["claims"].append(c)
+            anchor = clean(review.get("subject"))
+            if c["numbers"] and anchor and anchor.lower() not in ("unknown", "none", "null", "未知"):
+                c["subject"] = anchor
             refs = review.get("refs")
             if status != "supported" or not isinstance(refs, list) or len(text) > 240:
                 budget.counts["not_supported"] += 1
@@ -283,7 +365,9 @@ def edit(rows, budget, challenge=True):
         for key, r in batch.items():
             result = reviews.get(key, {})
             remove = result.get("remove")
-            valid = isinstance(remove, list) and all(isinstance(x, str) and x in r["kept"] for x in remove)
+            valid = valid_review(result, r["kept"])
+            if not valid:
+                budget.counts["invalid_challenge"] += 1
             r["reviewed"] = valid
             r["disputed"] |= result.get("disputed") is True
             if valid and result.get("type") == "style":

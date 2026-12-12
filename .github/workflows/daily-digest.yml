@@ -23,6 +23,10 @@ on:
           - preview
           - verify
         default: daily
+      preview_cert:
+        description: '可选，仅预演使用。Base64 编码的公开 PEM 证书，用于加密取回试稿'
+        required: false
+        type: string
       force:
         description: '强制执行（跳过去重检查）'
         required: false
@@ -81,7 +85,7 @@ jobs:
         if: inputs.mode != 'verify'
         env:
           AM_MODE: ${{ inputs.mode == 'preview' && 'shadow' || vars.DIGEST_AM_MODE || 'live' }}
-          AM_MODEL_LIMIT: ${{ inputs.mode == 'preview' && '16' || '30' }}
+          AM_MODEL_LIMIT: "30"
           AM_P1: "1"
           AM_MOBILE: "1"
           AM_TRACK: "1"
@@ -100,6 +104,26 @@ jobs:
           else
             python main.py
           fi
+
+      - name: 加密预演稿和质检结果
+        if: inputs.mode == 'preview' && inputs.preview_cert != '' && steps.generate.outcome == 'success'
+        env:
+          PREVIEW_CERT: ${{ inputs.preview_cert }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          printf '%s' "$PREVIEW_CERT" | base64 -d > "$RUNNER_TEMP/preview.pem"
+          openssl x509 -in "$RUNNER_TEMP/preview.pem" -noout -checkend 0
+          cd reports/shadow
+          tar -czf - ????-??-??-AM.md ????-??-??-AM.json | openssl cms -encrypt -binary -aes-256-cbc -outform DER -out "$RUNNER_TEMP/preview.cms" "$RUNNER_TEMP/preview.pem"
+      - name: 保存密文
+        if: inputs.mode == 'preview' && inputs.preview_cert != '' && steps.generate.outcome == 'success'
+        uses: actions/upload-artifact@v4
+        with:
+          name: encrypted-preview
+          path: ${{ runner.temp }}/preview.cms
+          if-no-files-found: error
+          retention-days: 1
 
       - name: 💾 提交推送记录（避免早晚报重复）
         if: ${{ always() && inputs.mode != 'preview' && vars.DIGEST_AM_MODE != 'shadow' && (steps.generate.outcome == 'success' || steps.generate.outcome == 'failure') }}

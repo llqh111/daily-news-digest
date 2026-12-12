@@ -146,8 +146,8 @@ RSS_FEEDS = [
     {"name": "FT", "url": "https://www.ft.com/world?format=rss", "category": "财经", "reference": True},
     {"name": "Reuters Business", "url": "https://news.google.com/rss/search?q=when:1d+site:reuters.com+(markets+OR+economy+OR+stocks+OR+earnings)&hl=en-US&gl=US&ceid=US:en", "category": "财经", "reference": True},
     {"name": "CNBC", "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114", "category": "财经"},
-    {"name": "MarketWatch", "url": "https://feeds.marketwatch.com/marketwatch/topstories/", "category": "财经"},
-    {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/news/rssindex", "category": "财经"},
+    {"name": "MarketWatch", "url": "https://feeds.marketwatch.com/marketwatch/topstories/", "category": "财经", "reference": True},
+    {"name": "Yahoo Finance", "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=%5EGSPC,%5EIXIC,%5EDJI&region=US&lang=en-US", "category": "财经"},
     {"name": "Decrypt", "url": "https://decrypt.co/feed", "category": "财经"},
     # ── 2026-06-07 新增补充源 ──
     {"name": "Al Jazeera", "url": "https://www.aljazeera.com/xml/rss/all.xml", "category": "国际"},
