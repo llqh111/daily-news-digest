@@ -39,6 +39,31 @@ def test_local_direction_and_numeric_owner():
     assert not ok("Alpha用户达1200万，月费49美元。", "Alpha has 12 million users. Beta charges $49.")
     assert ok("Alpha用户达1200万，月费49美元。", "Alpha has 12 million users. Pricing starts at $49.")
     assert not ok("Alpha营收下降20%。", "Alpha revenue rose 20%. Beta revenue fell 20%.")
+    assert not ok("Alpha利润下跌。", "Alpha profits rose. Beta profits fell.")
+    assert not ok("Alpha销量为20台。", "Alpha sold 10 units. Beta sold 20 units.")
+    assert ok("Alpha销量为10台。", "Alpha sold 10 units. Beta sold 20 units.")
+    assert ok("支持492个3D模型。", "The engine supports 492 different 3D models.")
+
+
+def test_cross_category_duplicate_keeps_best_and_does_not_merge_next_action():
+    from digest.morning_events import choose
+
+    class Ranker(Budget):
+        def ask(self, name, prompt, payload):
+            return {k: dict(public=int(k), new="更新", why="影响", same_event="2" if k == "1" else "")
+                    for k in payload}
+
+    rows = [prepare(dict(title=title, category=category, event_id=str(i), thread="t",
+                         source="News", link=f"https://a.test/{i}", disputed=False,
+                         fulltext="Parliament discusses factory emissions rules. " * 10), "2026-12-12")
+            for i, (title, category) in enumerate([
+                ("Parliament proposes factory emissions rules", "财经"),
+                ("New factory emissions rules proposed by Parliament", "国际"),
+                ("Parliament passes factory emissions rules", "国际")], 1)]
+    choose(rows, Ranker(1), True)
+    assert rows[0]["decision"] == "duplicate" and rows[0]["duplicate_of"] == "2"
+    assert rows[1]["sources"]["s1"]["url"] == "https://a.test/1"
+    assert rows[1]["decision"] == rows[2]["decision"] == "selected"
 
 
 def test_bad_challenge_is_not_approval():
@@ -62,3 +87,24 @@ def test_bad_challenge_is_not_approval():
         edit([row], reviewer)
         grade(row)
         assert not row["reviewed"] and row["grade"] == "B" and "analysis" not in row["kept"]
+
+
+def test_reference_feed_preserves_real_headline_suffix(monkeypatch):
+    from digest import fetch
+
+    feeds = {r["name"]: r for r in fetch.RSS_FEEDS}
+    assert feeds["MarketWatch"]["reference"]
+    assert feeds["Yahoo Finance"]["url"].startswith("https://feeds.finance.yahoo.com/")
+    monkeypatch.setattr(fetch, "RSS_FEEDS", [feeds["MarketWatch"], feeds["Reuters Business"]])
+    monkeypatch.setattr(fetch, "SEMANTIC_DEDUP_ENABLED", False)
+    titles = {"MarketWatch": "Factory output - first decline since May",
+              "Reuters Business": "Bank announces buyback - Reuters"}
+
+    def feed(r):
+        return (f"<rss><channel><item><title>{titles[r['name']]}</title>"
+                f"<link>https://news.test/{r['name'].split()[0]}</link></item></channel></rss>").encode()
+
+    monkeypatch.setattr(fetch, "_fetch_feed_content", feed)
+    found = {r["source"]: r["title"] for r in fetch.fetch_all_feeds(retain_candidates=True)}
+    assert found["MarketWatch"] == titles["MarketWatch"]
+    assert found["Reuters Business"] == "Bank announces buyback"

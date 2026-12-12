@@ -7,6 +7,7 @@ from datetime import date, timedelta
 from .config import _PERSONAL_RE, CATEGORY_QUOTA
 from .evidence import build_article_id, normalize_url
 from .morning_facts import clean, source
+from .scoring import title_keywords
 from .triage import assign_article_tiers, triage_with_deepseek
 
 GROUP = """将同一事件用相同的 subject,action,object,time_scope 四个字段标识。区分提案、生效、不同产品和日期。
@@ -16,7 +17,9 @@ RANK = """按实际材料终选，返回 public(影响范围、实际后果和�
 Agent、本地模型、前沿技术和投资实际用途0到10), new(新增事实), why(为什么值得读), disputed(布尔),
 promotion(只有宣传或热度的布尔值), use(具体用途，没有则空)。
 评级依据为实际新增事实和可影响的具体决定，不因出现热门词加分。8分以上限重大公共事件或明确改变读者当前操作的更新。
-只在本项事实有明确冲突时标 disputed，不因事件本身引发争论而标记。广告、折扣码、无关体育娱乐和没有任何新增事实的导流内容标 promotion。"""
+只在本项事实有明确冲突时标 disputed，不因事件本身引发争论而标记。广告、折扣码、无关体育娱乐和没有任何新增事实的导流内容标 promotion。
+跨栏目检查同一个事件的多篇报道，额外返回 same_event（本次输入中同事件的代表编号字符串，非重复留空）。
+同一主体的不同动作或时间不合并。"""
 DELTA = """比较过去成功送达事实和本次核实事实，区分新增、修正、仅重复、待核实。
 返回 delta 和被修正的原句 old。只有证据明确推翻原说法时才返回修正。"""
 REVIEW = """按条件核对到期判断，只能使用给定证据，返回 result(成立/未成立/部分成立/材料不足)，
@@ -109,6 +112,38 @@ def prepare(a, day):
     )
 
 
+def _consolidate(ordered, numbered, ranks):
+    """Keep the strongest draft candidate when a topic spans classification batches."""
+    groups, kept = {}, []
+    for key, row in numbered.items():
+        target = str(ranks.get(key, {}).get("same_event", ""))
+        if target in numbered and target != key:
+            groups[row["event_id"]] = numbered[target]["event_id"]
+    for row in ordered:
+        words = title_keywords(row["article"]["title"])
+        group = groups.get(row["event_id"], row["event_id"])
+        for other in kept:
+            shared = words & title_keywords(other["article"]["title"])
+            aligned = group == groups.get(other["event_id"], other["event_id"])
+            if not aligned or len(shared) < 2:
+                continue
+            row.update(decision="duplicate", duplicate_of=other["event_id"])
+            other["disputed"] |= row["disputed"]
+            # A second report is only a lead. It must still pass per-claim verification.
+            urls = {normalize_url(s["url"]) for s in other["sources"].values()}
+            for src in row["sources"].values():
+                if len(other["sources"]) >= 3 or normalize_url(src["url"]) in urls:
+                    continue
+                sid = next(key for key in ("s1", "s2") if key not in other["sources"])
+                other["sources"][sid] = dict(src, source_id=sid)
+                urls.add(normalize_url(src["url"]))
+            other["article_ids"] = list(dict.fromkeys(other["article_ids"] + row["article_ids"]))
+            break
+        else:
+            kept.append(row)
+    return kept
+
+
 def choose(rows, budget, flex):
     numbered = {str(i): r for i, r in enumerate(rows, 1)}
     ranks = budget.ask(
@@ -152,6 +187,7 @@ def choose(rows, budget, flex):
             str(a.get("published") or ""),
         )
     ordered = sorted((r for r in rows if r["decision"] == "candidate"), key=lambda r: r["rank"], reverse=True)
+    ordered = _consolidate(ordered, numbered, ranks)
     for cat, quota in CATEGORY_QUOTA.items():
         for pos, row in enumerate(r for r in ordered if r["category"] == cat):
             row["fixed_quota_pick"] = pos < quota

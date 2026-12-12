@@ -115,7 +115,7 @@ def block(r):
     if r["delta"] == "修正":
         facts[0] = f"更正 · 上期曾写「{r['prior']['fact']}」（{r['prior']['url']}）。本期核实，" + facts[0]
     if r["grade"] == "C":
-        label = "据摘要，" if not r["blocks"][0]["independent_bodies"] else ""
+        label = "据摘要，" if not r["blocks"][0]["independent_bodies"] and "摘要" not in facts[0] else ""
         if r["disputed"]:
             label = f"争议待核 · 据{r['sources'][r['blocks'][0]['evidence_refs'][0]['source_id']]['publisher']}，"
         return f"- 📝 {label}{facts[0]} · 来源：{citation}"
@@ -172,7 +172,7 @@ def audit(text, rows, overview):
             )
         )
     for c in overview:
-        if not any(r["grade"] in ("A", "B") and c in r["blocks"] for r in rows):
+        if not any(r["grade"] in ("A", "B") and c in used(r) for r in rows):
             raise DigestLayoutError("overview missing body")
     layout = validate_digest_layout_contract(text, [])
     layout.update(
@@ -193,7 +193,14 @@ def audit(text, rows, overview):
 
 def render(main, extras, target=16000):
     rows = main + sorted(extras, key=lambda r: EXTRA.index(r["section"]))
-    overview = [r["blocks"][0] for r in main if r["grade"] in ("A", "B") and r["delta"] != "修正"][:5]
+    # Use verified headlines: the first surviving paragraph may be background.
+    eligible = sorted((r for r in main if r["grade"] in ("A", "B") and r["delta"] != "修正"),
+                      key=lambda r: (r["grade"], -r["score"]))
+    first = {}
+    for r in eligible:
+        first.setdefault(r["category"], r)
+    ordered = [*first.values(), *(r for r in eligible if first[r["category"]] is not r)]
+    overview = [r["kept"]["title"] for r in ordered[:5]]
     while True:
         parts = []
         if overview:

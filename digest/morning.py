@@ -229,7 +229,7 @@ def build(
         run=dict(
             run_key=day + "-AM",
             pipeline_version=3,
-            prompt_version="AM-5",
+            prompt_version="AM-6",
             model=DEEPSEEK_MODEL,
             counters=budget.counts,
             timings=budget.timings,

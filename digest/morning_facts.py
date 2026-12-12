@@ -75,6 +75,17 @@ _GENERIC = set(("the a an at as of for by after with according in on from while 
                 "march april may june july august september october november december").split())
 _UP = re.compile(r"增长|上涨|上升|攀升|\b(?:rose|grew|gained|increased|climbed|up|rising)\b", re.I)
 _DOWN = re.compile(r"下降|下跌|减少|下滑|\b(?:fell|declined|decreased|dropped|lost|down|falling)\b", re.I)
+_COUNT = re.compile(r"(?<![A-Za-z0-9.])\d+(?:,\d{3})*(?:\.\d+)?(?=\s*(?:台|辆|家|个|名|件|份|股|套|户|次|units?\b|users?\b|vehicles?\b|shares?\b|copies\b|subscribers?\b|(?:different\s+)?(?:3D\s+)?models?\b))", re.I)
+
+
+def _measurements(clause):
+    items = [x for x in numerical_claims(clause, include_spans=True) if "span" in x]
+    # Include plain counts without interpreting dates or embedded model IDs as amounts.
+    for match in _COUNT.finditer(clause):
+        if any(a <= match.start() < b for a, b in (x["span"] for x in items)):
+            continue
+        items.append(dict(unit="bare", value=match.group().replace(",", ""), span=match.span()))
+    return sorted(items, key=lambda item: item["span"])
 
 
 def _local_quantities(text, default_subject=""):
@@ -83,9 +94,7 @@ def _local_quantities(text, default_subject=""):
     for clause in _CLAUSE.split(text):
         clause = _CHINESE_BOUNDARY.sub(" ", clause)
         start = 0
-        for item in numerical_claims(clause, include_spans=True):
-            if "span" not in item:
-                continue
+        for item in _measurements(clause):
             left, end = item["span"]
             prefix = clause[start:left]
             names = {m.group().casefold() for m in _NAME.finditer(prefix)} - _GENERIC
@@ -94,11 +103,14 @@ def _local_quantities(text, default_subject=""):
             upward, downward = bool(_UP.search(prefix)), bool(_DOWN.search(prefix))
             yield (item["unit"], item["value"]), owner, int(upward) - int(downward)
             start = end
-        if not start and re.search("[一-鿿]", clause):
+        if not start:
             # Chinese clauses frequently name the company once, then list results.
             names = {m.group().casefold() for m in _NAME.finditer(clause)} - _GENERIC
-            if names:
+            direction = int(bool(_UP.search(clause))) - int(bool(_DOWN.search(clause)))
+            if names and (direction or re.search("[一-鿿]", clause)):
                 owner = names
+            if direction:
+                yield None, owner, direction
 
 
 def _local_support(c, quote):
@@ -111,6 +123,11 @@ def _local_support(c, quote):
         # A translated name may have no literal match. Never reassign a known
         # name's amount to a different named entity elsewhere in the passage.
         known = owners & named
+        if quantity is None:
+            moves = {move for _, names, move in evidence if move and (not known or names & known)}
+            if moves and direction not in moves:
+                return False
+            continue
         if not known and owners and named and all(x.isascii() for x in owners | named):
             return False
         if not any(
@@ -186,9 +203,11 @@ def writing_input(row):
 
 WRITE = """每个编号是一条独立新闻。用中文写给关注国际、投资、PC游戏和AI编程的读者。只用该编号的材料。
 返回 {"1":{"title":"简洁事实标题","fact":"核心事实","detail":"具体补充","analysis":"条件性判断"}}，所有值为纯文本，不返回编号引文。
-每段必须可由一处连续原文支持。先给主语和新变化。fact 独立可读，交代动作、归因、时间与条件，约60至100字。
+每段必须可由一处连续原文支持。先给主语和新变化。fact 独立可读，写一项最重要的事实及其归因，约40至75字。
+不要把原文各处的数字拼在一起。优先让每个事实来自一两句相邻原文。把测试条件、样本或对照放进 detail。
 title 15至30字。detail 从另一处正文补充机制、实测、前因或对照，约60至100字，不能重复核心事实。
-analysis 约60至90字，写具体人群、影响和边界，必须包含“如果、若、可能、取决于”之一。证据不够就省略该段。
+analysis 约40至80字，解释原文中一个会改变读者理解的条件或限制，必须包含“如果、若、可能、取决于”之一。
+只解释原文明示的对照和适用范围。比如合计吞吐与单次性能的区别、提案生效前还缺的步骤。不可推演外部后果。证据不够就省略。
 厂商自测、企业声明和匿名消息必须注明是谁声称什么。仅摘要只写一句事实。禁止虚构时间、价格、因果、效果、市场预测。
 国际区分意向和正式行动。技术写新能力与使用限制，开源写实际用途，硬件区分平均值和瞬时值及测试配置。
 金融保留统计口径，不从涨跌推导操作建议。科研区分相关性和因果。禁止链接、Markdown和内部编号。
