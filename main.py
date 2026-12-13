@@ -342,6 +342,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="每日全球要闻推送")
     parser.add_argument("--force", action="store_true", help="强制执行，跳过去重检查")
     parser.add_argument("--weekly", action="store_true", help="只生成并推送周度变化复盘")
+    parser.add_argument("--morning-only", action="store_true", help="仅在上海时间晨报时段运行，不转入晚报")
     args = parser.parse_args()
 
     # 让控制台输出统一走 UTF-8，遇到无法显示的字符（如 emoji）就替换而非崩溃。
@@ -365,7 +366,7 @@ def main() -> None:
     now_am = datetime.now(TZ)
     day = now_am.date().isoformat()
     if not 4 <= now_am.hour < 16:
-        if mode == "shadow":
+        if mode == "shadow" or args.morning_only:
             return
         mode = "legacy"
     receipt = Path("digests/meta") / (day + "-AM-receipt.json")

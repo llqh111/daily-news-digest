@@ -225,15 +225,23 @@ def test_long_chunks_and_stale_overview():
         audit("## ⏱️ 1 分钟看懂今天\n\n- 旧稿99%", [], [])
 
 
-@pytest.mark.parametrize("v2", [False, True])
-def test_shadow_real_adapter_offline(tmp_path, monkeypatch, v2):
+@pytest.mark.parametrize("v2,shadow,day,trial", [
+    (False, True, DAY, None), (True, True, "2026-12-14", None),
+    (True, False, "2026-12-13", None), (True, False, "2026-12-14", 1),
+    (True, False, "2026-12-20", 7), (True, False, "2026-12-21", None),
+])
+def test_morning_real_adapter_offline(tmp_path, monkeypatch, v2, shadow, day, trial):
     from digest import ai, fetch
 
     monkeypatch.chdir(tmp_path)
-    monkeypatch.setenv("AM_MODEL_LIMIT", "24")
+    monkeypatch.setenv("AM_MODEL_LIMIT", "24" if shadow else "90")
+    monkeypatch.setenv("AM_TRIAL_START", "2026-12-14")
+    monkeypatch.setenv("AM_ANALYSIS_V2", "0")
+    monkeypatch.setenv("AM_RANK_V2", "0")
     monkeypatch.setenv("AM_FACTS_V2", "1" if v2 else "0")
     monkeypatch.setenv("AM_P1", "1")
-    for flag in ("SEARCH", "EXTRAS", "COMPARE", "TRACK", "FLEX"):
+    monkeypatch.setenv("AM_TRACK", "1")
+    for flag in ("SEARCH", "EXTRAS", "COMPARE", "FLEX"):
         monkeypatch.delenv("AM_" + flag, raising=False)
     monkeypatch.setattr(morning, "fetch_all_feeds", lambda **kw: [fixture(i) for i in range(12)])
     monkeypatch.setattr(fetch, "attach_fulltexts", lambda docs: None)
@@ -279,7 +287,14 @@ def test_shadow_real_adapter_offline(tmp_path, monkeypatch, v2):
         return resp
 
     monkeypatch.setattr(ai.requests, "post", post)
-    result = morning.generate(set(), DAY, True)
+    result = morning.generate(set(), day, shadow)
+    run = result["report"]["run"]
+    assert run.get("trial_day") == trial
+    assert run["analysis_v2"] == run["rank_v2"] == bool(trial)
+    assert run["model_limit"] == (24 if shadow else 60 if trial else 90)
+    if trial:
+        assert result["report"]["ranking_comparison"]["fallback"] == "missing_history"
+        assert result["history"]["updates"]
     if v2:
         report = result["report"]
         assert report["metrics"]["missing_core"] == 0
@@ -290,9 +305,26 @@ def test_shadow_real_adapter_offline(tmp_path, monkeypatch, v2):
     assert result["report"]["run"]["counters"]["calls"] == len(calls)
     assert set(calls) == {"deepseek-flash"}
     assert result["report"]["run"]["counters"]["prompt_tokens"] == len(calls) * 3
-    assert (tmp_path / "reports/shadow/2026-12-12-AM.md").read_text(encoding="utf8") == result["summary"]
+    if shadow:
+        assert (tmp_path / f"reports/shadow/{day}-AM.md").read_text(encoding="utf8") == result["summary"]
+    else:
+        assert not (tmp_path / "reports/shadow").exists()
     assert not (tmp_path / "digests").exists()
     assert not (tmp_path / "sent_articles.json").exists()
+
+
+@pytest.mark.parametrize("hour", [3, 16, 22])
+def test_default_morning_never_starts_evening_digest(monkeypatch, hour):
+    class Clock(datetime):
+        @classmethod
+        def now(cls, tz=None):
+            return cls(2026, 12, 14, hour, tzinfo=tz)
+
+    monkeypatch.setattr(main, "datetime", Clock)
+    monkeypatch.setattr(sys, "argv", ["main.py", "--morning-only"])
+    monkeypatch.setenv("AM_MODE", "live")
+    monkeypatch.setattr(main, "should_skip_session", lambda: pytest.fail("entered delivery path"))
+    main.main()
 
 
 def test_live_always_requires_verified_coverage(tmp_path, monkeypatch):

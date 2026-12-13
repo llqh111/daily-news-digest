@@ -5,7 +5,7 @@ import os
 import random
 from collections import Counter
 from copy import deepcopy
-from datetime import datetime
+from datetime import date, datetime
 from pathlib import Path
 
 from .config import DEEPSEEK_MODEL, TZ
@@ -355,8 +355,24 @@ def build(
     )
 
 
+def trial_day(day, shadow):
+    """One seven-day live window, measured by the Shanghai date used for the receipt."""
+    start = os.getenv("AM_TRIAL_START")
+    if shadow or not start or not all(enabled(k) for k in ("P1", "FACTS_V2", "TRACK")):
+        return None
+    try:
+        first = date.fromisoformat(start)
+    except ValueError:
+        return None
+    offset = (date.fromisoformat(day) - first).days
+    return offset + 1 if first.isoformat() == start and 0 <= offset < 7 else None
+
+
 def generate(sent, day, shadow):
+    trial = trial_day(day, shadow)
     budget = Budget(min(MAX_AM_MODEL_LIMIT, int(os.getenv("AM_MODEL_LIMIT", "0"))))
+    if trial:
+        budget.limit = min(budget.limit, 60)
     if enabled("FLEX") and not enabled("P1"):
         raise ValueError("AM_FLEX requires AM_P1")
     if budget.limit <= 0:
@@ -381,13 +397,19 @@ def generate(sent, day, shadow):
             tracking=enabled("TRACK"),
             strict=not shadow or enabled("STRICT"),
             facts_v2=facts_v2,
-            analysis_v2=facts_v2 and enabled("ANALYSIS_V2"),
-            rank_v2=enabled("RANK_V2"),
+            analysis_v2=facts_v2 and (trial is not None or enabled("ANALYSIS_V2")),
+            rank_v2=trial is not None or enabled("RANK_V2"),
             search=enabled("SEARCH"),
             extras=extras,
             long_preview=output if shadow and enabled("MOBILE") else None,
             comparison=output if shadow and enabled("COMPARE") else None,
         )
+        if trial:
+            result["report"]["run"]["trial_day"] = trial
+            ranking = result["report"]["ranking_comparison"]
+            print(json.dumps(dict(trial_day=trial, ranking=ranking["active_mode"],
+                                  fallback=ranking["fallback"], calls=budget.counts["calls"],
+                                  analysis_kept=result["report"]["metrics"]["analysis_kept"])))
         if shadow:
             result["report"]["run"]["outcome"] = "shadow"
             save(output / (day + "-AM.json"), result["report"])

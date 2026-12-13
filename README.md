@@ -95,7 +95,13 @@ If everything is set up correctly, you should receive a digest on WeChat / Teleg
 
 每周复盘通过 `python main.py --weekly` 生成，只读取已送达且证据卡、质量报告均完整的最近 7 天档案；不会重新抓取 RSS。它包含“本周真正变化”“本周值得回看”“尚未兑现或仍有分歧”和“下周观察点”。
 
-现有调度由 cron-job.org 调用 `workflow_dispatch`。请新增一条**周日 09:00（北京时间）**任务，调用相同工作流并传入 `mode=weekly`；每天 07:30 的晨报任务传 `mode=daily`（或不传，默认日报）。手动运行时在 GitHub Actions 的 `mode` 下拉框选择 `weekly`。
+现有调度由 cron-job.org 调用 `workflow_dispatch`。北京时间每天 07:30 使用默认的 `mode=morning` 正式发送，保留班次去重。此模式在 04:00 至 16:00 以外跳过，16:00 起不再发送晨报。周日 09:00 的复盘使用 `mode=weekly`。手动测试请明确选择 `preview`（生成但不发送）或 `verify`（仅离线测试）。
+
+### 晨报七天试用
+
+GitHub Actions 仓库变量 `AM_TRIAL_START` 填写上海日期（YYYY-MM-DD）。从当天到第七天，正式晨报同时试用新版分析和排序，每期最多 60 次模型请求，沿用一份晨报和原有发送渠道。试用依赖 `AM_P1`、`AM_FACTS_V2`、`AM_TRACK` 均开启。缺少可比历史时沿用原排序。质检报告中的 `run.trial_day` 标记试用日，`ranking_comparison.active_mode` 和 `fallback` 记录实际排序与回退原因。
+
+第八天起或提前删除变量后，恢复 `AM_ANALYSIS_V2`、`AM_RANK_V2` 原有设置（均默认关闭），继续正常发送。按自然日计，漏发不补发，试用不计入盲评。
 
 > ⚠️ **Note**: The workflow requires `contents: write` permission because it commits `sent_articles.json` after each run to track delivered articles and prevent duplicates.
 

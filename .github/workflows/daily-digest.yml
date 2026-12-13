@@ -14,15 +14,16 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'daily 日报 / weekly 周报 / preview 晨报试跑不发送 / verify 仅离线测试'
+        description: 'morning 正式晨报（默认发送） / daily 日报 / weekly 周报 / preview 预演不发送 / verify 仅离线测试'
         required: false
         type: choice
         options:
+          - morning
           - daily
           - weekly
           - preview
           - verify
-        default: preview
+        default: morning
       preview_cert:
         description: '可选，仅预演使用。Base64 编码的公开 PEM 证书，用于加密取回试稿'
         required: false
@@ -90,6 +91,7 @@ jobs:
           AM_FACTS_V2: ${{ inputs.mode == 'preview' && '1' || vars.AM_FACTS_V2 || '0' }}
           AM_ANALYSIS_V2: ${{ inputs.mode == 'preview' && '1' || vars.AM_ANALYSIS_V2 || '0' }}
           AM_RANK_V2: ${{ vars.AM_RANK_V2 || '0' }}
+          AM_TRIAL_START: ${{ vars.AM_TRIAL_START }}
           AM_MOBILE: "1"
           AM_TRACK: "1"
           AM_EXTRAS: "1"
@@ -100,6 +102,8 @@ jobs:
           if [ "$AM_MODE" = shadow ]; then
             unset SERVERCHAN_SENDKEY TELEGRAM_BOT_TOKEN TELEGRAM_CHAT_ID EXA_API_KEY TAVILY_API_KEY
             python -m digest.morning
+          elif [ "${{ inputs.mode }}" = morning ]; then
+            python main.py --morning-only
           elif [ "${{ github.event.inputs.mode }}" == "weekly" ]; then
             python main.py --weekly
           elif [ "${{ github.event.inputs.force }}" == "true" ]; then
