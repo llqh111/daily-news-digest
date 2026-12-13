@@ -1,6 +1,84 @@
 # 活跃事件总览
 
-> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-12 07:33。
+> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-14 07:37。
+
+## 伯纳姆抵迈阿密出席G20推动AI规则
+- 状态：更新中；首见 2026-12-14；最近更新 2026-12-14
+- 最新事实：英国首相安迪·伯纳姆周日抵达迈阿密出席G20会议，希望借英国接任轮值主席国推动各国就人工智能受人类控制达成规则。
+- 仍待观察：缺独立正文复核
+- 事件 ID：`evt_20261214_5d0b7b91045b`
+
+## 伯纳姆称将在G20视频环节直面普京
+- 状态：更新中；首见 2026-12-14；最近更新 2026-12-14
+- 最新事实：英国首相伯纳姆表示，若普京在G20峰会视频连线出席，他将留在房间内就乌克兰问题直接质问普京，并呼吁立即停火。
+- 仍待观察：缺独立正文复核
+- 事件 ID：`evt_20261214_76bd0cb24e3d`
+
+## 加印结束自贸谈判将削减多数关税
+- 状态：更新中；首见 2026-12-14；最近更新 2026-12-14
+- 最新事实：加拿大总理卡尼与印度总理莫迪周六宣布，两国已结束谈判，将削减或取消几乎所有双边商品关税。
+- 仍待观察：缺独立正文复核
+- 事件 ID：`evt_20261214_4142ca7fef51`
+
+## 企业称习特会难有美中贸易突破
+- 状态：更新中；首见 2026-12-14；最近更新 2026-12-14
+- 最新事实：多家企业和商业专家表示，正密切关注本周G20期间特朗普与习近平的会晤，但预计在产能过剩、脱钩及关税等主要关切上难有进展。
+- 仍待观察：缺独立正文复核
+- 事件 ID：`evt_20261214_b3208822cde8`
+
+## 美法官叫停东波托马克高尔夫球场改建
+- 状态：更新中；首见 2026-12-14；最近更新 2026-12-14
+- 最新事实：美国地区法官雷耶斯发布无限期禁令，叫停华盛顿东波托马克公园高尔夫球场的施工。
+- 仍待观察：缺独立正文复核
+- 事件 ID：`evt_20261214_2355e544b5ed`
+
+## 共和党赢得路易斯安那州两场众议院决选
+- 状态：更新中；首见 2026-12-14；最近更新 2026-12-14
+- 最新事实：共和党赢下路易斯安那州最后两场众议院决选。
+- 仍待观察：缺独立正文复核
+- 事件 ID：`evt_20261214_e53da0d8042f`
+
+## 开发者无操作系统运行Qwen3.5-9B模型
+- 状态：更新中；首见 2026-12-14；最近更新 2026-12-14
+- 最新事实：开发者Alexey Fateev演示在无Windows、Linux或CUDA的PC上通过16GB U盘启动，使阿里Qwen3.5-9B模型达到105.4 tokens/秒。
+- 仍待观察：缺独立正文复核
+- 事件 ID：`evt_20261214_a80559581b7b`
+
+## GPT-6.3 Astra展示视频与3D建模能力
+- 状态：更新中；首见 2026-12-14；最近更新 2026-12-14
+- 最新事实：OpenAI新模型GPT-6.3 Astra公开发布约48小时后，作者测试发现其擅长2D和3D动画与建模。
+- 仍待观察：缺独立正文复核
+- 事件 ID：`evt_20261214_a5e080497f43`
+
+## 文章主张Rust项目需去中心化
+- 状态：更新中；首见 2026-12-14；最近更新 2026-12-14
+- 最新事实：文章主张Rust项目应去中心化。
+- 仍待观察：缺独立正文复核
+- 事件 ID：`evt_20261214_f5a049c19703`
+
+## 乌克兰开发者用Claude Code开发基辅防空游戏
+- 状态：更新中；首见 2026-12-14；最近更新 2026-12-14
+- 最新事实：开发者Oleksandr Berdyshev用Claude Code在不到25天做出游戏Kyiv 2027。
+- 仍待观察：缺独立正文复核
+- 事件 ID：`evt_20261214_9db646e17efe`
+
+## 白宫就抵押贷款欺诈指控举行听证会
+- 状态：更新中；首见 2026-12-14；最近更新 2026-12-14
+- 最新事实：白宫定于周一举行史无前例的听证会，由三人小组听取司法部关于美联储理事Lisa Cook在抵押贷款申请中欺诈性指定两处住宅为主要住所的指控陈述。
+- 仍待观察：缺独立正文复核
+- 事件 ID：`evt_20261214_839b907cb2a8`
+
+## 报道介绍哈希签名作为抗量子方案
+- 状态：更新中；首见 2026-12-14；最近更新 2026-12-14
+- 最新事实：Decrypt报道称，基于哈希的签名仅依赖哈希函数安全，被列为保护加密钱包免受量子计算机攻击的最保守选项之一。
+- 仍待观察：缺独立正文复核
+- 事件 ID：`evt_20261214_aa47adf1c8e3`
+
+## 万斯呼吁企业为员工子女注资特朗普账户
+- 状态：更新中；首见 2026-12-14；最近更新 2026-12-14
+- 最新事实：美国副总统万斯在迈阿密G20商业圆桌会上呼吁所有企业为员工子女的特朗普账户提供配资。
+- 仍待观察：缺独立正文复核
+- 事件 ID：`evt_20261214_00826f0e9204`
 
 ## Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
 - 状态：更新中；首见 2026-12-12；最近更新 2026-12-12
@@ -1923,146 +2001,4 @@
 - 状态：更新中；首见 2026-11-14；最近更新 2026-11-14
 - 最新事实：Is the AI bubble bursting just as Anthropic goes public?
 - 事件 ID：`evt_20261114_23cce2fc8caf`
-
-## Thursday briefing: What we do (and don’t) know about Alice Huang and the Nvidia affair
-- 状态：更新中；首见 2026-11-13；最近更新 2026-11-13
-- 最新事实：Espionage is supposed to be a secretive business, and spies are supposed to be virtually invisible.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261113_65a075134997`
-
-## Scandal-hit Nvidia CEO Jensen Huang quits, plunging AI chipmaking giant into turmoil
-- 状态：更新中；首见 2026-11-13；最近更新 2026-11-13
-- 最新事实：Scandal-hit Nvidia CEO Jensen Huang quits, plunging AI chipmaking giant into turmoil - Published Jensen Huang has abruptly quit as chief executive of AI chipmaking giant Nvidia after revelations of alleged extramarital affairs, sending shockwaves from Silicon Valley to Capitol Hi
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261113_075344ac004d`
-
-## EXCLUSIVE: Former Nvidia CEO Huang had a relationship with a second employee, sources say
-- 状态：更新中；首见 2026-11-13；最近更新 2026-11-13
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261113_5459618e5620`
-
-## Jensen Huang’s departure may signal tighter US controls on AI chip exports to China
-- 状态：更新中；首见 2026-11-13；最近更新 2026-11-13
-- 最新事实：Nvidia chief executive Jensen Huang’s abrupt departure has raised fresh questions about the future of US-China technology ties, as observers weigh the potential fallout from Washington’s policy on advanced AI chip exports to China.
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261113_45acc6ca7368`
-
-## Nvidia’s hunt for Jensen Huang’s successor: insiders, rivals and a Trump pick
-- 状态：更新中；首见 2026-11-13；最近更新 2026-11-13
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261113_b9e85e383474`
-
-## aws-emulator
-- 状态：更新中；首见 2026-11-13；最近更新 2026-11-13
-- 最新事实：11th November 2026 - Link Blog aws-emulator.
-- 事件 ID：`evt_20261113_8beb7e9ae922`
-
-## Red Dead Redemption 2’s Modded Ray Tracing Cuts RTX 5080 Performance From 110 FPS to 50 FPS at 4K With NVIDIA DLSS
-- 状态：更新中；首见 2026-11-13；最近更新 2026-11-13
-- 最新事实：Red Dead Redemption 2 never received official ray tracing support on PC, yet known Grand Theft Auto modder BadassBaboon introduced hardware-accelerated ray tracing, including ray-traced global illumination (RTGI), ambient occlusion, and shadows, to the second entry in the series 
-- 事件 ID：`evt_20261113_e0751192c2eb`
-
-## Anthropic's IPO roadshow video
-- 状态：更新中；首见 2026-11-13；最近更新 2026-11-13
-- 最新事实：11th November 2026 - Link Blog Anthropic's IPO roadshow video.
-- 事件 ID：`evt_20261113_cafe5999bfda`
-
-## North Korea's Binance hack faces U.S. crackdown as DOJ targets $1.2 billion in stolen crypto
-- 状态：更新中；首见 2026-11-13；最近更新 2026-11-13
-- 最新事实：crackdown as DOJ targets $1.2 billion in stolen crypto
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261113_9d7e3a1ca5e8`
-
-## Anthropic’s IPO Is About Six Times Oversubscribed
-- 状态：更新中；首见 2026-11-13；最近更新 2026-11-13
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261113_40bcd1591314`
-
-## SpaceX, Tesla merger talks progress, Bloomberg News reports
-- 状态：更新中；首见 2026-11-13；最近更新 2026-11-13
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261113_bec677779c69`
-
-## Gemini Decisions API
-- 状态：更新中；首见 2026-11-13；最近更新 2026-11-13
-- 最新事实：11th November 2026 - Link Blog Gemini Decisions API (via) Google join Jev and OpenAI in the decision model category with "Gemini Decision 1".
-- 事件 ID：`evt_20261113_673ffdf37e64`
-
-## AI boom will lift Nvidia even after Huang’s exit, investors say
-- 状态：更新中；首见 2026-11-13；最近更新 2026-11-13
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261113_0cf27e873acc`
-
-## addyosmani/agent-skills
-- 状态：更新中；首见 2026-09-19；最近更新 2026-11-12
-- 最新事实：Production-grade engineering skills for AI coding agents.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20260919_d7c30b227e7e`
-
-## Nvidia prepares to fire CEO Jensen Huang, WSJ reports
-- 状态：更新中；首见 2026-11-12；最近更新 2026-11-12
-- 最新事实：10:31 PM · Nov 11, 2026· 1M Views 804 1.8K 20K 1.2K Watcher.Guru @WatcherGuru JUST IN: Nvidia $NVDA prepares to fire CEO Jensen Huang, WSJ reports.
-- 事件 ID：`evt_20261112_9a2bbaf751e1`
-
-## Jensen Huang affair in D.C.: Resignation calls and moves to tighten Nvidia China exports
-- 状态：更新中；首见 2026-11-12；最近更新 2026-11-12
-- 最新事实：Members of Congress are calling on Nvidia CEO Jensen Huang to resign, and momentum is building to subpoena the executive, whose company is a leader in advanced artificial intelligence chips.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261112_1db9e40a521b`
-
-## Hormuz Strait will ‘never return’ to pre-war status, Iran’s Ghalibaf says
-- 状态：更新中；首见 2026-11-12；最近更新 2026-11-12
-- 最新事实：Hormuz Strait will ‘never return’ to pre-war status, Iran’s Ghalibaf says Iran’s parliament speaker and top negotiator says Tehran is waiting for an official US response to its seven conditions for ending war.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261112_f73782b5b0e8`
-
-## Low-hanging fruit for Xi and Trump to pluck at Shenzhen Apec summit
-- 状态：更新中；首见 2026-11-12；最近更新 2026-11-12
-- 最新事实：The Asia-Pacific Economic Cooperation summit is set to take place in Shenzhen on November 18 and 19.
-- 事件 ID：`evt_20261112_a12de4128179`
-
-## ranxianglei/billion-context
-- 状态：更新中；首见 2026-11-12；最近更新 2026-11-12
-- 最新事实：Context-compression plugin — billion-context is all you need.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261112_1f8c6267f0f7`
-
-## Taiwan’s chipmaking giant TSMC to invest $1B in Anthropic, OpenAI
-- 状态：更新中；首见 2026-11-12；最近更新 2026-11-12
-- 最新事实：Top chip manufacturer TSMC is ready to invest $1 billion in Anthropic and OpenAI.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261112_d18fc1890c29`
-
-## US tech stocks rally as AI trade revives
-- 状态：更新中；首见 2026-11-12；最近更新 2026-11-12
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261112_7c359ad49196`
-
-## Anthropic IPO Is ‘Jenga Block’ Holding Up Next Leg of AI Trade
-- 状态：更新中；首见 2026-11-12；最近更新 2026-11-12
-- 最新事实：Anthropic said it will offer 825 million shares in its upcoming IPO at a price range between $70 and $78 per share, according to an updated filing on Tuesday, bringing the 5-year-old artificial intelligence lab a step closer to a potentially historic Nasdaq debut.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261112_9a9a0baf18e8`
-
-## Russia-Ukraine talks turn to post-war security but end without breakthrough
-- 状态：更新中；首见 2026-11-12；最近更新 2026-11-12
-- 最新事实：Russia-Ukraine talks turn to post-war security but end without breakthrough - Published Trilateral talks in Abu Dhabi between Russia, Ukraine and the US aimed at ending the war in Ukraine have concluded after a second day.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261112_4131c2625185`
-
-## Democrat Scott Colom wins closely watched US Senate race in Mississippi
-- 状态：更新中；首见 2026-11-12；最近更新 2026-11-12
-- 最新事实：Democrat Scott Colom wins closely watched US Senate race in Mississippi The historic victory flips an eighth US Senate seat for Democrats after last week’s pivotal midterm election.
-- 事件 ID：`evt_20261112_5df9c0a457f4`
-
-## Just how deep do Alice Huang’s Hong Kong business links run amid the Nvidia affair?
-- 状态：更新中；首见 2026-11-12；最近更新 2026-11-12
-- 最新事实：Just how deep do Alice Huang’s Hong Kong business links run amid the Nvidia affair?
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261112_bb8da6a10780`
-
-## Judge rules Trump’s $10bn BBC defamation suit can proceed
-- 状态：更新中；首见 2026-11-12；最近更新 2026-11-12
-- 最新事实：Judge rules Trump’s $10bn BBC defamation suit can proceed The BBC denies defamation charge as Trump celebrates “huge victory” in court decision.
-- 事件 ID：`evt_20261112_103f0aeca150`
 
