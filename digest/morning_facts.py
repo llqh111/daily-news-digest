@@ -451,7 +451,8 @@ def analyze_candidates(rows, budget, limit=4):
             r["analysis_status"] = "missing_falsify"
             continue
         to_verify.append((r, dict(analysis=text, condition=clean(item.get("condition")),
-                                  review_date=clean(item.get("review_date")))))
+                                  review_date=clean(item.get("review_date")),
+                                  _fact_ids=fact_ids)))
         meta[r["event_id"]] = (fact_ids, falsify)
     if to_verify:
         check_batch(to_verify, budget, ".a1")
@@ -479,11 +480,16 @@ backup 是可单独刊用的最简核心事实，保留主语、动作、必要�
 
 CHECK_FACTS = """逐项独立核验 draft 每一个键，不能引用其他编号。返回按编号和原键名索引的 JSON 对象。
 {"1":{"fact":{"status":"supported","core":true,"refs":["s0.1"],"kind":"fact"},
-"backup":{"status":"supported","core":true,"refs":["s0.1"]},"detail":{"status":"partial","refs":[]}}}
+"backup":{"status":"supported","core":true,"refs":["s0.1"]},
+"title":{"status":"supported","refs":["s0.1"]},
+"detail":{"status":"partial","refs":[]},
+"analysis":{"status":"supported","refs":["s0.1"]}}}
+即使 draft 只有一个键（如仅含 analysis 或 title），外层编号下也必须保留原键名嵌套，不得扁平返回。
 fact、backup 必须分别给布尔值 core，只有脱离标题能明确说明本事件主体、新动作、对象和必要归因时才为 true。
 背景、他人评论、材料说明、只有后续影响都不是核心。title 必须准确概括同一事件，不能夸大。
 status 只能是 supported、partial、conflict、missing。refs 逐字复制 sources 的段落键。
-只引用能独立支持全句的段落，必要时可用同源两个相邻段共同证明。不同来源均独立支持才列多个来源。
+事实句只引用能独立支持全句的段落，必要时可用同源两个相邻段共同证明。不同来源均独立支持才列多个来源。
+analysis 为带条件词的限定解读，只要其引用的事实、数字、对照和限制均来自 sources 对应段落（可引用同源多个支撑段）且无外部编造，即判 supported；无依据的外部预测才判 partial 或 missing。
 逐句核对主体、动作、时点、数字归属、涨跌、单位、基准及限定。数字只有一个主体时加 subject 填英文或原文主体。
 核心句可加 action 填原文动作，时间、基准、条件分别用 time_scope、baseline、conditions，均只填原文连续片段，缺省时省略。
 宣称和预测必须保留归因并标 kind 为 statement；无明确依据的推断不通过。事实矛盾时加 disputed 为 true。
@@ -507,7 +513,13 @@ def check_batch(entries, budget, revision=""):
     for i, (row, draft) in enumerate(entries, 1):
         key = str(i)
         for slot, text in payload[key]["draft"].items():
-            review = results.get(key, {}).get(slot)
+            row_res = results.get(key)
+            review = row_res.get(slot) if isinstance(row_res, dict) else None
+            if not isinstance(review, dict) and isinstance(row_res, dict):
+                if slot == "analysis" and isinstance(row_res.get("inference"), dict):
+                    review = row_res["inference"]
+                elif len(payload[key]["draft"]) == 1 and "status" in row_res:
+                    review = row_res
             if not isinstance(review, dict):
                 review = {}
             kind = "inference" if slot == "analysis" else (
@@ -556,52 +568,81 @@ def check_batch(entries, budget, revision=""):
             if v2:
                 refs = list(dict.fromkeys(refs))
                 counts = Counter(ref.split(".")[0] for ref in refs)
-            for ref in refs:
-                if not isinstance(ref, str) or ref not in payload[key]["sources"]:
-                    budget.counts["bad_reference"] += 1
-                    continue
-                quote = payload[key]["sources"][ref]
-                sid, pid = ref.split(".", 1)
-                if v2 and counts[sid] > 1:
-                    # Preserve both adjacent paragraphs even if all numbers occur in one.
-                    failure = "non_adjacent_reference"
-                    if counts[sid] == 2:
-                        unmatched.setdefault(sid, []).append((int(pid), ref, quote))
-                    continue
-                if error := mismatch(c, quote):
+            if v2 and slot == "analysis" and row.get("analysis_v2"):
+                cited = []
+                for ref in refs:
+                    quote = payload[key]["sources"][ref]
+                    sid = ref.split(".", 1)[0]
+                    origin = clean(origins.get(ref))[:120] if isinstance(origins, dict) else ""
+                    cited.append(dict(source_id=sid, passage=ref, quote=quote,
+                                      origin=origin, independent=bool(origin)))
+                error = mismatch(c, "\n".join(item["quote"] for item in cited))
+                if error and draft.get("_fact_ids"):
+                    seen_pairs = {(item["source_id"], item["passage"]) for item in cited}
+                    linked = []
+                    wanted = set(draft["_fact_ids"])
+                    for kept_claim in row["kept"].values():
+                        if kept_claim.get("fact_id") in wanted:
+                            for er in kept_claim.get("evidence_refs", []):
+                                pair = (er["source_id"], er["passage"])
+                                if pair not in seen_pairs and er["quote"] in row["sources"].get(er["source_id"], {}).get("text", ""):
+                                    seen_pairs.add(pair)
+                                    linked.append(dict(er))
+                    if linked and not mismatch(c, "\n".join(item["quote"] for item in cited + linked)):
+                        cited.extend(linked)
+                        error = None
+                if error:
                     failure = error
-                    unmatched.setdefault(sid, []).append((int(pid), ref, quote))
-                    continue
-                origin = clean(origins.get(ref))[:120] if isinstance(origins, dict) else ""
-                c["evidence_refs"].append(dict(source_id=sid, passage=ref, quote=quote,
-                                               origin=origin, independent=bool(origin)))
-                matched_sids.add(sid)
-            for sid, items in unmatched.items():
-                if sid in matched_sids:
-                    continue
-                items.sort()
-                merged = False
-                full = row["sources"][sid]["text"]
-                for (p1, r1, q1), (p2, r2, q2) in zip(items, items[1:]):
-                    if p2 != p1 + 1:
+                    budget.counts["claim_mismatch"] += 1
+                else:
+                    c["evidence_refs"].extend(cited)
+            else:
+                for ref in refs:
+                    if not isinstance(ref, str) or ref not in payload[key]["sources"]:
+                        budget.counts["bad_reference"] += 1
                         continue
-                    s_pos = full.find(q1)
-                    e_pos = full.find(q2, s_pos + len(q1)) if s_pos >= 0 else -1
-                    if s_pos >= 0 and e_pos >= 0 and (e_pos + len(q2) - s_pos) <= 1400:
-                        span = full[s_pos : e_pos + len(q2)]
-                        failure = mismatch(c, span)
-                        if not failure:
-                            origin = ""
-                            if isinstance(origins, dict):
-                                origin = clean(origins.get(r1) or origins.get(r2))[:120]
-                            c["evidence_refs"].append(dict(source_id=sid, passage=f"{r1}+{r2}", quote=span,
-                                                           origin=origin, independent=bool(origin)))
-                            merged = True
-                            break
-                if not merged:
-                    budget.counts["claim_mismatch"] += len(items)
-            if v2 and len({ref["source_id"] for ref in c["evidence_refs"]}) != len(counts):
-                c["evidence_refs"] = []
+                    quote = payload[key]["sources"][ref]
+                    sid, pid = ref.split(".", 1)
+                    if v2 and counts[sid] > 1:
+                        # Preserve both adjacent paragraphs even if all numbers occur in one.
+                        failure = "non_adjacent_reference"
+                        if counts[sid] == 2:
+                            unmatched.setdefault(sid, []).append((int(pid), ref, quote))
+                        continue
+                    if error := mismatch(c, quote):
+                        failure = error
+                        unmatched.setdefault(sid, []).append((int(pid), ref, quote))
+                        continue
+                    origin = clean(origins.get(ref))[:120] if isinstance(origins, dict) else ""
+                    c["evidence_refs"].append(dict(source_id=sid, passage=ref, quote=quote,
+                                                   origin=origin, independent=bool(origin)))
+                    matched_sids.add(sid)
+                for sid, items in unmatched.items():
+                    if sid in matched_sids:
+                        continue
+                    items.sort()
+                    merged = False
+                    full = row["sources"][sid]["text"]
+                    for (p1, r1, q1), (p2, r2, q2) in zip(items, items[1:]):
+                        if p2 != p1 + 1:
+                            continue
+                        s_pos = full.find(q1)
+                        e_pos = full.find(q2, s_pos + len(q1)) if s_pos >= 0 else -1
+                        if s_pos >= 0 and e_pos >= 0 and (e_pos + len(q2) - s_pos) <= 1400:
+                            span = full[s_pos : e_pos + len(q2)]
+                            failure = mismatch(c, span)
+                            if not failure:
+                                origin = ""
+                                if isinstance(origins, dict):
+                                    origin = clean(origins.get(r1) or origins.get(r2))[:120]
+                                c["evidence_refs"].append(dict(source_id=sid, passage=f"{r1}+{r2}", quote=span,
+                                                               origin=origin, independent=bool(origin)))
+                                merged = True
+                                break
+                    if not merged:
+                        budget.counts["claim_mismatch"] += len(items)
+                if v2 and len({ref["source_id"] for ref in c["evidence_refs"]}) != len(counts):
+                    c["evidence_refs"] = []
             if c["evidence_refs"]:
                 c["status"] = "supported"
                 c["independent_bodies"] = independent_count(c["evidence_refs"], row["sources"], kind)

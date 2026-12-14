@@ -24,7 +24,9 @@ RANK_WEIGHTS = {
 
 GROUP = """将同一事件用相同的 subject,action,object,time_scope 四个字段标识。区分提案、生效、不同产品和日期。
 另给稳定的 thread（主体加具体产品或政策，用于跨期追踪）、disputed 布尔值、major 布尔值。
-不同报道只在主体动作对象时间均确定时归并。不确定留空。disputed 仅表示本项事实被不同来源明确否认或相互矛盾，题材敏感或存在不同评论不等于事实冲突。"""
+返回示例：{"1":{"subject":"主体","action":"动作","object":"对象","time_scope":"时间","thread":"稳定主题","disputed":false,"major":false}}。
+每条输入编号都必须返回 JSON 对象；不确定的字段填空字符串 ""，不得返回 null、数组或裸字符串。
+不同报道只在主体动作对象时间均确定时归并。disputed 仅表示本项事实被不同来源明确否认或相互矛盾，题材敏感或存在不同评论不等于事实冲突。"""
 RANK = """按实际材料终选，返回 public(影响范围、实际后果和紧迫性0到10), personal(PC游戏MOD、AI编程、
 Agent、本地模型、前沿技术和投资实际用途0到10), novelty(相对已送达记录prior新增的动作、数字或更正0到10，纯重复给0),
 decision(有证据支持的具体用途或可改变的选择0到10，缺少用途记0), depth_potential(是否包含有意义的对照、限制或机制0到10),
@@ -34,6 +36,7 @@ pure_repeat(相对prior无新增事实的布尔值), use(具体用途，没有�
 只在本项事实有明确冲突时标 disputed，不因事件本身引发争论而标记。广告、折扣码、无关体育娱乐和没有任何新增事实的导流内容标 promotion。
 每项必填 same_event（同事件所有报道统一填写本次输入里最小编号字符串，单独事件填自身编号）。
 例如第2、5、9项是同一事故的初报、伤亡更新和现场视频，三项都填 "2"。跨栏目转载、发布与转述同一发布也归并。
+同一场峰会/同一次出访或同一公告的综合报道与单一侧重报道（例如一篇涵盖某领导人赴会的多项主张，另一篇聚焦其中一项表态）也填同一 same_event。
 同一主体的不同动作或时间不合并。"""
 DELTA = """比较过去成功送达事实和本次核实事实，区分新增、修正、仅重复、待核实。
 返回 delta 和被修正的原句 old。只有证据明确推翻原说法时才返回修正。"""
@@ -54,8 +57,8 @@ def group(articles, budget, expanded):
     numbered = {str(i): a for i, a in enumerate(pool.values(), 1)}
     labels = {}
     if expanded:
-        for i in range(0, len(numbered), 39):
-            batch = list(numbered.items())[i : i + 39]
+        for i in range(0, len(numbered), 25):
+            batch = list(numbered.items())[i : i + 25]
             labels.update(
                 budget.ask(
                     "group",

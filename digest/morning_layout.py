@@ -144,6 +144,25 @@ def links(r):
     return [r["sources"][i]["url"] for i in ids]
 
 
+def _github_prefix(r):
+    if r.get("section") != "🔥 GitHub 热榜" or r.get("disputed"):
+        return ""
+    article = r.get("article") or {}
+    full_name = str(article.get("full_name") or "").strip()
+    if not full_name:
+        return ""
+    meta = []
+    stars = article.get("stargazers_count", article.get("stars"))
+    if isinstance(stars, int) and not isinstance(stars, bool) and stars > 0:
+        meta.append(f"⭐ {stars / 1000:.1f}k" if stars >= 1000 else f"⭐ {stars}")
+    if lang := str(article.get("language") or "").strip():
+        meta.append(lang)
+    if kind := article.get("kind"):
+        meta.append("🚀新晋" if kind == "rising" else "🏛️老牌")
+    suffix = f"（{' · '.join(meta)}）" if meta else ""
+    return f"**{full_name}**{suffix} — "
+
+
 def block(r):
     urls = links(r)
     primary = r["sources"]["s0"]
@@ -159,7 +178,8 @@ def block(r):
         label = "据摘要，" if not r["blocks"][0]["independent_bodies"] and "摘要" not in facts[0] else ""
         if r["disputed"]:
             label = f"争议待核 · 据{r['sources'][r['blocks'][0]['evidence_refs'][0]['source_id']]['publisher']}，"
-        return f"- 📝 {label}{facts[0]} · 来源：{citation}"
+        prefix = _github_prefix(r)
+        return f"- 📝 {prefix}{label}{facts[0]} · 来源：{citation}"
     return f"**{r['title_zh']}**\n" + "\n".join(facts) + "\n> 📰 来源：" + citation
 
 

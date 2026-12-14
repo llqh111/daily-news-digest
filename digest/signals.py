@@ -18,8 +18,10 @@ from datetime import datetime, timezone
 import feedparser
 
 from .ai import _call_deepseek_once
-from .fetch import _fetch_feed_content, clean_html
+from .evidence import normalize_url
+from .fetch import _fetch_feed_content, clean_html, parse_published
 from .config import TZ, DEEPSEEK_MODEL, FEED_FETCH_WORKERS
+from .storage import load_sent_links
 
 log = logging.getLogger(__name__)
 
@@ -94,15 +96,42 @@ def _score_signal(title: str, summary: str) -> float:
     return score
 
 
-def _collect_signal_candidates() -> list[dict]:
-    """并发抓所有 signal 源，打分，返回候选列表。"""
+_URL_DATE_RE = re.compile(r"/((?:19|20)\d{2})/(\d{1,2})/(\d{1,2})(?:/|$)")
+
+
+def _entry_published_utc(entry, link: str = "") -> datetime | None:
+    """解析信号条目发布时间（UTC）。优先 RSS 时间字段，缺失时回退 URL 中的 YYYY/MM/DD。"""
+    pub = parse_published(entry)
+    if pub is not None:
+        return pub
+    struct = entry.get("published_parsed") or entry.get("updated_parsed")
+    if struct:
+        try:
+            return datetime(*struct[:6], tzinfo=timezone.utc)
+        except Exception:
+            pass
+    if link:
+        m = _URL_DATE_RE.search(link)
+        if m:
+            try:
+                return datetime(int(m.group(1)), int(m.group(2)), int(m.group(3)), tzinfo=timezone.utc)
+            except ValueError:
+                pass
+    return None
+
+
+def _collect_signal_candidates(skip_links: set[str] | None = None) -> list[dict]:
+    """并发抓所有 signal 源，按时间窗口与历史链接过滤后打分，返回候选列表。"""
     feeds = _load_signal_feeds()
     if not feeds:
         return []
 
     now_utc = datetime.now(timezone.utc)
+    max_age_seconds = SIGNALS_TIME_WINDOW_HOURS * 3600
+    normalized_skip = {normalize_url(u) for u in (skip_links or ()) if u}
     candidates: list[dict] = []
     seen_titles: set[str] = set()
+    seen_links: set[str] = set()
 
     contents: dict[int, bytes | None] = {}
     with ThreadPoolExecutor(max_workers=FEED_FETCH_WORKERS) as pool:
@@ -135,8 +164,16 @@ def _collect_signal_candidates() -> list[dict]:
             if title_lower in seen_titles:
                 continue
 
-            summary = clean_html(entry.get("summary", entry.get("description", "")))
             link = entry.get("link", "").strip()
+            norm_link = normalize_url(link) if link else ""
+            if norm_link and (norm_link in normalized_skip or norm_link in seen_links):
+                continue
+
+            pub_dt = _entry_published_utc(entry, link)
+            if pub_dt is not None and (now_utc - pub_dt).total_seconds() > max_age_seconds:
+                continue
+
+            summary = clean_html(entry.get("summary", entry.get("description", "")))
 
             score = _score_signal(title, summary)
             # 低分过滤：至少命中 1 个信号词才收录
@@ -144,13 +181,18 @@ def _collect_signal_candidates() -> list[dict]:
                 continue
 
             seen_titles.add(title_lower)
-            candidates.append({
+            if norm_link:
+                seen_links.add(norm_link)
+            item = {
                 "title": title,
                 "summary": summary[:300],
                 "url": link,
                 "source": feed_info["name"],
                 "score": score,
-            })
+            }
+            if pub_dt is not None:
+                item["published"] = pub_dt
+            candidates.append(item)
             count += 1
 
     # 按分数降序
@@ -226,7 +268,7 @@ def pick_signals() -> list[dict] | None:
         return None
 
     try:
-        candidates = _collect_signal_candidates()
+        candidates = _collect_signal_candidates(skip_links=load_sent_links())
         if not candidates:
             log.info("📡 信号监测：无高价值信号")
             return None

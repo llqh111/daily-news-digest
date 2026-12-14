@@ -605,3 +605,215 @@ def test_budget_thinking_mode_fenced_json_and_relaxed_limit(tmp_path, monkeypatc
     monkeypatch.setenv("AM_MODEL_LIMIT", "999")
     morning.generate(set(), DAY, shadow=True)
     assert captured["limit"] == morning.MAX_AM_MODEL_LIMIT
+
+
+def test_analysis_v2_accepts_flat_and_multi_passage_reviews_and_rejects_fabricated_numbers():
+    from digest.morning_facts import CHECK_FACTS, check_batch, passages
+
+    assert '"title"' in CHECK_FACTS and '"analysis"' in CHECK_FACTS
+
+    # Construct an article with 3 passages so s0.1 (105.4) and s0.3 (150) are non-adjacent.
+    p1 = (
+        "Developer Alexey Fateev boots Qwen3.5-9B from a 16 GB USB stick on an RTX 3090 "
+        "reaching 105.4 tokens per second with no OS. "
+    ) + ("Context filler sentence about UEFI firmware boot flow. " * 12)
+    p2 = ("Intermediate engineering notes describing bootloader memory layout details. " * 13)
+    p3 = (
+        "The project README states early testing reached 150 tokens per second on Qwen4-35B-A3B, "
+        "and the tool remains experimental."
+    )
+    art = make_article(10, category="科技", title="Developer boots Qwen3.5-9B from USB stick on RTX 3090")
+    art["fulltext"] = p1 + "\n\n" + p2 + "\n\n" + p3
+
+    # 1. Flat single-slot verify response + non-adjacent multi-passage synthesis succeeds -> Grade A
+    row = prepare(art, DAY)
+    row["facts_v2"] = True
+    row["analysis_v2"] = True
+    passages_keys = sorted(passages(row["sources"]["s0"]["text"]).keys(), key=int)
+    assert len(passages_keys) >= 3
+    first_ref, last_ref = f"s0.{passages_keys[0]}", f"s0.{passages_keys[-1]}"
+
+    def flat_verify(payload):
+        out = {}
+        for k, item in payload.items():
+            if list(item["draft"].keys()) == ["analysis"]:
+                out[k] = dict(status="supported", refs=[first_ref, last_ref])
+            else:
+                out[k] = {
+                    slot: dict(status="supported", refs=[first_ref], kind="fact", core=True)
+                    for slot in item["draft"]
+                }
+        return out
+
+    b = AnalysisBudget(
+        30,
+        analysis_reply=lambda p: {
+            k: dict(
+                analysis="本次演示为105.4 tokens/秒，文档早期测试为150 tokens/秒，若普通玩家照搬可能受实验性限制。",
+                fact_ids=[p[k]["verified_facts"][0]["fact_id"]],
+                falsify="若后续发布稳定版安装包并经独立复测，则限制不再成立。",
+            )
+            for k in p
+        },
+    )
+    # Override draft/verify for this custom article
+    orig_ask = b.ask
+
+    def custom_ask(name, prompt, payload):
+        if name == "draft":
+            return {
+                k: dict(
+                    title="开发者无系统运行Qwen3.5-9B",
+                    fact="开发者在RTX 3090上无操作系统运行Qwen3.5-9B达到105.4 tokens/秒。",
+                    backup="开发者无操作系统运行Qwen3.5-9B。",
+                    detail="项目仍属实验性，文档称早期测试可达150 tokens/秒。",
+                    limit="项目仍属实验性。",
+                )
+                for k in payload
+            }
+        if name == "verify":
+            return flat_verify(payload)
+        return orig_ask(name, prompt, payload)
+
+    b.ask = custom_ask
+    edit([row], b, facts_v2=True, analysis_v2=True)
+    grade(row)
+    assert row["analysis_status"] == "verified"
+    assert row["grade"] == "A"
+    row["section"] = HEAD
+    text, _, _ = render([row], [])
+    assert "编辑判断 · 本次演示为105.4 tokens/秒" in text
+
+    # 2. Fabricated number in analysis is STILL rejected even with status=supported
+    row_bad = prepare(art, DAY)
+    row_bad["facts_v2"] = True
+    row_bad["analysis_v2"] = True
+    b_bad = AnalysisBudget(30)
+    b_bad.ask = lambda name, prompt, payload: {
+        k: dict(inference=dict(status="supported", refs=[first_ref, last_ref])) for k in payload
+    }
+    check_batch(
+        [(row_bad, dict(analysis="若升到999 tokens/秒，可能改变普通玩家配置。"))],
+        b_bad,
+        ".a1",
+    )
+    assert "analysis" not in row_bad["kept"]
+    assert row_bad["claims"][-1]["reason_code"] == "number_mismatch"
+
+
+def test_github_extra_block_preserves_metadata_and_passes_audit():
+    art = dict(
+        make_article(20, category="科技", title="anshpay/simbox"),
+        full_name="anshpay/simbox",
+        url="https://github.com/anshpay/simbox",
+        link="https://github.com/anshpay/simbox",
+        description="Run Apple ecosystem on Linux at near-native speed",
+        summary="anshpay/simbox: Run Apple ecosystem on Linux at near-native speed",
+        fulltext="",
+        stargazers_count=12700,
+        stars=12700,
+        language="Rust",
+        kind="rising",
+        source="GitHub",
+    )
+    extra = prepare(art, DAY)
+    extra.update(extra=True, section="🔥 GitHub 热榜", decision="supplement", facts_v2=True)
+    quote = extra["sources"]["s0"]["text"]
+    claim = dict(
+        text="anshpay/simbox称可在Linux上近原生运行苹果生态。",
+        kind="statement",
+        slot="fact",
+        role="core",
+        claim_id=extra["article_id"] + ":fact",
+        fact_id=extra["article_id"] + ":fact",
+        fact_ids=[extra["article_id"] + ":fact"],
+        status="supported",
+        independent_bodies=0,
+        evidence_refs=[dict(source_id="s0", passage="s0.1", quote=quote, origin="", independent=False)],
+    )
+    extra["kept"]["fact"] = claim
+    extra["claims"].append(claim)
+    grade(extra)
+    assert extra["grade"] == "C"
+
+    main = prepare(make_article(21, category="国际"), DAY)
+    main["facts_v2"] = True
+    m_quote = main["sources"]["s0"]["text"]
+    m_fact = dict(
+        text="主体发布重要更新并启动审查。",
+        kind="fact",
+        slot="fact",
+        role="core",
+        claim_id=main["article_id"] + ":fact",
+        fact_id=main["article_id"] + ":fact",
+        fact_ids=[main["article_id"] + ":fact"],
+        status="supported",
+        independent_bodies=1,
+        evidence_refs=[dict(source_id="s0", passage="s0.1", quote=m_quote, origin="", independent=False)],
+    )
+    m_title = dict(m_fact, slot="title", role="title", text="主体发布重要更新", claim_id=main["article_id"] + ":title")
+    main["kept"].update(fact=m_fact, title=m_title)
+    main["claims"].extend([m_fact, m_title])
+    grade(main)
+    main["section"] = "🌍 国际速览"
+
+    text, shown, _ = render([main], [extra])
+    assert len(shown) == 2
+    assert "**anshpay/simbox**（⭐ 12.7k · Rust · 🚀新晋） — " in text
+
+
+def test_signals_filters_stale_entries_and_sent_links(monkeypatch):
+    from datetime import datetime, timedelta, timezone
+    from digest import signals
+
+    now = datetime.now(timezone.utc)
+    fresh_pub = (now - timedelta(hours=6)).strftime("%a, %d %b %Y %H:%M:%S GMT")
+    old_pub = (now - timedelta(days=30)).strftime("%a, %d %b %Y %H:%M:%S GMT")
+    rss_xml = f"""<?xml version="1.0" encoding="UTF-8"?>
+    <rss version="2.0"><channel><title>Signals</title>
+      <item>
+        <title>Old 2022 blog post with open source benchmark</title>
+        <link>http://karpathy.github.io/2022/03/14/lecun1989/</link>
+        <description>Open source benchmark release</description>
+      </item>
+      <item>
+        <title>Old published entry with open source release</title>
+        <link>https://example.com/old-release</link>
+        <pubDate>{old_pub}</pubDate>
+        <description>New tool launch</description>
+      </item>
+      <item>
+        <title>Already sent fresh open source tool</title>
+        <link>https://example.com/already-sent?utm_source=rss</link>
+        <pubDate>{fresh_pub}</pubDate>
+        <description>Open source launch</description>
+      </item>
+      <item>
+        <title>Fresh new tool release for AI agent</title>
+        <link>https://example.com/fresh-tool</link>
+        <pubDate>{fresh_pub}</pubDate>
+        <description>Open source AI agent benchmark launch</description>
+      </item>
+    </channel></rss>""".encode("utf-8")
+
+    monkeypatch.setattr(signals, "_load_signal_feeds", lambda: [{"name": "TestFeed", "url": "https://example.com/rss"}])
+    monkeypatch.setattr(signals, "_fetch_feed_content", lambda fi: rss_xml)
+    got = signals._collect_signal_candidates(skip_links={"https://example.com/already-sent"})
+    assert [item["url"] for item in got] == ["https://example.com/fresh-tool"]
+
+
+def test_group_prompt_has_schema_example_and_uses_25_item_batches():
+    from digest.morning_events import GROUP, group
+
+    assert '{"1":{' in GROUP and "null" in GROUP
+    seen_sizes = []
+
+    class DummyBudget(Budget):
+        def ask(self, name, instruction, payload):
+            seen_sizes.append(len(payload))
+            return {k: dict(subject="", action="", object="", time_scope="", thread="", disputed=False, major=False)
+                    for k in payload}
+
+    arts = [make_article(i, category="国际", title=f"Unique headline {i}") for i in range(52)]
+    group(arts, DummyBudget(30), expanded=True)
+    assert seen_sizes == [25, 25, 2]

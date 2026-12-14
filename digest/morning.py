@@ -27,17 +27,22 @@ def enabled(key):
     return os.getenv("AM_" + key) == "1"
 
 
-def extra_candidates(budget):
+def extra_candidates(budget, sent=None):
     from .bio import _collect_bio_candidates
     from .github import _collect_candidates, _select_repos
     from .search_provider import web_search
     from .signals import _collect_signal_candidates
 
+    sent_urls = {normalize_url(u) for u in (sent or ()) if u}
+
     def tools():
-        return [
-            dict(a, title=a["full_name"], summary=a["description"], source="GitHub")
-            for a in _select_repos(*_collect_candidates(), load_sent_github_repos())[:2]
-        ]
+        items = []
+        for a in _select_repos(*_collect_candidates(), load_sent_github_repos())[:2]:
+            desc = (a.get("description") or "").strip()
+            name = a["full_name"]
+            summary = desc if name.lower() in desc.lower() else (f"{name}: {desc}" if desc else name)
+            items.append(dict(a, title=name, summary=summary, source="GitHub"))
+        return items
 
     def scout():
         if not enabled("SEARCH"):
@@ -47,18 +52,28 @@ def extra_candidates(budget):
             for a in web_search("AI coding agent open source release benchmarks today", num=2)
         ]
 
-    for section, collect in zip(EXTRA, [scout, tools, _collect_bio_candidates, _collect_signal_candidates]):
+    def signals():
+        return _collect_signal_candidates(skip_links=sent)
+
+    for section, collect in zip(EXTRA, [scout, tools, _collect_bio_candidates, signals]):
         if budget.left() < 90:
             break
         try:
-            for a in sorted(collect(), key=lambda x: x.get("score", 0), reverse=True)[:2]:
+            emitted = 0
+            for a in sorted(collect(), key=lambda x: x.get("score", 0), reverse=True):
+                link = a.get("link") or a.get("url", "")
+                if section != "🔥 GitHub 热榜" and link and normalize_url(link) in sent_urls:
+                    continue
                 yield dict(
                     a,
                     extra=section,
                     category="科技",
-                    link=a.get("link") or a.get("url", ""),
+                    link=link,
                     source=a.get("source") or "原文",
                 )
+                emitted += 1
+                if emitted >= 2:
+                    break
         except Exception as exc:
             budget.failures.append([section, type(exc).__name__])
 
@@ -384,7 +399,7 @@ def generate(sent, day, shadow):
         history = (
             json.loads(HISTORY.read_text(encoding="utf8")) if enabled("TRACK") and HISTORY.exists() else {}
         )
-        extras = list(extra_candidates(budget)) if enabled("EXTRAS") else []
+        extras = list(extra_candidates(budget, sent=sent)) if enabled("EXTRAS") else []
         facts_v2 = enabled("FACTS_V2")
         result = build(
             candidates,
