@@ -1,6 +1,78 @@
 # 活跃事件总览
 
-> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-14 07:37。
+> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-15 07:38。
+
+## OpenAI推出语音控电脑界面
+- 状态：更新中；首见 2026-12-15；最近更新 2026-12-15
+- 最新事实：OpenAI周一宣布推出Skydive界面，允许用户通过语音控制电脑。
+- 仍待观察：缺独立正文复核
+- 事件 ID：`evt_20261215_13ce76b17eaf`
+
+## 谷歌改版Gemini代理
+- 状态：更新中；首见 2026-12-15；最近更新 2026-12-15
+- 最新事实：谷歌周一宣布改版Gemini代理，可拨打电话、网购、比价、登录网站并从关联应用主动推送信息。
+- 仍待观察：缺独立正文复核
+- 事件 ID：`evt_20261215_d7bdd7355f78`
+
+## 审计Lean形式化语义保真
+- 状态：更新中；首见 2026-12-15；最近更新 2026-12-15
+- 最新事实：一篇arXiv论文对Anthropic的费马大定理Lean形式化中的部分声明进行语义保真审计。
+- 仍待观察：缺独立正文复核
+- 事件 ID：`evt_20261215_4b954e45ac02`
+
+## 沙特联军称挫败胡塞无人机袭击
+- 状态：更新中；首见 2026-12-15；最近更新 2026-12-15
+- 最新事实：沙特领导的联军称，其部队周一在利雅得挫败一次针对未指明民用地标的胡塞武装无人机袭击。
+- 仍待观察：缺独立正文复核
+- 事件 ID：`evt_20261215_1d45ad5b18c0`
+
+## 甘肃地震致61死
+- 状态：更新中；首见 2026-12-15；最近更新 2026-12-15
+- 最新事实：甘肃5.8级地震已致至少61死。
+- 仍待观察：缺独立正文复核
+- 事件 ID：`evt_20261215_7ee78f7d9563`
+
+## 普京在G20否认俄罗斯入侵乌克兰
+- 状态：更新中；首见 2026-12-15；最近更新 2026-12-15
+- 最新事实：普京在特朗普主办、于迈阿密举行的G20峰会上通过视频否认俄罗斯入侵乌克兰，并批评西方对俄制裁。
+- 仍待观察：缺独立正文复核
+- 事件 ID：`evt_20261215_58431e2e78a2`
+
+## 美国法官驳回检方对科米的起诉
+- 状态：更新中；首见 2026-12-15；最近更新 2026-12-15
+- 最新事实：美国联邦法官驳回司法部对前FBI局长科米的最新起诉。
+- 仍待观察：缺独立正文复核
+- 事件 ID：`evt_20261215_f4565ef098a5`
+
+## 美印签署贸易协议
+- 状态：更新中；首见 2026-12-15；最近更新 2026-12-15
+- 事件 ID：`evt_20261215_a3461efa39d8`
+
+## 以色列新内阁批准设调查委员会
+- 状态：更新中；首见 2026-12-15；最近更新 2026-12-15
+- 事件 ID：`evt_20261215_4c4422447639`
+
+## Perplexity完成融资
+- 状态：更新中；首见 2026-12-15；最近更新 2026-12-15
+- 最新事实：Perplexity CEO表示，公司近期完成一轮融资，估值350亿美元，并获英伟达大量支持。
+- 仍待观察：缺独立正文复核
+- 事件 ID：`evt_20261215_b0bd25f56f56`
+
+## Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty
+- 状态：更新中；首见 2026-12-15；最近更新 2026-12-15
+- 最新事实：美国前沿亦随Kimi K3.1 Pro、Inkling-Small和Amazon Ergo的发布而推进。
+- 仍待观察：缺独立正文复核
+- 事件 ID：`evt_20261215_bf5ea85a7440`
+
+## Anthropic下调AI灭绝风险估计
+- 状态：更新中；首见 2026-12-15；最近更新 2026-12-15
+- 事件 ID：`evt_20261215_abc3ee879974`
+
+## US in talks to sell F-35 jets to Turkey after Russia missile pledge, Trump says
+- 状态：更新中；首见 2026-12-15；最近更新 2026-12-15
+- 最新事实：美国总统特朗普称，在与埃尔多安会面后，土耳其将放弃其S-400导弹。
+- 仍待观察：缺独立正文复核
+- 事件 ID：`evt_20261215_25332de2b90f`
 
 ## 伯纳姆抵迈阿密出席G20推动AI规则
 - 状态：更新中；首见 2026-12-14；最近更新 2026-12-14
@@ -1929,76 +2001,4 @@
 - 状态：更新中；首见 2026-11-15；最近更新 2026-11-15
 - 仍待观察：正文未抓到；缺少明确时间
 - 事件 ID：`evt_20261115_3329c6eb4f31`
-
-## Nvidia scandal fallout widens as Trump's treasury secretary blames cabinet colleague
-- 状态：更新中；首见 2026-11-14；最近更新 2026-11-14
-- 最新事实：Pressure grows on Trump's Commerce Secretary Lutnick in fallout from Nvidia scandal - Published US Treasury Secretary Scott Bessent has blamed Howard Lutnick's Commerce Department for failing to properly oversee the export of high-spec AI chips, as the fallout from the Nvidia sca
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261114_9ac42bfe68f0`
-
-## US Congress widens Nvidia probe, seeking testimony from Jensen Huang and Trump officials
-- 状态：更新中；首见 2026-11-14；最近更新 2026-11-14
-- 最新事实：US lawmakers have been demanding answers about potential national security risks and White House oversight of advanced chip exports to China following revelations that former Nvidia chief executive Jensen Huang was in a relationship with a businesswoman suspected of working for C
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261114_a57e5220925e`
-
-## QwenLM/qwen-code
-- 状态：更新中；首见 2026-11-14；最近更新 2026-11-14
-- 最新事实：The open-source AI coding agent for your terminal, editor, desktop, browser, and chat.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261114_323509638ed7`
-
-## AI agent startup LangChain hits $3B valuation
-- 状态：更新中；首见 2026-11-14；最近更新 2026-11-14
-- 最新事实：Agent management startup LangChain has raised a $300 million Series C at a $3 billion valuation led by CapitalG, with participation from investors, including Singapore’s GIC, DFJ Growth, IVP, and Sapphire Ventures, the company announced on Friday.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261114_444382312fbe`
-
-## $11.4M in Nvidia hardware vanishes during shipment from CA to TX
-- 状态：更新中；首见 2026-11-14；最近更新 2026-11-14
-- 最新事实：Six pallets of NVIDIA computer hardware worth a reported $11.4 million disappeared during a shipment from California to Texas.
-- 事件 ID：`evt_20261114_3bc1bd1e151b`
-
-## Nvidia stock suffers longest weekly losing streak since 2012 as market value sinks by $1.7 trillion
-- 状态：更新中；首见 2026-11-14；最近更新 2026-11-14
-- 最新事实：But the selling on Wall Street accelerated in the past few days, sending the stock to its sixth straight weekly drop, the longest losing streak since 2012.
-- 事件 ID：`evt_20261114_64ed06cd2ab1`
-
-## Beijing faces its Russia dilemma amid talk of Xi-Trump-Putin summit
-- 状态：更新中；首见 2026-11-14；最近更新 2026-11-14
-- 最新事实：Beijing faces its Russia dilemma amid talk of Xi-Trump-Putin summit November 13, 2026 An unprecedented meeting between the leaders of China, Russia and the United States could be happening on the sidelines of Asia-Pacific Economic Cooperation (APEC) summit in China's tech hub of 
-- 事件 ID：`evt_20261114_3fab257ab1b6`
-
-## Microsoft outage: company scrambles to fix global issue that took down Outlook and Teams
-- 状态：更新中；首见 2026-11-14；最近更新 2026-11-14
-- 最新事实：Microsoft has said it is “deeply sorry” for a widespread outage that caused disruption to millions of users, organisations and businesses across the globe – and that it has “addressed the underlying issue”.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261114_6764db3b0e64`
-
-## FAA grounds US flights nationwide after ‘communication issue’
-- 状态：更新中；首见 2026-11-14；最近更新 2026-11-14
-- 最新事实：FAA grounds US flights nationwide after ‘communication issue’ US Transportation Secretary Sean Duffy says federal aviation agency is ‘investigating the issue’.
-- 事件 ID：`evt_20261114_b86222afd167`
-
-## ashhart/TensorFold
-- 状态：更新中；首见 2026-11-14；最近更新 2026-11-14
-- 最新事实：TensorFold serves language models from a Zig binary on Apple Silicon and NVIDIA GPUs.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261114_cc85feefb6dc`
-
-## Bitcoin plunges to $68,000 as Anthropic IPO frenzy adds to market jitters
-- 状态：更新中；首见 2026-11-14；最近更新 2026-11-14
-- 最新事实：Bitcoin plunges to $68,000 as Anthropic IPO frenzy adds to market jitters
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261114_d2f9edbfd711`
-
-## Nasdaq falls on Friday as Nvidia sells off, but index notches best week since August: Live updates
-- 状态：更新中；首见 2026-11-14；最近更新 2026-11-14
-- 最新事实：The tech-heavy Nasdaq dropped 0.91% to 25,136.27, while the S&P 500 slid 0.4% to 7,561.67.
-- 事件 ID：`evt_20261114_d52c7f54c0cd`
-
-## Is the AI bubble bursting just as Anthropic goes public?
-- 状态：更新中；首见 2026-11-14；最近更新 2026-11-14
-- 最新事实：Is the AI bubble bursting just as Anthropic goes public?
-- 事件 ID：`evt_20261114_23cce2fc8caf`
 
