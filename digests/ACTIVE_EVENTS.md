@@ -1,6 +1,72 @@
 # 活跃事件总览
 
-> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-15 07:38。
+> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-16 07:40。
+
+## 俄乌在 Belarus 开始大型换俘
+- 状态：更新中；首见 2026-12-16；最近更新 2026-12-16
+- 最新事实：俄罗斯和乌克兰称，双方在 Belarus 启动战争以来最大规模换俘，首阶段各交换500人。
+- 仍待观察：缺独立正文复核
+- 事件 ID：`evt_20261216_80a0a8ece278`
+
+## 习近平宣布设新兴技术治理联合研究中心
+- 状态：更新中；首见 2026-12-16；最近更新 2026-12-16
+- 最新事实：中国国家主席习近平在 G20 峰会宣布，中国将设立新兴技术治理联合研究中心并欢迎 G20 成员加入。
+- 仍待观察：缺独立正文复核
+- 事件 ID：`evt_20261216_0b1ff2231bcf`
+
+## 欧洲部长投票推进独立载人航天计划
+- 状态：更新中；首见 2026-12-16；最近更新 2026-12-16
+- 最新事实：欧洲部长周二投票授权制定具体计划，目标是让欧洲航天局能用自身火箭将宇航员送上月球表面。
+- 仍待观察：缺独立正文复核
+- 事件 ID：`evt_20261216_775533c3486e`
+
+## 特朗普同意在BBC诽谤诉讼中宣誓作证
+- 状态：更新中；首见 2026-12-16；最近更新 2026-12-16
+- 最新事实：特朗普的律师称，特朗普已同意在针对BBC的诽谤诉讼中宣誓作证。
+- 仍待观察：缺独立正文复核
+- 事件 ID：`evt_20261216_ba2662979bc5`
+
+## G20 summit opens with leaders split on AI governance, trade and Ukraine
+- 状态：更新中；首见 2026-12-16；最近更新 2026-12-16
+- 最新事实：美联社报道，G20峰会开幕，各国领导人在人工智能治理、贸易和乌克兰问题上存在分歧。
+- 仍待观察：缺独立正文复核
+- 事件 ID：`evt_20261216_ed03e5428b14`
+
+## EXCLUSIVE: Zelenskiy says he is ready to step down if Russia stops the war
+- 状态：更新中；首见 2026-12-16；最近更新 2026-12-16
+- 最新事实：泽连斯基表示，如果俄罗斯停止战争，他准备辞职。
+- 仍待观察：缺独立正文复核
+- 事件 ID：`evt_20261216_6b97dec6f987`
+
+## 红杉筹设专项基金持有Stripe股份
+- 状态：更新中；首见 2026-12-16；最近更新 2026-12-16
+- 最新事实：据Axios报道，红杉资本正为一只专项基金募资数十亿美元，用于持有其Stripe股份并允许有限合伙人出售、红杉增持。
+- 仍待观察：缺独立正文复核
+- 事件 ID：`evt_20261216_5a7f6da90cd4`
+
+## 用户用解锁矿卡搭建AI机架
+- 状态：更新中；首见 2026-12-16；最近更新 2026-12-16
+- 最新事实：Reddit用户Nea_Popa用八张已解锁的英伟达CMP 170HX矿卡搭建了配备640GB HBM2E内存的4U AI机架，花费约8000美元。
+- 仍待观察：缺独立正文复核
+- 事件 ID：`evt_20261216_a0f16cf8b651`
+
+## Anthropic 签悉尼数据中心15年租约
+- 状态：更新中；首见 2026-12-16；最近更新 2026-12-16
+- 最新事实：Anthropic 签署悉尼55兆瓦数据中心15年租约。
+- 仍待观察：缺独立正文复核
+- 事件 ID：`evt_20261216_ffc61c0ad28b`
+
+## Dow turns red for 2026 as AI anxieties hammer stock market
+- 状态：更新中；首见 2026-12-16；最近更新 2026-12-16
+- 最新事实：道指周二下跌1.62%，AI担忧拖累市场。
+- 仍待观察：缺独立正文复核
+- 事件 ID：`evt_20261216_def3373dd516`
+
+## FirstFT: Trump and Xi cap G20 with fourth meeting of 2026
+- 状态：更新中；首见 2026-12-16；最近更新 2026-12-16
+- 最新事实：美国银行股下跌，联合国正筹备任命一名代理秘书长。
+- 仍待观察：缺独立正文复核
+- 事件 ID：`evt_20261216_c7d71a8de94b`
 
 ## OpenAI推出语音控电脑界面
 - 状态：更新中；首见 2026-12-15；最近更新 2026-12-15
@@ -1928,77 +1994,4 @@
 - 最新事实：Is a trilateral summit between China, Russia and the United States possible during the Asia-Pacific Economic Cooperation forum in Shenzhen?
 - 仍待观察：正文未抓到；缺少明确时间
 - 事件 ID：`evt_20261116_03fbea0ce394`
-
-## alibaba/open-code-review
-- 状态：更新中；首见 2026-09-16；最近更新 2026-11-15
-- 最新事实：English | 简体中文 | 日本語 | 한국어 | Русский Open Code Review is an AI-powered code review CLI tool.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20260916_ab70979c65ef`
-
-## Trump, Putin and Xi plan historic joint meeting in China next week, White House says
-- 状态：更新中；首见 2026-11-15；最近更新 2026-11-15
-- 最新事实：Trump, Putin and Xi plan historic joint meeting in China next week, White House says - Published Donald Trump, Vladimir Putin and Xi Jinping are planning to meet on the sidelines of a summit in China next week, the White House has said.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261115_1cd4c803cdaa`
-
-## tradermonty/claude-trading-skills
-- 状态：更新中；首见 2026-11-15；最近更新 2026-11-15
-- 最新事实：Reload to refresh your session.You signed out in another tab or window.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261115_55eb327c9047`
-
-## Researchers allege DeepSeek, Kimi, and other Chinese AI models were trained using banned Nvidia Blackwell GPUs
-- 状态：更新中；首见 2026-11-15；最近更新 2026-11-15
-- 最新事实：Researchers allege DeepSeek, Kimi, and other Chinese AI models were trained using banned Nvidia Blackwell GPUs — Researchers use new GPU 'fingerprinting' technique to identify the GPUs used to train open models A clever yet simple way to establish correlation.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261115_7899b9372f29`
-
-## SpaceX catches returning Starship rocket in breakthrough for Musk
-- 状态：更新中；首见 2026-11-15；最近更新 2026-11-15
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261115_20d15fc58ed4`
-
-## Copper wire upgrade caused nationwide flight suspension, US transport secretary says
-- 状态：更新中；首见 2026-11-15；最近更新 2026-11-15
-- 最新事实：Copper wire upgrade caused nationwide flight suspension, US transport secretary says - Published A nationwide US ground stop that caused thousands of flight cancellations was caused by an issue following a copper wire upgrade, Transport Secretary Sean Duffy said.
-- 事件 ID：`evt_20261115_fa996247bc7f`
-
-## Microsoft ‘deeply sorry’ for global outage that could have billion-dollar impact on Australia
-- 状态：更新中；首见 2026-11-15；最近更新 2026-11-15
-- 最新事实：The Microsoft outage could be a disaster for the Australian economy that forces some small businesses to close, with costs expected to run into the billions of dollars, experts have warned.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261115_d79c9f3cdf17`
-
-## GoogleChrome/modern-web-guidance-src
-- 状态：更新中；首见 2026-11-15；最近更新 2026-11-15
-- 最新事实：This repo is the source repository for GoogleChrome/modern-web-guidance and includes the code and documentation for authoring, calibrating, and evaluating its contents.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261115_7a310c81ed1a`
-
-## How Nvidia turmoil and a Democratic Congress could reshape the AI trade, according to ETF experts
-- 状态：更新中；首见 2026-11-15；最近更新 2026-11-15
-- 最新事实："We may have been put in an environment, as much as investors have sort of been looking for areas outside of Big Tech, where net-net Big Tech ends up as the winner once again," said Roundhill Investments CEO Dave Mazza, whose firm manages the Magnificent Seven ETF (MAGS).
-- 事件 ID：`evt_20261115_317c4a567d05`
-
-## Ethereum scaling project MegaETH slashes staff by 20% as it pursues AI business
-- 状态：更新中；首见 2026-11-15；最近更新 2026-11-15
-- 最新事实：Ethereum scaling project MegaETH slashes staff by 20% as it pursues AI business
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261115_3d4eb25a9bb8`
-
-## Italy fines Meta €805m over accessing users' photos
-- 状态：更新中；首见 2026-11-15；最近更新 2026-11-15
-- 最新事实：Italy fines Meta â¬805m over accessing users' photos - Published Italian regulators have fined social media giant Meta â¬805m (Â£670m; $887m) for accessing Android users' photos without their specific consent.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261115_60cfa118ab3c`
-
-## Nigeria's upcoming election marred by rising AI disinformation
-- 状态：更新中；首见 2026-11-15；最近更新 2026-11-15
-- 最新事实：Nigeria's upcoming election marred by rising AI disinformation November 14, 2026 Nigeria has just over two months to go until its general election, with incumbent Bola Tinubu running on a ticket focused on combating raging insecurity and resolving the nation's economic crisis.
-- 事件 ID：`evt_20261115_ecd3a22bc425`
-
-## Fed's Collins says gradual rate hikes best to manage economic risks
-- 状态：更新中；首见 2026-11-15；最近更新 2026-11-15
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261115_3329c6eb4f31`
 
