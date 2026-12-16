@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T23:40:02.178314+00:00",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T23:34:38.284172+00:00",
   "sources": {
     "daily_news_digest": {
       "status": "present",
-      "path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-15-AM.json",
-      "count": "13"
+      "path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-16-AM.json",
+      "count": "11"
     },
     "youtube_digest": {
       "status": "missing",
-      "path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-15.json",
+      "path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-16.json",
       "previous_night_status": "missing",
-      "previous_night_path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-14.json"
+      "previous_night_path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-15.json"
     },
     "llm_wiki": {
       "status": "missing",
@@ -23,80 +23,202 @@
   },
   "items": [
     {
-      "article_id": "a1_518be8ee2e34c5a037834945",
-      "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
-      "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
-      "publisher": "CNBC",
-      "summary": "OpenAI introduced a new interface called Skydive that lets users control a computer by speaking to it.",
-      "category": "财经",
-      "published_at": "2026-12-14T20:12:47+00:00",
+      "article_id": "a1_a81a320db0287a9cc2b7d3bf",
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC World",
+      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "category": "国际",
+      "published_at": "2026-12-15T21:32:38+00:00",
       "why_relevant": "",
       "relevance_score": 0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "\"You can work with your computer in a totally new way,\" OpenAI CEO Sam Altman said in a recorded video.",
+          "text": "Russia and Ukraine begin largest prisoner exchange of the war - Published The first stage of a large prisoner-of-war swap between Russia and Ukraine has taken place in Belarus, Moscow and Kyiv have said.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-15T07:37:56.830865+08:00",
-          "content_sha256": "09dc3dd42d55ae3a6a006445ea0efc5812dc2f99fa654b467cb0080a602dbd5e",
-          "excerpt": "\"You can work with your computer in a totally new way,\" OpenAI CEO Sam Altman said in a recorded video.",
-          "sentence_hash": "58a1c75d2736cf5b0ce37c88ea33430175be71f9258e9156ba601cf54910d357",
+          "captured_at": "2026-12-16T07:39:52.403971+08:00",
+          "content_sha256": "0c4549d515a343023234d28b67d02cf8b05c732b7935bbcaa5e1ebe88b59720a",
+          "excerpt": "Russia and Ukraine begin largest prisoner exchange of the war - Published The first stage of a large prisoner-of-war swap between Russia and Ukraine has taken place in Belarus, Moscow and Kyiv have said.",
+          "sentence_hash": "22641371201dfde5814e1b6a473c45d2df10d1a2f3c2bc226c81aa7130b8b70d",
           "anchors": [
-            "you",
-            "way"
+            "prisoner",
+            "us"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "\"I feel way more productive, way more creative, and I can do things that I just didn't think a computer was ever going to be able to do.\" Skydive can see what's on a user's computer screen, and can click, type and navigate across different apps and software on their desktop.",
+          "text": "Five hundred people on each side were exchanged on Tuesday, with hundreds more due to be swapped on Wednesday, for an expected total of more than 3,000.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-15T07:37:56.830892+08:00",
-          "content_sha256": "09dc3dd42d55ae3a6a006445ea0efc5812dc2f99fa654b467cb0080a602dbd5e",
-          "excerpt": "\"I feel way more productive, way more creative, and I can do things that I just didn't think a computer was ever going to be able to do.\" Skydive can see what's on a user's computer screen, and can click, type and navigate across different apps and software on their desktop.",
-          "sentence_hash": "fde01021da7141283610bd97777247d10b0010d83201e38e79ef380c976de273",
+          "captured_at": "2026-12-16T07:39:52.404003+08:00",
+          "content_sha256": "0c4549d515a343023234d28b67d02cf8b05c732b7935bbcaa5e1ebe88b59720a",
+          "excerpt": "Five hundred people on each side were exchanged on Tuesday, with hundreds more due to be swapped on Wednesday, for an expected total of more than 3,000.",
+          "sentence_hash": "c5ef1577ee2f0631aa06bf4916a825f3418e3ddc53c63aa0e05df5d43808bbfd",
           "anchors": [
-            "pro",
-            "way"
+            "each"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "OpenAI's early popularity was driven by free access to ChatGPT, and the company has been forced to shelve some consumer projects to focus more on its paid enterprise offerings.",
+          "text": "Ukrainian President Volodymyr Zelensky said \"seriously ill and severely wounded\" people were among the Ukrainians who were freed.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-15T07:37:56.830923+08:00",
-          "content_sha256": "09dc3dd42d55ae3a6a006445ea0efc5812dc2f99fa654b467cb0080a602dbd5e",
-          "excerpt": "OpenAI's early popularity was driven by free access to ChatGPT, and the company has been forced to shelve some consumer projects to focus more on its paid enterprise offerings.",
-          "sentence_hash": "2ff0067bbc03198dcb7e4470a26476407f9f1936f3a01aa3884c77e1b3c27bcb",
+          "captured_at": "2026-12-16T07:39:52.404024+08:00",
+          "content_sha256": "0c4549d515a343023234d28b67d02cf8b05c732b7935bbcaa5e1ebe88b59720a",
+          "excerpt": "Ukrainian President Volodymyr Zelensky said \"seriously ill and severely wounded\" people were among the Ukrainians who were freed.",
+          "sentence_hash": "70d109069d25d20fe832d2d9682f2e3ddddd01ef4d5a7b2ad0dcd05e695e0f27",
           "anchors": [
-            "pro"
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Others had been held in Russian captivity since the start of Moscow's full-scale invasion in 2022, he said.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-16T07:39:52.404040+08:00",
+          "content_sha256": "0c4549d515a343023234d28b67d02cf8b05c732b7935bbcaa5e1ebe88b59720a",
+          "excerpt": "Others had been held in Russian captivity since the start of Moscow's full-scale invasion in 2022, he said.",
+          "sentence_hash": "2ca8c6283968bcf7c260d03dd7041750596b1150a5ae3846841ff9b188009c80",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Each former prisoner arriving from Russia was wrapped in a Ukrainian flag as he stepped down into the snow.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-16T07:39:52.404057+08:00",
+          "content_sha256": "0c4549d515a343023234d28b67d02cf8b05c732b7935bbcaa5e1ebe88b59720a",
+          "excerpt": "Each former prisoner arriving from Russia was wrapped in a Ukrainian flag as he stepped down into the snow.",
+          "sentence_hash": "afeb4f5144b16ecb7ae3c430ba0e29fbb75c1f313416b6f9a19ef25563eb0670",
+          "anchors": [
+            "now",
+            "prisoner",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Some wanted a cigarette, while many had important phone calls to make to relatives.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-16T07:39:52.404086+08:00",
+          "content_sha256": "0c4549d515a343023234d28b67d02cf8b05c732b7935bbcaa5e1ebe88b59720a",
+          "excerpt": "Some wanted a cigarette, while many had important phone calls to make to relatives.",
+          "sentence_hash": "5715667c793c9e9211c926eb58c0f187faeb4d1e60013f0a2da6ec2f31b42b5d",
+          "anchors": [
+            "many"
           ]
         }
       ],
       "entities": [
-        "pro",
-        "ipo",
-        "but",
-        "sam altman",
-        "watch",
-        "good bad things",
-        "you",
-        "as open",
-        "monday",
-        "anthropic",
-        "steve way",
-        "open",
-        "apple",
-        "kurtzman",
-        "danny kurtzman",
-        "switzerland",
-        "chat",
-        "skydive",
-        "european economic area",
-        "ari weinstein",
-        "business premium",
-        "during",
-        "ceo",
-        "way"
+        "yana lantratova",
+        "russia",
+        "ukrainian president volodymyr zelensky",
+        "monday russia",
+        "gomel",
+        "five",
+        "belarusian",
+        "belarus",
+        "wednesday",
+        "orthodox christmas",
+        "ukrainians",
+        "abu dhabi",
+        "president donald trump",
+        "dmytro lubinets",
+        "new year",
+        "steve witkoff",
+        "us",
+        "moscow",
+        "tuesday",
+        "earlier",
+        "kyiv",
+        "russian",
+        "some",
+        "published\nthe",
+        "ukrainian",
+        "lantratova",
+        "each",
+        "families",
+        "february",
+        "belta",
+        "now",
+        "vladimir putin",
+        "many",
+        "jared kushner",
+        "others",
+        "ukraine",
+        "prisoner",
+        "telegram",
+        "mum",
+        "catholic christmas"
+      ],
+      "numbers": [],
+      "dates": [
+        "February 20"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 41,
+        "independent_fact_bodies": 1
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-16-AM.json",
+      "source_artifact_date": "2026-12-16",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_d8b31dcd5aa6a3226d64a9e4",
+      "title": "Xi Jinping offers to work with other G20 countries to improve global AI safeguards",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378231/xi-jinping-offers-work-other-g20-countries-improve-global-ai-safeguards",
+      "publisher": "SCMP",
+      "summary": "Chinese President Xi Jinping announced on Tuesday that China will set up a joint research centre on emerging technology governance and welcomed G20 members to join, as Beijing continues to seek a leading role in global AI governance alongside – or perhaps in rivalry with – the US.\nXi said during an address on the second day of the G20 leaders’ summit in Miami, Florida, that China is prepared to hold dialogue with other countries on artificial intelligence, similar to the mechanism it has...",
+      "category": "国际",
+      "published_at": "2026-12-15T23:14:19+00:00",
+      "why_relevant": "",
+      "relevance_score": 0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Xi said during an address on the second day of the G20 leaders’ summit in Miami, Florida, that China is prepared to hold dialogue with other countries on artificial intelligence, similar to the mechanism it has established with the United States.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-16T07:39:52.404859+08:00",
+          "content_sha256": "48e1722cd1ecf45216d1c89b305ad4d1d554689e90d2d9f3fd46274d37bea6a1",
+          "excerpt": "Xi said during an address on the second day of the G20 leaders’ summit in Miami, Florida, that China is prepared to hold dialogue with other countries on artificial intelligence, similar to the mechanism it has established with the United States.",
+          "sentence_hash": "2baac7d5dea30ac83aecc39afbb13fffaf0420c48bbc7387a5d359d375ad3311",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Be it artificial intelligence or superintelligence, it must remain people-centred, keep making advances and be used for good,” Xi said, referencing the term US President Donald Trump prefers for AI.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-16T07:39:52.404889+08:00",
+          "content_sha256": "48e1722cd1ecf45216d1c89b305ad4d1d554689e90d2d9f3fd46274d37bea6a1",
+          "excerpt": "Be it artificial intelligence or superintelligence, it must remain people-centred, keep making advances and be used for good,” Xi said, referencing the term US President Donald Trump prefers for AI.",
+          "sentence_hash": "02560aa0ade4b192e036a8ce8a31bfc5714a086753a92bef10df43c7a552ebe2",
+          "anchors": [
+            "us",
+            "ai"
+          ]
+        }
+      ],
+      "entities": [
+        "listen\nji siqiin miami\nchinese president xi jinping",
+        "florida",
+        "united states",
+        "president donald trump",
+        "ai",
+        "min",
+        "advertisement\nxi jinping",
+        "us",
+        "miami",
+        "china",
+        "tuesday",
+        "beijing"
       ],
       "numbers": [],
       "dates": [],
@@ -106,138 +228,142 @@
       "coverage": {
         "has_fulltext": true,
         "has_multiple_sources": false,
-        "fact_count": 3,
-        "anchor_count": 24,
+        "fact_count": 2,
+        "anchor_count": 12,
         "independent_fact_bodies": 1
       },
       "evidence_complete": true,
       "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-15-AM.json",
-      "source_artifact_date": "2026-12-15",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-16-AM.json",
+      "source_artifact_date": "2026-12-16",
       "freshness_label": "today"
     },
     {
-      "article_id": "a1_ac5e03cb51589688649bf4ef",
-      "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-      "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
-      "publisher": "CNBC",
-      "summary": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
-      "category": "财经",
-      "published_at": "2026-12-14T19:41:38+00:00",
+      "article_id": "a1_f645f30dc38d0bf1cc14011b",
+      "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
+      "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC World",
+      "summary": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
+      "category": "国际",
+      "published_at": "2026-12-15T16:49:01+00:00",
       "why_relevant": "",
       "relevance_score": 0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "Google is overhauling its consumer artificial intelligence agent for the third time in seven months, betting that its sprawling ecosystem of products can give it an edge over Meta and OpenAI in the race to build AI-powered personal assistants.",
+          "text": "Europe votes to develop independent astronaut programme - Published European ministers have voted to move forward with developing an independent space programme capable of sending astronauts into space.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-15T07:37:56.831881+08:00",
-          "content_sha256": "cf23c761028e50aa5b1429996a6ac688c4245d20e866ced9e3686b05abb0e3f5",
-          "excerpt": "Google is overhauling its consumer artificial intelligence agent for the third time in seven months, betting that its sprawling ecosystem of products can give it an edge over Meta and OpenAI in the race to build AI-powered personal assistants.",
-          "sentence_hash": "27e96a7c1fcd85847745a3ab6a365d9bdc342699bec0e1ea2a4767bfea2a2211",
+          "captured_at": "2026-12-16T07:39:52.406162+08:00",
+          "content_sha256": "f0ee91a81e20cf760dee58fe59b1c2419634490158c0fb4d034c7a33b726580e",
+          "excerpt": "Europe votes to develop independent astronaut programme - Published European ministers have voted to move forward with developing an independent space programme capable of sending astronauts into space.",
+          "sentence_hash": "b7e699f2da521503dc295683726facce643785b45b96d78e3ad9d239753a049f",
           "anchors": [
-            "agent"
+            "ministers",
+            "for",
+            "space"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "The Alphabet-owned company on Monday announced a redesigned Gemini agent that can make phone calls, shop online, monitor prices, sign into websites and proactively surface information from a user's emails, calendar, and other connected apps.",
+          "text": "On Tuesday, ministers said the aim is to give ESA \"autonomy\" - Europe currently depends on Nasa and Elon Musk's SpaceX for access to space, and has recently seen a number of its joint projects cancelled by its US counterparts.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-15T07:37:56.831902+08:00",
-          "content_sha256": "cf23c761028e50aa5b1429996a6ac688c4245d20e866ced9e3686b05abb0e3f5",
-          "excerpt": "The Alphabet-owned company on Monday announced a redesigned Gemini agent that can make phone calls, shop online, monitor prices, sign into websites and proactively surface information from a user's emails, calendar, and other connected apps.",
-          "sentence_hash": "e9b7e2f99ec59167e4cc56c5bd631f3ccf47a75e3d84b9d1b499a9576db5ddb0",
+          "captured_at": "2026-12-16T07:39:52.406199+08:00",
+          "content_sha256": "f0ee91a81e20cf760dee58fe59b1c2419634490158c0fb4d034c7a33b726580e",
+          "excerpt": "On Tuesday, ministers said the aim is to give ESA \"autonomy\" - Europe currently depends on Nasa and Elon Musk's SpaceX for access to space, and has recently seen a number of its joint projects cancelled by its US counterparts.",
+          "sentence_hash": "ff8e8d5d0f6d80b223237eb40f041f586c66976581388812b73b7fd48498af11",
           "anchors": [
-            "agent",
-            "other",
-            "ai"
+            "us",
+            "ministers",
+            "for",
+            "space"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "The new agent is rolling out for free in the U.S., Canada, Australia and South Korea, with plans to expand to more countries early next year.",
+          "text": "ESA's Director General, Dr Josef Aschbacher, described the decision as a pivotal moment in human space exploration.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-15T07:37:56.831917+08:00",
-          "content_sha256": "cf23c761028e50aa5b1429996a6ac688c4245d20e866ced9e3686b05abb0e3f5",
-          "excerpt": "The new agent is rolling out for free in the U.S., Canada, Australia and South Korea, with plans to expand to more countries early next year.",
-          "sentence_hash": "51c5822cb7355d13e100c78f6e3ce745dac29f34ef6e59434cedd2caf0e080d8",
+          "captured_at": "2026-12-16T07:39:52.406219+08:00",
+          "content_sha256": "f0ee91a81e20cf760dee58fe59b1c2419634490158c0fb4d034c7a33b726580e",
+          "excerpt": "ESA's Director General, Dr Josef Aschbacher, described the decision as a pivotal moment in human space exploration.",
+          "sentence_hash": "6133ace6a4407f1eaf475caaf6a1d880962bd3def80e714a773dee9a595c5975",
           "anchors": [
-            "agent"
+            "space",
+            "human"
           ]
         },
         {
           "fact_id": "f4",
-          "text": "Google is also bringing new agent capabilities to its conversational voice product, Gemini Live, across more than 70 languages.",
+          "text": "\"Today, Europe has made a historic decision.\" He said that the organisation would now focus on developing plans for its crew transportation vehicles and robotics.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-15T07:37:56.831930+08:00",
-          "content_sha256": "cf23c761028e50aa5b1429996a6ac688c4245d20e866ced9e3686b05abb0e3f5",
-          "excerpt": "Google is also bringing new agent capabilities to its conversational voice product, Gemini Live, across more than 70 languages.",
-          "sentence_hash": "5a8d9ad6294e0a2b909f94ee8352112fd01b133aa10c155014aea2f9d6f470fb",
+          "captured_at": "2026-12-16T07:39:52.406239+08:00",
+          "content_sha256": "f0ee91a81e20cf760dee58fe59b1c2419634490158c0fb4d034c7a33b726580e",
+          "excerpt": "\"Today, Europe has made a historic decision.\" He said that the organisation would now focus on developing plans for its crew transportation vehicles and robotics.",
+          "sentence_hash": "350eec1ed2094221060fff626425d5c889dd99785dbf2ab827fbc9f14890f743",
           "anchors": [
-            "agent"
+            "us",
+            "for"
           ]
         },
         {
           "fact_id": "f5",
-          "text": "The launch comes as the AI industry's biggest players compete to move beyond chatbots that answer questions to agents that can independently carry out tasks, potentially giving them greater influence over how consumers spend their time and money online.",
+          "text": "\"Our enhanced capabilities for low Earth orbit (LEO), the Moon and Mars will give us greater freedom to act and help us build stronger international partnerships.\" Dr Simeon Barber, senior research fellow from the Open University, agreed the vote set a new direction for space tra",
           "source_id": "source:primary",
-          "captured_at": "2026-12-15T07:37:56.831949+08:00",
-          "content_sha256": "cf23c761028e50aa5b1429996a6ac688c4245d20e866ced9e3686b05abb0e3f5",
-          "excerpt": "The launch comes as the AI industry's biggest players compete to move beyond chatbots that answer questions to agents that can independently carry out tasks, potentially giving them greater influence over how consumers spend their time and money online.",
-          "sentence_hash": "035c2484a962988e1670bbed91053cca054305e310662b0256faec6f0303789d",
+          "captured_at": "2026-12-16T07:39:52.406265+08:00",
+          "content_sha256": "f0ee91a81e20cf760dee58fe59b1c2419634490158c0fb4d034c7a33b726580e",
+          "excerpt": "\"Our enhanced capabilities for low Earth orbit (LEO), the Moon and Mars will give us greater freedom to act and help us build stronger international partnerships.\" Dr Simeon Barber, senior research fellow from the Open University, agreed the vote set a new direction for space tra",
+          "sentence_hash": "c159218334f3a73cffe57bff882b2e3c0b789c59aab14d7a12254fef9bb20c45",
           "anchors": [
-            "tasks",
-            "agent",
-            "chat"
+            "us",
+            "for",
+            "space"
           ]
         },
         {
           "fact_id": "f6",
-          "text": "Meta and OpenAI have both pushed further into agents this fall.",
+          "text": "Human space travel will become geopolitically more important in the future if Nasa succeeds in its plan to land astronauts on the Moon and build a permanent presence there.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-15T07:37:56.831958+08:00",
-          "content_sha256": "cf23c761028e50aa5b1429996a6ac688c4245d20e866ced9e3686b05abb0e3f5",
-          "excerpt": "Meta and OpenAI have both pushed further into agents this fall.",
-          "sentence_hash": "1c241168c392ede4198237a2ae0b8e82949d85e9b02a5073226480396c95c4f2",
+          "captured_at": "2026-12-16T07:39:52.406289+08:00",
+          "content_sha256": "f0ee91a81e20cf760dee58fe59b1c2419634490158c0fb4d034c7a33b726580e",
+          "excerpt": "Human space travel will become geopolitically more important in the future if Nasa succeeds in its plan to land astronauts on the Moon and build a permanent presence there.",
+          "sentence_hash": "e0db1282b083b49c980dfe5b57cffca7df27bb4ad8a30b9ae1f34dd4092c5dc6",
           "anchors": [
-            "agent"
+            "space"
           ]
         }
       ],
       "entities": [
-        "meta",
-        "hydrogen",
-        "woodward",
-        "the alphabet",
-        "tasks",
-        "shopping",
-        "ai",
-        "agent",
-        "in november",
-        "monday",
-        "users",
-        "gemini",
-        "google",
-        "for google",
-        "open",
-        "other",
-        "gemini live",
-        "spark",
-        "chat",
-        "josh woodward",
-        "australia",
-        "south korea",
-        "canada",
-        "september",
-        "muse",
-        "ceo",
-        "neon",
-        "october",
-        "mark zuckerberg"
+        "authorisation",
+        "space",
+        "moon",
+        "human",
+        "mars",
+        "today",
+        "nasa",
+        "elon musk",
+        "barber",
+        "dr simeon barber",
+        "open university",
+        "for",
+        "uk",
+        "aschbacher",
+        "published\neuropean",
+        "european space agency",
+        "ministers",
+        "our",
+        "dr josef aschbacher",
+        "european",
+        "earth",
+        "independence",
+        "europe",
+        "on tuesday",
+        "us",
+        "esa",
+        "director general",
+        "leo",
+        "tuesday",
+        "these"
       ],
-      "numbers": [
-        "10 million"
-      ],
+      "numbers": [],
       "dates": [],
       "unknowns": [
         "缺少明确时间"
@@ -251,361 +377,186 @@
       },
       "evidence_complete": true,
       "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-15-AM.json",
-      "source_artifact_date": "2026-12-15",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-16-AM.json",
+      "source_artifact_date": "2026-12-16",
       "freshness_label": "today"
     },
     {
-      "article_id": "a1_5103a3df5a018d5c94b5075a",
-      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
-      "url": "https://arxiv.org/abs/2612.17398",
-      "publisher": "arXiv cs.AI",
-      "summary": "arXiv:2612.17398v1 Announce Type: new \nAbstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture. We present a semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem. After two exploratory cases developed the protocol, we froze it and applied it prospectively to three further pilots and a fixed-seed, heuristi",
-      "category": "科技",
-      "published_at": "2026-12-14T05:00:00+00:00",
+      "article_id": "a1_7ef7e1c21f663b2d13202b64",
+      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC World",
+      "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+      "category": "国际",
+      "published_at": "2026-12-15T18:22:58+00:00",
       "why_relevant": "",
       "relevance_score": 0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "Computer Science > Artificial Intelligence [Submitted on 17 Sep 2026] Title:Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem View PDF HTML (experimental) Abstract:Large-scale autonomous formalisation rai",
+          "text": "Trump agrees to answer questions under oath in BBC defamation lawsuit - Published US President Donald Trump has agreed to answer questions under oath on 19 January in his $10bn (Â£7.8bn) defamation lawsuit against the BBC, his lawyer has said.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-15T07:37:56.833003+08:00",
-          "content_sha256": "2adc51ba8d26e89c7916937e14738ee64ca854e7a304296de20ca576acae749e",
-          "excerpt": "Computer Science > Artificial Intelligence [Submitted on 17 Sep 2026] Title:Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem View PDF HTML (experimental) Abstract:Large-scale autonomous formalisation rai",
-          "sentence_hash": "c661534d75895bf9475eabb9262f9459a712562241478075073be2a36bc259c1",
+          "captured_at": "2026-12-16T07:39:52.407626+08:00",
+          "content_sha256": "096f68b109cddf4175af571304e41d3fa5b7723b2b7f2226e4ba0eeb2aae806c",
+          "excerpt": "Trump agrees to answer questions under oath in BBC defamation lawsuit - Published US President Donald Trump has agreed to answer questions under oath on 19 January in his $10bn (Â£7.8bn) defamation lawsuit against the BBC, his lawyer has said.",
+          "sentence_hash": "e6e327424cd9a63ba966219339df5fef4ab82ad0c9b999ef47e649ab03d3e8e5",
           "anchors": [
-            "Sep 20",
-            "autonomous formalisation"
+            "$10"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "We present a semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem.",
+          "text": "The decision was agreed in court on Tuesday after the president was earlier told he must give evidence by 22 January.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-15T07:37:56.833020+08:00",
-          "content_sha256": "2adc51ba8d26e89c7916937e14738ee64ca854e7a304296de20ca576acae749e",
-          "excerpt": "We present a semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem.",
-          "sentence_hash": "8b7babcdb53968ebbb534c9e2a37cfaf53ace319fd54abf7a98ae91087c7f1c4",
+          "captured_at": "2026-12-16T07:39:52.407649+08:00",
+          "content_sha256": "096f68b109cddf4175af571304e41d3fa5b7723b2b7f2226e4ba0eeb2aae806c",
+          "excerpt": "The decision was agreed in court on Tuesday after the president was earlier told he must give evidence by 22 January.",
+          "sentence_hash": "dffde9b6481bf7866b56fc5337d45cf471d2f77634704400eb2f87e600bb0896",
           "anchors": [
-            "audit"
+            "us"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "The audit examines statement, assumption, definitional, bridge, and use fidelity.",
+          "text": "A federal judge in Florida ruled last month that the defamation case could proceed after the BBC sought to dismiss it.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-15T07:37:56.833049+08:00",
-          "content_sha256": "2adc51ba8d26e89c7916937e14738ee64ca854e7a304296de20ca576acae749e",
-          "excerpt": "The audit examines statement, assumption, definitional, bridge, and use fidelity.",
-          "sentence_hash": "c12fc8e398f9bf46d9a5d2477fb2a0f11cdcf2eb4fb27ccd4c1e130c39348f04",
+          "captured_at": "2026-12-16T07:39:52.407670+08:00",
+          "content_sha256": "096f68b109cddf4175af571304e41d3fa5b7723b2b7f2226e4ba0eeb2aae806c",
+          "excerpt": "A federal judge in Florida ruled last month that the defamation case could proceed after the BBC sought to dismiss it.",
+          "sentence_hash": "b4231af8310a09fc7b6e34b201d319bc2a7eb3fa4de3628e95ae9c9931061e93",
           "anchors": [
-            "audit"
+            "last"
           ]
         },
         {
           "fact_id": "f4",
-          "text": "At the severity-2 threshold, primary-Claude agreement was 9/10, primary-Gemini 10/10, Claude-Gemini 9/10, and all three agreed in 9/10 cases.",
+          "text": "That time shall be split evenly over two days, 19-20 January, but can be modified, the order said.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-15T07:37:56.833082+08:00",
-          "content_sha256": "2adc51ba8d26e89c7916937e14738ee64ca854e7a304296de20ca576acae749e",
-          "excerpt": "At the severity-2 threshold, primary-Claude agreement was 9/10, primary-Gemini 10/10, Claude-Gemini 9/10, and all three agreed in 9/10 cases.",
-          "sentence_hash": "1c3b293b8576406cbe398356193f84e87600dcc3f66b42fea58ac87548485114",
+          "captured_at": "2026-12-16T07:39:52.407690+08:00",
+          "content_sha256": "096f68b109cddf4175af571304e41d3fa5b7723b2b7f2226e4ba0eeb2aae806c",
+          "excerpt": "That time shall be split evenly over two days, 19-20 January, but can be modified, the order said.",
+          "sentence_hash": "c8c93e3d7eab5a8f6cbe4541335507ae258bb783da3864bce85d08958eff2416",
           "anchors": [
-            "all"
+            "but"
           ]
         },
         {
           "fact_id": "f5",
-          "text": "Audit 12 was the sole threshold disagreement: the primary audit and Gemini rated an unused absolute-irreducibility premise A/1, whereas Claude rated it A/2.",
+          "text": "The location of the deposition was agreed at the hearing, according to the court order, but it was not disclosed.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-15T07:37:56.833098+08:00",
-          "content_sha256": "2adc51ba8d26e89c7916937e14738ee64ca854e7a304296de20ca576acae749e",
-          "excerpt": "Audit 12 was the sole threshold disagreement: the primary audit and Gemini rated an unused absolute-irreducibility premise A/1, whereas Claude rated it A/2.",
-          "sentence_hash": "a9d7abdb6f76a241d30a37abdda170b01bdc133e5a000ed4f2729159d7a00d3b",
+          "captured_at": "2026-12-16T07:39:52.407705+08:00",
+          "content_sha256": "096f68b109cddf4175af571304e41d3fa5b7723b2b7f2226e4ba0eeb2aae806c",
+          "excerpt": "The location of the deposition was agreed at the hearing, according to the court order, but it was not disclosed.",
+          "sentence_hash": "dada5bf6c1b2182acd906f0452e18a5403a7175240109626f513faf0db7684fb",
           "anchors": [
-            "audit"
+            "but"
           ]
         },
         {
           "fact_id": "f6",
-          "text": "Gemini's treatment of historical severity-1 representation/provenance cases supports separating auxiliary legibility and provenance observations from semantic severity.",
+          "text": "The other logistics must be decided by 5 January.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-15T07:37:56.833123+08:00",
-          "content_sha256": "2adc51ba8d26e89c7916937e14738ee64ca854e7a304296de20ca576acae749e",
-          "excerpt": "Gemini's treatment of historical severity-1 representation/provenance cases supports separating auxiliary legibility and provenance observations from semantic severity.",
-          "sentence_hash": "cabc7a9eeacb631328de9c9e3609e89fe9f320e37826e0783a0dab2b8fd58f3a",
+          "captured_at": "2026-12-16T07:39:52.407769+08:00",
+          "content_sha256": "096f68b109cddf4175af571304e41d3fa5b7723b2b7f2226e4ba0eeb2aae806c",
+          "excerpt": "The other logistics must be decided by 5 January.",
+          "sentence_hash": "55eebe913bfa650e2fae047fa6639d870b61486670f6fd85f7a045d68d9d6f1e",
           "anchors": [
-            "sep"
+            "us"
           ]
         }
       ],
       "entities": [
-        "pub",
-        "code",
-        "connected papers",
-        "explorer",
-        "media associated",
-        "hub",
-        "additional features\nreferences",
-        "large",
-        "last theorem",
-        "google gemini",
-        "artificial intelligence",
-        "article",
-        "lean",
-        "sep",
-        "computer science",
-        "autonomous formalisation",
-        "catalyze",
-        "fermat",
-        "litmaps",
-        "abstract",
-        "lean mechanisation",
-        "last theorem\nview",
-        "papers",
-        "all",
-        "audit",
-        "code finder",
-        "html",
-        "citations\n    \n    loading",
-        "dags",
-        "submitted",
-        "bibliographic",
-        "smart citations",
-        "data",
-        "gotit",
-        "pdf",
-        "among",
-        "anthropic",
-        "evidence",
-        "gemini",
-        "claude",
-        "auditing semantic fidelity",
-        "xiv",
-        "after",
-        "citation tools\n            bibliographic explorer",
-        "title"
+        "georgia",
+        "tv",
+        "december",
+        "panorama",
+        "unfair trade practices act",
+        "published",
+        "deceptive",
+        "judge jeffrey",
+        "october",
+        "kuntz",
+        "last",
+        "florida",
+        "trump",
+        "depositions",
+        "white house",
+        "president donald trump",
+        "capitol",
+        "january",
+        "us",
+        "but",
+        "november",
+        "related",
+        "bbc",
+        "tuesday"
       ],
-      "numbers": [],
+      "numbers": [
+        "$10"
+      ],
       "dates": [
-        "Sep 20"
+        "January 20"
       ],
       "unknowns": [],
       "coverage": {
         "has_fulltext": true,
         "has_multiple_sources": false,
         "fact_count": 6,
-        "anchor_count": 46,
+        "anchor_count": 26,
         "independent_fact_bodies": 1
       },
       "evidence_complete": true,
       "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-15-AM.json",
-      "source_artifact_date": "2026-12-15",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-16-AM.json",
+      "source_artifact_date": "2026-12-16",
       "freshness_label": "today"
     },
     {
-      "article_id": "a1_bb6e98ac5560a7f5a5c38083",
-      "title": "Saudi-led coalition ‘thwarts Houthi drone attack on Riyadh tower’",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3378066/saudi-led-coalition-thwarts-houthi-drone-attack-riyadh-tower",
-      "publisher": "SCMP",
-      "summary": "The Saudi-led coalition said on Monday its forces had thwarted a Houthi drone attack targeting an unspecified civilian landmark in the capital Riyadh, minutes after an Agence France-Presse journalist heard a loud explosion and saw smoke near a prominent tower.\nThe incident comes in the wake of several high-profile attacks by Houthi militants on landmark skyscrapers across the Saudi capital.\nThe Houthis did not announce in advance plans to target the building, as they did with their strike on Al.",
+      "article_id": "a1_11831a7d7e3eadb75ea10445",
+      "title": "G20 summit opens with leaders split on AI governance, trade and Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkV6QVI0N1hVaVhGeGE3dlFtTjF1TVZUZjNobDNSWGsxVm5DeUNyWC0wMGJhOXhHZ3ZzcFI0TEZYTXVFY0k1QmFrYUoxWTd0dFRiczM1ekVjQld4eUFfNUs3YTZZUE5Db0pFUmdQRzh2SHBmMjdHZ2Vaa3FrSEg1S2paZExkbnBoR3FOZnBfbm1nMGFGbFBBbFNrQjdFNkw0bUE?oc=5",
+      "publisher": "AP",
+      "summary": "G20 summit opens with leaders split on AI governance, trade and Ukraine&nbsp;&nbsp;AP News",
       "category": "国际",
-      "published_at": "2026-12-14T20:30:25+00:00",
+      "published_at": "2026-12-15T07:59:00+00:00",
       "why_relevant": "",
       "relevance_score": 0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "Advertisement Saudi-led coalition ‘thwarts Houthi drone attack on Riyadh tower’ The incident comes after several high-profile attacks by militants on landmark skyscrapers across the Saudi capital 2-MIN READ2-MIN Listen The Saudi-led coalition said on Monday its forces had thwarte",
+          "text": "G20 summit opens with leaders split on AI governance, trade and Ukraine&nbsp;&nbsp;AP News",
           "source_id": "source:primary",
-          "captured_at": "2026-12-15T07:37:56.833538+08:00",
-          "content_sha256": "598c24445c68a27416ec344dcd2aeb59a6a5e04afc9a2abdd539a534a6c43d62",
-          "excerpt": "Advertisement Saudi-led coalition ‘thwarts Houthi drone attack on Riyadh tower’ The incident comes after several high-profile attacks by militants on landmark skyscrapers across the Saudi capital 2-MIN READ2-MIN Listen The Saudi-led coalition said on Monday its forces had thwarte",
-          "sentence_hash": "9c6ef60364954ad421174c00008bfd98b10ac8b1aff911dc2d247f42aa144207",
+          "captured_at": "2026-12-16T07:39:52.407951+08:00",
+          "content_sha256": "91a0c81b58c910141db45dec748ccaedf80b4df7f07c7304b12378bf0429f492",
+          "excerpt": "G20 summit opens with leaders split on AI governance, trade and Ukraine&nbsp;&nbsp;AP News",
+          "sentence_hash": "92971c05952b1c7af47ece2582e0217718f6c3030b50e76e15d1495637f2751d",
           "anchors": [
-            "min"
+            "ai"
           ]
         }
       ],
       "entities": [
-        "the houthis",
-        "riyadh",
-        "houthi",
-        "saudi",
-        "advertisement\nsaudi",
-        "monday",
-        "presse",
-        "agence france",
-        "min",
-        "al faisaliah tower",
-        "listen\nthe saudi"
+        "ap",
+        "ai",
+        "ukraine"
       ],
       "numbers": [],
       "dates": [],
       "unknowns": [
+        "正文未抓到",
         "缺少明确时间"
       ],
       "coverage": {
-        "has_fulltext": true,
+        "has_fulltext": false,
         "has_multiple_sources": false,
         "fact_count": 1,
-        "anchor_count": 11,
-        "independent_fact_bodies": 1
+        "anchor_count": 3,
+        "independent_fact_bodies": 0
       },
       "evidence_complete": true,
       "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-15-AM.json",
-      "source_artifact_date": "2026-12-15",
-      "freshness_label": "today"
-    },
-    {
-      "article_id": "a1_864fa01790cc0bfad03d9db1",
-      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC World",
-      "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
-      "category": "国际",
-      "published_at": "2026-12-14T15:03:43+00:00",
-      "why_relevant": "",
-      "relevance_score": 0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "China earthquake kills 61 as rescuers search for survivors in freezing weather - Published At least 61 people have died and more than 100 others injured after a magnitude 5.8 earthquake struck the mountainous province of Gansu in China's north-west, state media report.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-15T07:37:56.834525+08:00",
-          "content_sha256": "4d978783f2ae86cd38ee381d2f83b1d04c7b70f9adde618486e8a989635f9af2",
-          "excerpt": "China earthquake kills 61 as rescuers search for survivors in freezing weather - Published At least 61 people have died and more than 100 others injured after a magnitude 5.8 earthquake struck the mountainous province of Gansu in China's north-west, state media report.",
-          "sentence_hash": "8acc46fdaa15348ede1fa7b405b32929b6796f4dbf678e457cc7b8f801136260",
-          "anchors": [
-            "rescuers",
-            "61 people",
-            "more",
-            "us"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "Thousands of buildings and homes in the rural region have been damaged and a number have collapsed, leaving dozens of people trapped, authorities say.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-15T07:37:56.834547+08:00",
-          "content_sha256": "4d978783f2ae86cd38ee381d2f83b1d04c7b70f9adde618486e8a989635f9af2",
-          "excerpt": "Thousands of buildings and homes in the rural region have been damaged and a number have collapsed, leaving dozens of people trapped, authorities say.",
-          "sentence_hash": "4fe1ac3f6df2407117452658d0987ae4fd8c49469af05f48e1977873a3e83b12",
-          "anchors": [
-            "us"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "Among the casualties, 59 were in Gansu province, while two died in the nearby autonomous region of Ningxia.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-15T07:37:56.834566+08:00",
-          "content_sha256": "4d978783f2ae86cd38ee381d2f83b1d04c7b70f9adde618486e8a989635f9af2",
-          "excerpt": "Among the casualties, 59 were in Gansu province, while two died in the nearby autonomous region of Ningxia.",
-          "sentence_hash": "a63d6012c7604411bd63656d90597a77d5652904abf61bddd5bf8df11177351d",
-          "anchors": [
-            "us"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "As many as 44 people are believed to be trapped, CCTV reports.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-15T07:37:56.834583+08:00",
-          "content_sha256": "4d978783f2ae86cd38ee381d2f83b1d04c7b70f9adde618486e8a989635f9af2",
-          "excerpt": "As many as 44 people are believed to be trapped, CCTV reports.",
-          "sentence_hash": "9441ff0e8574d43bf28695f17058d3572e30a081168db88bc256b270784d5b24",
-          "anchors": [
-            "44 people"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "More than 6,300 houses had been damaged or destroyed by the quake, news agency Xinhua reports.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-15T07:37:56.834594+08:00",
-          "content_sha256": "4d978783f2ae86cd38ee381d2f83b1d04c7b70f9adde618486e8a989635f9af2",
-          "excerpt": "More than 6,300 houses had been damaged or destroyed by the quake, news agency Xinhua reports.",
-          "sentence_hash": "749fd1c246133735118ba56cd284b06e2a4c0f88ae27b72b2baaff7fe82d4ae3",
-          "anchors": [
-            "us"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "\"Aside from the prefabricated steel shed outside in the yard, our entire house collapsed,\" Guo, who lives in Liujiacha village in Huining, told news agency AFP.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-15T07:37:56.834609+08:00",
-          "content_sha256": "4d978783f2ae86cd38ee381d2f83b1d04c7b70f9adde618486e8a989635f9af2",
-          "excerpt": "\"Aside from the prefabricated steel shed outside in the yard, our entire house collapsed,\" Guo, who lives in Liujiacha village in Huining, told news agency AFP.",
-          "sentence_hash": "e0557515a5ec5c0929eda3d842a7d4715e683cade5dad8ac2bffdaa2feef9534",
-          "anchors": [
-            "us"
-          ]
-        }
-      ],
-      "entities": [
-        "saturday",
-        "chinese president xi jinping",
-        "starting",
-        "temperatures",
-        "monday",
-        "leaders",
-        "qinglong",
-        "huining",
-        "liujiacha",
-        "zhang",
-        "rescuers",
-        "baiyin",
-        "gansu",
-        "guo",
-        "summit",
-        "thousands",
-        "nicknamed",
-        "china",
-        "copper city",
-        "among",
-        "gmt",
-        "more",
-        "today",
-        "december",
-        "hundreds",
-        "sunday",
-        "disaster",
-        "chinese",
-        "afp",
-        "us",
-        "aside",
-        "xinhua",
-        "cctv",
-        "ningxia",
-        "published\nat"
-      ],
-      "numbers": [
-        "20 million",
-        "1.5 million",
-        "61 people",
-        "$3",
-        "44 people"
-      ],
-      "dates": [],
-      "unknowns": [
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": false,
-        "fact_count": 6,
-        "anchor_count": 40,
-        "independent_fact_bodies": 1
-      },
-      "evidence_complete": true,
-      "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-15-AM.json",
-      "source_artifact_date": "2026-12-15",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-16-AM.json",
+      "source_artifact_date": "2026-12-16",
       "freshness_label": "today"
     }
   ]

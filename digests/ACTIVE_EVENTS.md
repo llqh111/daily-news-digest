@@ -1,6 +1,80 @@
 # 活跃事件总览
 
-> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-16 07:40。
+> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-17 07:34。
+
+## RTX 5090 Narrowly Escapes Irreparable Damage As Power Cable Melts On The PSU Side, Permanently Welding Dual 8-Pin Connectors Into A Corsair AX1600i
+- 状态：更新中；首见 2026-12-17；最近更新 2026-12-17
+- 最新事实：The user explains that his system began experiencing game crashes before deteriorating to black screens prior to booting into the desktop.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261217_36dc490c1550`
+
+## US police chase uncovers US$200 million worth of stolen Nvidia chips
+- 状态：更新中；首见 2026-12-17；最近更新 2026-12-17
+- 最新事实：Advertisement US police chase uncovers US$200 million worth of stolen Nvidia chips Two men have been arrested after two trucks carrying cargo from the tech giant were recovered 2-MIN READ2-MIN Listen Authorities near Los Angeles recovered an estimated US$200 million in stolen Nvi
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261217_6a542bdcc882`
+
+## Google to pay US$1 billion, let schools opt out of AI mode in US settlement
+- 状态：更新中；首见 2026-12-17；最近更新 2026-12-17
+- 最新事实：Advertisement Google to pay US$1 billion, let schools opt out of AI mode in US settlement The company came under fire for giving schools no way to turn off the AI chatbot interface embedded in its search engine 3-MIN READ3-MIN 1 Listen Alphabet’s Google has agreed to pay US$1 bil
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261217_5ef884e4a76f`
+
+## US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap
+- 状态：更新中；首见 2026-12-17；最近更新 2026-12-17
+- 最新事实：US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap - Published Hundreds more prisoners-of-war have been exchanged by Russia and Ukraine on the second day of a swap carried out in Belarus in the presence of US special envoys Steve Witkoff and Jared Kushner.
+- 事件 ID：`evt_20261217_1d084c05d027`
+
+## shanraisshan/claude-code-best-practice
+- 状态：更新中；首见 2026-12-17；最近更新 2026-12-17
+- 最新事实：claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect = Agents · = Commands · = Skills Boris Cherny on X (tweet 1 · tweet 2 · tweet 3) Tip Visit the How to Use section to take full advantage of this repo.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261217_5be5d75b7668`
+
+## Google Unveils Gemini Titanium, Its Most Powerful Cybersecurity AI Model Yet, Beating Claude Mythos And GPT Astra In Key Security Benchmarks
+- 状态：更新中；首见 2026-12-17；最近更新 2026-12-17
+- 最新事实：The model reportedly outperforms some of the most capable AI models from OpenAI and Anthropic in several security benchmarks, although ordinary users won't be getting their hands on it anytime soon.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261217_82985584cdb8`
+
+## Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?
+- 状态：更新中；首见 2026-12-17；最近更新 2026-12-17
+- 最新事实：In brief - Tsinghua University researcher Kaiyi Zhang used OpenAI's latest AI model to develop a theoretical attack against elliptic curve cryptography.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261217_53e514714469`
+
+## Israeli strike kills four UN peacekeepers in Syria: What we know
+- 状态：更新中；首见 2026-12-17；最近更新 2026-12-17
+- 最新事实：Israeli strike kills four UN peacekeepers in Syria: What we know The deadly strike comes ahead of a UN Security Council vote on UNDOF’s mandate and poses a test for Israel’s government.
+- 事件 ID：`evt_20261217_6a57f07152f5`
+
+## India-US trade deal: What's at stake for the Indian economy?
+- 状态：更新中；首见 2026-12-17；最近更新 2026-12-17
+- 最新事实：December 16, 2026 After months of negotiations and uncertainty, India and the US finalized an interim trade agreement on Monday as US President Donald Trump and Indian Prime Minister Narendra Modi met on the sidelines of the G20 summit in Miami.
+- 事件 ID：`evt_20261217_e6913422625e`
+
+## Law requiring release of Epstein files takes effect at midnight without Trump action
+- 状态：更新中；首见 2026-12-17；最近更新 2026-12-17
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261217_10fc8ea7cb53`
+
+## openai/plugins
+- 状态：更新中；首见 2026-12-17；最近更新 2026-12-17
+- 最新事实：Each plugin lives under plugins/<name>/ with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp.json, plugin-level agents/, commands/, hooks.json, assets/, and other supporting files.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261217_8aa11af816aa`
+
+## Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market
+- 状态：更新中；首见 2026-12-17；最近更新 2026-12-17
+- 最新事实：In brief - Bitcoin briefly dipped below $43,000 on Wednesday, losing more than 4% on the day as selling pressure intensified.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261217_211976976289`
+
+## FirstFT: Alleged conman positioned himself as broker between US and Iran
+- 状态：更新中；首见 2026-12-17；最近更新 2026-12-17
+- 最新事实：Also in today’s newsletter: Nvidia nears $17bn chip sale to Anthropic and US rebuffs Ukraine in fractious G20 summit
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261217_e5c9bd63ec49`
 
 ## 俄乌在 Belarus 开始大型换俘
 - 状态：更新中；首见 2026-12-16；最近更新 2026-12-16
@@ -1928,70 +2002,4 @@
 - 最新事实：Houthi rebel advance in Yemen may further destabilise global economy - Published The Iran-backed Houthi rebels who seized much of Yemen in 2014 have now forced the army of the internationally recognised government to withdraw from the Red Sea coast in order to defend their interi
 - 仍待观察：缺少明确时间
 - 事件 ID：`evt_20261117_f43956a3ce57`
-
-## Suspected China spy linked to Nvidia's ex-boss left in 2025, Megaspeed says
-- 状态：更新中；首见 2026-11-16；最近更新 2026-11-16
-- 最新事实：Suspected China spy linked to Nvidia's ex-boss left in 2025, Megaspeed says - Published Alice Huang, a suspected China spy who has been linked to Nvidia's former boss Jensen Huang, left her executive role at Megaspeed in August last year, the company says.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261116_b3d26554d210`
-
-## Vulcan rocket fails, destroying 40 Amazon Leo satellites
-- 状态：更新中；首见 2026-11-16；最近更新 2026-11-16
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261116_6f309b4fd19d`
-
-## Jensen Huang discusses comeback as Nvidia CEO with allies
-- 状态：更新中；首见 2026-11-16；最近更新 2026-11-16
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261116_f18c8694c61c`
-
-## Estonia to close all border crossings with Russia after attack on drone maker
-- 状态：更新中；首见 2026-11-16；最近更新 2026-11-16
-- 最新事实：Estonia will close all its border crossings with Russia from 1 December after a suspected sabotage attack on a drone maker in the Baltic state over the weekend, which authorities said was ordered by Russia’s GRU military intelligence service.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261116_0baf1113324f`
-
-## US Treasury chief calls for outsider to lead embattled tech firm Nvidia
-- 状态：更新中；首见 2026-11-16；最近更新 2026-11-16
-- 最新事实：US Treasury chief calls for outsider to lead embattled tech firm Nvidia Scott Bessent gives Nvidia’s board 10 days to show the company’s compliance with US export controls.
-- 事件 ID：`evt_20261116_d4d4af17065e`
-
-## JuliusBrussee/caveman
-- 状态：更新中；首见 2026-11-16；最近更新 2026-11-16
-- 最新事实：Same model, same work, smaller bill.
-- 事件 ID：`evt_20261116_48c41de3e2fe`
-
-## ag-ui-protocol/ag-ui
-- 状态：更新中；首见 2026-11-16；最近更新 2026-11-16
-- 最新事实：AG-UI is an open, lightweight, event-based protocol that standardizes how AI agents connect to user-facing applications.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261116_e265597209c7`
-
-## Stock futures tick higher as traders brace for Nvidia earnings, Anthropic IPO this week: Live updates
-- 状态：更新中；首见 2026-11-16；最近更新 2026-11-16
-- 最新事实：Stock futures ticked higher on Sunday night following a volatile week on Wall Street, as traders await a highly anticipated earnings report from Nvidia and a potentially record-setting public market debut.
-- 事件 ID：`evt_20261116_722faa99d7a1`
-
-## Anthropic’s IPO lands as the embattled AI trade looks for a much-needed bright spot
-- 状态：更新中；首见 2026-11-16；最近更新 2026-11-16
-- 最新事实：Between rising interest rates, a nationwide AI backlash, a major political shift in Washington, D.C., and the sudden ouster of Nvidia CEO Jensen Huang, the tech industry is under mounting strain.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261116_0c1d2ea60239`
-
-## Anthony Albanese welcomes Trump-Xi-Putin summit – even as European leaders express reservations
-- 状态：更新中；首见 2026-11-16；最近更新 2026-11-16
-- 最新事实：Australia has endorsed this week’s historic summit between Donald Trump, Xi Jinping and Vladimir Putin in China, even as European leaders warn that the US president must not make major concessions over the war in Ukraine.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261116_0c12652ba6ff`
-
-## Australia, Canada, Italy and the UK urge Israel to allow aid into Gaza
-- 状态：更新中；首见 2026-11-16；最近更新 2026-11-16
-- 最新事实：Australia, Canada, Italy and the UK urge Israel to allow aid into Gaza The countries accuse Israel of preventing tents and other vital supplies from entering Gaza, despite the humanitarian crisis.
-- 事件 ID：`evt_20261116_df4340c03f33`
-
-## 5 steps China, US and Russia could take at Apec to defuse nuclear risk
-- 状态：更新中；首见 2026-11-16；最近更新 2026-11-16
-- 最新事实：Is a trilateral summit between China, Russia and the United States possible during the Asia-Pacific Economic Cooperation forum in Shenzhen?
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261116_03fbea0ce394`
 
