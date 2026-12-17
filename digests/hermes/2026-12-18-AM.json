@@ -1,0 +1,1659 @@
+{
+  "schema_version": 1,
+  "source": "daily-news-digest",
+  "run_key": "2026-12-18-AM",
+  "date": "2026-12-18",
+  "session": "AM",
+  "delivered_at": "2026-12-18T07:34:29.049434+08:00",
+  "delivery_successful": true,
+  "exported_at": "2026-12-17T23:34:29.051502+00:00",
+  "quality": {
+    "schema_version": 2,
+    "total_items": 13,
+    "items_with_unsupported_numbers": 0,
+    "unsupported_ratio": 0.0,
+    "items_without_fulltext": 1,
+    "items_with_headline_only_numbers": 0,
+    "rewrite": {
+      "triggered": false,
+      "status": "not_needed",
+      "mode": "evidence_items",
+      "judge_status": "complete",
+      "judge_score": 6.0,
+      "judge_model": "deepseek-flash",
+      "items": [],
+      "unmapped_judge_issues": [
+        "a1_eed23856（财经速览「Nasdaq soars…」）：完全没有实质内容：核心事实只是复述英文标题，深层逻辑写「本条未生成 AI 分析」，后市写「本条不作影响判断」。这是整份晨报唯一空话条目，违反速览「事实+影响」两句话要求，必须补全实质内容或整条删除。",
+        "全局（头牌 a1_541497c8、a1_0020046b、a1_7a015172、a1_678afa41）：四条头牌正文均约 290–350 字，全部超过 200–260 字上限；其中 a1_0020046b 的「深层逻辑」段落用了约 180 字复述 AP、DW 两个信源的措辞差异，属于信息量低的铺陈，应先压缩。",
+        "全局（所有头牌和速览条目）：每条「📰 来源」都连续重复出现两次（一次带 ⚠️ 标记，一次不带），格式冗余，读者看到两份相同链接。",
+        "a1_678afa41 与 a1_a5fb7ac6：同一个人 Alice Huang 出现两种完全不同的身份设定：在英伟达股价头牌中是「黄仁勋绯闻对象、国会质询是否为中国情报人员」，在国际速览中则是 Megaspeed 前负责人、将被起诉；两处说法冲突，而且头牌把股价单日涨幅归因于 CEO 个人绯闻，所引 MarketWatch 单一来源并不支撑该因果，应删去这段未经证实的关联或补上信源；另外，该头牌的涨跌归因与「Nasdaq 反弹、AI 股回流」以及 SCMP 亚洲 AI 泡沫评论（a1_7dde74b5）属于同一主题，有三处重叠。",
+        "a1_7dde74b5 与 a1_a5fb7ac6 来源处理有误：前者正文夹带编辑过程残留「（另一家匹配报道实为 LG 显示器消息，与本议题无关）」，这是内部核对记录，不应出现在成稿中；后者正文引用 AP、FT 的标题和框架，标注的却是 BBC World 链接——来源与所引内容不符，需核对。另 a1_f0ee4966（爱泼斯坦档案）、a1_5b85031c（加沙警察）没有给读者任何具体影响落点，本土化维度落空。"
+      ]
+    }
+  },
+  "items": [
+    {
+      "article_id": "a1_541497c8aebe914cfb282f8d",
+      "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+      "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+      "publisher": "Decrypt",
+      "summary": "Justin Drake said Binance was moving into “bunker mode” and urged Tornado Cash users to withdraw within days as AI accelerates research into breaking the cryptography that protects crypto wallets.",
+      "category": "财经",
+      "published_at": "2026-12-17T16:26:58+00:00",
+      "why_relevant": "AI加速破解加密，币圈重大风险",
+      "relevance_score": 9.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "In brief - Drake said seven Ethereum Foundation experts found an attack they’re still assessing ahead of a public disclosure.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.860345+08:00",
+          "content_sha256": "5e50cda556304bd8cbb46e2053edb38491781b7934ba5a1d1611d2587aad0d5a",
+          "excerpt": "In brief - Drake said seven Ethereum Foundation experts found an attack they’re still assessing ahead of a public disclosure.",
+          "sentence_hash": "c8c87088a42de2089d9de5c43bee111283356a79ebdaabb95bf367666ccf5bb1",
+          "anchors": [
+            "ai",
+            "they"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "- Ethereum’s proposed Hegotá upgrade would let users change how they sign transactions without changing their wallet addresses.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.860389+08:00",
+          "content_sha256": "5e50cda556304bd8cbb46e2053edb38491781b7934ba5a1d1611d2587aad0d5a",
+          "excerpt": "- Ethereum’s proposed Hegotá upgrade would let users change how they sign transactions without changing their wallet addresses.",
+          "sentence_hash": "ebfcdaa4f8dd9a275818c2019f8222a8bb3452b548dcde9b7db014ee703d5d50",
+          "anchors": [
+            "they"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "He didn’t say whether the team could recover the private key to a Bitcoin or Ethereum wallet, or what it would cost to try.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.860431+08:00",
+          "content_sha256": "5e50cda556304bd8cbb46e2053edb38491781b7934ba5a1d1611d2587aad0d5a",
+          "excerpt": "He didn’t say whether the team could recover the private key to a Bitcoin or Ethereum wallet, or what it would cost to try.",
+          "sentence_hash": "df833e3d9118bd58c9ce20ee06d9c9c3cec47183bf354d0200e03049f94f9e74",
+          "anchors": [
+            "did",
+            "eth"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Drake said the Foundation’s team of “seven world experts” was still assessing the consequences before publishing its findings.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.860454+08:00",
+          "content_sha256": "5e50cda556304bd8cbb46e2053edb38491781b7934ba5a1d1611d2587aad0d5a",
+          "excerpt": "Drake said the Foundation’s team of “seven world experts” was still assessing the consequences before publishing its findings.",
+          "sentence_hash": "966369176b855fe0e54bc8112499bf5e41125ddc1c6e7ad904d68f38fe146bd9",
+          "anchors": [
+            "ai",
+            "for"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Did you know?",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.860465+08:00",
+          "content_sha256": "5e50cda556304bd8cbb46e2053edb38491781b7934ba5a1d1611d2587aad0d5a",
+          "excerpt": "Did you know?",
+          "sentence_hash": "3e9b3541c28b5613892911e0055f50c49000dbb334aa8bdf4bc5e8b37258a833",
+          "anchors": [
+            "you"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "You can now act on the news you read: Go long or short Bitcoin, Ethereum, Solana and more with perpetual futures, all from your Decrypt Money Account.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.860485+08:00",
+          "content_sha256": "5e50cda556304bd8cbb46e2053edb38491781b7934ba5a1d1611d2587aad0d5a",
+          "excerpt": "You can now act on the news you read: Go long or short Bitcoin, Ethereum, Solana and more with perpetual futures, all from your Decrypt Money Account.",
+          "sentence_hash": "cd0e7912848e1074903f5586b7aaf55c7e927f5e531b1c1614ea482bf932f2ab",
+          "anchors": [
+            "you"
+          ]
+        }
+      ],
+      "entities": [
+        "ethereum institutional",
+        "ethereum",
+        "bitcoin",
+        "quantum",
+        "decrypt money account",
+        "chinese",
+        "they",
+        "astra",
+        "tsinghua university",
+        "antonio sanso",
+        "kaiyi zhang",
+        "for",
+        "eth",
+        "bunker",
+        "on wednesday",
+        "ethereum foundation",
+        "foundation",
+        "solana",
+        "anyone",
+        "open",
+        "gpt",
+        "signing",
+        "odds",
+        "binance",
+        "did",
+        "drake",
+        "ai",
+        "ten",
+        "justin drake",
+        "just",
+        "tornado cash",
+        "receiving",
+        "markets",
+        "by zhang",
+        "the foundation",
+        "jupiter",
+        "wednesday",
+        "hegot",
+        "you"
+      ],
+      "numbers": [
+        "$1 billion",
+        "8 million",
+        "1 billion"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 42
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_0020046b762914e419adfc07",
+      "title": "ECB raises interest rates again amid Iran war energy inflation",
+      "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-world-4025-xml-mrss",
+      "publisher": "DW",
+      "summary": "The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between Iran and the US.",
+      "category": "国际",
+      "published_at": "2026-12-17T14:54:00+00:00",
+      "why_relevant": "ECB因伊朗战争通胀再加息",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "ECB raises interest rates again amid Iran war energy inflation December 17, 2026 The European Central Bank (ECB) on Thursday announced another increase in its benchmark interest rates by a quarter of one percent to 2.75%, calling it a response to \"persistent\" inflation in the eur",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.861862+08:00",
+          "content_sha256": "5f28686a2741c7312a6d4e23b4f8a379d5f4d9eaf91cb78503551204c055bd78",
+          "excerpt": "ECB raises interest rates again amid Iran war energy inflation December 17, 2026 The European Central Bank (ECB) on Thursday announced another increase in its benchmark interest rates by a quarter of one percent to 2.75%, calling it a response to \"persistent\" inflation in the eur",
+          "sentence_hash": "581aff478ead7b525b347f8a732826511f4db037fa751ec36d4f180bb6bfc903",
+          "anchors": [
+            "2.75%",
+            "December 17"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The impacts on fuel exports and deliveries through the Strait of Hormuz and from the Gulf region more generally, compounded by the ongoing impact of Russia's full-scale invasion of Ukraine, have put steep upward pressure on energy prices.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.861900+08:00",
+          "content_sha256": "5f28686a2741c7312a6d4e23b4f8a379d5f4d9eaf91cb78503551204c055bd78",
+          "excerpt": "The impacts on fuel exports and deliveries through the Strait of Hormuz and from the Gulf region more generally, compounded by the ongoing impact of Russia's full-scale invasion of Ukraine, have put steep upward pressure on energy prices.",
+          "sentence_hash": "bbcabde50c594089b05347852de2feccd16ccf15f85d5d78a0541461fb068804",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "The deposit facility rose to 2.75%, the main refinancing operations rate reached 2,90% and the marginal lending facility rose to 3.15%.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.861947+08:00",
+          "content_sha256": "5f28686a2741c7312a6d4e23b4f8a379d5f4d9eaf91cb78503551204c055bd78",
+          "excerpt": "The deposit facility rose to 2.75%, the main refinancing operations rate reached 2,90% and the marginal lending facility rose to 3.15%.",
+          "sentence_hash": "ab7b783745ae049b33afa6c5a41f461f5b44d98f559f792890fadd29a5f3fad6",
+          "anchors": [
+            "90%",
+            "2.75%",
+            "3.15%"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "The changes will take effect from December 23.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.861960+08:00",
+          "content_sha256": "5f28686a2741c7312a6d4e23b4f8a379d5f4d9eaf91cb78503551204c055bd78",
+          "excerpt": "The changes will take effect from December 23.",
+          "sentence_hash": "3bc088362f7fafa74375855cfc7698efb521e4f84e6b07584db4714760ef8eee",
+          "anchors": [
+            "December 23"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "The incoming rates will be the highest since February 2025.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.861976+08:00",
+          "content_sha256": "5f28686a2741c7312a6d4e23b4f8a379d5f4d9eaf91cb78503551204c055bd78",
+          "excerpt": "The incoming rates will be the highest since February 2025.",
+          "sentence_hash": "a7719ef14243dd4d7088be4bcec49c91705eea73c3a9da81ba7bc7e70a3222ee",
+          "anchors": [
+            "February 20"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "\"The Governing Council is committed to setting monetary policy to ensure that inflation stablizes at its 2% target in the medium term.\" The ECB revised its projected inflation rates for 2026 and 2027 to 3.1%, but forecast a drop to 2.3% in 2028 and to 2% in 2029.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.862011+08:00",
+          "content_sha256": "5f28686a2741c7312a6d4e23b4f8a379d5f4d9eaf91cb78503551204c055bd78",
+          "excerpt": "\"The Governing Council is committed to setting monetary policy to ensure that inflation stablizes at its 2% target in the medium term.\" The ECB revised its projected inflation rates for 2026 and 2027 to 3.1%, but forecast a drop to 2.3% in 2028 and to 2% in 2029.",
+          "sentence_hash": "c9e23d6a211a2cb48b0a063d9c5bd94786daf38d51b09b9bc3e4dfb1ea322bcb",
+          "anchors": [
+            "2.3%",
+            "2%",
+            "3.1%"
+          ]
+        }
+      ],
+      "entities": [
+        "february",
+        "today",
+        "us",
+        "hormuz",
+        "federal reserve",
+        "the governing council",
+        "september",
+        "march",
+        "the european central bank",
+        "russia",
+        "december",
+        "president christine lagarde",
+        "october",
+        "iran",
+        "the frankfurt",
+        "president donald trump",
+        "israeli",
+        "ecb",
+        "ukraine",
+        "thursday",
+        "economists",
+        "strait",
+        "gulf",
+        "outgoing"
+      ],
+      "numbers": [
+        "1.1%",
+        "3.1%",
+        "1.4%",
+        "2.75%",
+        "3.15%",
+        "2%",
+        "90%",
+        "2.3%"
+      ],
+      "dates": [
+        "February 20",
+        "December 23",
+        "December 17"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 35
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_7a015172f833674e8e8e6424",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "publisher": "The Verge",
+      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release [&#8230;]",
+      "category": "科技",
+      "published_at": "2026-12-17T18:53:08+00:00",
+      "why_relevant": "GPT-6.3被玩成监控工具",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI’s latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.863341+08:00",
+          "content_sha256": "3f11ea0e12ad1f73a5d49c885388f1abd0e1a83e2a3e7dfd6b90baf21e0299de",
+          "excerpt": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI’s latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private.",
+          "sentence_hash": "47bc1a758458f83ca54d1a9f5b8332093916854e4c31ec701888c8ab656b9265",
+          "anchors": [
+            "people",
+            "from",
+            "many"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "People are going viral turning GPT-6.3 Astra into a surveillance machine Can OpenAI’s flagship model be used to recover shredded documents, guess passwords, and read people’s lips?",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.863373+08:00",
+          "content_sha256": "3f11ea0e12ad1f73a5d49c885388f1abd0e1a83e2a3e7dfd6b90baf21e0299de",
+          "excerpt": "People are going viral turning GPT-6.3 Astra into a surveillance machine Can OpenAI’s flagship model be used to recover shredded documents, guess passwords, and read people’s lips?",
+          "sentence_hash": "057b798a3665a1fdd0640186555b366330dde445a5a846de73316aaeb740e592",
+          "anchors": [
+            "people"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Just days after the release of GPT-6.3 Astra, people have claimed to ask the model to decipher viral mid-game arguments between couples at Indiana Pacers and Georgia Tech games, eavesdrop on a conversation between Donald Trump and Jeffrey Epstein, guess passwords from obscured vi",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.863407+08:00",
+          "content_sha256": "3f11ea0e12ad1f73a5d49c885388f1abd0e1a83e2a3e7dfd6b90baf21e0299de",
+          "excerpt": "Just days after the release of GPT-6.3 Astra, people have claimed to ask the model to decipher viral mid-game arguments between couples at Indiana Pacers and Georgia Tech games, eavesdrop on a conversation between Donald Trump and Jeffrey Epstein, guess passwords from obscured vi",
+          "sentence_hash": "121f59aa08a608c848f52bba344ccffd5345aeea861df91568866dbfdc27019b",
+          "anchors": [
+            "people",
+            "from",
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Many of these videos are of unclear origins and questionable veracity, often reposted without context and offering little evidence that 6.3 Astra was responsible for the alleged results.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.863427+08:00",
+          "content_sha256": "3f11ea0e12ad1f73a5d49c885388f1abd0e1a83e2a3e7dfd6b90baf21e0299de",
+          "excerpt": "Many of these videos are of unclear origins and questionable veracity, often reposted without context and offering little evidence that 6.3 Astra was responsible for the alleged results.",
+          "sentence_hash": "0cc63fe97b5b16b6a05d614677d98a250ca9a6fc24289c3054d71170c2798682",
+          "anchors": [
+            "rep"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "The Verge’s attempts to replicate some of the claimed feats yielded mixed results, but some did hold up under testing, highlighting the invasive capabilities that are rapidly becoming available to anyone with access to a mainstream AI chatbot.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.863454+08:00",
+          "content_sha256": "3f11ea0e12ad1f73a5d49c885388f1abd0e1a83e2a3e7dfd6b90baf21e0299de",
+          "excerpt": "The Verge’s attempts to replicate some of the claimed feats yielded mixed results, but some did hold up under testing, highlighting the invasive capabilities that are rapidly becoming available to anyone with access to a mainstream AI chatbot.",
+          "sentence_hash": "23c163fb021f69cfec7a5f1d7f995bdabcab0c140adf2e6f014ce895588c58be",
+          "anchors": [
+            "one",
+            "rep",
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Using 6.3 Astra to read lips in videos without audible dialogue has been particularly popular on X and other social media platforms, with users posting AI-generated transcripts alongside the original footage, often overlaid with visualizations tracking speakers’ lip movements.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.863482+08:00",
+          "content_sha256": "3f11ea0e12ad1f73a5d49c885388f1abd0e1a83e2a3e7dfd6b90baf21e0299de",
+          "excerpt": "Using 6.3 Astra to read lips in videos without audible dialogue has been particularly popular on X and other social media platforms, with users posting AI-generated transcripts alongside the original footage, often overlaid with visualizations tracking speakers’ lip movements.",
+          "sentence_hash": "aee72887dcdb9605c39f1d9d8575d9011b55fbeabcd272ead8d1e1eb67b35420",
+          "anchors": [
+            "ai",
+            "other"
+          ]
+        }
+      ],
+      "entities": [
+        "cortez",
+        "alexandria ocasio",
+        "open",
+        "gpt",
+        "the pacers",
+        "can open",
+        "georgia tech",
+        "our",
+        "using",
+        "astra",
+        "ai",
+        "other",
+        "the verge",
+        "one",
+        "from",
+        "pacers",
+        "just",
+        "additionally",
+        "people",
+        "rep",
+        "donald trump",
+        "jeffrey epstein",
+        "trump",
+        "epstein",
+        "indiana pacers",
+        "many"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 26
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_678afa41eee28c4782404c1a",
+      "title": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
+      "url": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
+      "publisher": "MarketWatch",
+      "summary": "Shares of Nvidia climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm.",
+      "category": "财经",
+      "published_at": "2026-12-17T21:44:00+00:00",
+      "why_relevant": "英伟达获Anthropic芯片大单",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Nvidia shares continued their fall this week, retreating 3.6% to close at $119.18 on Tuesday, the lowest close since May 2025, as the boost from Jensen Huang's return as CEO three weeks earlier faded further.",
+          "source_id": "source:backfill",
+          "captured_at": "2026-12-18T07:32:11.864932+08:00",
+          "content_sha256": "dd77e83a5899c077cc36fa1be4bdd4dd86e6e0228f4b8658fb7613743a75c4ce",
+          "excerpt": "Nvidia shares continued their fall this week, retreating 3.6% to close at $119.18 on Tuesday, the lowest close since May 2025, as the boost from Jensen Huang's return as CEO three weeks earlier faded further.",
+          "sentence_hash": "ea626f9c191bb5d9605499ae259a6428e60da6d6e31b92c8da9294252ac6f9d8",
+          "anchors": [
+            "May 20",
+            "$119.18 ",
+            "3.6%",
+            "shares"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "20 price of $125.53, the last day before the announcement.",
+          "source_id": "source:backfill",
+          "captured_at": "2026-12-18T07:32:11.865071+08:00",
+          "content_sha256": "dd77e83a5899c077cc36fa1be4bdd4dd86e6e0228f4b8658fb7613743a75c4ce",
+          "excerpt": "20 price of $125.53, the last day before the announcement.",
+          "sentence_hash": "ee9bbda5d3acc9ad6223f662497eadd523ec765b54b86b1fd3f46cc2847baf21",
+          "anchors": [
+            "$125.53"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Shares jumped 31% on Nov.",
+          "source_id": "source:backfill",
+          "captured_at": "2026-12-18T07:32:11.865196+08:00",
+          "content_sha256": "dd77e83a5899c077cc36fa1be4bdd4dd86e6e0228f4b8658fb7613743a75c4ce",
+          "excerpt": "Shares jumped 31% on Nov.",
+          "sentence_hash": "cbeb4bd336ec9bc5676eeced9701e80dba76c433cb509340add9ed6022a314ba",
+          "anchors": [
+            "31%"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Cody Acree, an analyst for financial services firm StoneX, cut Nvidia's price target to $200 from $270 and kept his buy rating in a Friday note.",
+          "source_id": "source:backfill",
+          "captured_at": "2026-12-18T07:32:11.865346+08:00",
+          "content_sha256": "dd77e83a5899c077cc36fa1be4bdd4dd86e6e0228f4b8658fb7613743a75c4ce",
+          "excerpt": "Cody Acree, an analyst for financial services firm StoneX, cut Nvidia's price target to $200 from $270 and kept his buy rating in a Friday note.",
+          "sentence_hash": "bcf6433ec825dd91c24c9edf9af2acff81a5a6a75dfce4955ca9e520a803cf9a",
+          "anchors": [
+            "$270 ",
+            "$200 "
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "The median price target is $230.",
+          "source_id": "source:backfill",
+          "captured_at": "2026-12-18T07:32:11.865474+08:00",
+          "content_sha256": "dd77e83a5899c077cc36fa1be4bdd4dd86e6e0228f4b8658fb7613743a75c4ce",
+          "excerpt": "The median price target is $230.",
+          "sentence_hash": "47b7215660ca0da85bd4311580d2d8a6ae99dd90b375d54a9c5af7e45c236b85",
+          "anchors": [
+            "$230"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Jensen Huang has acknowledged the affair and told lawmakers he did not believe she was a Chinese intelligence asset.",
+          "source_id": "source:backfill",
+          "captured_at": "2026-12-18T07:32:11.865670+08:00",
+          "content_sha256": "dd77e83a5899c077cc36fa1be4bdd4dd86e6e0228f4b8658fb7613743a75c4ce",
+          "excerpt": "Jensen Huang has acknowledged the affair and told lawmakers he did not believe she was a Chinese intelligence asset.",
+          "sentence_hash": "217a6d3aca2c957bcef9683c35568c766656b516619d2d4fa1e5bdb7db1d2f3e",
+          "anchors": [
+            "lawmakers"
+          ]
+        }
+      ],
+      "entities": [
+        "huang",
+        "ceo",
+        "cooley",
+        "house",
+        "nov",
+        "china",
+        "in march",
+        "chinese",
+        "sims",
+        "senate banking committee",
+        "jensen huang",
+        "national intelligence jay clayton",
+        "director",
+        "lseg",
+        "friday",
+        "president donald trump",
+        "singapore",
+        "cnbc",
+        "cliff sims",
+        "dec",
+        "shares",
+        "times",
+        "vance",
+        "behind huang",
+        "supermicr",
+        "clayton",
+        "lawmakers",
+        "alice huang",
+        "justice department",
+        "llp",
+        "attorney general todd blanche",
+        "monday",
+        "patrick",
+        "the new york times",
+        "tuesday",
+        "stone",
+        "vice president",
+        "cody acree",
+        "jd",
+        "thursday",
+        "white house",
+        "nvidia",
+        "megaspeed",
+        "gibbs",
+        "commerce secretary howard lutnick",
+        "nvidia general counsel tim teter"
+      ],
+      "numbers": [
+        "3.6%",
+        "$125.53",
+        "$230",
+        "31%",
+        "$119.18 ",
+        "$200 ",
+        "$270 "
+      ],
+      "dates": [
+        "May 20"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 54
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_a5fb7ac69c71176c437a3fba",
+      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC World",
+      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "category": "国际",
+      "published_at": "2026-12-17T23:22:33+00:00",
+      "why_relevant": "美商务部长否认芯片流向中国",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Howard Lutnick pushed back on allegations that he was too slow to blacklist Megaspeed, a Singaporean company suspected in the US of funnelling Nvidia chips to China, during a three-hour Senate Banking Committee hearing.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.866839+08:00",
+          "content_sha256": "d6b9f5e421d4868de299eaa08d1594bc002843d77f3fcb50515b4f84afc5088b",
+          "excerpt": "Howard Lutnick pushed back on allegations that he was too slow to blacklist Megaspeed, a Singaporean company suspected in the US of funnelling Nvidia chips to China, during a three-hour Senate Banking Committee hearing.",
+          "sentence_hash": "734b027e3a033a9d218ded9150bdabd5a59da44ebc14e04d319526b3b9b5f775",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "He acknowledged that chip \"smuggling happens\", but insisted he had worked to close loopholes and deflected blame onto other officials.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.866861+08:00",
+          "content_sha256": "d6b9f5e421d4868de299eaa08d1594bc002843d77f3fcb50515b4f84afc5088b",
+          "excerpt": "He acknowledged that chip \"smuggling happens\", but insisted he had worked to close loopholes and deflected blame onto other officials.",
+          "sentence_hash": "fd8dd3a0083cb21bfdd3801e388b2863d72c2f939bbefa3c97cc8bd57408bcb9",
+          "anchors": [
+            "but"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Lutnick said he expected Alice Huang, the former head of Megaspeed who had an affair with Nvidia chief Jensen Huang, to be indicted - that is, formally charged - in the US \"very soon\".",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.866882+08:00",
+          "content_sha256": "d6b9f5e421d4868de299eaa08d1594bc002843d77f3fcb50515b4f84afc5088b",
+          "excerpt": "Lutnick said he expected Alice Huang, the former head of Megaspeed who had an affair with Nvidia chief Jensen Huang, to be indicted - that is, formally charged - in the US \"very soon\".",
+          "sentence_hash": "a28bfb639826d45b65195cb5c7c2e38659c669d657ab82700e6f6031c049547f",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "\"That's not knowledge I have and it depends on the status of any investigation,\" the top US prosecutor told reporters.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.866902+08:00",
+          "content_sha256": "d6b9f5e421d4868de299eaa08d1594bc002843d77f3fcb50515b4f84afc5088b",
+          "excerpt": "\"That's not knowledge I have and it depends on the status of any investigation,\" the top US prosecutor told reporters.",
+          "sentence_hash": "8bbe6d768d0ce4d3d8e46e1892f1d5e239ce14048b295e5ddd250346d1cdcae9",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "There were fears the chips could have military uses.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.866927+08:00",
+          "content_sha256": "d6b9f5e421d4868de299eaa08d1594bc002843d77f3fcb50515b4f84afc5088b",
+          "excerpt": "There were fears the chips could have military uses.",
+          "sentence_hash": "40f3fd5fb1ad6c77bb1c2a4c655be4b27bb1c1d86b925dee57110c0eb1932346",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Nvidia has faced mounting scrutiny since reports emerged in October of Jensen Huang's affair with Alice Huang.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.866942+08:00",
+          "content_sha256": "d6b9f5e421d4868de299eaa08d1594bc002843d77f3fcb50515b4f84afc5088b",
+          "excerpt": "Nvidia has faced mounting scrutiny since reports emerged in October of Jensen Huang's affair with Alice Huang.",
+          "sentence_hash": "dac4c46f77911bcb87619b75b1708a8be9afa637290aefd3153609d55085de65",
+          "anchors": [
+            "ai"
+          ]
+        }
+      ],
+      "entities": [
+        "us",
+        "secretary bessent",
+        "beijing",
+        "singaporean",
+        "but",
+        "jensen huang",
+        "senate banking committee",
+        "chinese",
+        "howard lutnick",
+        "central",
+        "december\nsenators",
+        "greer",
+        "lutnick",
+        "washington",
+        "published\nthe",
+        "trade representative jamieson greer",
+        "alice huang",
+        "republicans",
+        "republican",
+        "bessent",
+        "attorney general todd blanche",
+        "ai",
+        "however",
+        "there",
+        "october",
+        "treasury secretary scott bessent",
+        "democrats",
+        "thursday",
+        "nvidia",
+        "megaspeed",
+        "china",
+        "you",
+        "published"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 33
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_f0ee4966cd0f5d878fc9cf61",
+      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC World",
+      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+      "category": "国际",
+      "published_at": "2026-12-17T22:21:37+00:00",
+      "why_relevant": "国会推翻否决，Epstein法案生效",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "New Epstein files bill becomes law after US Congress overrides Trump veto - Published An overwhelming majority of both chambers of Congress have voted to override Donald Trump's veto of a bill aimed at forcing his administration to release more files concerning the late sex offen",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.868137+08:00",
+          "content_sha256": "74cb18cba4f410f6afb9712346d6fbf7350b7b7ef8c4fda1814576757792908f",
+          "excerpt": "New Epstein files bill becomes law after US Congress overrides Trump veto - Published An overwhelming majority of both chambers of Congress have voted to override Donald Trump's veto of a bill aimed at forcing his administration to release more files concerning the late sex offen",
+          "sentence_hash": "f46eed07cebe946c0e502c3a875fb8d326a14ecfa02f4778a2b2649a4fab333a",
+          "anchors": [
+            "after"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The rebuke of the US president by the Republican-led House of Representatives and Senate came less than a day after his last-minute veto, in which he said the bill put the privacy of Epstein's victims at risk and would open US officials to the possibility of a legal \"attack\".",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.868170+08:00",
+          "content_sha256": "74cb18cba4f410f6afb9712346d6fbf7350b7b7ef8c4fda1814576757792908f",
+          "excerpt": "The rebuke of the US president by the Republican-led House of Representatives and Senate came less than a day after his last-minute veto, in which he said the bill put the privacy of Epstein's victims at risk and would open US officials to the possibility of a legal \"attack\".",
+          "sentence_hash": "c9c3a186322de574d20fb5282520d592f02cf8b1e20805d485be525612ce7c10",
+          "anchors": [
+            "after",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Trump called the override, the first of his second term, \"not surprising\".",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.868187+08:00",
+          "content_sha256": "74cb18cba4f410f6afb9712346d6fbf7350b7b7ef8c4fda1814576757792908f",
+          "excerpt": "Trump called the override, the first of his second term, \"not surprising\".",
+          "sentence_hash": "dae0874ba8dd6e061d2bf5042782e312155f72a9e3d95246c9324c8ad6790893",
+          "anchors": [
+            "all"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "But Attorney General Todd Blanche signalled the possibility of legal fights.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.868201+08:00",
+          "content_sha256": "74cb18cba4f410f6afb9712346d6fbf7350b7b7ef8c4fda1814576757792908f",
+          "excerpt": "But Attorney General Todd Blanche signalled the possibility of legal fights.",
+          "sentence_hash": "cc8500a3bb03d550ebc6c2bb280393b0e9ca09564420a251e930798acaa050b4",
+          "anchors": [
+            "all"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Congress bucked its reputation for close and contentious votes with the override.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.868214+08:00",
+          "content_sha256": "74cb18cba4f410f6afb9712346d6fbf7350b7b7ef8c4fda1814576757792908f",
+          "excerpt": "Congress bucked its reputation for close and contentious votes with the override.",
+          "sentence_hash": "7928927cfc1d7a951ce0ea161195dc2d3add7a85bef2b538c42e4179263d784d",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "In the House, the final tally was 415-5.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.868225+08:00",
+          "content_sha256": "74cb18cba4f410f6afb9712346d6fbf7350b7b7ef8c4fda1814576757792908f",
+          "excerpt": "In the House, the final tally was 415-5.",
+          "sentence_hash": "e49b36970cbed98fb9740783a7c0aafdd561f40882d43e7c9eed194135511115",
+          "anchors": [
+            "us",
+            "all"
+          ]
+        }
+      ],
+      "entities": [
+        "us",
+        "democrat robert garcia",
+        "house oversight committee",
+        "doj",
+        "representatives",
+        "house",
+        "justice",
+        "almost",
+        "america business forum",
+        "alabama",
+        "senate",
+        "epstein files transparency act",
+        "jeffrey epstein",
+        "republican tommy tuberville",
+        "congress",
+        "trump",
+        "epstein",
+        "under",
+        "the department",
+        "republicans",
+        "after",
+        "but attorney general todd blanche",
+        "republican",
+        "garcia",
+        "new epstein",
+        "published\nan",
+        "department",
+        "all",
+        "tuberville",
+        "donald trump",
+        "mill",
+        "ii",
+        "wednesday",
+        "blanche"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 34
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_eafd4eac0e2d4ae396376d04",
+      "title": "Newsweek sues OpenAI, alleging copyright violations in training its models",
+      "url": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "summary": "OpenAI faces escalating legal challenges as Newsweek joins a wave of publishers filing copyright lawsuits.",
+      "category": "国际",
+      "published_at": "2026-12-17T21:46:18+00:00",
+      "why_relevant": "Newsweek起诉OpenAI版权",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Newsweek sues OpenAI, alleging copyright violations in training its models OpenAI faces escalating legal challenges as Newsweek joins a wave of publishers filing copyright lawsuits.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.869547+08:00",
+          "content_sha256": "9ceef6e0068bb757af02f63abd9a3a134ff35c0c66ee69aeacc3103efc5308c4",
+          "excerpt": "Newsweek sues OpenAI, alleging copyright violations in training its models OpenAI faces escalating legal challenges as Newsweek joins a wave of publishers filing copyright lawsuits.",
+          "sentence_hash": "b2c58046d9e5c89f3d1cb33bd6628fc0c1be446169cb401a1624b5e2db02a142",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The United States publication Newsweek has filed a class-action lawsuit against OpenAI, alleging that the artificial intelligence (AI) company violated copyright laws by scraping the publisher’s website to train its models.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.869577+08:00",
+          "content_sha256": "9ceef6e0068bb757af02f63abd9a3a134ff35c0c66ee69aeacc3103efc5308c4",
+          "excerpt": "The United States publication Newsweek has filed a class-action lawsuit against OpenAI, alleging that the artificial intelligence (AI) company violated copyright laws by scraping the publisher’s website to train its models.",
+          "sentence_hash": "c927faf8ed02942f564c23e9397761897da4ca2f0b48586cb89e232c4852e583",
+          "anchors": [
+            "ai",
+            "class"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "In a nearly 50-page filing with a Manhattan federal court on Thursday, the publication alleged that OpenAI, known for ChatGPT and other products, trained its large language models without regard for Newsweek’s intellectual property.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.869604+08:00",
+          "content_sha256": "9ceef6e0068bb757af02f63abd9a3a134ff35c0c66ee69aeacc3103efc5308c4",
+          "excerpt": "In a nearly 50-page filing with a Manhattan federal court on Thursday, the publication alleged that OpenAI, known for ChatGPT and other products, trained its large language models without regard for Newsweek’s intellectual property.",
+          "sentence_hash": "baffdf845c7fa217133bda41d4f0bf5a9f07b57e918c6cfccc36e8cbf295a10e",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "“Defendants did so without permission, without payment, and without regard to copyright notices, terms of service, paywalls, or machine-readable signals such as robots.txt that Newsweek and the Class [news publishers] have used to protect their works,” the suit said.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.869634+08:00",
+          "content_sha256": "9ceef6e0068bb757af02f63abd9a3a134ff35c0c66ee69aeacc3103efc5308c4",
+          "excerpt": "“Defendants did so without permission, without payment, and without regard to copyright notices, terms of service, paywalls, or machine-readable signals such as robots.txt that Newsweek and the Class [news publishers] have used to protect their works,” the suit said.",
+          "sentence_hash": "3d9f69f75b7f41187727d9558c06ed5187f646c272fa1ed404d91dfcd9bebc94",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "The lawsuit’s status as a proposed class-action case signals that Newsweek intends to show that OpenAI’s alleged misconduct affects the news and publishing industry as a whole.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.869669+08:00",
+          "content_sha256": "9ceef6e0068bb757af02f63abd9a3a134ff35c0c66ee69aeacc3103efc5308c4",
+          "excerpt": "The lawsuit’s status as a proposed class-action case signals that Newsweek intends to show that OpenAI’s alleged misconduct affects the news and publishing industry as a whole.",
+          "sentence_hash": "bc5a2fd9888ecd64199c0afd9484080e5913c13cb75a4c8145a31e77560cfd89",
+          "anchors": [
+            "class"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "In its complaint, the publication argued that OpenAI singled out news content because of the quality of the coverage.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.869687+08:00",
+          "content_sha256": "9ceef6e0068bb757af02f63abd9a3a134ff35c0c66ee69aeacc3103efc5308c4",
+          "excerpt": "In its complaint, the publication argued that OpenAI singled out news content because of the quality of the coverage.",
+          "sentence_hash": "6915f5f4f6c98dc369cbb68aa7b9743c77f996950b48877eb76cd1e547b216c7",
+          "anchors": [
+            "ai"
+          ]
+        }
+      ],
+      "entities": [
+        "another",
+        "dev pragad",
+        "fair",
+        "defendants",
+        "open",
+        "zahreen ghaznavi",
+        "september",
+        "ceo",
+        "linked",
+        "newspapers",
+        "ghaznavi",
+        "but",
+        "the seattle times",
+        "orlando sentinel",
+        "ai",
+        "the new york times",
+        "new york daily news",
+        "chat",
+        "newsweek",
+        "newsday",
+        "manhattan",
+        "thursday",
+        "microsoft",
+        "the united states",
+        "class"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 25
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_5b85031ce7166292ba13749a",
+      "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+      "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+      "publisher": "The Guardian",
+      "summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territoryDonald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory.The US-backed National Committee for the Administration of Gaza (NCAG), established ⁠to take over the ter",
+      "category": "国际",
+      "published_at": "2026-12-17T21:58:47+00:00",
+      "why_relevant": "埃及为加沙培训新警察力量",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with Egypt to train a new civilian police force for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territ",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.871143+08:00",
+          "content_sha256": "2f8d3ec79bb41d7d504fa296c3d0b331bee57e28476a228c26a71fe7f62590f4",
+          "excerpt": "Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with Egypt to train a new civilian police force for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territ",
+          "sentence_hash": "8f1aaff4a706e142999e589cbcd3bf3698094691075aaf2d1c2f91d9d1ded818",
+          "anchors": [
+            "administration",
+            "board"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The US-backed National Committee for the Administration of Gaza (NCAG), established to take over the territory’s administration from Hamas, opened recruitment for the new police force in February, drawing about 2,000 applications within hours.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.871178+08:00",
+          "content_sha256": "2f8d3ec79bb41d7d504fa296c3d0b331bee57e28476a228c26a71fe7f62590f4",
+          "excerpt": "The US-backed National Committee for the Administration of Gaza (NCAG), established to take over the territory’s administration from Hamas, opened recruitment for the new police force in February, drawing about 2,000 applications within hours.",
+          "sentence_hash": "f88833e4726477c5eddd932b1c6d5eea048ff0d4de3c8b061af0b8c7f620faa0",
+          "anchors": [
+            "administration"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "The police force is intended to help the new administration establish control over Gaza, but questions about who will serve in it, how it will operate and what role Hamas might retain have complicated efforts to put the plan into effect.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.871205+08:00",
+          "content_sha256": "2f8d3ec79bb41d7d504fa296c3d0b331bee57e28476a228c26a71fe7f62590f4",
+          "excerpt": "The police force is intended to help the new administration establish control over Gaza, but questions about who will serve in it, how it will operate and what role Hamas might retain have complicated efforts to put the plan into effect.",
+          "sentence_hash": "bd8afda64b1d5e20aa1551e510b956e5f6be463e941e4ef33831b56e503f7be9",
+          "anchors": [
+            "administration"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Hamas ‌officials have repeatedly said they are ‌ready to hand over Gaza’s administration to the NCAG, but during negotiations over the peace agreement they demanded the new ‌administration retain Hamas-appointed public employees, including dozens of police officers.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.871235+08:00",
+          "content_sha256": "2f8d3ec79bb41d7d504fa296c3d0b331bee57e28476a228c26a71fe7f62590f4",
+          "excerpt": "Hamas ‌officials have repeatedly said they are ‌ready to hand over Gaza’s administration to the NCAG, but during negotiations over the peace agreement they demanded the new ‌administration retain Hamas-appointed public employees, including dozens of police officers.",
+          "sentence_hash": "a9871fd51d3a21648516ce7a238aa542f45741a707d9210633e2b8f6368b23bd",
+          "anchors": [
+            "administration",
+            "peace"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "The signing with Egypt took place on Thursday, a week after Israel’s Gadi Eisenkot took office as prime minister, the board said in a statement.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.871258+08:00",
+          "content_sha256": "2f8d3ec79bb41d7d504fa296c3d0b331bee57e28476a228c26a71fe7f62590f4",
+          "excerpt": "The signing with Egypt took place on Thursday, a week after Israel’s Gadi Eisenkot took office as prime minister, the board said in a statement.",
+          "sentence_hash": "12ee16b55e492b6b4a500b9f881e92702fc372103bc7452aa32709d6a6942462",
+          "anchors": [
+            "board"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "A former military chief, Eisenkot has pledged to honor commitments made under Benjamin Netanyahu, the Israeli prime minister he ousted.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.871276+08:00",
+          "content_sha256": "2f8d3ec79bb41d7d504fa296c3d0b331bee57e28476a228c26a71fe7f62590f4",
+          "excerpt": "A former military chief, Eisenkot has pledged to honor commitments made under Benjamin Netanyahu, the Israeli prime minister he ousted.",
+          "sentence_hash": "4a49f552e7928873e8921c9bc0af7e16e7e49c65137a44010dc5acd2e023da01",
+          "anchors": [
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "february",
+        "us",
+        "hamas",
+        "two egyptian",
+        "nickolay mladenov",
+        "palestinians",
+        "reuters",
+        "march",
+        "benjamin netanyahu",
+        "eisenkot",
+        "january",
+        "national committee",
+        "gadi eisenkot",
+        "israel",
+        "board",
+        "egyptian",
+        "gaza",
+        "florida",
+        "trump",
+        "neither hamas",
+        "peace",
+        "the israeli",
+        "qatari",
+        "egypt",
+        "administration",
+        "october",
+        "ncag",
+        "palestinian",
+        "tuesday",
+        "israeli",
+        "donald trump",
+        "thursday"
+      ],
+      "numbers": [
+        "1,200 people"
+      ],
+      "dates": [
+        "January 20",
+        "October 20"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 35
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_5fe220c541574f958a390157",
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "publisher": "GitHub Trending",
+      "summary": "Autonomous Hacking Agent for Red Teamhttps://decepticon.red \n  \n   \n   \n   \n \n  \n   \n   \n   \n \n  \n \nDecepticon — Autonomous Red Team Agent \n \n Project status: We’re porting all of Decepticon to Rust. We’re also building a desktop app for Windows, Linux, and macOS. \n \n\"Another AI hacker? Let us guess — it runs nmap and writes a report.\" \n \n  \n   \n    \n    \n    \n  \n   \n    \n    \n    \n  \n   \n    \n    \n    \n  \n  \n   \n    \n    \n    \n  \n   \n    \n    \n    \n  \n   \n    \n    \n    \n  \n  \n   \n    \n    \n    ",
+      "category": "科技",
+      "published_at": "",
+      "why_relevant": "自主红队AI Agent，正迁移Rust",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "What you can install: The latest final OSS release provides the terminal CLI and its Docker Compose stack.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.872793+08:00",
+          "content_sha256": "777f3cef97f2e73b9b2c4c5ca54d639b1f3bd26ee67b59ab7626f6d14c90b8a3",
+          "excerpt": "What you can install: The latest final OSS release provides the terminal CLI and its Docker Compose stack.",
+          "sentence_hash": "9fbff825963bff48e0eee46667edb59cff19092f81c768c75a9a2477950ae709",
+          "anchors": [
+            "you"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The Rust runtime is an opt-in source preview.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.872811+08:00",
+          "content_sha256": "777f3cef97f2e73b9b2c4c5ca54d639b1f3bd26ee67b59ab7626f6d14c90b8a3",
+          "excerpt": "The Rust runtime is an opt-in source preview.",
+          "sentence_hash": "577174d2eef40313d778766caeff642820ca5549ed30b63210466cf23ecb6b2e",
+          "anchors": [
+            "ce"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "The new native desktop app and upcoming self-hosted web workspace are not part of the current OSS installer.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.872830+08:00",
+          "content_sha256": "777f3cef97f2e73b9b2c4c5ca54d639b1f3bd26ee67b59ab7626f6d14c90b8a3",
+          "excerpt": "The new native desktop app and upcoming self-hosted web workspace are not part of the current OSS installer.",
+          "sentence_hash": "bd03d01ec7fdede1b511607bda1a248f93db616548ca21c504bcc54b486e6d14",
+          "anchors": [
+            "ce"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Let us guess — it runs nmap and writes a report.\" Open-source CLI demo v1demo.mp4 The desktop app is taking longer than I thought.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.872858+08:00",
+          "content_sha256": "777f3cef97f2e73b9b2c4c5ca54d639b1f3bd26ee67b59ab7626f6d14c90b8a3",
+          "excerpt": "Let us guess — it runs nmap and writes a report.\" Open-source CLI demo v1demo.mp4 The desktop app is taking longer than I thought.",
+          "sentence_hash": "84bd3132cf618c270af399061ad026fbc9184cf39bc0e8e220716b891d150b3a",
+          "anchors": [
+            "ce"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "In the meantime, I figured I’d release the web app we used to charge for as a free, self-hosted Docker image.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.872881+08:00",
+          "content_sha256": "777f3cef97f2e73b9b2c4c5ca54d639b1f3bd26ee67b59ab7626f6d14c90b8a3",
+          "excerpt": "In the meantime, I figured I’d release the web app we used to charge for as a free, self-hosted Docker image.",
+          "sentence_hash": "c0221e72e277707b55c11c25ef053909e33c190c343e9ab9112d72c9a89e1eae",
+          "anchors": [
+            "use"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The web workspace brings the terminal, browser, Ghidra, and BloodHound together in one place.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.872899+08:00",
+          "content_sha256": "777f3cef97f2e73b9b2c4c5ca54d639b1f3bd26ee67b59ab7626f6d14c90b8a3",
+          "excerpt": "The web workspace brings the terminal, browser, Ghidra, and BloodHound together in one place.",
+          "sentence_hash": "6dedee8cf7a495e7b3409fbc4fd83a48326ab3aa4173177d60ded0ba55d21019",
+          "anchors": [
+            "ce"
+          ]
+        }
+      ],
+      "entities": [
+        "another",
+        "apple silicon",
+        "windows",
+        "shift",
+        "ce",
+        "graph",
+        "neo",
+        "docker",
+        "linux",
+        "intel",
+        "interactive",
+        "esc",
+        "postgre",
+        "power",
+        "full",
+        "shell",
+        "alt",
+        "skillogy",
+        "kali",
+        "ghidra",
+        "ubuntu",
+        "tab",
+        "ui",
+        "hound",
+        "supported",
+        "ctrl",
+        "see",
+        "cli",
+        "sliver",
+        "rea",
+        "open",
+        "mcp",
+        "quick",
+        "use",
+        "after",
+        "specialist",
+        "down",
+        "ai",
+        "oss",
+        "decepticon",
+        "docker compose",
+        "enter",
+        "type",
+        "prerequisites",
+        "these",
+        "blood",
+        "api",
+        "start",
+        "lite",
+        "the rust",
+        "let",
+        "lang",
+        "you"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 53
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_31de4b54509fc7417476fac0",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "publisher": "GitHub Trending",
+      "summary": "Skills for Real Engineers. Straight from my .agents directory.https://aihero.dev/skills  \n   \n    \n    \n    \n     \nSkills For Real Engineers \n \nMy agent skills that I use every day to do real engineering - not vibe coding. \nDeveloping real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve. \nThese skills are designed to be small, easy to adapt, and composable",
+      "category": "科技",
+      "published_at": "",
+      "why_relevant": "工程师实战Agent技能集，实用",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "But while doing so, they take away your control and make bugs in the process hard to resolve.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.874092+08:00",
+          "content_sha256": "b0b6396a8f5ad4c5748f36e661b103b5ccdab309cbe91b740a3e65c00b4ff968",
+          "excerpt": "But while doing so, they take away your control and make bugs in the process hard to resolve.",
+          "sentence_hash": "51c4cd95a0a3f05f7ef8b4e61ae7daa23127b07535ad714d3c82bdf17cf8968a",
+          "anchors": [
+            "they",
+            "make"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "They work with any model.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.874110+08:00",
+          "content_sha256": "b0b6396a8f5ad4c5748f36e661b103b5ccdab309cbe91b740a3e65c00b4ff968",
+          "excerpt": "They work with any model.",
+          "sentence_hash": "95e990c447a94191a88bb445b84d86e5da7c423a040afa3062afaf36c53c09cd",
+          "anchors": [
+            "any"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter: A plugin updates itself.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.874139+08:00",
+          "content_sha256": "b0b6396a8f5ad4c5748f36e661b103b5ccdab309cbe91b740a3e65c00b4ff968",
+          "excerpt": "If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter: A plugin updates itself.",
+          "sentence_hash": "d1980b8c16fbc077a75ada2ae356fa1a93e2809dc800c7d9dd5c7fae3bbc5052",
+          "anchors": [
+            "update",
+            "these",
+            "any",
+            "vs",
+            "updates"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "skills.sh copies editable files into your project, and you update them by hand.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.874153+08:00",
+          "content_sha256": "b0b6396a8f5ad4c5748f36e661b103b5ccdab309cbe91b740a3e65c00b4ff968",
+          "excerpt": "skills.sh copies editable files into your project, and you update them by hand.",
+          "sentence_hash": "9cc9513601e9f5f9f725d89569a7c40155a70464ba019628aadad25cb4f1cac0",
+          "anchors": [
+            "update"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Codex codex plugin marketplace add mattpocock/skills codex plugin add mattpocock-skills@mattpocock Updates itself at startup.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.874176+08:00",
+          "content_sha256": "b0b6396a8f5ad4c5748f36e661b103b5ccdab309cbe91b740a3e65c00b4ff968",
+          "excerpt": "Codex codex plugin marketplace add mattpocock/skills codex plugin add mattpocock-skills@mattpocock Updates itself at startup.",
+          "sentence_hash": "5581ae020c744661d0d48be338c5f44f045a9b2d63a5eec1aa6e769c668e0ccd",
+          "anchors": [
+            "codex",
+            "code"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "GitHub Copilot (CLI and VS Code) copilot plugin marketplace add mattpocock/skills copilot plugin install mattpocock-skills@mattpocock Then, once, add to ~/.copilot/settings.json: { \"extraKnownMarketplaces\": { \"mattpocock\": { \"source\": { \"source\": \"github\", \"repo\": \"mattpocock/ski",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.874203+08:00",
+          "content_sha256": "b0b6396a8f5ad4c5748f36e661b103b5ccdab309cbe91b740a3e65c00b4ff968",
+          "excerpt": "GitHub Copilot (CLI and VS Code) copilot plugin marketplace add mattpocock/skills copilot plugin install mattpocock-skills@mattpocock Then, once, add to ~/.copilot/settings.json: { \"extraKnownMarketplaces\": { \"mattpocock\": { \"source\": { \"source\": \"github\", \"repo\": \"mattpocock/ski",
+          "sentence_hash": "ff3127bc9c233d0b580208b7f42a3f0cce6e675ac436a8b463c0eb7f9a45cf13",
+          "anchors": [
+            "git",
+            "hub"
+          ]
+        }
+      ],
+      "entities": [
+        "install plugin from source",
+        "david thomas",
+        "enjoy",
+        "hub",
+        "code",
+        "then",
+        "lab",
+        "but",
+        "gemini",
+        "they",
+        "the pragmatic programmer\nthe problem",
+        "gsd",
+        "vs",
+        "cli",
+        "any",
+        "updates",
+        "codex",
+        "claude code",
+        "hub copilot",
+        "hack",
+        "ask",
+        "kit",
+        "sha",
+        "update",
+        "known",
+        "chat",
+        "andrew hunt",
+        "these",
+        "spec",
+        "bmad",
+        "approaches",
+        "git",
+        "marketplaces",
+        "make",
+        "pick",
+        "developing"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 36
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_7b9312a22eae895a08e16b39",
+      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+      "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+      "publisher": "Wired",
+      "summary": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
+      "category": "科技",
+      "published_at": "2026-12-17T18:16:09+00:00",
+      "why_relevant": "用AI审计前沿实验室安全",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "The scheme would add trusted AI agents to auditing processes, which allow people outside the labs to understand what’s happening under the hood.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.875446+08:00",
+          "content_sha256": "bdc8ed4c0d68a18818aae6a04acf0dc50efaf7f2901acd8b24f7ea74ab1a776d",
+          "excerpt": "The scheme would add trusted AI agents to auditing processes, which allow people outside the labs to understand what’s happening under the hood.",
+          "sentence_hash": "36ee358fa7292777ae3e52a7c39de702bcf831f25dd635b0d1d9f0b4a8f8a130",
+          "anchors": [
+            "auditing",
+            "under"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Under the system, which the researchers have termed Automated Auditing, trusted AI agents would embed inside a company, working alongside humans to track the development of increasingly powerful and complex models.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.875472+08:00",
+          "content_sha256": "bdc8ed4c0d68a18818aae6a04acf0dc50efaf7f2901acd8b24f7ea74ab1a776d",
+          "excerpt": "Under the system, which the researchers have termed Automated Auditing, trusted AI agents would embed inside a company, working alongside humans to track the development of increasingly powerful and complex models.",
+          "sentence_hash": "22aa494719535bc33f755482db9f34cbc996d12db2a7b515c69187b5e265f2a4",
+          "anchors": [
+            "alongside"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Companies like OpenAI and Anthropic have allowed outsiders to access their systems to investigate mishaps, but that access is limited by intellectual property concerns.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.875494+08:00",
+          "content_sha256": "bdc8ed4c0d68a18818aae6a04acf0dc50efaf7f2901acd8b24f7ea74ab1a776d",
+          "excerpt": "Companies like OpenAI and Anthropic have allowed outsiders to access their systems to investigate mishaps, but that access is limited by intellectual property concerns.",
+          "sentence_hash": "8de82f217f3568c311a05bb278797ee0a26987eecf4ed239a1bfe01620300ba0",
+          "anchors": [
+            "mit"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "“As labs automate their research and development, power will concentrate in the hands of a very small group of people,” says Michiel Bakker, a computer scientist at MIT.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.875517+08:00",
+          "content_sha256": "bdc8ed4c0d68a18818aae6a04acf0dc50efaf7f2901acd8b24f7ea74ab1a776d",
+          "excerpt": "“As labs automate their research and development, power will concentrate in the hands of a very small group of people,” says Michiel Bakker, a computer scientist at MIT.",
+          "sentence_hash": "5a8e59a5f688a896a7cdfbda8aa15bc08dcb14e27fb145b1201c0d4f174fb29d",
+          "anchors": [
+            "say"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Bakker believes it’s crucial to find reliable ways of monitoring models as they become more complex and inscrutable—and as the companies behind them become even more dominant.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.875540+08:00",
+          "content_sha256": "bdc8ed4c0d68a18818aae6a04acf0dc50efaf7f2901acd8b24f7ea74ab1a776d",
+          "excerpt": "Bakker believes it’s crucial to find reliable ways of monitoring models as they become more complex and inscrutable—and as the companies behind them become even more dominant.",
+          "sentence_hash": "8e86405170fc67ba0d6d93801cc9f45630515d14e16465e1e091a238e25d7e53",
+          "anchors": [
+            "companies",
+            "they"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Keeping these companies publicly accountable is key, Bakker says.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.875558+08:00",
+          "content_sha256": "bdc8ed4c0d68a18818aae6a04acf0dc50efaf7f2901acd8b24f7ea74ab1a776d",
+          "excerpt": "Keeping these companies publicly accountable is key, Bakker says.",
+          "sentence_hash": "5d26b8cebdc4d71db7286df8d59e353b445d27ad28b912de21e4e903ec00502e",
+          "anchors": [
+            "companies",
+            "say"
+          ]
+        }
+      ],
+      "entities": [
+        "auditing",
+        "mit",
+        "anthropic",
+        "bakker",
+        "open",
+        "keeping",
+        "after",
+        "face",
+        "while",
+        "they",
+        "ai",
+        "automated auditing",
+        "say",
+        "top",
+        "crucially",
+        "companies",
+        "alongside",
+        "hugging",
+        "under",
+        "the automated auditing",
+        "michiel bakker"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 21
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_eed23856b165048bba7f001d",
+      "title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
+      "url": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
+      "publisher": "FT",
+      "summary": "Nvidia leads way higher after weeks of volatile trading on Wall Street",
+      "category": "财经",
+      "published_at": "2026-12-17T21:13:00+00:00",
+      "why_relevant": "纳指AI行情反弹，资金回流",
+      "relevance_score": 7.0,
+      "confirmed_facts": [],
+      "entities": [
+        "wall street",
+        "nvidia"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "正文未抓到",
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": false,
+        "has_multiple_sources": true,
+        "fact_count": 0,
+        "anchor_count": 2
+      },
+      "evidence_complete": false
+    },
+    {
+      "article_id": "a1_7dde74b559a1362de0539825",
+      "title": "Is Asia heading for an AI-induced financial crisis in 2027?",
+      "url": "https://www.scmp.com/opinion/asia-opinion/article/3378429/asia-heading-ai-induced-financial-crisis-2027",
+      "publisher": "SCMP",
+      "summary": "As 2026 draws to a close, Wall Street banks are churning out their year-ahead outlooks for major economies and industries. It goes without saying that one of the biggest risks next year is an artificial intelligence-induced financial crash.\nBank of America says the AI boom is a “double-edged sword … While it remains an important support for global growth, a confidence shock to the AI business plan that triggers a sizeable correction in the US stock market could easily drag the US and global...",
+      "category": "国际",
+      "published_at": "2026-12-17T21:30:09+00:00",
+      "why_relevant": "AI泡沫或引发亚洲2027危机",
+      "relevance_score": 6.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Asia’s vulnerability to an AI bust should not be overstated.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.876377+08:00",
+          "content_sha256": "33f178d64144c04e18f374f65020023013695f07f24889bc8fcfa1ca5a804481",
+          "excerpt": "Asia’s vulnerability to an AI bust should not be overstated.",
+          "sentence_hash": "6835a1d09e9d097005d988da9c22e0bef6c34883d3f3e80d6d64b2ec8823b950",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "In fact, a continuation of the boom could pose a bigger risk As 2026 draws to a close, Wall Street banks are churning out their year-ahead outlooks for major economies and industries.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.876398+08:00",
+          "content_sha256": "33f178d64144c04e18f374f65020023013695f07f24889bc8fcfa1ca5a804481",
+          "excerpt": "In fact, a continuation of the boom could pose a bigger risk As 2026 draws to a close, Wall Street banks are churning out their year-ahead outlooks for major economies and industries.",
+          "sentence_hash": "fdab000a82a5695e07309e5d9cff8f735199ece18b6acd674dea5e3ca973401c",
+          "anchors": [
+            "us",
+            "bank"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Bank of America says the AI boom is a “double-edged sword … While it remains an important support for global growth, a confidence shock to the AI business plan that triggers a sizeable correction in the US stock market could easily drag the US and global economies into recession.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-18T07:32:11.876427+08:00",
+          "content_sha256": "33f178d64144c04e18f374f65020023013695f07f24889bc8fcfa1ca5a804481",
+          "excerpt": "Bank of America says the AI boom is a “double-edged sword … While it remains an important support for global growth, a confidence shock to the AI business plan that triggers a sizeable correction in the US stock market could easily drag the US and global economies into recession.",
+          "sentence_hash": "6f44eec2c2b430e4127b8c36796f0c2be57ee261b9eb4eb132d9c39cb7460e63",
+          "anchors": [
+            "us",
+            "while",
+            "ai"
+          ]
+        }
+      ],
+      "entities": [
+        "us",
+        "citigroup",
+        "america",
+        "barclays",
+        "bank",
+        "is asia",
+        "wall street",
+        "ai",
+        "asia",
+        "while"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 3,
+        "anchor_count": 10
+      },
+      "evidence_complete": true
+    }
+  ]
+}

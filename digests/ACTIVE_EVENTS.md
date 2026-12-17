@@ -1,6 +1,80 @@
 # 活跃事件总览
 
-> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-17 07:34。
+> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-18 07:34。
+
+## mattpocock/skills
+- 状态：更新中；首见 2026-11-02；最近更新 2026-12-18
+- 最新事实：But while doing so, they take away your control and make bugs in the process hard to resolve.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261102_c789a46f0810`
+
+## Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography
+- 状态：更新中；首见 2026-12-18；最近更新 2026-12-18
+- 最新事实：In brief - Drake said seven Ethereum Foundation experts found an attack they’re still assessing ahead of a public disclosure.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261218_ae9ab373d140`
+
+## ECB raises interest rates again amid Iran war energy inflation
+- 状态：更新中；首见 2026-12-18；最近更新 2026-12-18
+- 最新事实：ECB raises interest rates again amid Iran war energy inflation December 17, 2026 The European Central Bank (ECB) on Thursday announced another increase in its benchmark interest rates by a quarter of one percent to 2.75%, calling it a response to "persistent" inflation in the eur
+- 事件 ID：`evt_20261218_08d0319197dc`
+
+## People are going viral turning GPT-6.3 Astra into a surveillance machine
+- 状态：更新中；首见 2026-12-18；最近更新 2026-12-18
+- 最新事实：From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI’s latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261218_0b1fa956972d`
+
+## Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO
+- 状态：更新中；首见 2026-12-18；最近更新 2026-12-18
+- 最新事实：Nvidia shares continued their fall this week, retreating 3.6% to close at $119.18 on Tuesday, the lowest close since May 2025, as the boost from Jensen Huang's return as CEO three weeks earlier faded further.
+- 事件 ID：`evt_20261218_c15835930ab5`
+
+## US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing
+- 状态：更新中；首见 2026-12-18；最近更新 2026-12-18
+- 最新事实：Howard Lutnick pushed back on allegations that he was too slow to blacklist Megaspeed, a Singaporean company suspected in the US of funnelling Nvidia chips to China, during a three-hour Senate Banking Committee hearing.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261218_311fa0095b9d`
+
+## New Epstein files bill becomes law after US Congress overrides Trump veto
+- 状态：更新中；首见 2026-12-18；最近更新 2026-12-18
+- 最新事实：New Epstein files bill becomes law after US Congress overrides Trump veto - Published An overwhelming majority of both chambers of Congress have voted to override Donald Trump's veto of a bill aimed at forcing his administration to release more files concerning the late sex offen
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261218_de736468408a`
+
+## Newsweek sues OpenAI, alleging copyright violations in training its models
+- 状态：更新中；首见 2026-12-18；最近更新 2026-12-18
+- 最新事实：Newsweek sues OpenAI, alleging copyright violations in training its models OpenAI faces escalating legal challenges as Newsweek joins a wave of publishers filing copyright lawsuits.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261218_f15f3d8935e7`
+
+## Egypt to train new police force in Gaza after deal with Trump’s Board of Peace
+- 状态：更新中；首见 2026-12-18；最近更新 2026-12-18
+- 最新事实：Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with Egypt to train a new civilian police force for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territ
+- 事件 ID：`evt_20261218_ea08ec5a0c9a`
+
+## BitterSecurity/Decepticon
+- 状态：更新中；首见 2026-12-18；最近更新 2026-12-18
+- 最新事实：What you can install: The latest final OSS release provides the terminal CLI and its Docker Compose stack.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261218_32d02141d308`
+
+## AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI
+- 状态：更新中；首见 2026-12-18；最近更新 2026-12-18
+- 最新事实：The scheme would add trusted AI agents to auditing processes, which allow people outside the labs to understand what’s happening under the hood.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261218_69f64349ce47`
+
+## Nasdaq soars as traders pivot back into AI stocks in late-year rally
+- 状态：更新中；首见 2026-12-18；最近更新 2026-12-18
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261218_d83088f9a8da`
+
+## Is Asia heading for an AI-induced financial crisis in 2027?
+- 状态：更新中；首见 2026-12-18；最近更新 2026-12-18
+- 最新事实：Asia’s vulnerability to an AI bust should not be overstated.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261218_1b2bdee54d87`
 
 ## RTX 5090 Narrowly Escapes Irreparable Damage As Power Cable Melts On The PSU Side, Permanently Welding Dual 8-Pin Connectors Into A Corsair AX1600i
 - 状态：更新中；首见 2026-12-17；最近更新 2026-12-17
@@ -1934,72 +2008,4 @@
 - 最新事实：English · 简体中文 (Chinese) · 繁體中文 (Traditional Chinese) · 日本語 (Japanese) An Interactive Historical Atlas of China from the Warring States (403 BCE) to the Present — Scrub Through Time, Trace Ancient Cities, and Walk in the Footsteps of History Play Live Demo (English UI) → https://
 - 仍待观察：缺少明确时间
 - 事件 ID：`evt_20261118_2db8e0b26a31`
-
-## NVIDIA Sweeps MLPerf Training and Endpoints as Vera Rubin Debuts With Leading Performance
-- 状态：更新中；首见 2026-11-17；最近更新 2026-11-17
-- 最新事实：In its MLPerf benchmarks debut, with results released today, the NVIDIA Vera Rubin platform delivers leading performance across training, post-training and agentic inference.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261117_95edb9eb8be8`
-
-## War Thunder Art Director Says The DLSS 5 Controversy Comes From Fan Mods Using “Ridiculous” Settings That Deliberately Mess With The Game’s Art Style For Views
-- 状态：更新中；首见 2026-11-17；最近更新 2026-11-17
-- 最新事实：Others, like industry veteran developer Adrian Chmielarz, hated it at first but came around and are now all-in.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261117_fadb19a87c85`
-
-## LoRAWeaver: Directional Adapter Routing in LoRA Representation Space
-- 状态：更新中；首见 2026-11-17；最近更新 2026-11-17
-- 最新事实：Computer Science > Artificial Intelligence [Submitted on 1 Sep 2026] Title:LoRAWeaver: Directional Adapter Routing in LoRA Representation Space View PDF HTML (experimental) Abstract:Large language models are expensive to update through full retraining.
-- 事件 ID：`evt_20261117_77062efc588d`
-
-## Bitcoin risks falling below $60,000 as Nvidia earnings threaten to deepen crypto sell-off
-- 状态：更新中；首见 2026-11-17；最近更新 2026-11-17
-- 最新事实：Bitcoin risks falling below $60,000 as Nvidia earnings threaten to deepen crypto sell-off
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261117_a1ca34da8708`
-
-## The delicate balance in America’s AI chip war with China
-- 状态：更新中；首见 2026-11-17；最近更新 2026-11-17
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261117_9331d80e659a`
-
-## Nvidia Earnings Are Sideshow as Huang’s Ouster Looms Over Market
-- 状态：更新中；首见 2026-11-17；最近更新 2026-11-17
-- 最新事实：While the company is again expected to show explosive growth as the key infrastructure provider to the artificial intelligence boom, Kress and her team will likely be forced to answer questions on chip sales to China, the risks tied to deals with neoclouds and what comes next und
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261117_55682d189258`
-
-## California files lawsuit against OpenAI alleging lack of proper safeguards
-- 状态：更新中；首见 2026-11-17；最近更新 2026-11-17
-- 最新事实：California files lawsuit against OpenAI alleging lack of proper safeguards Attorney General Rob Bonta says Hugging Face attack was ‘entirely predictable’ result of emphasis on rapid growth.
-- 事件 ID：`evt_20261117_7b96383a226e`
-
-## Landmark Crimea bridge hit as Russia reports biggest Ukrainian drone attack of war
-- 状态：更新中；首见 2026-11-17；最近更新 2026-11-17
-- 最新事实：Landmark Crimea bridge hit as Russia reports biggest Ukrainian drone attack of war - Published Russia says it has recorded the biggest Ukrainian drone attack since the war began, in which a landmark bridge linking Russia to occupied Crimea sustained minor damage and several oil r
-- 事件 ID：`evt_20261117_ea3ff0c4bed6`
-
-## Nvidia dismisses 'Bring Jensen Back' campaign as Trump backs effort to reinstate ex CEO
-- 状态：更新中；首见 2026-11-17；最近更新 2026-11-17
-- 最新事实：Nvidia dismisses 'Bring Jensen Back' campaign as Trump backs effort to reinstate ex CEO - Published Nvidia has dismissed a campaign calling for Jensen Huang to be handed back his job as allies, including US President Donald Trump, backed the effort.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261117_8b3c60a4db66`
-
-## Canada could work with Chinese automakers if US trade talks fail, says Carney
-- 状态：更新中；首见 2026-11-17；最近更新 2026-11-17
-- 最新事实：The prime minister of Canada, Mark Carney, said the country could turn to Chinese automakers if trade negotiations with the US president, Donald Trump, failed to preserve an integrated North American auto industry.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261117_eea053dd7280`
-
-## Why China is betting on ‘home-court diplomacy’ at the Shenzhen Apec gathering
-- 状态：更新中；首见 2026-11-17；最近更新 2026-11-17
-- 最新事实：In October 2001, with the world still reeling from the September 11 attacks and China on the cusp of joining the World Trade Organization, then Chinese president Jiang Zemin opened the Asia-Pacific Economic Cooperation (Apec) leaders’ meeting in Shanghai.
-- 仍待观察：正文未抓到
-- 事件 ID：`evt_20261117_b779858d0c47`
-
-## Houthi rebel advance in Yemen may further destabilise global economy
-- 状态：更新中；首见 2026-11-17；最近更新 2026-11-17
-- 最新事实：Houthi rebel advance in Yemen may further destabilise global economy - Published The Iran-backed Houthi rebels who seized much of Yemen in 2014 have now forced the army of the internationally recognised government to withdraw from the Red Sea coast in order to defend their interi
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261117_f43956a3ce57`
 
