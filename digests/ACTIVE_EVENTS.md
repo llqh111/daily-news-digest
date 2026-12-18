@@ -1,6 +1,80 @@
 # 活跃事件总览
 
-> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-18 07:34。
+> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-19 07:33。
+
+## obra/superpowers
+- 状态：更新中；首见 2026-09-10；最近更新 2026-12-19
+- 最新事实：Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20260910_4b107807fac9`
+
+## Amid Nvidia scandal, Trump administration blacklists Megaspeed unit
+- 状态：更新中；首见 2026-12-19；最近更新 2026-12-19
+- 最新事实：Megaspeed’s Indonesian unit, known as Megaspeed International Indonesia, was one of a number of regional cloud firms added due to the “significant risk” of them “being or becoming involved in the diversion of advanced computing commodities to end uses and end users of concern”, i
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261219_ac08086d4423`
+
+## Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)
+- 状态：更新中；首见 2026-12-19；最近更新 2026-12-19
+- 最新事实：With Q8_0 and MTP-2 on, v1.1 processed prompts 3.6x to 4.2x faster than v1 across 4K, 16K and 32K.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261219_39db20e0b1c5`
+
+## Anthropic soars 12% to close above $2 trillion market cap for the first time
+- 状态：更新中；首见 2026-12-19；最近更新 2026-12-19
+- 最新事实：Shares of Anthropic closed up 12% on Friday, lifting the artificial intelligence company's market capitalization above $2 trillion for the first time.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261219_44c9994b4c25`
+
+## China warns Japan to 'stop crossing the line' on Taiwan
+- 状态：更新中；首见 2026-12-19；最近更新 2026-12-19
+- 最新事实：China warns Japan to 'stop crossing the line' on Taiwan December 18, 2026 China reacted angrily to Japan signing a new economic framework agreement with Taiwan this week, demanding that Tokyo "stop crossing the line" and stop challenging Beijing's claims over the sovereignty of t
+- 事件 ID：`evt_20261219_ee43a95f781f`
+
+## Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO
+- 状态：更新中；首见 2026-12-19；最近更新 2026-12-19
+- 最新事实：Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO - Published Luigi Mangione has been sentenced to more than 35 years in federal prison in the stalking and killing of UnitedHealthcare executive Brian Thompson.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261219_bb9ed82657ea`
+
+## How we built Intelligent UI in ChatGPT
+- 状态：更新中；首见 2026-12-19；最近更新 2026-12-19
+- 最新事实：- Markdown # How we built - JavaScript const [ui, build] = useState() - JSX <Heading state={ui} /> How we Intelligent UI in ChatGPT There’s almost no limit to the kinds of questions and tasks people bring to ChatGPT.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261219_983149f5d24a`
+
+## Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market
+- 状态：更新中；首见 2026-12-19；最近更新 2026-12-19
+- 最新事实：Skip to navigation Skip to main content Skip to right column Micron stock slides after fiscal first-quarter earnings spark some concerns that growth may be slowing and the demand in memory chips, fueled by AI, has peaked.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261219_7c01c3b32971`
+
+## Germany calls for 'safe sea routes' amid Ukraine, Iran wars
+- 状态：更新中；首见 2026-12-19；最近更新 2026-12-19
+- 最新事实：Germany calls for 'safe sea routes' amid Ukraine, Iran wars December 18, 2026 German Foreign Minister Johann Wadephul on Friday hosted his counterparts from Egypt, France, Italy, Pakistan, Saudi Arabia, Turkey and the United Kingdom for a summit on freedom of navigation in the Mi
+- 事件 ID：`evt_20261219_e24da65f41da`
+
+## US government to extend Trump tariff refunds to small importers
+- 状态：更新中；首见 2026-12-19；最近更新 2026-12-19
+- 最新事实：US government to extend Trump tariff refunds to small importers Small importers previously excluded from the government’s electronic tariff refund system will now be given access.
+- 事件 ID：`evt_20261219_34195dac2570`
+
+## Trump says meeting with North Korea’s Kim Jong-un will be scheduled next year
+- 状态：更新中；首见 2026-12-19；最近更新 2026-12-19
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261219_cf5f447f2646`
+
+## Introducing GPT-Live-1.2 with full-duplex video
+- 状态：更新中；首见 2026-12-19；最近更新 2026-12-19
+- 最新事实：We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261219_ea1e3ff326de`
+
+## Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'
+- 状态：更新中；首见 2026-12-19；最近更新 2026-12-19
+- 最新事实：In brief - Bitcoin developer Pieter Wuille published "Waystone," a revised plan to add stronger elliptic-curve and hash-based signatures to Bitcoin.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261219_6b8e4a13c0d1`
 
 ## mattpocock/skills
 - 状态：更新中；首见 2026-11-02；最近更新 2026-12-18
@@ -926,12 +1000,6 @@
 - 最新事实：US loses 6,000 jobs but unemployment falls as retirements, immigration crackdown reshape job market&nbsp;&nbsp;AP News
 - 仍待观察：正文未抓到；缺少明确时间
 - 事件 ID：`evt_20261205_ea9ccf1c73f7`
-
-## obra/superpowers
-- 状态：更新中；首见 2026-09-10；最近更新 2026-12-04
-- 最新事实：Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20260910_4b107807fac9`
 
 ## firecrawl/firecrawl
 - 状态：更新中；首见 2026-11-23；最近更新 2026-12-04
@@ -1936,76 +2004,4 @@
 - 最新事实：Anthony Albanese has appeared in a leaders’ photo with Vladimir Putin at the Apec summit in China, despite Australia’s Ukrainian community urging the prime minister to protest against Russia’s war.
 - 仍待观察：缺少明确时间
 - 事件 ID：`evt_20261119_e61cc7b24ea8`
-
-## Nvidia reports bumper results as firm says it's not reinstating Huang
-- 状态：更新中；首见 2026-11-18；最近更新 2026-11-18
-- 最新事实：Nvidia reports bumper results as firm says it's not reinstating Huang - Published Nvidia's quarterly sales doubled to top $100bn for the first time as the company insisted it is not reinstating ousted founder Jensen Huang.
-- 事件 ID：`evt_20261118_94b23c45e7cb`
-
-## Jensen Huang to testify before Congress on ‘potential breach of national security’
-- 状态：更新中；首见 2026-11-18；最近更新 2026-11-18
-- 最新事实：Nvidia’s former CEO Jensen Huang will testify before several congressional committees on 1 December, setting the stage for a high-stakes hearing in the wake of his resignation following an affair with a suspected Chinese spy.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261118_4425f00e8197`
-
-## Nvidia facing SEC probe after Huang's resignation, WSJ reports
-- 状态：更新中；首见 2026-11-18；最近更新 2026-11-18
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261118_3dccbc34f826`
-
-## Nvidia results beat expectations, as ousted CEO Huang told no way back
-- 状态：更新中；首见 2026-11-18；最近更新 2026-11-18
-- 最新事实：US chip giant Nvidia doubled revenue in the third quarter to more than US$115 billion, the company reported on Tuesday while ruling out any return for ousted CEO Jensen Huang after a Chinese spy scandal.
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261118_cba0102e0a1e`
-
-## Nvidia forms national security committee after Huang affair
-- 状态：更新中；首见 2026-11-18；最近更新 2026-11-18
-- 最新事实：Nvidia forms national security committee after Huang affair November 17, 2026 Nvidia on Tuesday said it had created a board-level national security and export-control committee.
-- 事件 ID：`evt_20261118_9ce71b5c9c4b`
-
-## US strikes Qeshm Island after Iran targets American base in Bahrain
-- 状态：更新中；首见 2026-11-18；最近更新 2026-11-18
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261118_ad7fcace77d3`
-
-## Nvidia Gives Upbeat Outlook While Quashing Idea of Huang Return
-- 状态：更新中；首见 2026-11-18；最近更新 2026-11-18
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261118_4a1b18933d16`
-
-## Putin's Crimean Bridge partly collapses as Zelensky hails 'unprecedented' attack by Ukraine
-- 状态：更新中；首见 2026-11-18；最近更新 2026-11-18
-- 最新事实：Putin's Crimean Bridge partly collapses as Zelensky hails 'unprecedented' attack by Ukraine - Published Ukraine has severely damaged a critical bridge linking Russia to occupied Crimea, in what President Volodymyr Zelensky says was an "unprecedented operation" weeks in the making
-- 事件 ID：`evt_20261118_efd667f19a11`
-
-## mvanhorn/last30days-skill
-- 状态：更新中；首见 2026-11-18；最近更新 2026-11-18
-- 最新事实：English | Français | Deutsch | Español | Português (Brasil) | 日本語 | 简体中文 | العربية | فارسی | Türkçe An AI agent-led search engine scored by upvotes, likes, and real money - not editors.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261118_76c4821203e5`
-
-## NVIDIA/SkillEvaluator
-- 状态：更新中；首见 2026-11-18；最近更新 2026-11-18
-- 最新事实：📺 Livestream: Ask the Experts: Evaluating Agent Skills SkillEvaluator checks AI agent skills and plugins, and measures a skill's effect on task results: start with quality checks, then compare runs with and without a skill.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261118_cf12a83f67fe`
-
-## google-research/paper-orchestra
-- 状态：更新中；首见 2026-11-18；最近更新 2026-11-18
-- 最新事实：PaperOrchestra is a multi-agent framework for automated AI research paper writing.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261118_98ae6c297658`
-
-## Wall Street's fear gauge is surging again and this time it's not just about AI jitters
-- 状态：更新中；首见 2026-11-18；最近更新 2026-11-18
-- 最新事实：Faced with a barrage of headlines from nationwide tech outages to Nvidia earnings and Anthropic's initial public offering, traders on Tuesday piled into protective put options on the S&P 500 Index at a rate that suggests fear beyond just an AI-specific correction.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261118_644c8bbb6f89`
-
-## DeanChensj/jiangshan-map
-- 状态：更新中；首见 2026-11-18；最近更新 2026-11-18
-- 最新事实：English · 简体中文 (Chinese) · 繁體中文 (Traditional Chinese) · 日本語 (Japanese) An Interactive Historical Atlas of China from the Warring States (403 BCE) to the Present — Scrub Through Time, Trace Ancient Cities, and Walk in the Footsteps of History Play Live Demo (English UI) → https://
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261118_2db8e0b26a31`
 

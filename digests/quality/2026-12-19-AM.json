@@ -1,0 +1,248 @@
+{
+  "schema_version": 2,
+  "total_items": 13,
+  "items_without_fulltext": 0,
+  "limited_evidence_ratio": 0.0,
+  "items_with_headline_only_numbers": 0,
+  "number_check_counts": {
+    "supported": 4,
+    "extraction_miss": 1
+  },
+  "items_with_unsupported_numbers": 0,
+  "items_with_missing_evidence": 0,
+  "unmatched_evidence_ids": [],
+  "validation_complete": true,
+  "unsupported_ratio": 0.0,
+  "items": [
+    {
+      "article_id": "a1_c09781f182c05b6c875027b9",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_7f37c0b2553750023ed126ff",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_38ab09e25b271a826f9e6ba1",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [
+        {
+          "text": "12%",
+          "value": 12.0,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "12%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "2 万亿美元",
+          "value": 2000000000000.0,
+          "unit": "USD",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "$2 trillion",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "12%",
+          "value": 12.0,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "12%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "2 万亿美元",
+          "value": 2000000000000.0,
+          "unit": "USD",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "$2 trillion",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "170 美元",
+          "value": 170.0,
+          "unit": "USD",
+          "status": "extraction_miss",
+          "evidence": [
+            {
+              "text": "$170",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        }
+      ],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_02b96faa0d90ca141815c665",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_e72c1d6d3c0dd4b317ecfbbb",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_f04257895a2a9bac551a6ff8",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_f0a793ad2807ee325e061d5b",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_a62cca52608d6a24cba2e236",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_97a419b64ccb8955fd6c9ec8",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_409712445bad78e9c70945cf",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_a554b62008a94a3b8463544c",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_c48b840c86806bff0db0a342",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_518ccbd5a810af8abc0392ab",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    }
+  ],
+  "rewrite": {
+    "triggered": true,
+    "status": "complete",
+    "mode": "evidence_items",
+    "judge_status": "complete",
+    "judge_score": 6.0,
+    "judge_model": "deepseek-flash",
+    "items": [
+      {
+        "article_id": "a1_c09781f182c05b6c875027b9",
+        "status": "accepted"
+      },
+      {
+        "article_id": "a1_7f37c0b2553750023ed126ff",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_02b96faa0d90ca141815c665",
+        "status": "accepted"
+      },
+      {
+        "article_id": "a1_e72c1d6d3c0dd4b317ecfbbb",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_f04257895a2a9bac551a6ff8",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_f0a793ad2807ee325e061d5b",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_a62cca52608d6a24cba2e236",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_97a419b64ccb8955fd6c9ec8",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_409712445bad78e9c70945cf",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_a554b62008a94a3b8463544c",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_c48b840c86806bff0db0a342",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_518ccbd5a810af8abc0392ab",
+        "status": "source_fallback"
+      }
+    ],
+    "unmapped_judge_issues": []
+  },
+  "layout_contract": {
+    "no_placeholder_url": true,
+    "all_sources_have_http_url": true,
+    "invalid_source_article_ids": [],
+    "no_empty_section_filler": true,
+    "no_duplicate_section_headers": true,
+    "chars": 6974,
+    "chinese_chars": 2033,
+    "utf8_bytes": 11987,
+    "within_chinese_char_goal": false,
+    "within_serverchan_single_chunk": true,
+    "within_target_budget": true,
+    "within_mobile_goal": true
+  }
+}

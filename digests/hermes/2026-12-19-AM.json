@@ -1,0 +1,1481 @@
+{
+  "schema_version": 1,
+  "source": "daily-news-digest",
+  "run_key": "2026-12-19-AM",
+  "date": "2026-12-19",
+  "session": "AM",
+  "delivered_at": "2026-12-19T07:33:09.856144+08:00",
+  "delivery_successful": true,
+  "exported_at": "2026-12-18T23:33:09.857313+00:00",
+  "quality": {
+    "schema_version": 2,
+    "total_items": 13,
+    "items_with_unsupported_numbers": 0,
+    "unsupported_ratio": 0.0,
+    "items_without_fulltext": 0,
+    "items_with_headline_only_numbers": 0,
+    "rewrite": {
+      "triggered": true,
+      "status": "complete",
+      "mode": "evidence_items",
+      "judge_status": "complete",
+      "judge_score": 6.0,
+      "judge_model": "deepseek-flash",
+      "items": [
+        {
+          "article_id": "a1_c09781f182c05b6c875027b9",
+          "status": "accepted"
+        },
+        {
+          "article_id": "a1_7f37c0b2553750023ed126ff",
+          "status": "source_fallback"
+        },
+        {
+          "article_id": "a1_02b96faa0d90ca141815c665",
+          "status": "accepted"
+        },
+        {
+          "article_id": "a1_e72c1d6d3c0dd4b317ecfbbb",
+          "status": "source_fallback"
+        },
+        {
+          "article_id": "a1_f04257895a2a9bac551a6ff8",
+          "status": "source_fallback"
+        },
+        {
+          "article_id": "a1_f0a793ad2807ee325e061d5b",
+          "status": "source_fallback"
+        },
+        {
+          "article_id": "a1_a62cca52608d6a24cba2e236",
+          "status": "source_fallback"
+        },
+        {
+          "article_id": "a1_97a419b64ccb8955fd6c9ec8",
+          "status": "source_fallback"
+        },
+        {
+          "article_id": "a1_409712445bad78e9c70945cf",
+          "status": "source_fallback"
+        },
+        {
+          "article_id": "a1_a554b62008a94a3b8463544c",
+          "status": "source_fallback"
+        },
+        {
+          "article_id": "a1_c48b840c86806bff0db0a342",
+          "status": "source_fallback"
+        },
+        {
+          "article_id": "a1_518ccbd5a810af8abc0392ab",
+          "status": "source_fallback"
+        }
+      ],
+      "unmapped_judge_issues": []
+    }
+  },
+  "items": [
+    {
+      "article_id": "a1_c09781f182c05b6c875027b9",
+      "title": "Amid Nvidia scandal, Trump administration blacklists Megaspeed unit",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit",
+      "publisher": "SCMP",
+      "summary": "An ⁠Indonesian unit of Singaporean cloud firm ⁠Megaspeed was among dozens of companies added to a trade blacklist by the Trump administration on Friday, as it seeks to crack down on chip smuggling to China amid a scandal engulfing Nvidia.\nThe US Commerce Department, which oversees export controls, added ‌47 entities to the entity list, including three Chinese firms, over national security and diversion concerns, according to a Federal Register notice published on Friday.\nMegaspeed’s Indonesian..",
+      "category": "国际",
+      "published_at": "2026-12-18T18:52:37+00:00",
+      "why_relevant": "芯片走私黑名单牵涉英伟达",
+      "relevance_score": 9.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Megaspeed’s Indonesian unit, known as Megaspeed International Indonesia, was one of a number of regional cloud firms added due to the “significant risk” of them “being or becoming involved in the diversion of advanced computing commodities to end uses and end users of concern”, i",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.425705+08:00",
+          "content_sha256": "ca336306a20ee26bb326d3e814325d9cf385e7cdab6ef137287c5c0b3205f95a",
+          "excerpt": "Megaspeed’s Indonesian unit, known as Megaspeed International Indonesia, was one of a number of regional cloud firms added due to the “significant risk” of them “being or becoming involved in the diversion of advanced computing commodities to end uses and end users of concern”, i",
+          "sentence_hash": "7bea44cd6f1af7ad8d04744bbce337ceb9755d1b2fdefa6a4efb1ce16735317a",
+          "anchors": [
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "singaporean",
+        "trump",
+        "nvidia",
+        "megaspeed",
+        "indonesian",
+        "federal register",
+        "amid nvidia",
+        "china",
+        "commerce department",
+        "us",
+        "megaspeed international indonesia",
+        "friday",
+        "an indonesian",
+        "chinese"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 1,
+        "anchor_count": 14
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_7f37c0b2553750023ed126ff",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "publisher": "Hacker News",
+      "summary": "Article URL: https://github.com/V3sr/chonk.cpp\nComments URL: https://news.ycombinator.com/item?id=50956530\nPoints: 158\n# Comments: 58",
+      "category": "科技",
+      "published_at": "2026-12-18T19:57:18+00:00",
+      "why_relevant": "单张3090跑95B达107tok/s",
+      "relevance_score": 9.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "With Q8_0 and MTP-2 on, v1.1 processed prompts 3.6x to 4.2x faster than v1 across 4K, 16K and 32K.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.426677+08:00",
+          "content_sha256": "3f2b800de3d9d200e6baf627f3169c515b50be95df69f0e8cb65ac793d9023ae",
+          "excerpt": "With Q8_0 and MTP-2 on, v1.1 processed prompts 3.6x to 4.2x faster than v1 across 4K, 16K and 32K.",
+          "sentence_hash": "eccf11c4e0d889e6d8294ed721d0fcb693518f1c2ba0dc49ff4665805b1b0946",
+          "anchors": [
+            "pro"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "At 32K, decode went from 67.63 to 79.33 tok/s (+17.3%).",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.426689+08:00",
+          "content_sha256": "3f2b800de3d9d200e6baf627f3169c515b50be95df69f0e8cb65ac793d9023ae",
+          "excerpt": "At 32K, decode went from 67.63 to 79.33 tok/s (+17.3%).",
+          "sentence_hash": "537eca3203ad85025b8aa93890db9b252591b4a19545f04bb53e2d9df1676f68",
+          "anchors": [
+            "17.3%"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "With Q6_K, I got 1,605 tok/s on 4K of mixed prose, or 2.55 s of prefill.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.426699+08:00",
+          "content_sha256": "3f2b800de3d9d200e6baf627f3169c515b50be95df69f0e8cb65ac793d9023ae",
+          "excerpt": "With Q6_K, I got 1,605 tok/s on 4K of mixed prose, or 2.55 s of prefill.",
+          "sentence_hash": "5dc05e5eb388881c6ca0e2fe600e07fc7f2bad026ed84b326bc1b737f94f822d",
+          "anchors": [
+            "pro"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Run on Windows | See the benchmarks | Check output quality | Try Colab G4 Rebuild llama.cpp with the v1.1 patch.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.426712+08:00",
+          "content_sha256": "3f2b800de3d9d200e6baf627f3169c515b50be95df69f0e8cb65ac793d9023ae",
+          "excerpt": "Run on Windows | See the benchmarks | Check output quality | Try Colab G4 Rebuild llama.cpp with the v1.1 patch.",
+          "sentence_hash": "87c9e3509ef058f0be926b4b45519686f4af956e5e8423334e144a49e7ff9831",
+          "anchors": [
+            "put",
+            "with"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Put the Q8_0-MXFP4 target and MTP-2 draft under q8_trunk_mxfp4 and mtp_quant in your weights directory.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.426722+08:00",
+          "content_sha256": "3f2b800de3d9d200e6baf627f3169c515b50be95df69f0e8cb65ac793d9023ae",
+          "excerpt": "Put the Q8_0-MXFP4 target and MTP-2 draft under q8_trunk_mxfp4 and mtp_quant in your weights directory.",
+          "sentence_hash": "d537b66389288524f63e4cb2f50cbe8610824de07d46aba1d683b37e20fe19b7",
+          "anchors": [
+            "mtp",
+            "dir",
+            "run"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "$launcher = '.\\release_bundle\\run_nemochonk_3090_108tps.ps1' & $launcher -BinDir '.\\bin' -ModelRoot 'E:\\models\\nemochonk-nano' The launcher defaults to Q8_0-MXFP4 at 16K on 127.0.0.1:8080.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.426736+08:00",
+          "content_sha256": "3f2b800de3d9d200e6baf627f3169c515b50be95df69f0e8cb65ac793d9023ae",
+          "excerpt": "$launcher = '.\\release_bundle\\run_nemochonk_3090_108tps.ps1' & $launcher -BinDir '.\\bin' -ModelRoot 'E:\\models\\nemochonk-nano' The launcher defaults to Q8_0-MXFP4 at 16K on 127.0.0.1:8080.",
+          "sentence_hash": "e245c1134a698adc65c7472b439aa35418bf95accb520218aeac75a49f84e034",
+          "anchors": [
+            "bin",
+            "model",
+            "nano",
+            "run"
+          ]
+        }
+      ],
+      "entities": [
+        "cuda",
+        "try colab",
+        "wiki",
+        "nano",
+        "gb",
+        "pdh",
+        "other",
+        "record",
+        "text",
+        "ram",
+        "pro",
+        "prefetch",
+        "cold",
+        "ryzen",
+        "check",
+        "rtx",
+        "gpu",
+        "model",
+        "with",
+        "gguf",
+        "nnnn",
+        "windows",
+        "python",
+        "ttft",
+        "token",
+        "final",
+        "root",
+        "mtp",
+        "see",
+        "bin",
+        "rebuild",
+        "blackwell",
+        "mistral",
+        "each",
+        "put",
+        "stock",
+        "run",
+        "kld",
+        "dir",
+        "sha",
+        "for",
+        "short"
+      ],
+      "numbers": [
+        "50%",
+        "17.3%"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 44
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_38ab09e25b271a826f9e6ba1",
+      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+      "publisher": "CNBC",
+      "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
+      "category": "财经",
+      "published_at": "2026-12-18T22:13:40+00:00",
+      "why_relevant": "Anthropic市值首破2万亿",
+      "relevance_score": 9.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Shares of Anthropic closed up 12% on Friday, lifting the artificial intelligence company's market capitalization above $2 trillion for the first time.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.427241+08:00",
+          "content_sha256": "7d90be15f49dd5e819ab0d54856355050a50af2c4abb1db0e1f87be0e851dc28",
+          "excerpt": "Shares of Anthropic closed up 12% on Friday, lifting the artificial intelligence company's market capitalization above $2 trillion for the first time.",
+          "sentence_hash": "786f9ba203a623be64f5cdd59761476989a108d110bb0b1eba5002ee4862a8c7",
+          "anchors": [
+            "12%",
+            "$2 trillion",
+            "2 trillion"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut as Wall Street grew weary about the feasibility of the industry's multitrillion-dollar infrastructure buildout.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.427257+08:00",
+          "content_sha256": "7d90be15f49dd5e819ab0d54856355050a50af2c4abb1db0e1f87be0e851dc28",
+          "excerpt": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut as Wall Street grew weary about the feasibility of the industry's multitrillion-dollar infrastructure buildout.",
+          "sentence_hash": "270293d0f723eb28f6a94ac235b0ae3f13991304673f8f70f138406d1d1434f3",
+          "anchors": [
+            "but"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "The nearly six-year-old AI company is expected to join the Nasdaq-100 when the market opens on Monday, which likely helped give shares a boost this week.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.427272+08:00",
+          "content_sha256": "7d90be15f49dd5e819ab0d54856355050a50af2c4abb1db0e1f87be0e851dc28",
+          "excerpt": "The nearly six-year-old AI company is expected to join the Nasdaq-100 when the market opens on Monday, which likely helped give shares a boost this week.",
+          "sentence_hash": "2db72bec318ce48ebd9e934595efa9c1b3da2ca066ccf763e1d2d1e60246db86",
+          "anchors": [
+            "shares",
+            "open"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Investors are also bullish on Anthropic's position in the enterprise market, as well as its ability to help companies harden their systems against a growing wave of AI-enabled cyberattacks.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.427285+08:00",
+          "content_sha256": "7d90be15f49dd5e819ab0d54856355050a50af2c4abb1db0e1f87be0e851dc28",
+          "excerpt": "Investors are also bullish on Anthropic's position in the enterprise market, as well as its ability to help companies harden their systems against a growing wave of AI-enabled cyberattacks.",
+          "sentence_hash": "18746f9d5e5e142e4c067b31c4fe5e66f77ecc71beaccd107b62baa08b69a084",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Daniela Amodei is now the richest self-made woman in America, worth roughly $32 billion.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.427297+08:00",
+          "content_sha256": "7d90be15f49dd5e819ab0d54856355050a50af2c4abb1db0e1f87be0e851dc28",
+          "excerpt": "Daniela Amodei is now the richest self-made woman in America, worth roughly $32 billion.",
+          "sentence_hash": "b04f7e2d17f1aeec663ad2b51e46c5fe57605b506b449382e5a3483ae781937d",
+          "anchors": [
+            "$32 billion",
+            "32 billion"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Analysts at Piper Sandler initiated coverage of Anthropic with an overweight rating on Wednesday, setting a $170 price target on the stock.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.427308+08:00",
+          "content_sha256": "7d90be15f49dd5e819ab0d54856355050a50af2c4abb1db0e1f87be0e851dc28",
+          "excerpt": "Analysts at Piper Sandler initiated coverage of Anthropic with an overweight rating on Wednesday, setting a $170 price target on the stock.",
+          "sentence_hash": "fd43d2e710dd715d088acc702077c8118413f6082386383986bacc58dd460866",
+          "anchors": [
+            "$170 "
+          ]
+        }
+      ],
+      "entities": [
+        "wall street",
+        "ipo",
+        "here",
+        "ceo",
+        "november",
+        "friday",
+        "wednesday",
+        "america",
+        "investors",
+        "nasdaq",
+        "anthropic",
+        "ai",
+        "shares",
+        "analysts",
+        "watch",
+        "open",
+        "daniela amodei",
+        "monday",
+        "dario amodei",
+        "nov",
+        "but",
+        "piper sandler"
+      ],
+      "numbers": [
+        "12%",
+        "2 trillion",
+        "$32 billion",
+        "32 billion",
+        "$170 ",
+        "$2 trillion"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 28
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_02b96faa0d90ca141815c665",
+      "title": "China warns Japan to 'stop crossing the line' on Taiwan",
+      "url": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-world-4025-xml-mrss",
+      "publisher": "DW",
+      "summary": "China and Japan have been trading barbs since November 2025, when Japanese PM Sanae Takaichi warned of the dangers a Chinese attack on Taiwan would pose. A new Japan-Taiwan trade deal is set to ramp up the pressure.",
+      "category": "国际",
+      "published_at": "2026-12-18T14:51:00+00:00",
+      "why_relevant": "中日台湾议题再度交锋",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "China warns Japan to 'stop crossing the line' on Taiwan December 18, 2026 China reacted angrily to Japan signing a new economic framework agreement with Taiwan this week, demanding that Tokyo \"stop crossing the line\" and stop challenging Beijing's claims over the sovereignty of t",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.428001+08:00",
+          "content_sha256": "fdff2d2e91ee431fe16ff7067c2150e8a252dce42d3f29f91bc2fed54743663b",
+          "excerpt": "China warns Japan to 'stop crossing the line' on Taiwan December 18, 2026 China reacted angrily to Japan signing a new economic framework agreement with Taiwan this week, demanding that Tokyo \"stop crossing the line\" and stop challenging Beijing's claims over the sovereignty of t",
+          "sentence_hash": "a1a173be03b81b2b8abaccb2a68fa7ae7b5c3a881dd03fcbe4bf0685a7624296",
+          "anchors": [
+            "self",
+            "December 18"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "China and Japan have been at odds since November 2025, when Takaichi made a statement in the Japanese parliament specifying that a Chinese attempt to take Taiwan by force would be a \"survival-threatening situation\" for Japan, granting Tokyo the constitutional right to use its Sel",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.428026+08:00",
+          "content_sha256": "fdff2d2e91ee431fe16ff7067c2150e8a252dce42d3f29f91bc2fed54743663b",
+          "excerpt": "China and Japan have been at odds since November 2025, when Takaichi made a statement in the Japanese parliament specifying that a Chinese attempt to take Taiwan by force would be a \"survival-threatening situation\" for Japan, granting Tokyo the constitutional right to use its Sel",
+          "sentence_hash": "ef9f179a008af93f7161dc5371bf9f67e66b2df406fb2dcba33fe0c8236b4c9b",
+          "anchors": [
+            "November 20"
+          ]
+        }
+      ],
+      "entities": [
+        "defense forces",
+        "dw",
+        "japanese prime minister sanae takaichi",
+        "chinese president xi jinping",
+        "taiwan\ndecember",
+        "taiwan",
+        "japanese",
+        "tokyo",
+        "international crisis group",
+        "japan",
+        "november",
+        "william yang",
+        "self",
+        "yang",
+        "takaichi",
+        "florida",
+        "trade negotiations",
+        "office",
+        "they",
+        "the chinese",
+        "china",
+        "china\nthe",
+        "beijing",
+        "some",
+        "chinese"
+      ],
+      "numbers": [],
+      "dates": [
+        "December 18",
+        "November 20"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 2,
+        "anchor_count": 27
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_e72c1d6d3c0dd4b317ecfbbb",
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC World",
+      "summary": "The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.",
+      "category": "国际",
+      "published_at": "2026-12-18T22:41:40+00:00",
+      "why_relevant": "医保CEO枪杀案判35年以上",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO - Published Luigi Mangione has been sentenced to more than 35 years in federal prison in the stalking and killing of UnitedHealthcare executive Brian Thompson.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.428981+08:00",
+          "content_sha256": "1c8846ff98a3284f43b14e81518d85329d3f25612255e80720f81572b2470e88",
+          "excerpt": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO - Published Luigi Mangione has been sentenced to more than 35 years in federal prison in the stalking and killing of UnitedHealthcare executive Brian Thompson.",
+          "sentence_hash": "06cb85e8a3752d9696cee691a41a91638be3452157533a26929b0b59d9b77135",
+          "anchors": [
+            "healthcare"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The 28-year-old had pleaded guilty in August to stalking charges in the 2024 killing, which became a flashpoint in the debate about rising healthcare costs in the US.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.428998+08:00",
+          "content_sha256": "1c8846ff98a3284f43b14e81518d85329d3f25612255e80720f81572b2470e88",
+          "excerpt": "The 28-year-old had pleaded guilty in August to stalking charges in the 2024 killing, which became a flashpoint in the debate about rising healthcare costs in the US.",
+          "sentence_hash": "5ba932ff9e44a757153c8abb594b1c088e248ef3c6435b924e79d10ea5d4bf46",
+          "anchors": [
+            "healthcare",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "After the sentence, he turned to his lawyers to discuss.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.429022+08:00",
+          "content_sha256": "1c8846ff98a3284f43b14e81518d85329d3f25612255e80720f81572b2470e88",
+          "excerpt": "After the sentence, he turned to his lawyers to discuss.",
+          "sentence_hash": "9aca4f95d3e363f7782d0c96a0246a365e0895715e84e2da7367b3994769d4ee",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Judge Garnett described the case as a story of two people: one \"a brilliant young man\" who, after experiencing pain, \"inexplicably decides to commit an act of deep moral evil\".",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.429033+08:00",
+          "content_sha256": "1c8846ff98a3284f43b14e81518d85329d3f25612255e80720f81572b2470e88",
+          "excerpt": "Judge Garnett described the case as a story of two people: one \"a brilliant young man\" who, after experiencing pain, \"inexplicably decides to commit an act of deep moral evil\".",
+          "sentence_hash": "a7c32d294d52e4b9e835e640bc21ac2197d4312ccd105e690dcb4098af13c823",
+          "anchors": [
+            "after",
+            "two"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "In his speech to the court, Mangione both apologised to Thompson's family and insisted that the US healthcare system needed reform.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.429049+08:00",
+          "content_sha256": "1c8846ff98a3284f43b14e81518d85329d3f25612255e80720f81572b2470e88",
+          "excerpt": "In his speech to the court, Mangione both apologised to Thompson's family and insisted that the US healthcare system needed reform.",
+          "sentence_hash": "8db31b0a295cb812f66f4cd5ab7117b7a7bba4560b56cf66f08839f70b75a3e1",
+          "anchors": [
+            "healthcare"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Before the sentence, prosecutor Dominic Gentile argued he should serve the rest of his life in prison, detailing the \"terroristic\" and ideological nature of Mangione's crimes in targeting the healthcare executive to send a message broadly.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.429073+08:00",
+          "content_sha256": "1c8846ff98a3284f43b14e81518d85329d3f25612255e80720f81572b2470e88",
+          "excerpt": "Before the sentence, prosecutor Dominic Gentile argued he should serve the rest of his life in prison, detailing the \"terroristic\" and ideological nature of Mangione's crimes in targeting the healthcare executive to send a message broadly.",
+          "sentence_hash": "50804fc442842d7e9f3956a5cc50b1f4f00f886da6ce257bcebad42b9a4938a8",
+          "anchors": [
+            "healthcare"
+          ]
+        }
+      ],
+      "entities": [
+        "judge garnett",
+        "manhattan",
+        "government",
+        "after",
+        "united",
+        "mangione",
+        "two",
+        "brian thompson",
+        "ceo",
+        "thompson",
+        "us",
+        "friday",
+        "published\nluigi mangione",
+        "luigi mangione",
+        "gentile",
+        "healthcare",
+        "district judge margaret garnett",
+        "dominic gentile",
+        "throughout",
+        "august",
+        "before",
+        "new york"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 22
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_97a419b64ccb8955fd6c9ec8",
+      "title": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "publisher": "GitHub Trending",
+      "summary": "An agentic skills framework & software development methodology that works.Superpowers \nSuperpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. \nTable of Contents \n \n How it works \n Commercial Services \n Getting Started \n   \n   Claude Code \n   Antigravity \n   Codex App \n   Codex CLI \n   Cursor \n   Devin CLI \n   Factory Droid \n   Gemini CLI \n   GitHub Copilot CLI",
+      "category": "科技",
+      "published_at": "",
+      "why_relevant": "编码Agent技能框架，实用方法论",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.429733+08:00",
+          "content_sha256": "2795024b14178a80105fd1c50cef1a3457c6c4038369ed65e6722f8c5e64ceec",
+          "excerpt": "Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them.",
+          "sentence_hash": "28c584dc0957d7fa8726d28ad2336e7b9da8bec5673afb8116ed825512bd2d07",
+          "anchors": [
+            "coding",
+            "your",
+            "you",
+            "and"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "It starts from the moment you fire up your coding agent.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.429742+08:00",
+          "content_sha256": "2795024b14178a80105fd1c50cef1a3457c6c4038369ed65e6722f8c5e64ceec",
+          "excerpt": "It starts from the moment you fire up your coding agent.",
+          "sentence_hash": "c09f8f395849e829274a19eac578ac228cb762cb0807ece41ddaf1e0bb733989",
+          "anchors": [
+            "coding",
+            "your",
+            "you"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "As soon as it sees that you're building something, it doesn't just jump into trying to write code.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.429752+08:00",
+          "content_sha256": "2795024b14178a80105fd1c50cef1a3457c6c4038369ed65e6722f8c5e64ceec",
+          "excerpt": "As soon as it sees that you're building something, it doesn't just jump into trying to write code.",
+          "sentence_hash": "b58b6d7f967bf57d7c8e7ba67687bda671b5f4fe0ba670f6a542ac19b270ddb8",
+          "anchors": [
+            "you"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Instead, it steps back and asks you what you're really trying to do.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.429760+08:00",
+          "content_sha256": "2795024b14178a80105fd1c50cef1a3457c6c4038369ed65e6722f8c5e64ceec",
+          "excerpt": "Instead, it steps back and asks you what you're really trying to do.",
+          "sentence_hash": "039392975b0949d127b4a9b04ed82e25c480a6ad25b28d4425bdd2274ae2f9bc",
+          "anchors": [
+            "you",
+            "and"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Once it's teased a spec out of the conversation, it shows it to you in chunks short enough to actually read and digest.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.429770+08:00",
+          "content_sha256": "2795024b14178a80105fd1c50cef1a3457c6c4038369ed65e6722f8c5e64ceec",
+          "excerpt": "Once it's teased a spec out of the conversation, it shows it to you in chunks short enough to actually read and digest.",
+          "sentence_hash": "5b46363c117ab46d8393e4f2ebf453da8442a36ea29d8e47bd890db3c132a821",
+          "anchors": [
+            "you",
+            "and"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "After you've signed off on the design, your agent puts together an implementation plan that's clear enough for an enthusiastic junior engineer with poor taste, no judgement, no project context, and an aversion to testing to follow.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.429785+08:00",
+          "content_sha256": "2795024b14178a80105fd1c50cef1a3457c6c4038369ed65e6722f8c5e64ceec",
+          "excerpt": "After you've signed off on the design, your agent puts together an implementation plan that's clear enough for an enthusiastic junior engineer with poor taste, no judgement, no project context, and an aversion to testing to follow.",
+          "sentence_hash": "fc82cb59cc2d49008e90fd3cc6f70a51803cf94fbadd4009ffafd5e89f46ada4",
+          "anchors": [
+            "your",
+            "you",
+            "and"
+          ]
+        }
+      ],
+      "entities": [
+        "reinstall",
+        "superpow",
+        "dry",
+        "after",
+        "claude",
+        "click",
+        "install superpowers",
+        "install",
+        "next",
+        "claude code",
+        "the superpowers",
+        "tdd",
+        "instead",
+        "anthropic",
+        "and",
+        "your",
+        "register",
+        "superpowers",
+        "once",
+        "there",
+        "yagni",
+        "coding",
+        "gonna need it",
+        "plugins",
+        "open",
+        "antigravity",
+        "search",
+        "installation",
+        "you",
+        "codex",
+        "you aren"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 31
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_409712445bad78e9c70945cf",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "publisher": "OpenAI 博客",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "category": "科技",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "why_relevant": "ChatGPT智能UI架构深度解析",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "- Markdown # How we built - JavaScript const [ui, build] = useState() - JSX <Heading state={ui} /> How we Intelligent UI in ChatGPT There’s almost no limit to the kinds of questions and tasks people bring to ChatGPT.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.430517+08:00",
+          "content_sha256": "d0e7205561999f7f560f1d978272a67dd22597489234003aaf38ebfcb691b981",
+          "excerpt": "- Markdown # How we built - JavaScript const [ui, build] = useState() - JSX <Heading state={ui} /> How we Intelligent UI in ChatGPT There’s almost no limit to the kinds of questions and tasks people bring to ChatGPT.",
+          "sentence_hash": "be1e9f5130130bb1744f246e8b0ad6338fbeb6e5e815d82e2c19109c7bb13d7f",
+          "anchors": [
+            "state",
+            "ui"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "In the four years since launching it, our models have become much more capable of answering questions and getting things done, mostly in text.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.430529+08:00",
+          "content_sha256": "d0e7205561999f7f560f1d978272a67dd22597489234003aaf38ebfcb691b981",
+          "excerpt": "In the four years since launching it, our models have become much more capable of answering questions and getting things done, mostly in text.",
+          "sentence_hash": "42663bf1dbbbb55c18bf8a88cd4462b6a4236e704dea2490b215e246a00acf91",
+          "anchors": [
+            "our"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Eventually, the answer format itself became a limit to tapping our models’ usefulness.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.430538+08:00",
+          "content_sha256": "d0e7205561999f7f560f1d978272a67dd22597489234003aaf38ebfcb691b981",
+          "excerpt": "Eventually, the answer format itself became a limit to tapping our models’ usefulness.",
+          "sentence_hash": "f3996ac0f3248171d0fa7d5096226a9fe93964810135d3c914810848588a71c3",
+          "anchors": [
+            "our"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "A model that understands what you’re trying to do should be able to build a tool to help you take action.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.430551+08:00",
+          "content_sha256": "d0e7205561999f7f560f1d978272a67dd22597489234003aaf38ebfcb691b981",
+          "excerpt": "A model that understands what you’re trying to do should be able to build a tool to help you take action.",
+          "sentence_hash": "dbba624809d0d2da57329de5bc7c00b5098c09f0e9c7dfd2a02b72ea9eb8fa10",
+          "anchors": [
+            "ui"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "To give ChatGPT expressive freedom while keeping the speed and native feel of chat, we built Intelligent UI, a system that allows ChatGPT to answer questions with a user interface designed just for that answer.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.430563+08:00",
+          "content_sha256": "d0e7205561999f7f560f1d978272a67dd22597489234003aaf38ebfcb691b981",
+          "excerpt": "To give ChatGPT expressive freedom while keeping the speed and native feel of chat, we built Intelligent UI, a system that allows ChatGPT to answer questions with a user interface designed just for that answer.",
+          "sentence_hash": "d938eec40cd6cbfe1c61344ea5206efb1c35f71cad82b9fd4b8eacdf49493e84",
+          "anchors": [
+            "ui",
+            "chat"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "In this post, we’ll explain how we built Intelligent UI by introducing a new, more expressive response format that determines both what the user sees and how they can interact with it.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.430576+08:00",
+          "content_sha256": "d0e7205561999f7f560f1d978272a67dd22597489234003aaf38ebfcb691b981",
+          "excerpt": "In this post, we’ll explain how we built Intelligent UI by introducing a new, more expressive response format that determines both what the user sees and how they can interact with it.",
+          "sentence_hash": "3b4596d8fd45d0f0fa50dccaaa68bc8685ce4b66b98bde5ebaa85a2053e89d0a",
+          "anchors": [
+            "ui"
+          ]
+        }
+      ],
+      "entities": [
+        "script",
+        "intelligent",
+        "java",
+        "inline",
+        "heading",
+        "markdown\nfor chat",
+        "chat",
+        "jsx",
+        "view",
+        "moving",
+        "even",
+        "html",
+        "markdown",
+        "however",
+        "our",
+        "there",
+        "web",
+        "state",
+        "ui",
+        "eventually",
+        "supporting",
+        "these"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 22
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_c48b840c86806bff0db0a342",
+      "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
+      "url": "https://finance.yahoo.com/m/b91280d7-f1ee-3c88-b0d9-853263d2e8c9/micron%2C-sandisk%2C-nvidia%2C.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "summary": "Micron stock slides after fiscal first-quarter earnings spark some concerns that growth may be slowing and the demand in memory chips, fueled by AI, has peaked.",
+      "category": "财经",
+      "published_at": "2026-12-18T22:14:00+00:00",
+      "why_relevant": "美光财报预警AI内存需求见顶",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Skip to navigation Skip to main content Skip to right column Micron stock slides after fiscal first-quarter earnings spark some concerns that growth may be slowing and the demand in memory chips, fueled by AI, has peaked.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.430762+08:00",
+          "content_sha256": "3c6356f82788c7218e459228ffb17edc3478fc84f92b0b088a3a93da8ffd05be",
+          "excerpt": "Skip to navigation Skip to main content Skip to right column Micron stock slides after fiscal first-quarter earnings spark some concerns that growth may be slowing and the demand in memory chips, fueled by AI, has peaked.",
+          "sentence_hash": "365d5c27c817d7b806ad58c51b2d78edf75620656347a3bfe4483a872f9ace9b",
+          "anchors": [
+            "ai"
+          ]
+        }
+      ],
+      "entities": [
+        "ai",
+        "skip",
+        "micron"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 1,
+        "anchor_count": 3
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_f04257895a2a9bac551a6ff8",
+      "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
+      "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-world-4025-xml-mrss",
+      "publisher": "DW",
+      "summary": "German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb.",
+      "category": "国际",
+      "published_at": "2026-12-18T17:33:00+00:00",
+      "why_relevant": "德召集八国峰会保航道安全",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars December 18, 2026 German Foreign Minister Johann Wadephul on Friday hosted his counterparts from Egypt, France, Italy, Pakistan, Saudi Arabia, Turkey and the United Kingdom for a summit on freedom of navigation in the Mi",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.431479+08:00",
+          "content_sha256": "23970684be76587dca6557db8d6698d3e033c7ef40525528050f13e25576b436",
+          "excerpt": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars December 18, 2026 German Foreign Minister Johann Wadephul on Friday hosted his counterparts from Egypt, France, Italy, Pakistan, Saudi Arabia, Turkey and the United Kingdom for a summit on freedom of navigation in the Mi",
+          "sentence_hash": "c21e53e6616a9aebe3618f12a0ce388a63ea24b897462e8e9b89b3521dfa37e5",
+          "anchors": [
+            "December 18"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The summit comes amid ongoing attacks by Iran, Yemen's Houthi militia and Russian forces on vessels navigating those waters.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.431492+08:00",
+          "content_sha256": "23970684be76587dca6557db8d6698d3e033c7ef40525528050f13e25576b436",
+          "excerpt": "The summit comes amid ongoing attacks by Iran, Yemen's Houthi militia and Russian forces on vessels navigating those waters.",
+          "sentence_hash": "c57ef0c62a8ae118a9a6c7922d56dc42a5e06e51dc233e8c4e1bc71c01c7e25f",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "\"Whether it is Russia, Iran or the Houthis — ‌destructive players are threatening freedom of navigation and holding global trade to ransom.\" The German diplomat said those assembled in Berlin were \"united by a pressing shared interest in safe sea routes and a peaceful resolution ",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.431535+08:00",
+          "content_sha256": "23970684be76587dca6557db8d6698d3e033c7ef40525528050f13e25576b436",
+          "excerpt": "\"Whether it is Russia, Iran or the Houthis — ‌destructive players are threatening freedom of navigation and holding global trade to ransom.\" The German diplomat said those assembled in Berlin were \"united by a pressing shared interest in safe sea routes and a peaceful resolution ",
+          "sentence_hash": "32c5e078a00a5e72743d230bc17dcbfa2241cb121e29265378e8d5d6e87f35fc",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "\"Russia's attacks on grain carriers in the Black Sea are depriving the world's poorest people of their food supply.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.431547+08:00",
+          "content_sha256": "23970684be76587dca6557db8d6698d3e033c7ef40525528050f13e25576b436",
+          "excerpt": "\"Russia's attacks on grain carriers in the Black Sea are depriving the world's poorest people of their food supply.",
+          "sentence_hash": "d5099cccd2613e06386cbd74e6a0735b57efe1ec0a6b2fbbaf9685a7489b2908",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Iran's blockade of the Strait of Hormuz is causing energy shortages and driving up prices at gas stations worldwide,\" he decried.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.431558+08:00",
+          "content_sha256": "23970684be76587dca6557db8d6698d3e033c7ef40525528050f13e25576b436",
+          "excerpt": "Iran's blockade of the Strait of Hormuz is causing energy shortages and driving up prices at gas stations worldwide,\" he decried.",
+          "sentence_hash": "2749833b2c02d3696a6d772789ac08d2f2e9c5b096b52b104ffd8c5eb1b8aab6",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "\"The Houthi attacks at Bab el-Mandeb, at the entrance to the Red Sea, threaten another major artery of global trade.\" Both Russia and Ukraine are among the world's biggest grain exporters.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.431574+08:00",
+          "content_sha256": "23970684be76587dca6557db8d6698d3e033c7ef40525528050f13e25576b436",
+          "excerpt": "\"The Houthi attacks at Bab el-Mandeb, at the entrance to the Red Sea, threaten another major artery of global trade.\" Both Russia and Ukraine are among the world's biggest grain exporters.",
+          "sentence_hash": "f68fba38c9d7244172ce0e36d079d7d5be3e79e21161e02fa3fe337caa9c0e08",
+          "anchors": [
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "united nations",
+        "saudi arabia",
+        "foreign minister abbas araqchi",
+        "houthis",
+        "the houthi",
+        "the german",
+        "berlin",
+        "wadephul",
+        "citing",
+        "ukraine",
+        "israel",
+        "red sea",
+        "russian",
+        "turkey",
+        "thursday",
+        "reuters",
+        "israeli",
+        "whether",
+        "black sea",
+        "december",
+        "hormuz",
+        "italy",
+        "russia",
+        "france",
+        "middle east",
+        "tehran",
+        "iranian",
+        "germany",
+        "pakistan",
+        "both russia",
+        "german foreign minister johann wadephul",
+        "egypt",
+        "us",
+        "friday",
+        "united kingdom",
+        "february",
+        "yemen",
+        "houthi",
+        "mandeb",
+        "only",
+        "bab",
+        "strait",
+        "iran"
+      ],
+      "numbers": [],
+      "dates": [
+        "December 18"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 44
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_f0a793ad2807ee325e061d5b",
+      "title": "US government to extend Trump tariff refunds to small importers",
+      "url": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "summary": "Small importers previously excluded from the government&#039;s electronic tariff refund system will now be given access.",
+      "category": "国际",
+      "published_at": "2026-12-18T22:14:40+00:00",
+      "why_relevant": "美关税退款扩至小进口商",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "US government to extend Trump tariff refunds to small importers Small importers previously excluded from the government’s electronic tariff refund system will now be given access.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.432215+08:00",
+          "content_sha256": "7224ab9f584e3be5d8ee2037fb28e6d801c5eab2ae519bcc0d9e8e64fff03487",
+          "excerpt": "US government to extend Trump tariff refunds to small importers Small importers previously excluded from the government’s electronic tariff refund system will now be given access.",
+          "sentence_hash": "9e3863a3c0d66315f86278cc909a53153bd3e21a0d8bceec0d589178547aa7ef",
+          "anchors": [
+            "small",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The administration of United States President Donald Trump has agreed to begin processing potentially billions of dollars in refunds for smaller importers excluded from earlier reimbursements for tariff payments that the US Supreme Court said were illegally collected.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.432231+08:00",
+          "content_sha256": "7224ab9f584e3be5d8ee2037fb28e6d801c5eab2ae519bcc0d9e8e64fff03487",
+          "excerpt": "The administration of United States President Donald Trump has agreed to begin processing potentially billions of dollars in refunds for smaller importers excluded from earlier reimbursements for tariff payments that the US Supreme Court said were illegally collected.",
+          "sentence_hash": "f68cf83e5404bbb60c0a7d634751f80197a1dc76e6f0d22195e20305a74a20d7",
+          "anchors": [
+            "small"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "The agreement, filed on Friday in a class action overseen by Judge Richard Eaton in Manhattan, could allow smaller importers to recover as much as $30bn in illegally collected tariffs.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.432242+08:00",
+          "content_sha256": "7224ab9f584e3be5d8ee2037fb28e6d801c5eab2ae519bcc0d9e8e64fff03487",
+          "excerpt": "The agreement, filed on Friday in a class action overseen by Judge Richard Eaton in Manhattan, could allow smaller importers to recover as much as $30bn in illegally collected tariffs.",
+          "sentence_hash": "5b0c13f89f8e1e036ad32ef04182e989cab2e9de5d68fa32e92df0539145c4a2",
+          "anchors": [
+            "$30",
+            "small"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "However, the system that the government created favoured large companies with the resources to file the refund applications, according to lawyers who sued on behalf of smaller importers in February.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.432262+08:00",
+          "content_sha256": "7224ab9f584e3be5d8ee2037fb28e6d801c5eab2ae519bcc0d9e8e64fff03487",
+          "excerpt": "However, the system that the government created favoured large companies with the resources to file the refund applications, according to lawyers who sued on behalf of smaller importers in February.",
+          "sentence_hash": "56eaa47711b2930416426b544e480875c013cb63a3f9b8824d0a15aeab08c374",
+          "anchors": [
+            "small"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "The government argued that some importers must file a lawsuit to obtain a refund, adding to the burden on smaller importers, which make up the vast majority of businesses that paid the duties.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.432275+08:00",
+          "content_sha256": "7224ab9f584e3be5d8ee2037fb28e6d801c5eab2ae519bcc0d9e8e64fff03487",
+          "excerpt": "The government argued that some importers must file a lawsuit to obtain a refund, adding to the burden on smaller importers, which make up the vast majority of businesses that paid the duties.",
+          "sentence_hash": "dd950418135a8c00f60b5bc207d13eb1bdaf741d250bd4546b8b8c3e0a9c355f",
+          "anchors": [
+            "small",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "As of November 24, customs officials said they had returned $138bn of an estimated $166bn in illegally collected tariffs.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.432293+08:00",
+          "content_sha256": "7224ab9f584e3be5d8ee2037fb28e6d801c5eab2ae519bcc0d9e8e64fff03487",
+          "excerpt": "As of November 24, customs officials said they had returned $138bn of an estimated $166bn in illegally collected tariffs.",
+          "sentence_hash": "914c7a82680c1cec38b840db5de0611d7909195f1da27782fdf7195a0c7fe92e",
+          "anchors": [
+            "$166",
+            "November 24",
+            "us",
+            "$138"
+          ]
+        }
+      ],
+      "entities": [
+        "manhattan",
+        "october",
+        "international emergency economic powers act",
+        "small",
+        "march",
+        "ieepa",
+        "november",
+        "us",
+        "friday",
+        "trump",
+        "those",
+        "january",
+        "the supreme court",
+        "supreme court",
+        "the trump",
+        "february",
+        "however",
+        "eaton",
+        "judge richard eaton",
+        "united states president donald trump"
+      ],
+      "numbers": [
+        "$30",
+        "$166",
+        "$138"
+      ],
+      "dates": [
+        "November 24"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 24
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_a62cca52608d6a24cba2e236",
+      "title": "Trump says meeting with North Korea’s Kim Jong-un will be scheduled next year",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year",
+      "publisher": "SCMP",
+      "summary": "⁠US President ⁠Donald Trump on Friday said a meeting between himself and North Korean leader Kim Jong-un would be scheduled sometime next ‌year.\n“I have a very good relationship with Kim Jong-un, and that’s a very good thing. It’s a very positive thing, and I guess a meeting is going ⁠to be scheduled sometime next year,” Trump told reporters ‌as he began a meeting with South Korean President Lee Jae Myung.\nTrump also ‌said he would want South Korea to ⁠be ⁠able to speak with North Korea, adding:",
+      "category": "国际",
+      "published_at": "2026-12-18T22:22:20+00:00",
+      "why_relevant": "特朗普称明年将会金正恩",
+      "relevance_score": 7.0,
+      "confirmed_facts": [],
+      "entities": [
+        "advertisement\ntrump",
+        "kim jong",
+        "south korea",
+        "north korea",
+        "north korean",
+        "min",
+        "american",
+        "listen",
+        "president donald trump",
+        "us",
+        "friday",
+        "south korean president lee jae myung",
+        "trump"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 0,
+        "anchor_count": 13
+      },
+      "evidence_complete": false
+    },
+    {
+      "article_id": "a1_a554b62008a94a3b8463544c",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "publisher": "OpenAI 博客",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "category": "科技",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "why_relevant": "GPT-Live全双工视频上线API",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.433330+08:00",
+          "content_sha256": "8fd3205d6e74928a872a838f955bc69d966befda5b219f91f13857914aa1eced",
+          "excerpt": "We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video.",
+          "sentence_hash": "444f89670ffcfc59554b7d8dcd48172ec86197b045bbff9676f73ff807cbc87f",
+          "anchors": [
+            "native",
+            "with",
+            "for"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "With GPT‑Live‑1.2, ChatGPT can listen, speak, and see all at once with the same natural back-and-forth you’re used to with earlier GPT‑Live models.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.433369+08:00",
+          "content_sha256": "8fd3205d6e74928a872a838f955bc69d966befda5b219f91f13857914aa1eced",
+          "excerpt": "With GPT‑Live‑1.2, ChatGPT can listen, speak, and see all at once with the same natural back-and-forth you’re used to with earlier GPT‑Live models.",
+          "sentence_hash": "4fc112afe5ec7d53d4e56f19c6f0f3101dd888edccc25ca1a12a667d4eb83396",
+          "anchors": [
+            "you",
+            "with",
+            "for"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Live video is particularly useful for things like step-by-step guidance, proactive feedback, and translating written text.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.433382+08:00",
+          "content_sha256": "8fd3205d6e74928a872a838f955bc69d966befda5b219f91f13857914aa1eced",
+          "excerpt": "Live video is particularly useful for things like step-by-step guidance, proactive feedback, and translating written text.",
+          "sentence_hash": "da6235a68b4b51c81d6d003a8ca79de4338c44d894cf2072a50fa7f3dcea8783",
+          "anchors": [
+            "pro",
+            "for"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "For example, you can point your camera at furniture you’re assembling and get live updates during each step of the process, or translate street signage while traveling abroad.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.433397+08:00",
+          "content_sha256": "8fd3205d6e74928a872a838f955bc69d966befda5b219f91f13857914aa1eced",
+          "excerpt": "For example, you can point your camera at furniture you’re assembling and get live updates during each step of the process, or translate street signage while traveling abroad.",
+          "sentence_hash": "ea4543d5b3e0925faadbd7159217e860c776db30aba2abff8e1f856c72c5fac1",
+          "anchors": [
+            "you",
+            "pro",
+            "live",
+            "during"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "You’re always in control of what ChatGPT sees – the camera is only active when you turn on live video to ask questions about the world around you.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.433411+08:00",
+          "content_sha256": "8fd3205d6e74928a872a838f955bc69d966befda5b219f91f13857914aa1eced",
+          "excerpt": "You’re always in control of what ChatGPT sees – the camera is only active when you turn on live video to ask questions about the world around you.",
+          "sentence_hash": "91c707dd6c8a433143fec8cd1990183d0ff10a994991148c63c366d6875a7a00",
+          "anchors": [
+            "you",
+            "live"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "You can also share your phone screen with ChatGPT and talk through what’s currently visible, like a car insurance form you’re filling out or finding your way around a new app.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.433425+08:00",
+          "content_sha256": "8fd3205d6e74928a872a838f955bc69d966befda5b219f91f13857914aa1eced",
+          "excerpt": "You can also share your phone screen with ChatGPT and talk through what’s currently visible, like a car insurance form you’re filling out or finding your way around a new app.",
+          "sentence_hash": "7210e8fc18f3a3d2335d5839e449bdc7551eb5b5f1b4965db5d958a87d2b5a64",
+          "anchors": [
+            "you",
+            "with",
+            "for"
+          ]
+        }
+      ],
+      "entities": [
+        "india",
+        "mandarin chinese",
+        "australia",
+        "live",
+        "free",
+        "egyptian arabic",
+        "turkish",
+        "during",
+        "pro",
+        "api",
+        "android",
+        "conversations",
+        "native",
+        "codex",
+        "for",
+        "developers",
+        "korean",
+        "with",
+        "indian english",
+        "quip",
+        "plus",
+        "enterprise",
+        "ireland",
+        "english",
+        "chat",
+        "mandarin",
+        "business",
+        "spain",
+        "open",
+        "uk",
+        "gpt",
+        "you",
+        "spanish",
+        "improved"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 34
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_518ccbd5a810af8abc0392ab",
+      "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
+      "url": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
+      "publisher": "Decrypt",
+      "summary": "Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cryptography, after pushback on plans to disable it in future.",
+      "category": "财经",
+      "published_at": "2026-12-18T11:40:30+00:00",
+      "why_relevant": "比特币抗量子升级Waystone方案",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "In brief - Bitcoin developer Pieter Wuille published \"Waystone,\" a revised plan to add stronger elliptic-curve and hash-based signatures to Bitcoin.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.434081+08:00",
+          "content_sha256": "11478353b8a800571f9ac488dfe75a9ca819fcb864d1b34b143069e44cfa796c",
+          "excerpt": "In brief - Bitcoin developer Pieter Wuille published \"Waystone,\" a revised plan to add stronger elliptic-curve and hash-based signatures to Bitcoin.",
+          "sentence_hash": "4b52b68946eba21581846b86a94376148a1022cae9560c4424363c6d75aed2a4",
+          "anchors": [
+            "based"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Did you know?",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.434099+08:00",
+          "content_sha256": "11478353b8a800571f9ac488dfe75a9ca819fcb864d1b34b143069e44cfa796c",
+          "excerpt": "Did you know?",
+          "sentence_hash": "3e9b3541c28b5613892911e0055f50c49000dbb334aa8bdf4bc5e8b37258a833",
+          "anchors": [
+            "you"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "You can now act on the news you read: Go long or short BTC with perpetual futures, all from your Decrypt Money Account.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.434108+08:00",
+          "content_sha256": "11478353b8a800571f9ac488dfe75a9ca819fcb864d1b34b143069e44cfa796c",
+          "excerpt": "You can now act on the news you read: Go long or short BTC with perpetual futures, all from your Decrypt Money Account.",
+          "sentence_hash": "c12f76959ee72c5b391008dbf69088dd663f26b039ce202002409625d34f1d2e",
+          "anchors": [
+            "you"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "The original plan, published by a group of 10 Bitcoin developers last week, proposed a new address type with two ways to unlock funds: P-521, a larger and stronger version of today's elliptic-curve cryptography, and SHRINCS, a quantum-resistant hash-based signature scheme.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.434122+08:00",
+          "content_sha256": "11478353b8a800571f9ac488dfe75a9ca819fcb864d1b34b143069e44cfa796c",
+          "excerpt": "The original plan, published by a group of 10 Bitcoin developers last week, proposed a new address type with two ways to unlock funds: P-521, a larger and stronger version of today's elliptic-curve cryptography, and SHRINCS, a quantum-resistant hash-based signature scheme.",
+          "sentence_hash": "6d45b0b88a3e3a45d93b82673c1aaaf04d770a74e2cc2d8f0808c73db37c0c90",
+          "anchors": [
+            "based"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "What Waystone proposes Waystone would add a new P2MR output type, based on BIP-360, supporting P-521 Schnorr signatures, SHRINCS signatures, or a hybrid of the two.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-19T07:31:40.434148+08:00",
+          "content_sha256": "11478353b8a800571f9ac488dfe75a9ca819fcb864d1b34b143069e44cfa796c",
+          "excerpt": "What Waystone proposes Waystone would add a new P2MR output type, based on BIP-360, supporting P-521 Schnorr signatures, SHRINCS signatures, or a hybrid of the two.",
+          "sentence_hash": "4051b8070eb59a1c08a4c17a133d35d31b726b3056d5cdd2d1420c71a7396e2a",
+          "anchors": [
+            "based"
+          ]
+        }
+      ],
+      "entities": [
+        "based",
+        "what waystone",
+        "wuille",
+        "did",
+        "addresses",
+        "schnorr",
+        "waystone",
+        "btc",
+        "bitcoin core",
+        "thursday",
+        "tripwire",
+        "taproot",
+        "very",
+        "pieter wuille",
+        "bip",
+        "delving bitcoin",
+        "each",
+        "decrypt money account",
+        "you",
+        "ecc",
+        "bitcoin"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 5,
+        "anchor_count": 21
+      },
+      "evidence_complete": true
+    }
+  ]
+}
