@@ -1,6 +1,81 @@
 # 活跃事件总览
 
-> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-19 07:33。
+> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-20 07:33。
+
+## Romania accuses Russia of attacking three cargo ships in Nato country's waters
+- 状态：更新中；首见 2026-12-20；最近更新 2026-12-20
+- 最新事实：Russia - which launched a full-scale invasion of its neighbour in February 2022 - denies targeting merchant shipping in the crucial sea corridor Ukraine needs to export grain and sunflower oil from its own and Romania's Danube ports.
+- 事件 ID：`evt_20261220_dc1e2445b2e8`
+
+## Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code
+- 状态：更新中；首见 2026-12-20；最近更新 2026-12-20
+- 最新事实：I've been using OpenAI and OpenCode for most of my code for some time now.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261220_1d01cc2223df`
+
+## Super Mario Galaxy 2 Gets A Native PC Port With Path Tracing, NVIDIA DLSS Ray Reconstruction, HDR, And Uncapped FPS
+- 状态：更新中；首见 2026-12-20；最近更新 2026-12-20
+- 最新事实：More than 16 years after its original release on the Nintendo Wii, Super Mario Galaxy 2 has received an unofficial native PC port courtesy of an ambitious open-source project called FaceShip.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261220_12b804875af3`
+
+## Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government
+- 状态：更新中；首见 2026-12-20；最近更新 2026-12-20
+- 最新事实：Advertisement Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government Demonstrators in Tel Aviv clashed with police, hurling stones and injuring six officers 2-MIN READ2-MIN Listen Demonstrators clashed with police in Tel Aviv on Saturday as thousands 
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261220_e111d713b208`
+
+## US believes Russia was behind Serbia explosives factory blast, report says
+- 状态：更新中；首见 2026-12-20；最近更新 2026-12-20
+- 最新事实：Advertisement US believes Russia was behind Serbia explosives factory blast, report says If the explosions are proven to be Russian sabotage, it would amount to an assault on one of Moscow’s traditional European allies 1-MIN READ1-MIN Listen US intelligence believes that Russia’s
+- 事件 ID：`evt_20261220_4ccad98a7e0b`
+
+## An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce
+- 状态：更新中；首见 2026-12-20；最近更新 2026-12-20
+- 最新事实：Then, after making AWS into one of the most important businesses in the world, Jassy succeeded Bezos as Amazon’s CEO in 2021; Bezos said he would only step down if Jassy were willing to take the job.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261220_c3473ad2d2d3`
+
+## SEC Rescinds Regulation NMS Rules 611 and 610(e)
+- 状态：更新中；首见 2026-12-20；最近更新 2026-12-20
+- 最新事实：18, 2026 — The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261220_fdb3452683ea`
+
+## Trump’s 50% Tariff Threat on Hangs Over Canada Auto Sector as Deadline Nears
+- 状态：更新中；首见 2026-12-20；最近更新 2026-12-20
+- 最新事实：Trump’s 50% Tariff Threat on Hangs Over Canada Auto Sector as Deadline Nears&nbsp;&nbsp;Bloomberg.com
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261220_771483430ef5`
+
+## Sudan war still world's largest humanitarian crisis
+- 状态：更新中；首见 2026-12-20；最近更新 2026-12-20
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261220_2e53e7888803`
+
+## Houthis claim strikes on Saudi power stations, urge port evacuations
+- 状态：更新中；首见 2026-12-20；最近更新 2026-12-20
+- 最新事实：Houthis claim strikes on Saudi power stations, urge port evacuations Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261220_e1fed6924423`
+
+## Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel
+- 状态：更新中；首见 2026-12-20；最近更新 2026-12-20
+- 最新事实：Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel - Published US President Donald Trump's administration has drawn congressional criticism after announcing a multi-billion dollar weapons shipment to Israel.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261220_7c11e7593b7a`
+
+## google-gemini/gemini-skills
+- 状态：更新中；首见 2026-12-20；最近更新 2026-12-20
+- 最新事实：A library of skills for the Gemini API, SDK and model interactions.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261220_70c4455294ad`
+
+## Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027
+- 状态：更新中；首见 2026-12-20；最近更新 2026-12-20
+- 最新事实：In brief - Base wants to support post-quantum accounts in the first quarter of 2027, with Coinbase, Ledger, and Uniswap among its working group's founding members.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261220_e4704b0f67c9`
 
 ## obra/superpowers
 - 状态：更新中；首见 2026-09-10；最近更新 2026-12-19
@@ -1942,66 +2017,4 @@
 - 状态：更新中；首见 2026-11-20；最近更新 2026-11-20
 - 最新事实：Iraq's risky standoff: Government vs.
 - 事件 ID：`evt_20261120_1c9208010780`
-
-## Claude-maker Anthropic poised for $1.4tn stock market debut
-- 状态：更新中；首见 2026-11-19；最近更新 2026-11-19
-- 最新事实：Claude-maker Anthropic poised for $1.4tn stock market debut - Published Anthropic is poised to hit a value of at least $1.4 trillion (Â£1.1 trillion) when it debuts on the public stock market.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261119_652921947ad0`
-
-## Trump shakes hands with Putin and Xi ahead of historic talks in China
-- 状态：更新中；首见 2026-11-19；最近更新 2026-11-19
-- 最新事实：The US president was greeted off his plane by the Chinese leader as he arrived in Shenzhen for a summit of Asia-Pacific leaders, which will culminate in a closely-watched meeting between the pair and the Russian president.
-- 事件 ID：`evt_20261119_40e958c6a4a1`
-
-## Anthropic reportedly prices IPO at $83 a share, above projected range
-- 状态：更新中；首见 2026-11-19；最近更新 2026-11-19
-- 最新事实：Anthropic has reportedly priced its long-awaited IPO at $83 per share, above its initial range of $70 to $78, signaling strong investor appetite for one of the companies at the center of the AI boom, despite market jitters following the departure of Nvidia CEO Jensen Huang, which
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261119_77116b64fea1`
-
-## Anthropic IPO raises over $81 billion in largest offering on record, topping SpaceX
-- 状态：更新中；首见 2026-11-19；最近更新 2026-11-19
-- 最新事实：Anthropic priced its IPO at $83 per share on Wednesday, above the expected range, setting the stage for the Claude creator's eagerly awaited Nasdaq listing and a historic moment for the artificial intelligence industry.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261119_73faa9868ff2`
-
-## Xi-Trump ties tested as calls grow in Washington for tougher China policy
-- 状态：更新中；首见 2026-11-19；最近更新 2026-11-19
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261119_776027f9896f`
-
-## Israeli military launches rare ground operation in Gaza beyond Yellow Line
-- 状态：更新中；首见 2026-11-19；最近更新 2026-11-19
-- 最新事实：The Israeli military said the "targeted" operation aimed to dismantle a "terror tunnel" west of the so-called Yellow Line, which marks the more than 60% of Gaza's territory occupied by Israel.
-- 事件 ID：`evt_20261119_7971a6d03b7e`
-
-## Running the full server-side Datasette Python app in the browser with service workers and Pyodide
-- 状态：更新中；首见 2026-11-19；最近更新 2026-11-19
-- 最新事实：Running the full server-side Datasette Python app in the browser with service workers and Pyodide 17th November 2026 Datasette Lite is my port of the Datasette Python application to run directly in the browser using WebAssembly and Pyodide.
-- 事件 ID：`evt_20261119_d70018b02f19`
-
-## NVIDIA RTX Spark Compact Desktops Out Now
-- 状态：更新中；首见 2026-11-19；最近更新 2026-11-19
-- 最新事实：New NVIDIA RTX Spark compact desktops from ASUS, Dell and MSI are available today, bringing local AI agents, image and video generation, and model fine-tuning to a dedicated Windows PC.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261119_148b10b249e5`
-
-## Big bets against AI debt, from CoreWeave to Oracle and the Mag 7, could soon hit the ETF market
-- 状态：更新中；首见 2026-11-19；最近更新 2026-11-19
-- 最新事实：Most investors don't think as much about "shorting" debt, but there will be a way through exchange-traded funds to profit from widening credit default swap spreads of top AI companies.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261119_5456054cb7b5`
-
-## Fed officials expect more rate hikes, worry about AI impact on inflation, minutes show
-- 状态：更新中；首见 2026-11-19；最近更新 2026-11-19
-- 最新事实：Federal Reserve officials expressed confidence in October that further interest rate increases will be needed to stem inflation, though they decided to hold off while gathering more information, according to meeting minutes released Wednesday.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261119_a201db0746a6`
-
-## Anthony Albanese defies critics for Apec summit photo with Vladimir Putin
-- 状态：更新中；首见 2026-11-19；最近更新 2026-11-19
-- 最新事实：Anthony Albanese has appeared in a leaders’ photo with Vladimir Putin at the Apec summit in China, despite Australia’s Ukrainian community urging the prime minister to protest against Russia’s war.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261119_e61cc7b24ea8`
 

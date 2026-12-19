@@ -1,0 +1,256 @@
+{
+  "schema_version": 2,
+  "total_items": 13,
+  "items_without_fulltext": 2,
+  "limited_evidence_ratio": 0.15384615384615385,
+  "items_with_headline_only_numbers": 0,
+  "number_check_counts": {
+    "supported": 6
+  },
+  "items_with_unsupported_numbers": 0,
+  "items_with_missing_evidence": 0,
+  "unmatched_evidence_ids": [],
+  "validation_complete": true,
+  "unsupported_ratio": 0.0,
+  "items": [
+    {
+      "article_id": "a1_c2b6a149ae9b226cb95be812",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_46cc38ff7ff803964b474180",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_6eb14803318f181f83d51a1d",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_8feb66796b386aef6fd98ce9",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_b2580946ea1bde24c58dee68",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_f5e250320c8fa1047858e55d",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": false
+    },
+    {
+      "article_id": "a1_9f4d8fd55ce66c43321d17dc",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_e6cd1e02febc1344444e3850",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [
+        {
+          "text": "$6",
+          "value": 6.0,
+          "unit": "USD",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "$6",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            },
+            {
+              "text": "$6",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "$6",
+          "value": 6.0,
+          "unit": "USD",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "$6",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            },
+            {
+              "text": "$6",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        }
+      ],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_60df3dad8ba8359c7028022e",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_bd8842318326a7022360aedc",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [
+        {
+          "text": "87%",
+          "value": 87.0,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "87%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "96%",
+          "value": 96.0,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "96%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        }
+      ],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_14df29353806e723e18e689e",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_00421128fe2da5f49798273e",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [
+        {
+          "text": "50%",
+          "value": 50.0,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "50%",
+              "source_id": "source:primary",
+              "content_level": "summary"
+            }
+          ]
+        },
+        {
+          "text": "50%",
+          "value": 50.0,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "50%",
+              "source_id": "source:primary",
+              "content_level": "summary"
+            }
+          ]
+        }
+      ],
+      "has_fulltext": false
+    },
+    {
+      "article_id": "a1_5e2ab730d618ebfe12311a70",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    }
+  ],
+  "rewrite": {
+    "triggered": true,
+    "status": "complete",
+    "mode": "evidence_items",
+    "judge_status": "complete",
+    "judge_score": 6.0,
+    "judge_model": "deepseek-flash",
+    "items": [
+      {
+        "article_id": "a1_c2b6a149ae9b226cb95be812",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_6eb14803318f181f83d51a1d",
+        "status": "accepted"
+      },
+      {
+        "article_id": "a1_8feb66796b386aef6fd98ce9",
+        "status": "accepted"
+      },
+      {
+        "article_id": "a1_b2580946ea1bde24c58dee68",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_9f4d8fd55ce66c43321d17dc",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_e6cd1e02febc1344444e3850",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_60df3dad8ba8359c7028022e",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_14df29353806e723e18e689e",
+        "status": "source_fallback"
+      }
+    ],
+    "unmapped_judge_issues": []
+  },
+  "layout_contract": {
+    "no_placeholder_url": true,
+    "all_sources_have_http_url": true,
+    "invalid_source_article_ids": [],
+    "no_empty_section_filler": true,
+    "no_duplicate_section_headers": true,
+    "chars": 8224,
+    "chinese_chars": 2713,
+    "utf8_bytes": 14740,
+    "within_chinese_char_goal": false,
+    "within_serverchan_single_chunk": true,
+    "within_target_budget": true,
+    "within_mobile_goal": true
+  }
+}
