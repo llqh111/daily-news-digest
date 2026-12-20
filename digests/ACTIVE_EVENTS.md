@@ -1,6 +1,81 @@
 # 活跃事件总览
 
-> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-20 07:33。
+> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-21 07:33。
+
+## Russia kills 4 in Ukraine as Kyiv attacks Crimea’s Kerch Bridge with drones and missiles
+- 状态：更新中；首见 2026-12-21；最近更新 2026-12-21
+- 最新事实：Advertisement Russia kills 4 in Ukraine as Kyiv attacks Crimea’s Kerch Bridge with drones and missiles Ukraine said more than 20 strikes were recorded on the bridge during the attack, disrupting train traffic between Russia and occupied Crimea 2-MIN READ2-MIN Listen Russian attac
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261221_fc2150b741b3`
+
+## antirez/ds4
+- 状态：更新中；首见 2026-12-21；最近更新 2026-12-21
+- 最新事实：DwarfStar aims to be the best way to run a few excellent large language models on consumer hardware (that is, hardware that people can actually own).
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261221_517fe117b4c0`
+
+## Anthropic to block Claude from being used to pretrain new AI models
+- 状态：更新中；首见 2026-12-21；最近更新 2026-12-21
+- 最新事实：Anthropic's Claude will not help AI researchers pretrain new AI models, a move the company said would help prevent unsafe or uncontrollable advances in AI.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261221_33e735120fc0`
+
+## Senate approves AI chip export control bills amid Nvidia scandal, sends to House
+- 状态：更新中；首见 2026-12-21；最近更新 2026-12-21
+- 最新事实：The Senate unanimously passed chip export controls overnight aimed at choking off China's ability to acquire the most advanced American artificial intelligence compute, as the Nvidia scandal continues to grip Washington with fears that its AI edge has been weakened.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261221_ec3d823e9c21`
+
+## Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
+- 状态：更新中；首见 2026-12-21；最近更新 2026-12-21
+- 最新事实：Tens of thousands of Hezbollah supporters stage mass protest in central Beirut - Published Tens of thousands of supporters of the Lebanese Shia armed group Hezbollah have joined a protest in central Beirut, as a stand-off with the government intensifies.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261221_b2b3ebda7cec`
+
+## 2026 has exposed America as a giant with feet of clay
+- 状态：更新中；首见 2026-12-21；最近更新 2026-12-21
+- 最新事实：Advertisement Opinion 2026 has exposed America as a giant with feet of clay US imperialism is being peeled to its core, against Chinese firmness in Asia, Russian maximalism in Europe and the rise of the European right 4-MIN READ4-MIN Listen Terry Su is president of Lulu Derivatio
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261221_82ef7ea858ff`
+
+## Israel’s PM Eisenkot condemns anti-government protest that turned violent
+- 状态：更新中；首见 2026-12-21；最近更新 2026-12-21
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261221_24b90960b1c3`
+
+## Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says
+- 状态：更新中；首见 2026-12-21；最近更新 2026-12-21
+- 最新事实：Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says&nbsp;&nbsp;Reuters
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261221_28a06afd5df2`
+
+## Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more
+- 状态：更新中；首见 2026-12-21；最近更新 2026-12-21
+- 最新事实：The home affairs department has taken some services offline as cyber-attacks continue to hit Australian businesses and organisations, with Kmart and Aldi among the latest affected.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261221_d879f5a55c5a`
+
+## sickn33/agentic-awesome-skills
+- 状态：更新中；首见 2026-12-21；最近更新 2026-12-21
+- 最新事实：Agentic Awesome Skills is a library of 3,882+ installable skills for AI coding agents.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261221_5a5e115ba9c9`
+
+## Google’s 2026 year in review: Research breakthroughs for the agentic era
+- 状态：更新中；首见 2026-12-21；最近更新 2026-12-21
+- 最新事实：Advances at the frontier ushered in the agentic era and transformed how people work, create, and solve problems.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261221_68758277d854`
+
+## Staying in the loop: Measuring human oversight of agent-mediated AI research
+- 状态：更新中；首见 2026-12-21；最近更新 2026-12-21
+- 最新事实：Staying in the loop: Measuring human oversight of agent-mediated AI research We believe that people must remain in control of the future—including the future of AI development.
+- 事件 ID：`evt_20261221_a7c15b9f0436`
+
+## How Micron morphed into one of America’s biggest moneymakers — in three charts
+- 状态：更新中；首见 2026-12-21；最近更新 2026-12-21
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261221_0787cd4ef507`
 
 ## Romania accuses Russia of attacking three cargo ships in Nato country's waters
 - 状态：更新中；首见 2026-12-20；最近更新 2026-12-20
@@ -1944,77 +2019,4 @@
 - 最新事实：Live news: Bitcoin slips to fresh lows below $59,000 as Anthropic slides after Nasdaq debut
 - 仍待观察：正文未抓到；缺少明确时间
 - 事件 ID：`evt_20261121_bf56314e3f56`
-
-## Myanmar faces historic genocide verdict at UN court over Rohingya massacres
-- 状态：更新中；首见 2026-11-19；最近更新 2026-11-20
-- 最新事实：Myanmar committed genocide against Rohingya minority, top UN court rules - Published Myanmar has been found guilty of committing genocide against its Rohingya minority by the International Court of Justice (ICJ).
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261119_0aa624fe9da3`
-
-## GPT‑6.2 Astra and GPT‑6.2 Sol
-- 状态：更新中；首见 2026-11-20；最近更新 2026-11-20
-- 最新事实：17th November 2026 - Link Blog GPT‑6.2 Astra and GPT‑6.2 Sol.
-- 事件 ID：`evt_20261120_413757c89d76`
-
-## California targets Nvidia in China AI chip probe
-- 状态：更新中；首见 2026-11-20；最近更新 2026-11-20
-- 最新事实：California targets Nvidia in China AI chip probe - Published California has served an investigative subpoena on the AI chip designer Nvidia in the wake of a scandal that ended in the departure of longtime CEO Jensen Huang.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261120_d453d533da16`
-
-## China, Russia and US agree peace declaration with no mention of Ukraine and Iran wars
-- 状态：更新中；首见 2026-11-20；最近更新 2026-11-20
-- 最新事实：China, Russia and the US say they have agreed a peace statement after an unprecedented trilateral summit, but the declaration made no mention of the wars in Ukraine and Iran caused by two of the participants.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261120_05e94cc8ab41`
-
-## You can now buy a Steam Machine without getting on a waitlist
-- 状态：更新中；首见 2026-11-20；最近更新 2026-11-20
-- 最新事实：Valve announced some updates about Steam Machine availability today, including good news if you want to buy one right now and potential bad news about future supply due to RAMaggedon.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261120_5c8da7439469`
-
-## Anthropic closes debut with $1.8 trillion market cap in landmark moment for AI: Live IPO updates
-- 状态：更新中；首见 2026-11-20；最近更新 2026-11-20
-- 最新事实：Anthropic jumped 17% in its Nasdaq debut on Thursday in a seminal moment for artificial intelligence, after the company completed the biggest initial public offering on record, topping SpaceX's historic debut in June.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261120_36f7b416dd3d`
-
-## Europe ready for talks with Russia on ending war in Ukraine, leaders say
-- 状态：更新中；首见 2026-11-20；最近更新 2026-11-20
-- 最新事实：Europe ready for talks with Russia on ending war in Ukraine, leaders say - Published European leaders have said they are ready for negotiations with Russia on ending the war in Ukraine, in a strong show of support for Kyiv.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261120_961cc63f1950`
-
-## Hunterbrook Says It’s Not Just NVIDIA, ‘AMD Has A China Problem Of Its Own,’ With AMD Firmware Now Traced To Blacklisted IEIT Servers [Update: AMD Responds]
-- 状态：更新中；首见 2026-11-20；最近更新 2026-11-20
-- 最新事实：In what could rapidly cascade into an industry-wide corporate governance issue, the activist hedge fund and media outlet Hunterbrook has just rocked Anthropic's IPO party by declaring that AMD has a China problem of its own, signaling that alleged chip smuggling isn't just an NVI
-- 事件 ID：`evt_20261120_1e9503eab36c`
-
-## External sandboxes for coding agents
-- 状态：更新中；首见 2026-11-20；最近更新 2026-11-20
-- 最新事实：17th November 2026 - Link Blog External sandboxes for coding agents.
-- 事件 ID：`evt_20261120_69d72e4dbfdd`
-
-## SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors
-- 状态：更新中；首见 2026-11-20；最近更新 2026-11-20
-- 最新事实：SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S.
-- 事件 ID：`evt_20261120_d79031ebd33d`
-
-## AMD shares fall after short seller report on China links
-- 状态：更新中；首见 2026-11-20；最近更新 2026-11-20
-- 最新事实：Chipmaker down by as much as 11% following warnings by Hunterbrook in the aftermath of Nvidia scandal
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261120_efc590bf639b`
-
-## US crackdown on scam networks connected to Chinese-born tycoon Chen Zhi ramps up
-- 状态：更新中；首见 2026-11-20；最近更新 2026-11-20
-- 最新事实：“Southeast Asia-based scam centres, most of them run by Chinese organised crime groups, stole an estimated US$18.2 billion from Americans in 2025,” said US State Department spokesman Tommy Pigott.
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261120_ac5c15833957`
-
-## Iraq's risky standoff: The state vs. Iran-allied militias
-- 状态：更新中；首见 2026-11-20；最近更新 2026-11-20
-- 最新事实：Iraq's risky standoff: Government vs.
-- 事件 ID：`evt_20261120_1c9208010780`
 

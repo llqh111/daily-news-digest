@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T23:33:51.456244+00:00",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T23:33:10.060632+00:00",
   "sources": {
     "daily_news_digest": {
       "status": "present",
-      "path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-19-AM.json",
+      "path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-20-AM.json",
       "count": "13"
     },
     "youtube_digest": {
       "status": "missing",
-      "path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-19.json",
+      "path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-20.json",
       "previous_night_status": "missing",
-      "previous_night_path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-18.json"
+      "previous_night_path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-19.json"
     },
     "llm_wiki": {
       "status": "missing",
@@ -23,543 +23,449 @@
   },
   "items": [
     {
-      "article_id": "a1_c09781f182c05b6c875027b9",
-      "title": "Amid Nvidia scandal, Trump administration blacklists Megaspeed unit",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit",
-      "publisher": "SCMP",
-      "summary": "An ⁠Indonesian unit of Singaporean cloud firm ⁠Megaspeed was among dozens of companies added to a trade blacklist by the Trump administration on Friday, as it seeks to crack down on chip smuggling to China amid a scandal engulfing Nvidia.\nThe US Commerce Department, which oversees export controls, added ‌47 entities to the entity list, including three Chinese firms, over national security and diversion concerns, according to a Federal Register notice published on Friday.\nMegaspeed’s Indonesian..",
+      "article_id": "a1_c2b6a149ae9b226cb95be812",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC World",
+      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
       "category": "国际",
-      "published_at": "2026-12-18T18:52:37+00:00",
-      "why_relevant": "芯片走私黑名单牵涉英伟达",
+      "published_at": "2026-12-19T17:22:40+00:00",
+      "why_relevant": "罗马尼亚指俄袭击货船，涉北约",
       "relevance_score": 9.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "Megaspeed’s Indonesian unit, known as Megaspeed International Indonesia, was one of a number of regional cloud firms added due to the “significant risk” of them “being or becoming involved in the diversion of advanced computing commodities to end uses and end users of concern”, i",
+          "text": "Russia - which launched a full-scale invasion of its neighbour in February 2022 - denies targeting merchant shipping in the crucial sea corridor Ukraine needs to export grain and sunflower oil from its own and Romania's Danube ports.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-19T07:31:40.425705+08:00",
-          "content_sha256": "ca336306a20ee26bb326d3e814325d9cf385e7cdab6ef137287c5c0b3205f95a",
-          "excerpt": "Megaspeed’s Indonesian unit, known as Megaspeed International Indonesia, was one of a number of regional cloud firms added due to the “significant risk” of them “being or becoming involved in the diversion of advanced computing commodities to end uses and end users of concern”, i",
-          "sentence_hash": "7bea44cd6f1af7ad8d04744bbce337ceb9755d1b2fdefa6a4efb1ce16735317a",
+          "captured_at": "2026-12-20T07:32:03.615734+08:00",
+          "content_sha256": "4f92b1014ccab7b93d4848686356b8e78a9729ec7bfc53087c29693c33c6cea1",
+          "excerpt": "Russia - which launched a full-scale invasion of its neighbour in February 2022 - denies targeting merchant shipping in the crucial sea corridor Ukraine needs to export grain and sunflower oil from its own and Romania's Danube ports.",
+          "sentence_hash": "539db1a6733d739ab9dd31216bf451039818aaf0688b206883adc8018eb5514b",
           "anchors": [
-            "us"
-          ]
-        }
-      ],
-      "entities": [
-        "singaporean",
-        "trump",
-        "nvidia",
-        "megaspeed",
-        "indonesian",
-        "federal register",
-        "amid nvidia",
-        "china",
-        "commerce department",
-        "us",
-        "megaspeed international indonesia",
-        "friday",
-        "an indonesian",
-        "chinese"
-      ],
-      "numbers": [],
-      "dates": [],
-      "unknowns": [
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": false,
-        "fact_count": 1,
-        "anchor_count": 14
-      },
-      "evidence_complete": true,
-      "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-19-AM.json",
-      "source_artifact_date": "2026-12-19",
-      "freshness_label": "today"
-    },
-    {
-      "article_id": "a1_7f37c0b2553750023ed126ff",
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-      "url": "https://github.com/V3sr/chonk.cpp",
-      "publisher": "Hacker News",
-      "summary": "Article URL: https://github.com/V3sr/chonk.cpp\nComments URL: https://news.ycombinator.com/item?id=50956530\nPoints: 158\n# Comments: 58",
-      "category": "科技",
-      "published_at": "2026-12-18T19:57:18+00:00",
-      "why_relevant": "单张3090跑95B达107tok/s",
-      "relevance_score": 9.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "With Q8_0 and MTP-2 on, v1.1 processed prompts 3.6x to 4.2x faster than v1 across 4K, 16K and 32K.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-19T07:31:40.426677+08:00",
-          "content_sha256": "3f2b800de3d9d200e6baf627f3169c515b50be95df69f0e8cb65ac793d9023ae",
-          "excerpt": "With Q8_0 and MTP-2 on, v1.1 processed prompts 3.6x to 4.2x faster than v1 across 4K, 16K and 32K.",
-          "sentence_hash": "eccf11c4e0d889e6d8294ed721d0fcb693518f1c2ba0dc49ff4665805b1b0946",
-          "anchors": [
-            "pro"
+            "sea",
+            "ant",
+            "February 20"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "At 32K, decode went from 67.63 to 79.33 tok/s (+17.3%).",
+          "text": "According to reports, the Turkish captain of one of the ships is still missing at sea.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-19T07:31:40.426689+08:00",
-          "content_sha256": "3f2b800de3d9d200e6baf627f3169c515b50be95df69f0e8cb65ac793d9023ae",
-          "excerpt": "At 32K, decode went from 67.63 to 79.33 tok/s (+17.3%).",
-          "sentence_hash": "537eca3203ad85025b8aa93890db9b252591b4a19545f04bb53e2d9df1676f68",
+          "captured_at": "2026-12-20T07:32:03.615768+08:00",
+          "content_sha256": "4f92b1014ccab7b93d4848686356b8e78a9729ec7bfc53087c29693c33c6cea1",
+          "excerpt": "According to reports, the Turkish captain of one of the ships is still missing at sea.",
+          "sentence_hash": "b15869936273c34e5d062aabdb804749994a89d5c322ad1394a576172086528c",
           "anchors": [
-            "17.3%"
+            "sea"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "With Q6_K, I got 1,605 tok/s on 4K of mixed prose, or 2.55 s of prefill.",
+          "text": "The Black Sea is reportedly now the deadliest shipping route in the world, outstripping the risks seafarers face in the Strait of Hormuz.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-19T07:31:40.426699+08:00",
-          "content_sha256": "3f2b800de3d9d200e6baf627f3169c515b50be95df69f0e8cb65ac793d9023ae",
-          "excerpt": "With Q6_K, I got 1,605 tok/s on 4K of mixed prose, or 2.55 s of prefill.",
-          "sentence_hash": "5dc05e5eb388881c6ca0e2fe600e07fc7f2bad026ed84b326bc1b737f94f822d",
+          "captured_at": "2026-12-20T07:32:03.615794+08:00",
+          "content_sha256": "4f92b1014ccab7b93d4848686356b8e78a9729ec7bfc53087c29693c33c6cea1",
+          "excerpt": "The Black Sea is reportedly now the deadliest shipping route in the world, outstripping the risks seafarers face in the Strait of Hormuz.",
+          "sentence_hash": "eb2022ea545dc7f43a12ac39ff43d052ea00df1ea6aa1b10f2d3a032b8edb94e",
           "anchors": [
-            "pro"
+            "sea"
           ]
         },
         {
           "fact_id": "f4",
-          "text": "Run on Windows | See the benchmarks | Check output quality | Try Colab G4 Rebuild llama.cpp with the v1.1 patch.",
+          "text": "\"We cannot fail to observe and condemn the fact that the frequency of these events has been increasing significantly since the summer of this year,\" he added.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-19T07:31:40.426712+08:00",
-          "content_sha256": "3f2b800de3d9d200e6baf627f3169c515b50be95df69f0e8cb65ac793d9023ae",
-          "excerpt": "Run on Windows | See the benchmarks | Check output quality | Try Colab G4 Rebuild llama.cpp with the v1.1 patch.",
-          "sentence_hash": "87c9e3509ef058f0be926b4b45519686f4af956e5e8423334e144a49e7ff9831",
+          "captured_at": "2026-12-20T07:32:03.615828+08:00",
+          "content_sha256": "4f92b1014ccab7b93d4848686356b8e78a9729ec7bfc53087c29693c33c6cea1",
+          "excerpt": "\"We cannot fail to observe and condemn the fact that the frequency of these events has been increasing significantly since the summer of this year,\" he added.",
+          "sentence_hash": "72a3ed7028bebead5686f12eaf8fb4c6583556804c032372fff9842f7524c1d3",
           "anchors": [
-            "put",
-            "with"
+            "ant"
           ]
         },
         {
           "fact_id": "f5",
-          "text": "Put the Q8_0-MXFP4 target and MTP-2 draft under q8_trunk_mxfp4 and mtp_quant in your weights directory.",
+          "text": "EU president AntÃ³nio Costa strongly condemned what he called \"Russian drone attacks targeting commercial vessels in Romania's territorial waters\".",
           "source_id": "source:primary",
-          "captured_at": "2026-12-19T07:31:40.426722+08:00",
-          "content_sha256": "3f2b800de3d9d200e6baf627f3169c515b50be95df69f0e8cb65ac793d9023ae",
-          "excerpt": "Put the Q8_0-MXFP4 target and MTP-2 draft under q8_trunk_mxfp4 and mtp_quant in your weights directory.",
-          "sentence_hash": "d537b66389288524f63e4cb2f50cbe8610824de07d46aba1d683b37e20fe19b7",
+          "captured_at": "2026-12-20T07:32:03.615860+08:00",
+          "content_sha256": "4f92b1014ccab7b93d4848686356b8e78a9729ec7bfc53087c29693c33c6cea1",
+          "excerpt": "EU president AntÃ³nio Costa strongly condemned what he called \"Russian drone attacks targeting commercial vessels in Romania's territorial waters\".",
+          "sentence_hash": "2f20a9267f36468c94e0cfcc6923954ee8095dda7090f28bb6d8eb4cc56e0753",
           "anchors": [
-            "mtp",
-            "dir",
-            "run"
+            "all"
           ]
         },
         {
           "fact_id": "f6",
-          "text": "$launcher = '.\\release_bundle\\run_nemochonk_3090_108tps.ps1' & $launcher -BinDir '.\\bin' -ModelRoot 'E:\\models\\nemochonk-nano' The launcher defaults to Q8_0-MXFP4 at 16K on 127.0.0.1:8080.",
+          "text": "On Friday, foreign ministers from eight countries - including the UK, France and Germany - called for an immediate ceasefire against marine traffic in the Black Sea carrying grain exports and agreed to co-ordinate closely to ensure \"that vital agricultural products reach global m",
           "source_id": "source:primary",
-          "captured_at": "2026-12-19T07:31:40.426736+08:00",
-          "content_sha256": "3f2b800de3d9d200e6baf627f3169c515b50be95df69f0e8cb65ac793d9023ae",
-          "excerpt": "$launcher = '.\\release_bundle\\run_nemochonk_3090_108tps.ps1' & $launcher -BinDir '.\\bin' -ModelRoot 'E:\\models\\nemochonk-nano' The launcher defaults to Q8_0-MXFP4 at 16K on 127.0.0.1:8080.",
-          "sentence_hash": "e245c1134a698adc65c7472b439aa35418bf95accb520218aeac75a49f84e034",
+          "captured_at": "2026-12-20T07:32:03.615901+08:00",
+          "content_sha256": "4f92b1014ccab7b93d4848686356b8e78a9729ec7bfc53087c29693c33c6cea1",
+          "excerpt": "On Friday, foreign ministers from eight countries - including the UK, France and Germany - called for an immediate ceasefire against marine traffic in the Black Sea carrying grain exports and agreed to co-ordinate closely to ensure \"that vital agricultural products reach global m",
+          "sentence_hash": "e84c13109a8d241ce0ddfa3855f90d9279ca3c7636514b6520fd31ff824ea90e",
           "anchors": [
-            "bin",
-            "model",
-            "nano",
-            "run"
+            "all"
           ]
         }
       ],
       "entities": [
-        "cuda",
-        "try colab",
-        "wiki",
-        "nano",
-        "gb",
-        "pdh",
-        "other",
-        "record",
-        "text",
-        "ram",
-        "pro",
-        "prefetch",
-        "cold",
-        "ryzen",
-        "check",
-        "rtx",
-        "gpu",
-        "model",
-        "with",
-        "gguf",
-        "nnnn",
-        "windows",
-        "python",
-        "ttft",
-        "token",
-        "final",
-        "root",
-        "mtp",
-        "see",
-        "bin",
-        "rebuild",
-        "blackwell",
-        "mistral",
-        "each",
-        "put",
-        "stock",
-        "run",
-        "kld",
-        "dir",
-        "sha",
-        "for",
-        "short"
+        "all",
+        "crimea",
+        "russia",
+        "costa",
+        "romania",
+        "on friday",
+        "eighteen",
+        "saturday",
+        "black sea",
+        "strait",
+        "dozens",
+        "eu",
+        "dan",
+        "international maritime organization",
+        "sea",
+        "romanian",
+        "the black sea",
+        "according",
+        "russian",
+        "hormuz",
+        "turkish",
+        "europe",
+        "february",
+        "uk",
+        "nato",
+        "published\nrussia",
+        "ukrainian",
+        "danube",
+        "finnish",
+        "germany",
+        "european",
+        "azov",
+        "friday",
+        "september",
+        "ant",
+        "later",
+        "ukraine",
+        "france",
+        "the kremlin",
+        "the french",
+        "president nicu"
       ],
-      "numbers": [
-        "50%",
-        "17.3%"
+      "numbers": [],
+      "dates": [
+        "February 20"
       ],
-      "dates": [],
-      "unknowns": [
-        "缺少明确时间"
-      ],
+      "unknowns": [],
       "coverage": {
         "has_fulltext": true,
-        "has_multiple_sources": false,
+        "has_multiple_sources": true,
         "fact_count": 6,
-        "anchor_count": 44
+        "anchor_count": 42
       },
       "evidence_complete": true,
       "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-19-AM.json",
-      "source_artifact_date": "2026-12-19",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-20-AM.json",
+      "source_artifact_date": "2026-12-20",
       "freshness_label": "today"
     },
     {
-      "article_id": "a1_38ab09e25b271a826f9e6ba1",
-      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-      "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-      "publisher": "CNBC",
-      "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
-      "category": "财经",
-      "published_at": "2026-12-18T22:13:40+00:00",
-      "why_relevant": "Anthropic市值首破2万亿",
+      "article_id": "a1_46cc38ff7ff803964b474180",
+      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "publisher": "Hacker News",
+      "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.The quality deterior",
+      "category": "科技",
+      "published_at": "2026-12-19T18:29:30+00:00",
+      "why_relevant": "Opus 5.5拒写生物代码引发热议",
       "relevance_score": 9.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "Shares of Anthropic closed up 12% on Friday, lifting the artificial intelligence company's market capitalization above $2 trillion for the first time.",
+          "text": "I've been using OpenAI and OpenCode for most of my code for some time now.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-19T07:31:40.427241+08:00",
-          "content_sha256": "7d90be15f49dd5e819ab0d54856355050a50af2c4abb1db0e1f87be0e851dc28",
-          "excerpt": "Shares of Anthropic closed up 12% on Friday, lifting the artificial intelligence company's market capitalization above $2 trillion for the first time.",
-          "sentence_hash": "786f9ba203a623be64f5cdd59761476989a108d110bb0b1eba5002ee4862a8c7",
+          "captured_at": "2026-12-20T07:32:03.616563+08:00",
+          "content_sha256": "84e8def8ad628badffc075b6fc06a2284ec7ea226d247e0b672bf9e6b4aff0d3",
+          "excerpt": "I've been using OpenAI and OpenCode for most of my code for some time now.",
+          "sentence_hash": "c9f2a5d6a9d8eba17fe9d268270c4879dc273435bc288c3565f14255056131ea",
           "anchors": [
-            "12%",
-            "$2 trillion",
-            "2 trillion"
+            "code"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut as Wall Street grew weary about the feasibility of the industry's multitrillion-dollar infrastructure buildout.",
+          "text": "Opus 5.5 just refuses to touch any of my code with a stick.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-19T07:31:40.427257+08:00",
-          "content_sha256": "7d90be15f49dd5e819ab0d54856355050a50af2c4abb1db0e1f87be0e851dc28",
-          "excerpt": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut as Wall Street grew weary about the feasibility of the industry's multitrillion-dollar infrastructure buildout.",
-          "sentence_hash": "270293d0f723eb28f6a94ac235b0ae3f13991304673f8f70f138406d1d1434f3",
+          "captured_at": "2026-12-20T07:32:03.616584+08:00",
+          "content_sha256": "84e8def8ad628badffc075b6fc06a2284ec7ea226d247e0b672bf9e6b4aff0d3",
+          "excerpt": "Opus 5.5 just refuses to touch any of my code with a stick.",
+          "sentence_hash": "94fed66642a2c87815460a78f8ea59f892d6306a69f2a2fb072b3696fde546b2",
           "anchors": [
-            "but"
+            "code"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "The nearly six-year-old AI company is expected to join the Nasdaq-100 when the market opens on Monday, which likely helped give shares a boost this week.",
+          "text": "I only get a message saying the safeguards flagged my session and: > Details: [bio] There's no reason to flag the work from the biosafety perspective, of course.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-19T07:31:40.427272+08:00",
-          "content_sha256": "7d90be15f49dd5e819ab0d54856355050a50af2c4abb1db0e1f87be0e851dc28",
-          "excerpt": "The nearly six-year-old AI company is expected to join the Nasdaq-100 when the market opens on Monday, which likely helped give shares a boost this week.",
-          "sentence_hash": "2db72bec318ce48ebd9e934595efa9c1b3da2ca066ccf763e1d2d1e60246db86",
+          "captured_at": "2026-12-20T07:32:03.616601+08:00",
+          "content_sha256": "84e8def8ad628badffc075b6fc06a2284ec7ea226d247e0b672bf9e6b4aff0d3",
+          "excerpt": "I only get a message saying the safeguards flagged my session and: > Details: [bio] There's no reason to flag the work from the biosafety perspective, of course.",
+          "sentence_hash": "791fbb8f3b66afb3437be17a21c20121307f156b99604bf81b54e09c159fa063",
           "anchors": [
-            "shares",
-            "open"
+            "ai"
           ]
         },
         {
           "fact_id": "f4",
-          "text": "Investors are also bullish on Anthropic's position in the enterprise market, as well as its ability to help companies harden their systems against a growing wave of AI-enabled cyberattacks.",
+          "text": "I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-19T07:31:40.427285+08:00",
-          "content_sha256": "7d90be15f49dd5e819ab0d54856355050a50af2c4abb1db0e1f87be0e851dc28",
-          "excerpt": "Investors are also bullish on Anthropic's position in the enterprise market, as well as its ability to help companies harden their systems against a growing wave of AI-enabled cyberattacks.",
-          "sentence_hash": "18746f9d5e5e142e4c067b31c4fe5e66f77ecc71beaccd107b62baa08b69a084",
+          "captured_at": "2026-12-20T07:32:03.616618+08:00",
+          "content_sha256": "84e8def8ad628badffc075b6fc06a2284ec7ea226d247e0b672bf9e6b4aff0d3",
+          "excerpt": "I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool.",
+          "sentence_hash": "f598cf01b6fceb838ed09de8c1a589dab03171dc543cd740fc4913e407132d3b",
           "anchors": [
             "ai"
           ]
         },
         {
           "fact_id": "f5",
-          "text": "Daniela Amodei is now the richest self-made woman in America, worth roughly $32 billion.",
+          "text": "tl;dr Opus 5.5 refuses to work on any of my \"machine learning for biology\" code.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-19T07:31:40.427297+08:00",
-          "content_sha256": "7d90be15f49dd5e819ab0d54856355050a50af2c4abb1db0e1f87be0e851dc28",
-          "excerpt": "Daniela Amodei is now the richest self-made woman in America, worth roughly $32 billion.",
-          "sentence_hash": "b04f7e2d17f1aeec663ad2b51e46c5fe57605b506b449382e5a3483ae781937d",
+          "captured_at": "2026-12-20T07:32:03.616633+08:00",
+          "content_sha256": "84e8def8ad628badffc075b6fc06a2284ec7ea226d247e0b672bf9e6b4aff0d3",
+          "excerpt": "tl;dr Opus 5.5 refuses to work on any of my \"machine learning for biology\" code.",
+          "sentence_hash": "520125f344a8b1b87c9291340a62e1879ee75d047372e72d2414181265924d91",
           "anchors": [
-            "$32 billion",
-            "32 billion"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "Analysts at Piper Sandler initiated coverage of Anthropic with an overweight rating on Wednesday, setting a $170 price target on the stock.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-19T07:31:40.427308+08:00",
-          "content_sha256": "7d90be15f49dd5e819ab0d54856355050a50af2c4abb1db0e1f87be0e851dc28",
-          "excerpt": "Analysts at Piper Sandler initiated coverage of Anthropic with an overweight rating on Wednesday, setting a $170 price target on the stock.",
-          "sentence_hash": "fd43d2e710dd715d088acc702077c8118413f6082386383986bacc58dd460866",
-          "anchors": [
-            "$170 "
+            "code"
           ]
         }
       ],
       "entities": [
-        "wall street",
-        "ipo",
-        "here",
-        "ceo",
-        "november",
-        "friday",
-        "wednesday",
-        "america",
-        "investors",
-        "nasdaq",
-        "anthropic",
-        "ai",
-        "shares",
-        "analysts",
-        "watch",
+        "there",
+        "details",
+        "claude for science",
         "open",
-        "daniela amodei",
-        "monday",
-        "dario amodei",
-        "nov",
-        "but",
-        "piper sandler"
+        "recently",
+        "code",
+        "fable",
+        "many",
+        "ai",
+        "opus"
       ],
-      "numbers": [
-        "12%",
-        "2 trillion",
-        "$32 billion",
-        "32 billion",
-        "$170 ",
-        "$2 trillion"
-      ],
+      "numbers": [],
       "dates": [],
       "unknowns": [
         "缺少明确时间"
       ],
       "coverage": {
         "has_fulltext": true,
-        "has_multiple_sources": true,
-        "fact_count": 6,
-        "anchor_count": 28
-      },
-      "evidence_complete": true,
-      "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-19-AM.json",
-      "source_artifact_date": "2026-12-19",
-      "freshness_label": "today"
-    },
-    {
-      "article_id": "a1_02b96faa0d90ca141815c665",
-      "title": "China warns Japan to 'stop crossing the line' on Taiwan",
-      "url": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-world-4025-xml-mrss",
-      "publisher": "DW",
-      "summary": "China and Japan have been trading barbs since November 2025, when Japanese PM Sanae Takaichi warned of the dangers a Chinese attack on Taiwan would pose. A new Japan-Taiwan trade deal is set to ramp up the pressure.",
-      "category": "国际",
-      "published_at": "2026-12-18T14:51:00+00:00",
-      "why_relevant": "中日台湾议题再度交锋",
-      "relevance_score": 8.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "China warns Japan to 'stop crossing the line' on Taiwan December 18, 2026 China reacted angrily to Japan signing a new economic framework agreement with Taiwan this week, demanding that Tokyo \"stop crossing the line\" and stop challenging Beijing's claims over the sovereignty of t",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-19T07:31:40.428001+08:00",
-          "content_sha256": "fdff2d2e91ee431fe16ff7067c2150e8a252dce42d3f29f91bc2fed54743663b",
-          "excerpt": "China warns Japan to 'stop crossing the line' on Taiwan December 18, 2026 China reacted angrily to Japan signing a new economic framework agreement with Taiwan this week, demanding that Tokyo \"stop crossing the line\" and stop challenging Beijing's claims over the sovereignty of t",
-          "sentence_hash": "a1a173be03b81b2b8abaccb2a68fa7ae7b5c3a881dd03fcbe4bf0685a7624296",
-          "anchors": [
-            "self",
-            "December 18"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "China and Japan have been at odds since November 2025, when Takaichi made a statement in the Japanese parliament specifying that a Chinese attempt to take Taiwan by force would be a \"survival-threatening situation\" for Japan, granting Tokyo the constitutional right to use its Sel",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-19T07:31:40.428026+08:00",
-          "content_sha256": "fdff2d2e91ee431fe16ff7067c2150e8a252dce42d3f29f91bc2fed54743663b",
-          "excerpt": "China and Japan have been at odds since November 2025, when Takaichi made a statement in the Japanese parliament specifying that a Chinese attempt to take Taiwan by force would be a \"survival-threatening situation\" for Japan, granting Tokyo the constitutional right to use its Sel",
-          "sentence_hash": "ef9f179a008af93f7161dc5371bf9f67e66b2df406fb2dcba33fe0c8236b4c9b",
-          "anchors": [
-            "November 20"
-          ]
-        }
-      ],
-      "entities": [
-        "defense forces",
-        "dw",
-        "japanese prime minister sanae takaichi",
-        "chinese president xi jinping",
-        "taiwan\ndecember",
-        "taiwan",
-        "japanese",
-        "tokyo",
-        "international crisis group",
-        "japan",
-        "november",
-        "william yang",
-        "self",
-        "yang",
-        "takaichi",
-        "florida",
-        "trade negotiations",
-        "office",
-        "they",
-        "the chinese",
-        "china",
-        "china\nthe",
-        "beijing",
-        "some",
-        "chinese"
-      ],
-      "numbers": [],
-      "dates": [
-        "December 18",
-        "November 20"
-      ],
-      "unknowns": [],
-      "coverage": {
-        "has_fulltext": true,
         "has_multiple_sources": false,
-        "fact_count": 2,
-        "anchor_count": 27
+        "fact_count": 5,
+        "anchor_count": 10
       },
       "evidence_complete": true,
       "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-19-AM.json",
-      "source_artifact_date": "2026-12-19",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-20-AM.json",
+      "source_artifact_date": "2026-12-20",
       "freshness_label": "today"
     },
     {
-      "article_id": "a1_e72c1d6d3c0dd4b317ecfbbb",
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC World",
-      "summary": "The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.",
-      "category": "国际",
-      "published_at": "2026-12-18T22:41:40+00:00",
-      "why_relevant": "医保CEO枪杀案判35年以上",
-      "relevance_score": 8.0,
+      "article_id": "a1_6eb14803318f181f83d51a1d",
+      "title": "Super Mario Galaxy 2 Gets A Native PC Port With Path Tracing, NVIDIA DLSS Ray Reconstruction, HDR, And Uncapped FPS",
+      "url": "https://wccftech.com/super-mario-galaxy-2-gets-a-native-pc-port-with-path-tracing-nvidia-dlss-ray-reconstruction-hdr-and-uncapped-fps/",
+      "publisher": "Wccftech",
+      "summary": "More than 16 years after its original release on the Nintendo Wii, Super Mario Galaxy 2 has received an unofficial native PC port courtesy of an ambitious open-source project called FaceShip. Far from simply bringing the critically acclaimed Nintendo platformer to PC, the project introduces a wealth of modern rendering technologies and quality-of-life improvements that arguably put many official remasters to shame. Originally unveiled on Reddit earlier this week, FaceShip leverages static recomp",
+      "category": "科技",
+      "published_at": "2026-12-19T13:28:58+00:00",
+      "why_relevant": "马力欧银河2原生PC移植+光追DLSS",
+      "relevance_score": 9.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO - Published Luigi Mangione has been sentenced to more than 35 years in federal prison in the stalking and killing of UnitedHealthcare executive Brian Thompson.",
+          "text": "More than 16 years after its original release on the Nintendo Wii, Super Mario Galaxy 2 has received an unofficial native PC port courtesy of an ambitious open-source project called FaceShip.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-19T07:31:40.428981+08:00",
-          "content_sha256": "1c8846ff98a3284f43b14e81518d85329d3f25612255e80720f81572b2470e88",
-          "excerpt": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO - Published Luigi Mangione has been sentenced to more than 35 years in federal prison in the stalking and killing of UnitedHealthcare executive Brian Thompson.",
-          "sentence_hash": "06cb85e8a3752d9696cee691a41a91638be3452157533a26929b0b59d9b77135",
+          "captured_at": "2026-12-20T07:32:03.617930+08:00",
+          "content_sha256": "3367aae6fa71091fa25a19f7f1ceaf21b6b988ca80b12155a7546eeeebc3517a",
+          "excerpt": "More than 16 years after its original release on the Nintendo Wii, Super Mario Galaxy 2 has received an unofficial native PC port courtesy of an ambitious open-source project called FaceShip.",
+          "sentence_hash": "c488c2bc38737119b8ef0868ab0aad330430dd598d556ca7a9451b1bef48bce0",
           "anchors": [
-            "healthcare"
+            "unofficial",
+            "native"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "The 28-year-old had pleaded guilty in August to stalking charges in the 2024 killing, which became a flashpoint in the debate about rising healthcare costs in the US.",
+          "text": "Far from simply bringing the critically acclaimed Nintendo platformer to PC, the project introduces a wealth of modern rendering technologies and quality-of-life improvements that arguably put many official remasters to shame.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-19T07:31:40.428998+08:00",
-          "content_sha256": "1c8846ff98a3284f43b14e81518d85329d3f25612255e80720f81572b2470e88",
-          "excerpt": "The 28-year-old had pleaded guilty in August to stalking charges in the 2024 killing, which became a flashpoint in the debate about rising healthcare costs in the US.",
-          "sentence_hash": "5ba932ff9e44a757153c8abb594b1c088e248ef3c6435b924e79d10ea5d4bf46",
+          "captured_at": "2026-12-20T07:32:03.617965+08:00",
+          "content_sha256": "3367aae6fa71091fa25a19f7f1ceaf21b6b988ca80b12155a7546eeeebc3517a",
+          "excerpt": "Far from simply bringing the critically acclaimed Nintendo platformer to PC, the project introduces a wealth of modern rendering technologies and quality-of-life improvements that arguably put many official remasters to shame.",
+          "sentence_hash": "22371c546050327f82b9f4ed35ff6eb8c9e7ccf59b1ba5cb3e488e90854e17ce",
           "anchors": [
-            "healthcare",
-            "us"
+            "modern",
+            "ai",
+            "and"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "After the sentence, he turned to his lawyers to discuss.",
+          "text": "Consequently, the game runs natively on PC without relying on conventional emulation.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-19T07:31:40.429022+08:00",
-          "content_sha256": "1c8846ff98a3284f43b14e81518d85329d3f25612255e80720f81572b2470e88",
-          "excerpt": "After the sentence, he turned to his lawyers to discuss.",
-          "sentence_hash": "9aca4f95d3e363f7782d0c96a0246a365e0895715e84e2da7367b3994769d4ee",
+          "captured_at": "2026-12-20T07:32:03.617990+08:00",
+          "content_sha256": "3367aae6fa71091fa25a19f7f1ceaf21b6b988ca80b12155a7546eeeebc3517a",
+          "excerpt": "Consequently, the game runs natively on PC without relying on conventional emulation.",
+          "sentence_hash": "446221f5f34bf74e37097763962966398acc00f4fd380757f7b45ae9ce1075af",
           "anchors": [
-            "us"
+            "native"
           ]
         },
         {
           "fact_id": "f4",
-          "text": "Judge Garnett described the case as a story of two people: one \"a brilliant young man\" who, after experiencing pain, \"inexplicably decides to commit an act of deep moral evil\".",
+          "text": "Super Mario Galaxy 2's Unofficial PC Port Features Path-Traced Lighting, AI Upscaling, Frame Generation, And Much More Perhaps the most impressive aspect of FaceShip is its custom Vulkan renderer, which brings an extensive selection of modern PC gaming features to the 2010 Ninten",
           "source_id": "source:primary",
-          "captured_at": "2026-12-19T07:31:40.429033+08:00",
-          "content_sha256": "1c8846ff98a3284f43b14e81518d85329d3f25612255e80720f81572b2470e88",
-          "excerpt": "Judge Garnett described the case as a story of two people: one \"a brilliant young man\" who, after experiencing pain, \"inexplicably decides to commit an act of deep moral evil\".",
-          "sentence_hash": "a7c32d294d52e4b9e835e640bc21ac2197d4312ccd105e690dcb4098af13c823",
+          "captured_at": "2026-12-20T07:32:03.618021+08:00",
+          "content_sha256": "3367aae6fa71091fa25a19f7f1ceaf21b6b988ca80b12155a7546eeeebc3517a",
+          "excerpt": "Super Mario Galaxy 2's Unofficial PC Port Features Path-Traced Lighting, AI Upscaling, Frame Generation, And Much More Perhaps the most impressive aspect of FaceShip is its custom Vulkan renderer, which brings an extensive selection of modern PC gaming features to the 2010 Ninten",
+          "sentence_hash": "07d70c05278bed5b60b753e04d885aff58d5b633872c316d7dcf16da5dcf2f10",
           "anchors": [
-            "after",
-            "two"
+            "modern"
           ]
         },
         {
           "fact_id": "f5",
-          "text": "In his speech to the court, Mangione both apologised to Thompson's family and insisted that the US healthcare system needed reform.",
+          "text": "Among the highlights is an experimental hardware-accelerated path tracing implementation featuring indirect illumination, reflections, ray-traced shadows, and emissive lighting.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-19T07:31:40.429049+08:00",
-          "content_sha256": "1c8846ff98a3284f43b14e81518d85329d3f25612255e80720f81572b2470e88",
-          "excerpt": "In his speech to the court, Mangione both apologised to Thompson's family and insisted that the US healthcare system needed reform.",
-          "sentence_hash": "8db31b0a295cb812f66f4cd5ab7117b7a7bba4560b56cf66f08839f70b75a3e1",
+          "captured_at": "2026-12-20T07:32:03.618043+08:00",
+          "content_sha256": "3367aae6fa71091fa25a19f7f1ceaf21b6b988ca80b12155a7546eeeebc3517a",
+          "excerpt": "Among the highlights is an experimental hardware-accelerated path tracing implementation featuring indirect illumination, reflections, ray-traced shadows, and emissive lighting.",
+          "sentence_hash": "e988fce2d8cd3ee69b669b1bb12cd4943b529e8f51fbc4269180dc533d149b5e",
           "anchors": [
-            "healthcare"
+            "and"
           ]
         },
         {
           "fact_id": "f6",
-          "text": "Before the sentence, prosecutor Dominic Gentile argued he should serve the rest of his life in prison, detailing the \"terroristic\" and ideological nature of Mangione's crimes in targeting the healthcare executive to send a message broadly.",
+          "text": "Owners of compatible NVIDIA GeForce RTX graphics cards can also take advantage of DLSS Ray Reconstruction, while an alternative denoiser is available for other supported GPUs.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-19T07:31:40.429073+08:00",
-          "content_sha256": "1c8846ff98a3284f43b14e81518d85329d3f25612255e80720f81572b2470e88",
-          "excerpt": "Before the sentence, prosecutor Dominic Gentile argued he should serve the rest of his life in prison, detailing the \"terroristic\" and ideological nature of Mangione's crimes in targeting the healthcare executive to send a message broadly.",
-          "sentence_hash": "50804fc442842d7e9f3956a5cc50b1f4f00f886da6ce257bcebad42b9a4938a8",
+          "captured_at": "2026-12-20T07:32:03.618065+08:00",
+          "content_sha256": "3367aae6fa71091fa25a19f7f1ceaf21b6b988ca80b12155a7546eeeebc3517a",
+          "excerpt": "Owners of compatible NVIDIA GeForce RTX graphics cards can also take advantage of DLSS Ray Reconstruction, while an alternative denoiser is available for other supported GPUs.",
+          "sentence_hash": "6d6761fb2021f991351fc12c0be4bddea1e41509d44d47391703c0f00d3c5567",
           "anchors": [
-            "healthcare"
+            "support",
+            "ai",
+            "native"
           ]
         }
       ],
       "entities": [
-        "judge garnett",
-        "manhattan",
-        "government",
-        "after",
-        "united",
-        "mangione",
-        "two",
-        "brian thompson",
-        "ceo",
-        "thompson",
-        "us",
-        "friday",
-        "published\nluigi mangione",
-        "luigi mangione",
-        "gentile",
-        "healthcare",
-        "district judge margaret garnett",
-        "dominic gentile",
-        "throughout",
-        "august",
-        "before",
-        "new york"
+        "consequently",
+        "dlss",
+        "super resolution",
+        "pc",
+        "super mario galaxy",
+        "hdr",
+        "experimental open",
+        "however",
+        "style level creator are also planned\nthe",
+        "fsr",
+        "while windows",
+        "support",
+        "rtx",
+        "unofficial",
+        "force",
+        "port features path",
+        "amd",
+        "power",
+        "owners",
+        "more",
+        "uncapped",
+        "among",
+        "reflex low latency",
+        "ai",
+        "internal",
+        "frame generation",
+        "linux",
+        "fps",
+        "ray reconstruction quality",
+        "vulkan",
+        "nintendo",
+        "vr",
+        "modern",
+        "and",
+        "face",
+        "ray reconstruction",
+        "originally",
+        "rust",
+        "full",
+        "mario maker",
+        "upscaling",
+        "nintendo wii",
+        "intel xe",
+        "and much more\nperhaps",
+        "nvidia",
+        "online co",
+        "traced lighting",
+        "ship",
+        "native",
+        "apple silicon",
+        "far",
+        "reddit"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 52
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-20-AM.json",
+      "source_artifact_date": "2026-12-20",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_8feb66796b386aef6fd98ce9",
+      "title": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government",
+      "publisher": "SCMP",
+      "summary": "Demonstrators clashed with police in Tel Aviv on Saturday as thousands gathered for protests against Israel’s new government, encouraged by former prime minister Benjamin Netanyahu.\nIsraeli police said protesters hurled stones, lit fireworks and started a fire ‌on the road, injuring six police officers.\nVideo footage showed protesters lighting a fire on Tel Aviv’s main highway, and police using water cannons to attempt to disperse the crowd.\nSpeaking via video to the crowd, Netanyahu urged his..",
+      "category": "国际",
+      "published_at": "2026-12-19T22:07:15+00:00",
+      "why_relevant": "以色列抗议暴力，内塔尼亚胡介入",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Advertisement Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government Demonstrators in Tel Aviv clashed with police, hurling stones and injuring six officers 2-MIN READ2-MIN Listen Demonstrators clashed with police in Tel Aviv on Saturday as thousands ",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-20T07:32:03.618588+08:00",
+          "content_sha256": "b1a7dd5ed20da7ec112fc66a65c314ec18eca42b0e4913a3bf9d26545458db5f",
+          "excerpt": "Advertisement Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government Demonstrators in Tel Aviv clashed with police, hurling stones and injuring six officers 2-MIN READ2-MIN Listen Demonstrators clashed with police in Tel Aviv on Saturday as thousands ",
+          "sentence_hash": "43a100cd3a94341edab9ced919461dfe8c63aed8851f8007951f3a6c78209cee",
+          "anchors": [
+            "min"
+          ]
+        }
+      ],
+      "entities": [
+        "netanyahu",
+        "video",
+        "tel aviv",
+        "demonstrators",
+        "advertisement\nisrael",
+        "eisenkot",
+        "listen\ndemonstrators",
+        "israeli",
+        "saturday",
+        "israel",
+        "min",
+        "benjamin netanyahu"
       ],
       "numbers": [],
       "dates": [],
@@ -569,13 +475,104 @@
       "coverage": {
         "has_fulltext": true,
         "has_multiple_sources": true,
-        "fact_count": 6,
+        "fact_count": 1,
+        "anchor_count": 12
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-20-AM.json",
+      "source_artifact_date": "2026-12-20",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_b2580946ea1bde24c58dee68",
+      "title": "US believes Russia was behind Serbia explosives factory blast, report says",
+      "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
+      "publisher": "SCMP",
+      "summary": "US intelligence believes that Russia’s military spy agency, known as the GRU, was responsible for last weekend’s blast at an explosives factory in Serbia that killed 16 people, The New York Times reported on Saturday.\nThe December 12 blast at the Pva Iskra factory devastated much of the small town of Baric, some 30km (20 miles) southwest of Belgrade, and injured more than 1,800 people, including more than 20 Chinese nationals.\nThe Times report cited anonymous American officials and an allied...",
+      "category": "国际",
+      "published_at": "2026-12-19T20:19:05+00:00",
+      "why_relevant": "美情报指俄GRU炸塞尔维亚工厂",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Advertisement US believes Russia was behind Serbia explosives factory blast, report says If the explosions are proven to be Russian sabotage, it would amount to an assault on one of Moscow’s traditional European allies 1-MIN READ1-MIN Listen US intelligence believes that Russia’s",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-20T07:32:03.619602+08:00",
+          "content_sha256": "94b082c16ae7120788b7fa7bc70d03bc8e7335ce243dccdeb1f6afebf08314b6",
+          "excerpt": "Advertisement US believes Russia was behind Serbia explosives factory blast, report says If the explosions are proven to be Russian sabotage, it would amount to an assault on one of Moscow’s traditional European allies 1-MIN READ1-MIN Listen US intelligence believes that Russia’s",
+          "sentence_hash": "5106cc4335eab2bbb0df180f92d6c0659ce0b9582cd5636bb8e943335ec2d4e0",
+          "anchors": [
+            "16 people",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The December 12 blast at the Pva Iskra factory devastated much of the small town of Baric, some 30km (20 miles) southwest of Belgrade, and injured more than 1,800 people, including more than 20 Chinese nationals.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-20T07:32:03.619632+08:00",
+          "content_sha256": "94b082c16ae7120788b7fa7bc70d03bc8e7335ce243dccdeb1f6afebf08314b6",
+          "excerpt": "The December 12 blast at the Pva Iskra factory devastated much of the small town of Baric, some 30km (20 miles) southwest of Belgrade, and injured more than 1,800 people, including more than 20 Chinese nationals.",
+          "sentence_hash": "17a2e2549480c9b078d2b8d28fecd7f23739906d170562cf206f9f2f4c434fab",
+          "anchors": [
+            "1,800 people",
+            "December 12"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "The Times report cited anonymous American officials and an allied intelligence officer with knowledge of the investigation.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-20T07:32:03.619663+08:00",
+          "content_sha256": "94b082c16ae7120788b7fa7bc70d03bc8e7335ce243dccdeb1f6afebf08314b6",
+          "excerpt": "The Times report cited anonymous American officials and an allied intelligence officer with knowledge of the investigation.",
+          "sentence_hash": "dcd368beeb11535a0715c410934cafd74e33460809c1edb38f0cb7f3be12d25d",
+          "anchors": [
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "belgrade",
+        "russia",
+        "american",
+        "serbia",
+        "pva iskra",
+        "the december",
+        "chinese",
+        "saturday",
+        "listen",
+        "the times",
+        "the new york times",
+        "us",
+        "advertisement",
+        "european",
+        "baric",
+        "min",
+        "gru",
+        "moscow",
+        "russian"
+      ],
+      "numbers": [
+        "16 people",
+        "1,800 people"
+      ],
+      "dates": [
+        "December 12"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 3,
         "anchor_count": 22
       },
       "evidence_complete": true,
       "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-19-AM.json",
-      "source_artifact_date": "2026-12-19",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-20-AM.json",
+      "source_artifact_date": "2026-12-20",
       "freshness_label": "today"
     }
   ]

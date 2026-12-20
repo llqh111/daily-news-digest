@@ -1,0 +1,205 @@
+{
+  "schema_version": 2,
+  "total_items": 13,
+  "items_without_fulltext": 2,
+  "limited_evidence_ratio": 0.15384615384615385,
+  "items_with_headline_only_numbers": 0,
+  "number_check_counts": {
+    "extraction_miss": 1,
+    "supported": 2
+  },
+  "items_with_unsupported_numbers": 0,
+  "items_with_missing_evidence": 0,
+  "unmatched_evidence_ids": [],
+  "validation_complete": true,
+  "unsupported_ratio": 0.0,
+  "items": [
+    {
+      "article_id": "a1_1b7fbeadb66aa2b4fb71aa75",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_fd6983b699d313a7f7f30a78",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_c9bc24eec1948d46c7aa8392",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_06a6ce0e83ecbcd00f4e15b3",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_3f575fd022d8f135ee5a6596",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [
+        {
+          "text": "1人",
+          "value": 1.0,
+          "unit": "people",
+          "status": "extraction_miss",
+          "evidence": [
+            {
+              "text": "one person",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        }
+      ],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_fd0bb461e64aa1ee0fb60d7a",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_99a361e26bcd675a6916d709",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_d0c1130a15afdc1f612be503",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [
+        {
+          "text": "$3.15 billion",
+          "value": 3150000000.0,
+          "unit": "USD",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "$3.15 billion",
+              "source_id": "source:primary",
+              "content_level": "summary"
+            }
+          ]
+        },
+        {
+          "text": "$3.15 billion",
+          "value": 3150000000.0,
+          "unit": "USD",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "$3.15 billion",
+              "source_id": "source:primary",
+              "content_level": "summary"
+            }
+          ]
+        }
+      ],
+      "has_fulltext": false
+    },
+    {
+      "article_id": "a1_49f0235e58867da7de69df80",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_9e4b7508e2a1f318f6f30fab",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_71a989f11aa192b7754f587a",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_49cb4500815a7dd4b825df79",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_555c705ecfef6ea449bbd179",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": false
+    }
+  ],
+  "rewrite": {
+    "triggered": true,
+    "status": "complete",
+    "mode": "evidence_items",
+    "judge_status": "complete",
+    "judge_score": 6.0,
+    "judge_model": "deepseek-flash",
+    "items": [
+      {
+        "article_id": "a1_1b7fbeadb66aa2b4fb71aa75",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_fd6983b699d313a7f7f30a78",
+        "status": "accepted"
+      },
+      {
+        "article_id": "a1_c9bc24eec1948d46c7aa8392",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_06a6ce0e83ecbcd00f4e15b3",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_fd0bb461e64aa1ee0fb60d7a",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_9e4b7508e2a1f318f6f30fab",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_71a989f11aa192b7754f587a",
+        "status": "source_fallback"
+      }
+    ],
+    "unmapped_judge_issues": [
+      "全局：开篇“1 分钟看懂”中“短期行情更像风险定价而非趋势定价”“各方都在为更长的对峙期备份方案”属于没有数据和统计定义的套话；“市场情绪温度计：47/100”也未说明计算方法和来源，应换成具体资产或指标数值。"
+    ]
+  },
+  "layout_contract": {
+    "no_placeholder_url": true,
+    "all_sources_have_http_url": true,
+    "invalid_source_article_ids": [],
+    "no_empty_section_filler": true,
+    "no_duplicate_section_headers": true,
+    "chars": 7320,
+    "chinese_chars": 2184,
+    "utf8_bytes": 12617,
+    "within_chinese_char_goal": false,
+    "within_serverchan_single_chunk": true,
+    "within_target_budget": true,
+    "within_mobile_goal": true
+  }
+}
