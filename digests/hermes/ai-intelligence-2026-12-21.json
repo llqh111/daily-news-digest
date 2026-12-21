@@ -1,0 +1,685 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T23:33:29.419672+00:00",
+  "sources": {
+    "daily_news_digest": {
+      "status": "present",
+      "path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-21-AM.json",
+      "count": "13"
+    },
+    "youtube_digest": {
+      "status": "missing",
+      "path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-21.json",
+      "previous_night_status": "missing",
+      "previous_night_path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-20.json"
+    },
+    "llm_wiki": {
+      "status": "missing",
+      "path": "D:\\Documents\\llm-wiki/03_review/candidates",
+      "candidate_count": "0",
+      "raw_context_count": "0"
+    }
+  },
+  "items": [
+    {
+      "article_id": "a1_1b7fbeadb66aa2b4fb71aa75",
+      "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea’s Kerch Bridge with drones and missiles",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378779/russia-kills-4-ukraine-kyiv-attacks-crimeas-kerch-bridge-drones-and-missiles",
+      "publisher": "SCMP",
+      "summary": "Russian attacks killed several people in Ukraine’s southeast, officials said on Sunday, as Kyiv struck Russia’s landmark Kerch Bridge to occupied Crimea for the second time in three days.\nWith the front line at a virtual stalemate, both Russia and Ukraine have bombarded each other with long-range strikes despite some tentative progress as part of US-mediated talks.\nUS delegates attended the biggest prisoner swap of the war on Wednesday, while a series of brief ceasefires is also planned for the.",
+      "category": "国际",
+      "published_at": "2026-12-20T20:36:16+00:00",
+      "why_relevant": "俄乌互袭，刻赤桥二次遭打击",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Advertisement Russia kills 4 in Ukraine as Kyiv attacks Crimea’s Kerch Bridge with drones and missiles Ukraine said more than 20 strikes were recorded on the bridge during the attack, disrupting train traffic between Russia and occupied Crimea 2-MIN READ2-MIN Listen Russian attac",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-21T07:31:46.003406+08:00",
+          "content_sha256": "15ab320def0643beb4ed664ed0b2b00d0f90bb960a9e5fb666e8592913b67596",
+          "excerpt": "Advertisement Russia kills 4 in Ukraine as Kyiv attacks Crimea’s Kerch Bridge with drones and missiles Ukraine said more than 20 strikes were recorded on the bridge during the attack, disrupting train traffic between Russia and occupied Crimea 2-MIN READ2-MIN Listen Russian attac",
+          "sentence_hash": "afea4728c9f9b93636413fb53b76c3d1d08819a8cc583d1e0efd86741289373f",
+          "anchors": [
+            "us",
+            "with"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "With the front line at a virtual stalemate, both Russia and Ukraine have bombarded each other with long-range strikes despite some tentative progress as part of US-mediated talks.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-21T07:31:46.003430+08:00",
+          "content_sha256": "15ab320def0643beb4ed664ed0b2b00d0f90bb960a9e5fb666e8592913b67596",
+          "excerpt": "With the front line at a virtual stalemate, both Russia and Ukraine have bombarded each other with long-range strikes despite some tentative progress as part of US-mediated talks.",
+          "sentence_hash": "1bb631b7d8ee622c1ab763348b167223e951ee3c5e093750db87f1a8493b5c0a",
+          "anchors": [
+            "us",
+            "with"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "US delegates attended the biggest prisoner swap of the war on Wednesday, while a series of brief ceasefires is also planned for the coming Christmas and New Year’s holidays.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-21T07:31:46.003448+08:00",
+          "content_sha256": "15ab320def0643beb4ed664ed0b2b00d0f90bb960a9e5fb666e8592913b67596",
+          "excerpt": "US delegates attended the biggest prisoner swap of the war on Wednesday, while a series of brief ceasefires is also planned for the coming Christmas and New Year’s holidays.",
+          "sentence_hash": "198bcdd1834fd97d82029d5f69136f1b518be65923430729571e4cafeac1332a",
+          "anchors": [
+            "min"
+          ]
+        }
+      ],
+      "entities": [
+        "us",
+        "advertisement\nrussia",
+        "listen\nrussian",
+        "kyiv",
+        "min",
+        "kerch bridge",
+        "new year",
+        "with",
+        "ukraine",
+        "russia",
+        "christmas",
+        "wednesday",
+        "sunday",
+        "crimea"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 3,
+        "anchor_count": 14
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-21-AM.json",
+      "source_artifact_date": "2026-12-21",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_fd6983b699d313a7f7f30a78",
+      "title": "antirez/ds4",
+      "url": "https://github.com/antirez/ds4",
+      "publisher": "GitHub Trending",
+      "summary": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm   \nDwarfStar aims to be the best way to run a few excellent large language models on consumer hardware (that is, hardware that people can actually own). To reach this goal, we are building a small native inference engine optimized first for DeepSeek V4 Flash (including the experimental vision model), DeepSeek V4.1 Flash (Metal, and text inference on CUDA), Mistral 5 Nano and Flash (text and vision on Metal, CUDA and ROCm), ",
+      "category": "科技",
+      "published_at": "",
+      "why_relevant": "antirez 推出 DeepSeek 本地推理引擎",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "DwarfStar aims to be the best way to run a few excellent large language models on consumer hardware (that is, hardware that people can actually own).",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-21T07:31:46.004570+08:00",
+          "content_sha256": "e772bf2178d9a89a9f1c253c2bb64657ff3a4d6992b0557e8ef29dedeae43131",
+          "excerpt": "DwarfStar aims to be the best way to run a few excellent large language models on consumer hardware (that is, hardware that people can actually own).",
+          "sentence_hash": "46e1efc00e04396c2a002b61fc7809865dbdf0be8a60c61589bdc00febe67693",
+          "anchors": [
+            "model"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "To reach this goal, we are building a small native inference engine optimized first for DeepSeek V4 Flash (including the experimental vision model), DeepSeek V4.1 Flash (Metal, and text inference on CUDA), Mistral 5 Nano and Flash (text and vision on Metal, CUDA and ROCm), and ad",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-21T07:31:46.004599+08:00",
+          "content_sha256": "e772bf2178d9a89a9f1c253c2bb64657ff3a4d6992b0557e8ef29dedeae43131",
+          "excerpt": "To reach this goal, we are building a small native inference engine optimized first for DeepSeek V4 Flash (including the experimental vision model), DeepSeek V4.1 Flash (Metal, and text inference on CUDA), Mistral 5 Nano and Flash (text and vision on Metal, CUDA and ROCm), and ad",
+          "sentence_hash": "6c22275dbdd07f063fd363209cbd74d45029b1626a36f4eedad1fdc5a103b54c",
+          "anchors": [
+            "model"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "If you want a smaller model that answers quickly, we also support Qwen4-35B-A3B for text and images on Metal, CUDA and ROCm.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-21T07:31:46.004613+08:00",
+          "content_sha256": "e772bf2178d9a89a9f1c253c2bb64657ff3a4d6992b0557e8ef29dedeae43131",
+          "excerpt": "If you want a smaller model that answers quickly, we also support Qwen4-35B-A3B for text and images on Metal, CUDA and ROCm.",
+          "sentence_hash": "84439db10a9645743ecbd0ae6ae163ef7635535e85b2312987e2181bbeee6c98",
+          "anchors": [
+            "smaller",
+            "you",
+            "model"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "The code is self-contained and deliberately narrow, not a general GGUF runner: you need to use the GGUF files the project produces, that are part of the project itself.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-21T07:31:46.004629+08:00",
+          "content_sha256": "e772bf2178d9a89a9f1c253c2bb64657ff3a4d6992b0557e8ef29dedeae43131",
+          "excerpt": "The code is self-contained and deliberately narrow, not a general GGUF runner: you need to use the GGUF files the project produces, that are part of the project itself.",
+          "sentence_hash": "0801ca975101b1fbbf63d069a9f4e9460b67adb3a9f47fcdde7e8b027e62d97f",
+          "anchors": [
+            "pro",
+            "you"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "We test things in integration: model loading, prompt rendering, tool calls, KV state, the HTTP server, and the coding agent are built and tested together.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-21T07:31:46.004644+08:00",
+          "content_sha256": "e772bf2178d9a89a9f1c253c2bb64657ff3a4d6992b0557e8ef29dedeae43131",
+          "excerpt": "We test things in integration: model loading, prompt rendering, tool calls, KV state, the HTTP server, and the coding agent are built and tested together.",
+          "sentence_hash": "31cf7968de47651a8378b2741add30907ec2100a0be78e31ed8bcf9128acd2b5",
+          "anchors": [
+            "pro",
+            "model"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Smaller machines can use SSD streaming.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-21T07:31:46.004660+08:00",
+          "content_sha256": "e772bf2178d9a89a9f1c253c2bb64657ff3a4d6992b0557e8ef29dedeae43131",
+          "excerpt": "Smaller machines can use SSD streaming.",
+          "sentence_hash": "ea04d239bb70453dc9851b0063303bcc38fc96a842099f4be899665b2ed749c2",
+          "anchors": [
+            "mac"
+          ]
+        }
+      ],
+      "entities": [
+        "smaller",
+        "mac studios",
+        "nano",
+        "ggml",
+        "gpu",
+        "strix halo",
+        "metal",
+        "georgi gerganov",
+        "ssd",
+        "using",
+        "you",
+        "cuda",
+        "star",
+        "ram",
+        "dgx",
+        "mistral",
+        "rdma",
+        "qwen",
+        "nvidia",
+        "http",
+        "even",
+        "our",
+        "deep",
+        "llm",
+        "macs",
+        "book",
+        "flash",
+        "dwarf",
+        "seek flash",
+        "flash next",
+        "framework desktop",
+        "kv",
+        "gb",
+        "qwen flash",
+        "glm",
+        "spark",
+        "mac",
+        "larger",
+        "pro",
+        "gguf",
+        "seek",
+        "ada lovelace",
+        "model"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 43
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-21-AM.json",
+      "source_artifact_date": "2026-12-21",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_c9bc24eec1948d46c7aa8392",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "publisher": "CNBC",
+      "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+      "category": "财经",
+      "published_at": "2026-12-20T19:30:58+00:00",
+      "why_relevant": "Anthropic 禁止用 Claude 预训练新模型",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Anthropic's Claude will not help AI researchers pretrain new AI models, a move the company said would help prevent unsafe or uncontrollable advances in AI.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-21T07:31:46.005589+08:00",
+          "content_sha256": "6098b16fdb200e484b2a7dbe156220ef220a989917f7b2fbf3b1d6034c0e1e83",
+          "excerpt": "Anthropic's Claude will not help AI researchers pretrain new AI models, a move the company said would help prevent unsafe or uncontrollable advances in AI.",
+          "sentence_hash": "c1a93eb7296e8cc1dddd10a5c17d3c4152c397dc2f74b30451c2e298807d43e0",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The company's next Opus model will block work on \"LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes,\" Anthropic co-founder Sam McCandlish wrote in a blog post published late Friday.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-21T07:31:46.005611+08:00",
+          "content_sha256": "6098b16fdb200e484b2a7dbe156220ef220a989917f7b2fbf3b1d6034c0e1e83",
+          "excerpt": "The company's next Opus model will block work on \"LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes,\" Anthropic co-founder Sam McCandlish wrote in a blog post published late Friday.",
+          "sentence_hash": "b16f74f260958bddddb558616a14c3899b5e5358e3ff08a554baf17709378143",
+          "anchors": [
+            "ai",
+            "work",
+            "pretraining"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Pretraining is the process of creating a new general-purpose AI model by processing large amounts of data.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-21T07:31:46.005623+08:00",
+          "content_sha256": "6098b16fdb200e484b2a7dbe156220ef220a989917f7b2fbf3b1d6034c0e1e83",
+          "excerpt": "Pretraining is the process of creating a new general-purpose AI model by processing large amounts of data.",
+          "sentence_hash": "c4a8b864d9f7de01aae226cc0ce0784b74253e330ee8173d38bf12efe6087e77",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "On Friday, after a 12% surge, the company's market capitalization closed above $2 trillion for the first time.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-21T07:31:46.005645+08:00",
+          "content_sha256": "6098b16fdb200e484b2a7dbe156220ef220a989917f7b2fbf3b1d6034c0e1e83",
+          "excerpt": "On Friday, after a 12% surge, the company's market capitalization closed above $2 trillion for the first time.",
+          "sentence_hash": "6ca7787aa6de5db3cd1b315e073fd8034313b38154e99e33da92f799abc07f2f",
+          "anchors": [
+            "$2 trillion",
+            "2 trillion",
+            "12%"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Last month, CEO Dario Amodei said on the company's first trading day that the company was built with an \"obsession\" with safety from the start.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-21T07:31:46.005665+08:00",
+          "content_sha256": "6098b16fdb200e484b2a7dbe156220ef220a989917f7b2fbf3b1d6034c0e1e83",
+          "excerpt": "Last month, CEO Dario Amodei said on the company's first trading day that the company was built with an \"obsession\" with safety from the start.",
+          "sentence_hash": "db69d74a3a2030a70c35755c993479eb41034db8b95eabe4efa596aed3e88cda",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "\"We've always been honest that this technology has very real risks,\" Amodei said.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-21T07:31:46.005675+08:00",
+          "content_sha256": "6098b16fdb200e484b2a7dbe156220ef220a989917f7b2fbf3b1d6034c0e1e83",
+          "excerpt": "\"We've always been honest that this technology has very real risks,\" Amodei said.",
+          "sentence_hash": "34838678b359728215f37edbeebc74a761b909a179aeb163caf3e979fe1bc58e",
+          "anchors": [
+            "ai"
+          ]
+        }
+      ],
+      "entities": [
+        "ipo",
+        "dario amodei",
+        "american",
+        "ceo",
+        "but anthropic",
+        "ai",
+        "llm",
+        "last",
+        "friday",
+        "opus",
+        "anthropic",
+        "on friday",
+        "candlish",
+        "work",
+        "pretraining",
+        "china",
+        "leaders",
+        "these",
+        "claude",
+        "november",
+        "amodei",
+        "sam mc",
+        "chinese"
+      ],
+      "numbers": [
+        "$2 trillion",
+        "2 trillion",
+        "12%"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 26
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-21-AM.json",
+      "source_artifact_date": "2026-12-21",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_06a6ce0e83ecbcd00f4e15b3",
+      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "publisher": "CNBC",
+      "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+      "category": "财经",
+      "published_at": "2026-12-20T20:06:14+00:00",
+      "why_relevant": "参院通过 AI 芯片出口管制法案",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "The Senate unanimously passed chip export controls overnight aimed at choking off China's ability to acquire the most advanced American artificial intelligence compute, as the Nvidia scandal continues to grip Washington with fears that its AI edge has been weakened.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-21T07:31:46.006616+08:00",
+          "content_sha256": "7a365018d22851b543c1f1478ed4f36cb1321f8665c24fc695a0df90d11d1128",
+          "excerpt": "The Senate unanimously passed chip export controls overnight aimed at choking off China's ability to acquire the most advanced American artificial intelligence compute, as the Nvidia scandal continues to grip Washington with fears that its AI edge has been weakened.",
+          "sentence_hash": "76a7db0f6ae740ee125b34dba6e8eca523aca7d8ad505f4e7237b6d6bc17b358",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The bill, which included language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act, passed by unanimous consent after the annual defense bill it was supposed to ride on failed to pass for the first time in over six decades.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-21T07:31:46.006642+08:00",
+          "content_sha256": "7a365018d22851b543c1f1478ed4f36cb1321f8665c24fc695a0df90d11d1128",
+          "excerpt": "The bill, which included language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act, passed by unanimous consent after the annual defense bill it was supposed to ride on failed to pass for the first time in over six decades.",
+          "sentence_hash": "fcb6d30a126ee2705b38fd3e931ee73d7ba84bd9704c13c9f1dad5a837f65596",
+          "anchors": [
+            "ai",
+            "sen"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Their passage in the Senate sends them to the House, which could take them up as early as next week.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-21T07:31:46.006657+08:00",
+          "content_sha256": "7a365018d22851b543c1f1478ed4f36cb1321f8665c24fc695a0df90d11d1128",
+          "excerpt": "Their passage in the Senate sends them to the House, which could take them up as early as next week.",
+          "sentence_hash": "beae93c0e7cb7ce197c40a064f5a3004f19b27f6795e9e20262804a8a1fbce7e",
+          "anchors": [
+            "sen"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "\"Passing these bills is a critical step forward to ensure advanced American technology does not end up in the hands of China or other countries of concern,\" said Sen.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-21T07:31:46.006675+08:00",
+          "content_sha256": "7a365018d22851b543c1f1478ed4f36cb1321f8665c24fc695a0df90d11d1128",
+          "excerpt": "\"Passing these bills is a critical step forward to ensure advanced American technology does not end up in the hands of China or other countries of concern,\" said Sen.",
+          "sentence_hash": "7f07c941adf96c9d6968266a7d15aa2d515ae75ae15d9386fc9c53673ffec3c3",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Elizabeth Warren, D-Mass., the incoming chair of the Senate Banking Committee that has jurisdiction over export controls.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-21T07:31:46.006690+08:00",
+          "content_sha256": "7a365018d22851b543c1f1478ed4f36cb1321f8665c24fc695a0df90d11d1128",
+          "excerpt": "Elizabeth Warren, D-Mass., the incoming chair of the Senate Banking Committee that has jurisdiction over export controls.",
+          "sentence_hash": "2a9c491da78365699f10f17c63e0e3e780552541bc11f87d2dbe106d6bc0384a",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "\"Congress has a responsibility to ensure that Big Tech billionaires do not put their profits over our Nation's economic and national security.\" The rush to toughen chip export controls comes amid revelations that Nvidia CEO Jensen Huang had an affair with a suspected Chinese spy ",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-21T07:31:46.006717+08:00",
+          "content_sha256": "7a365018d22851b543c1f1478ed4f36cb1321f8665c24fc695a0df90d11d1128",
+          "excerpt": "\"Congress has a responsibility to ensure that Big Tech billionaires do not put their profits over our Nation's economic and national security.\" The rush to toughen chip export controls comes amid revelations that Nvidia CEO Jensen Huang had an affair with a suspected Chinese spy ",
+          "sentence_hash": "a02e95d0c2e52fca631f5736551e83ff162804b93def5beff1130d5f67c7f539",
+          "anchors": [
+            "ai",
+            "nation",
+            "sen",
+            "their"
+          ]
+        }
+      ],
+      "entities": [
+        "american",
+        "sen",
+        "washington",
+        "pete ricketts",
+        "jensen huang",
+        "massachusetts democrat",
+        "ai",
+        "senate",
+        "north korea",
+        "thursday",
+        "house",
+        "overwatch act",
+        "act",
+        "chip security act",
+        "senate banking committee",
+        "neb",
+        "chinese",
+        "senators",
+        "andy kim",
+        "congress",
+        "penalty increase acts",
+        "the senate",
+        "communist china",
+        "their",
+        "big tech",
+        "america",
+        "match",
+        "jim banks",
+        "huang",
+        "blade",
+        "senate democratic leader chuck schumer",
+        "ecra",
+        "ceo",
+        "nvidia",
+        "the commerce department",
+        "nation",
+        "passing",
+        "mass",
+        "commerce secretary howard lutnick",
+        "iran",
+        "elizabeth warren",
+        "schumer",
+        "warren",
+        "china",
+        "ind",
+        "cotton",
+        "cuba",
+        "megaspeed",
+        "ark",
+        "sunday",
+        "tom cotton"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 51
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-21-AM.json",
+      "source_artifact_date": "2026-12-21",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_3f575fd022d8f135ee5a6596",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC World",
+      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "category": "国际",
+      "published_at": "2026-12-20T17:57:08+00:00",
+      "why_relevant": "真主党支持者贝鲁特大规模抗议",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut - Published Tens of thousands of supporters of the Lebanese Shia armed group Hezbollah have joined a protest in central Beirut, as a stand-off with the government intensifies.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-21T07:31:46.007974+08:00",
+          "content_sha256": "add106406623026faf6548c3efb85f8cbd8a86511035e126311b31493a2ba5ff",
+          "excerpt": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut - Published Tens of thousands of supporters of the Lebanese Shia armed group Hezbollah have joined a protest in central Beirut, as a stand-off with the government intensifies.",
+          "sentence_hash": "429a88f0457546fcfeb6fa31c56d2f15bed4c0fe8a1ef7ce30e2060101935f43",
+          "anchors": [
+            "us",
+            "tens"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The crowds waved the group's yellow flag and pictures of fighters killed in wars against Israel near the government's headquarters.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-21T07:31:46.007991+08:00",
+          "content_sha256": "add106406623026faf6548c3efb85f8cbd8a86511035e126311b31493a2ba5ff",
+          "excerpt": "The crowds waved the group's yellow flag and pictures of fighters killed in wars against Israel near the government's headquarters.",
+          "sentence_hash": "4ac57aee9a5b3a4f1475914fee3f3508b8b598740b633224c33b4b5c81b8b08d",
+          "anchors": [
+            "crowds"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "At least one person was killed after shots were fired as the crowds left the rally.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-21T07:31:46.008002+08:00",
+          "content_sha256": "add106406623026faf6548c3efb85f8cbd8a86511035e126311b31493a2ba5ff",
+          "excerpt": "At least one person was killed after shots were fired as the crowds left the rally.",
+          "sentence_hash": "b5627b152f3a6693bc768e236be211929bad7b253bd4a5f1bf9a9e97f9660991",
+          "anchors": [
+            "crowds",
+            "lea"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "It also follows a deal between Lebanon and Israel, external brokered by the US earlier this year which the Shia group condemned as capitulation.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-21T07:31:46.008020+08:00",
+          "content_sha256": "add106406623026faf6548c3efb85f8cbd8a86511035e126311b31493a2ba5ff",
+          "excerpt": "It also follows a deal between Lebanon and Israel, external brokered by the US earlier this year which the Shia group condemned as capitulation.",
+          "sentence_hash": "0c2acf5b5c88c52b896a4f3d09d1500a3df08833a27e30320371cf5e4657cd9b",
+          "anchors": [
+            "which"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "The Lebanese president's office has rejected the accusation as \"baseless\".",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-21T07:31:46.008031+08:00",
+          "content_sha256": "add106406623026faf6548c3efb85f8cbd8a86511035e126311b31493a2ba5ff",
+          "excerpt": "The Lebanese president's office has rejected the accusation as \"baseless\".",
+          "sentence_hash": "f68709807d5da4806a8361da6774ff37d0551435eb6a1be029d82464e29e4250",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Crowds in the capital, Beirut, chanted and carried pictures of Hezbollah's late leader Hassan Nasrallah, as part of one of the largest demonstrations organised by the group recently.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-21T07:31:46.008050+08:00",
+          "content_sha256": "add106406623026faf6548c3efb85f8cbd8a86511035e126311b31493a2ba5ff",
+          "excerpt": "Crowds in the capital, Beirut, chanted and carried pictures of Hezbollah's late leader Hassan Nasrallah, as part of one of the largest demonstrations organised by the group recently.",
+          "sentence_hash": "99e204be2d7daae5d17e7a64bc5531f219713fbbe68d4ca34c793e8e09dee6d6",
+          "anchors": [
+            "lea"
+          ]
+        }
+      ],
+      "entities": [
+        "published\ntens",
+        "prosecutors",
+        "which",
+        "for",
+        "more",
+        "in march",
+        "beirut",
+        "iran",
+        "hassan nasrallah",
+        "tens",
+        "shia",
+        "one hezbollah",
+        "us",
+        "ambassador michel issa",
+        "lea",
+        "the lebanese",
+        "israel",
+        "but",
+        "afp",
+        "hezbollah",
+        "naim qassem",
+        "lebanese",
+        "crowds",
+        "critics",
+        "sunday",
+        "lebanese shia",
+        "lebanon"
+      ],
+      "numbers": [
+        "13 people"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 28
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-21-AM.json",
+      "source_artifact_date": "2026-12-21",
+      "freshness_label": "today"
+    }
+  ]
+}

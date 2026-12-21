@@ -1,6 +1,81 @@
 # 活跃事件总览
 
-> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-21 07:33。
+> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-22 07:33。
+
+## US Congress passes AI chip export restrictions in wake of Nvidia scandal
+- 状态：更新中；首见 2026-12-22；最近更新 2026-12-22
+- 最新事实：The move comes in the wake of increased concern over whether advanced chips were illegally diverted to China and after Jensen Huang, the CEO of top chip maker Nvidia, revealed that he had an affair with a businesswoman suspected of being a Chinese spy.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261222_82d66773d420`
+
+## OpenAI's 'dynamic weird machine programming' shows how GPT-6 Cyber can rework and adjust memory corruption exploit code on the fly
+- 状态：更新中；首见 2026-12-22；最近更新 2026-12-22
+- 最新事实：OpenAI's 'dynamic weird machine programming' shows how GPT-6 Cyber can rework and adjust memory corruption exploit code on the fly — shaves time-to-RCE down even further Time to exploitation may get even shorter The ongoing wave of AI-powered cyberattacks has swiftly and harshly 
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261222_dd1d899d0892`
+
+## Anthropic debuts new models with controversial restrictions on AI research
+- 状态：更新中；首见 2026-12-22；最近更新 2026-12-22
+- 最新事实：Anthropic debuts new models with controversial restrictions on AI research ‘We expect this approach to be unpopular,’ an Anthropic cofounder wrote of the changes.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261222_6c3fe5b6614c`
+
+## Open-source AI engine squeezes DeepSeek’s massive 552-billion-parameter AI onto a 12GB RTX 3060 by streaming 80% of it from an SSD
+- 状态：更新中；首见 2026-12-22；最近更新 2026-12-22
+- 最新事实：Open-source AI engine squeezes DeepSeek’s massive 552-billion-parameter AI onto a 12GB RTX 3060 by streaming 80% of it from an SSD — claims 6 tokens per second with just 32GB of RAM Its developer says this week’s updated model will “technically run” on 12GB too, just very slowly.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261222_16cdb34f8763`
+
+## Board of Peace says Gaza demilitarisation has chance to succeed after Eisenkot talks
+- 状态：更新中；首见 2026-12-22；最近更新 2026-12-22
+- 最新事实：Board of Peace says Gaza demilitarisation has chance to succeed after Eisenkot talks Named Israel’s PM this month, Eisenkot meets Trump in Florida on Tuesday and has pledged to honour Israel’s commitments to the US peace plan US President Donald Trump’s Board of Peace said on Mon
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261222_4a3221106dac`
+
+## Escalating US threats against Cuba raise fears of surprise attack
+- 状态：更新中；首见 2026-12-22；最近更新 2026-12-22
+- 最新事实：Trump was asked on Friday whether his administration would greenlight a coup effort against Cuba and hinted at regime change without confirming the administration’s intentions.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261222_dcc22b3ae4d1`
+
+## 1jehuang/jcode
+- 状态：更新中；首见 2026-12-22；最近更新 2026-12-22
+- 最新事实：# macOS & Linux curl -fsSL https://jcode.sh/install | bash Windows: Open PowerShell (not Git Bash) and run: irm https://jcode.sh/install.ps1 | iex jcode The installer picks x64 or ARM64 automatically.
+- 事件 ID：`evt_20261222_252b4e4a5f32`
+
+## 10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays
+- 状态：更新中；首见 2026-12-22；最近更新 2026-12-22
+- 最新事实：Treasury yields were higher again on Monday, with the 10-year Treasury note yield moving back above 5%, as investors looked ahead to a key inflation reading on Wednesday amid a holiday-shortened trading week that ends at 2 p.m.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261222_3dc7a181c20d`
+
+## Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone
+- 状态：更新中；首见 2026-12-22；最近更新 2026-12-22
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261222_347f6eaaf7e4`
+
+## Anthropic revises Claude Constitution to curb AI agent misuse
+- 状态：更新中；首见 2026-12-22；最近更新 2026-12-22
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261222_ba4aadad3732`
+
+## Trump imposes 100% tariff on US anthracite coal imports
+- 状态：更新中；首见 2026-12-22；最近更新 2026-12-22
+- 最新事实：Trump imposes 100% tariff on US anthracite coal imports&nbsp;&nbsp;Reuters
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261222_bd34d1a10762`
+
+## Why Canada is asking citizens to keep cash on hand
+- 状态：更新中；首见 2026-12-22；最近更新 2026-12-22
+- 最新事实：Why Canada is asking citizens to keep cash on hand - Published Canada is scrambling to reassure its citizens that their bank deposits are safe amid wider concerns over artificial intelligence (AI)-enabled cyber-attacks on financial institutions.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261222_29e8a9fefab1`
+
+## Cantor Fitzgerald downgrades four AI infrastructure stocks: what to monitor
+- 状态：更新中；首见 2026-12-22；最近更新 2026-12-22
+- 最新事实：Investing.com -- On Monday, Dec 21, 2026, Cantor Fitzgerald downgraded four AI-infrastructure names in one morning.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261222_bb7083117bda`
 
 ## Russia kills 4 in Ukraine as Kyiv attacks Crimea’s Kerch Bridge with drones and missiles
 - 状态：更新中；首见 2026-12-21；最近更新 2026-12-21
@@ -1955,68 +2030,4 @@
 - 状态：更新中；首见 2026-11-23；最近更新 2026-11-23
 - 仍待观察：正文未抓到；缺少明确时间
 - 事件 ID：`evt_20261123_75964ce1edc7`
-
-## Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day of trading
-- 状态：更新中；首见 2026-11-21；最近更新 2026-11-21
-- 最新事实：As Anthropic’s stock dropped during its second day of trading, the wider stock market dipped with it.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261121_cfb188597ccf`
-
-## Russian missile hits Poland as Ukraine's allies hold military exercise, says Tusk
-- 状态：更新中；首见 2026-11-21；最近更新 2026-11-21
-- 最新事实：Another suspected missile went down near Rudnik nad Sanem to the west of Nowy Lipowiec, and a jet-powered drone crashed to the south near MoÅodycz, said Kosiniak-Kamysz.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261121_27fd3f9279fc`
-
-## Trump cites good talks with Putin on Ukraine, holds back on security guarantees
-- 状态：更新中；首见 2026-11-21；最近更新 2026-11-21
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261121_8eb43ec99612`
-
-## US tech stocks plunge into bear market in worst week since Covid-19 crisis
-- 状态：更新中；首见 2026-11-21；最近更新 2026-11-21
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261121_e9de909e9288`
-
-## Nvidia stock plunges 14%, wraps up longest weekly losing streak since 2008 financial crisis
-- 状态：更新中；首见 2026-11-21；最近更新 2026-11-21
-- 最新事实：The last time Wall Street was this down on Nvidia the chipmaker's flagship product was the GeForce graphics processor for high-end PC video games, and markets were reeling from the global financial crisis.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261121_ff6a76b15c07`
-
-## Trump defends Putin relationship, warns AI data centres must stay in US
-- 状态：更新中；首见 2026-11-21；最近更新 2026-11-21
-- 最新事实：Trump defends Putin relationship, warns AI data centres must stay in US The US president also spoke about the war in Iran and praised trip to China during a wide-ranging news conference.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261121_0ad5e08353f3`
-
-## In a year of AI solving maths problems, Anthropic may have just solved the biggest
-- 状态：更新中；首见 2026-11-21；最近更新 2026-11-21
-- 最新事实：In a year of AI solving maths problems, Anthropic may have just solved the biggest - Published An Anthropic employee and mathematician claims to have used the company's artificial intelligence (AI) chatbot to prove the famed Riemann hypothesis.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261121_8b2adc26e1e3`
-
-## US lawmakers push for tougher AI chip rules amid China export crackdown
-- 状态：更新中；首见 2026-11-21；最近更新 2026-11-21
-- 最新事实：US lawmakers push for tougher AI chip rules amid China export crackdown Washington has new rules restricting remote access to advanced US AI chips, but lawmakers want more.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261121_ac2aa26d8230`
-
-## NVIDIA Fuels Accelerated Computing at Microsoft With Vera Rubin Deployments at Azure, RTX Blackwell & Open Models For Windows PCs
-- 状态：更新中；首见 2026-11-21；最近更新 2026-11-21
-- 最新事实：NVIDIA and Microsoft are bringing accelerated computing across Azure and Windows PCs, powered by next-gen infrastructure.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261121_a2680457894d`
-
-## Nvidia Earnings; Office Convergence; OS Wars, AI Edition
-- 状态：更新中；首见 2026-11-21；最近更新 2026-11-21
-- 最新事实：Subscribe to Stratechery Plus for full access.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261121_71ac0d2c21c6`
-
-## Live news: Bitcoin slips to fresh lows below $59,000 as Anthropic slides after Nasdaq debut
-- 状态：更新中；首见 2026-11-21；最近更新 2026-11-21
-- 最新事实：Live news: Bitcoin slips to fresh lows below $59,000 as Anthropic slides after Nasdaq debut
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261121_bf56314e3f56`
 
