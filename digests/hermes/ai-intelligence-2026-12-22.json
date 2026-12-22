@@ -1,0 +1,640 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T23:34:19.644198+00:00",
+  "sources": {
+    "daily_news_digest": {
+      "status": "present",
+      "path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-22-AM.json",
+      "count": "13"
+    },
+    "youtube_digest": {
+      "status": "missing",
+      "path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-22.json",
+      "previous_night_status": "missing",
+      "previous_night_path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-21.json"
+    },
+    "llm_wiki": {
+      "status": "missing",
+      "path": "D:\\Documents\\llm-wiki/03_review/candidates",
+      "candidate_count": "0",
+      "raw_context_count": "0"
+    }
+  },
+  "items": [
+    {
+      "article_id": "a1_9c1f1c778ceae1957ef3e3e6",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC World",
+      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "category": "国际",
+      "published_at": "2026-12-21T22:52:24+00:00",
+      "why_relevant": "美通过AI芯片出口限制法案",
+      "relevance_score": 9.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "The move comes in the wake of increased concern over whether advanced chips were illegally diverted to China and after Jensen Huang, the CEO of top chip maker Nvidia, revealed that he had an affair with a businesswoman suspected of being a Chinese spy.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-22T07:31:50.899805+08:00",
+          "content_sha256": "78b14ccc1f9c0f0189e518df021e00622d0e3ec693f3d4b03757fdd37a8c1dd1",
+          "excerpt": "The move comes in the wake of increased concern over whether advanced chips were illegally diverted to China and after Jensen Huang, the CEO of top chip maker Nvidia, revealed that he had an affair with a businesswoman suspected of being a Chinese spy.",
+          "sentence_hash": "362dbf14c7e2de9c78db5d981c117ead8354238826ca7db285d74e6b42b6cea2",
+          "anchors": [
+            "ai",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Lawmakers have been alarmed in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-22T07:31:50.899835+08:00",
+          "content_sha256": "78b14ccc1f9c0f0189e518df021e00622d0e3ec693f3d4b03757fdd37a8c1dd1",
+          "excerpt": "Lawmakers have been alarmed in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+          "sentence_hash": "bc33d4ed573c51ee98b3f07267536ba2e8472db6ef69df5cd87492734de88a70",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "The House passed the legislation on Monday in a 331-0 vote, a day after the Senate unanimously passed the package.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-22T07:31:50.899860+08:00",
+          "content_sha256": "78b14ccc1f9c0f0189e518df021e00622d0e3ec693f3d4b03757fdd37a8c1dd1",
+          "excerpt": "The House passed the legislation on Monday in a 331-0 vote, a day after the Senate unanimously passed the package.",
+          "sentence_hash": "0ddac4dc34d0f29cacff564e1c0a756210f1269f2a2168d600a5104c69c8fc08",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "The BBC has contacted the White House about Trump's plans.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-22T07:31:50.899877+08:00",
+          "content_sha256": "78b14ccc1f9c0f0189e518df021e00622d0e3ec693f3d4b03757fdd37a8c1dd1",
+          "excerpt": "The BBC has contacted the White House about Trump's plans.",
+          "sentence_hash": "f3cfc8919aea45805249747d333f28226d90d8dd7836efaafaccd74b0b8f7d8f",
+          "anchors": [
+            "act",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "The export control legislation includes new requirements for businesses to track their chips in an effort to stop smuggling.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-22T07:31:50.899895+08:00",
+          "content_sha256": "78b14ccc1f9c0f0189e518df021e00622d0e3ec693f3d4b03757fdd37a8c1dd1",
+          "excerpt": "The export control legislation includes new requirements for businesses to track their chips in an effort to stop smuggling.",
+          "sentence_hash": "9f864e07c98051916deadc87dc216ba9d6c0cd18f4bbe2ca81cd7e590dcef787",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The bill, which has been backed by both Republican and Democrat lawmakers, incorporates parts of three separate proposed bills: the AI Overwatch act, the Chip Security act and the Match act.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-22T07:31:50.899923+08:00",
+          "content_sha256": "78b14ccc1f9c0f0189e518df021e00622d0e3ec693f3d4b03757fdd37a8c1dd1",
+          "excerpt": "The bill, which has been backed by both Republican and Democrat lawmakers, incorporates parts of three separate proposed bills: the AI Overwatch act, the Chip Security act and the Match act.",
+          "sentence_hash": "c57a72914e1e83ca435b6f2f8c4c6152b77b0f3e4c52e2e77b8f32dab7f64a2c",
+          "anchors": [
+            "both",
+            "lawmakers",
+            "act"
+          ]
+        }
+      ],
+      "entities": [
+        "december",
+        "asml",
+        "european council",
+        "how nvidia",
+        "the house",
+        "act",
+        "american",
+        "leyen",
+        "jensen huang",
+        "trump",
+        "republican",
+        "congress",
+        "chip security",
+        "before",
+        "the european commission",
+        "nvidia",
+        "commission",
+        "the european council",
+        "match act",
+        "bbc",
+        "president donald trump",
+        "published",
+        "eu",
+        "monday",
+        "lawmakers",
+        "europe",
+        "democrat",
+        "overwatch",
+        "both",
+        "ceo",
+        "china",
+        "match",
+        "member states",
+        "ai",
+        "white house",
+        "senate",
+        "ursula",
+        "us",
+        "published\nthe",
+        "chinese",
+        "netherlands"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 41
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-22-AM.json",
+      "source_artifact_date": "2026-12-22",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_31d59a8277deafa465d418e4",
+      "title": "OpenAI's 'dynamic weird machine programming' shows how GPT-6 Cyber can rework and adjust memory corruption exploit code on the fly",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/openais-dynamic-weird-machine-programming-shows-how-gpt-6-cyber-can-rework-and-adjust-memory-corruption-exploit-code-on-the-fly-shaves-time-to-rce-down-even-further",
+      "publisher": "Tom's Hardware",
+      "summary": "OpenAI has detailed how AI agents can run complex chains of exploit tests in a single agentic run on its GPT-6 Cyber AI model.",
+      "category": "科技",
+      "published_at": "2026-12-21T17:02:09+00:00",
+      "why_relevant": "GPT-6 Cyber自动改写利用代码",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "OpenAI's 'dynamic weird machine programming' shows how GPT-6 Cyber can rework and adjust memory corruption exploit code on the fly — shaves time-to-RCE down even further Time to exploitation may get even shorter The ongoing wave of AI-powered cyberattacks has swiftly and harshly ",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-22T07:31:50.901328+08:00",
+          "content_sha256": "82212c9c642a565a9786f629af139ed3b600494b6e6c3b5cf2fa6f92efe19335",
+          "excerpt": "OpenAI's 'dynamic weird machine programming' shows how GPT-6 Cyber can rework and adjust memory corruption exploit code on the fly — shaves time-to-RCE down even further Time to exploitation may get even shorter The ongoing wave of AI-powered cyberattacks has swiftly and harshly ",
+          "sentence_hash": "71029ea8ce081e004ccc5f659c5737346cfcae1ed8b15ab47c18f3a67bd6630e",
+          "anchors": [
+            "cyber",
+            "time"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Now, OpenAI has detailed how AI agents can run complex chains of exploit tests in a single agentic run on its GPT-6 Cyber AI model.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-22T07:31:50.901352+08:00",
+          "content_sha256": "82212c9c642a565a9786f629af139ed3b600494b6e6c3b5cf2fa6f92efe19335",
+          "excerpt": "Now, OpenAI has detailed how AI agents can run complex chains of exploit tests in a single agentic run on its GPT-6 Cyber AI model.",
+          "sentence_hash": "1601293e84bac054f547bc55b7addf21733b7350bb01ecc80bf8739ce07dce76",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "We already know that AI is capable of finding exploits, but they also significantly power up existing exploitation techniques, in what OpenAI calls dynamic weird machine programming.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-22T07:31:50.901371+08:00",
+          "content_sha256": "82212c9c642a565a9786f629af139ed3b600494b6e6c3b5cf2fa6f92efe19335",
+          "excerpt": "We already know that AI is capable of finding exploits, but they also significantly power up existing exploitation techniques, in what OpenAI calls dynamic weird machine programming.",
+          "sentence_hash": "783d9e07dc778d892c612ae3296aa9b353a723e6cb129de499c2b39d48815f4a",
+          "anchors": [
+            "now"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "As detailed in an OpenAI blog post, the term sounds like something out of Dune, but it's an apt descriptor: \"weird machine\" represents a bug in software that you exploit in multiple steps, with variable methods — in other words, you have to \"program\" it.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-22T07:31:50.901397+08:00",
+          "content_sha256": "82212c9c642a565a9786f629af139ed3b600494b6e6c3b5cf2fa6f92efe19335",
+          "excerpt": "As detailed in an OpenAI blog post, the term sounds like something out of Dune, but it's an apt descriptor: \"weird machine\" represents a bug in software that you exploit in multiple steps, with variable methods — in other words, you have to \"program\" it.",
+          "sentence_hash": "37adfa2e41bb83b84585a36ae351a71821007eef8a1ce22838dec9a172e0c660",
+          "anchors": [
+            "ai",
+            "os"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "For example, if you're attacking a website and know the \"name\" field isn't checking its length, and you try injecting malicious code into it — the combination of bad data and your code is called a \"payload.\" Among other things, you'll have to infer the software that's running, on",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-22T07:31:50.901427+08:00",
+          "content_sha256": "82212c9c642a565a9786f629af139ed3b600494b6e6c3b5cf2fa6f92efe19335",
+          "excerpt": "For example, if you're attacking a website and know the \"name\" field isn't checking its length, and you try injecting malicious code into it — the combination of bad data and your code is called a \"payload.\" Among other things, you'll have to infer the software that's running, on",
+          "sentence_hash": "7069f24aeedc2551096ba7379c3c1cdbd7376283cab3e0852200b462f5a4ef7e",
+          "anchors": [
+            "now"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "This usually implies a loop of trying different payloads and seeing how the site reacts, to glean further information — maybe there's no answer at all, or the response is corrupted, or the error changes, or perhaps the server crashes.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-22T07:31:50.901452+08:00",
+          "content_sha256": "82212c9c642a565a9786f629af139ed3b600494b6e6c3b5cf2fa6f92efe19335",
+          "excerpt": "This usually implies a loop of trying different payloads and seeing how the site reacts, to glean further information — maybe there's no answer at all, or the response is corrupted, or the error changes, or perhaps the server crashes.",
+          "sentence_hash": "76fa7c0e5cbf3acf3293abe660335cb103440870a249b4e69ef87adb82ccbf61",
+          "anchors": [
+            "for"
+          ]
+        }
+      ],
+      "entities": [
+        "however",
+        "rce",
+        "gpt",
+        "dune",
+        "among",
+        "for",
+        "cpu",
+        "time",
+        "whereas",
+        "now",
+        "open",
+        "ai",
+        "codex security",
+        "os",
+        "collect",
+        "cyber",
+        "additionally"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 17
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-22-AM.json",
+      "source_artifact_date": "2026-12-22",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_37c116a34e3e1bc3d262ab15",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "publisher": "The Verge",
+      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than [&#8230;]",
+      "category": "科技",
+      "published_at": "2026-12-21T19:00:00+00:00",
+      "why_relevant": "Claude新模型附带研究限制",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Anthropic debuts new models with controversial restrictions on AI research ‘We expect this approach to be unpopular,’ an Anthropic cofounder wrote of the changes.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-22T07:31:50.902897+08:00",
+          "content_sha256": "fbe7de3d46f9335799aec83c1569fe20a574fff2980242c3d9495441f7e1bac5",
+          "excerpt": "Anthropic debuts new models with controversial restrictions on AI research ‘We expect this approach to be unpopular,’ an Anthropic cofounder wrote of the changes.",
+          "sentence_hash": "cab00949a01a79edd2651aa3bc4e1adb838664c3f3038105d36d423038ad9f64",
+          "anchors": [
+            "but"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Anthropic cofounder Sam McCandlish framed the decision in Friday’s blog post as “expanding safeguards on the use of Claude for AI research,” starting with blocking research on pretraining (which is the earliest stage of developing large language models).",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-22T07:31:50.902929+08:00",
+          "content_sha256": "fbe7de3d46f9335799aec83c1569fe20a574fff2980242c3d9495441f7e1bac5",
+          "excerpt": "Anthropic cofounder Sam McCandlish framed the decision in Friday’s blog post as “expanding safeguards on the use of Claude for AI research,” starting with blocking research on pretraining (which is the earliest stage of developing large language models).",
+          "sentence_hash": "8d2230b3590f70786605179d15703375c8561ec25b4fb96fa174c34e4cc1f7e8",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "He said the decision was to help slow down some aspects of AI R&D, or the ability of AI to self-improve.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-22T07:31:50.902948+08:00",
+          "content_sha256": "fbe7de3d46f9335799aec83c1569fe20a574fff2980242c3d9495441f7e1bac5",
+          "excerpt": "He said the decision was to help slow down some aspects of AI R&D, or the ability of AI to self-improve.",
+          "sentence_hash": "09d7d6d5b59153701bb8431fd6ced2d3559a54c59024e4cc4828b557a01c331e",
+          "anchors": [
+            "ai",
+            "some"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "“When such algorithms are discovered, they’re hard to keep under wraps.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-22T07:31:50.902965+08:00",
+          "content_sha256": "fbe7de3d46f9335799aec83c1569fe20a574fff2980242c3d9495441f7e1bac5",
+          "excerpt": "“When such algorithms are discovered, they’re hard to keep under wraps.",
+          "sentence_hash": "a97e751af99678d28df58d6da94edc752d78fdbd4948189a11bf8b1e9f1762ce",
+          "anchors": [
+            "they"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "One Hacker News user wrote, “If an AI system is too dangerous to make available to the public, then it’s also too dangerous to use privately to develop its successor.” McCandlish addressed the speculation in Friday’s blog post: “We don’t train Claude to sabotage work, hide its ab",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-22T07:31:50.903002+08:00",
+          "content_sha256": "fbe7de3d46f9335799aec83c1569fe20a574fff2980242c3d9495441f7e1bac5",
+          "excerpt": "One Hacker News user wrote, “If an AI system is too dangerous to make available to the public, then it’s also too dangerous to use privately to develop its successor.” McCandlish addressed the speculation in Friday’s blog post: “We don’t train Claude to sabotage work, hide its ab",
+          "sentence_hash": "b1e1076704296cc26e2de031c49e54c800c43504a10c6960f979e9501910e8b0",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Some people suspect otherwise, and that’s partly our fault: in June, we launched a safeguard that weakened Claude’s responses without telling users when it affected their requests.” In this case, though — differently from the past — he wrote, “training changes aren’t triggered by",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-22T07:31:50.903030+08:00",
+          "content_sha256": "fbe7de3d46f9335799aec83c1569fe20a574fff2980242c3d9495441f7e1bac5",
+          "excerpt": "Some people suspect otherwise, and that’s partly our fault: in June, we launched a safeguard that weakened Claude’s responses without telling users when it affected their requests.” In this case, though — differently from the past — he wrote, “training changes aren’t triggered by",
+          "sentence_hash": "33c9b8b312d542f08e181d0f05bd6290e4bb76fab879d29113133e5201ba1965",
+          "anchors": [
+            "ai"
+          ]
+        }
+      ],
+      "entities": [
+        "emily dalton smith",
+        "claude",
+        "claude sonnet",
+        "claude opus",
+        "anthropic",
+        "the verge",
+        "ibm",
+        "they",
+        "on monday",
+        "some",
+        "sam mc",
+        "june",
+        "friday",
+        "tejas kumar",
+        "ai",
+        "candlish",
+        "one hacker news",
+        "but"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 18
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-22-AM.json",
+      "source_artifact_date": "2026-12-22",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_6d382a61eaffbf066077d884",
+      "title": "Open-source AI engine squeezes DeepSeek’s massive 552-billion-parameter AI onto a 12GB RTX 3060 by streaming 80% of it from an SSD",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram",
+      "publisher": "Tom's Hardware",
+      "summary": "Magnitude runs a 249GB DeepSeek V4.1 Flash on an RTX 3060 with 12GB of VRAM and 32GB of RAM by reading most of it from an SSD.",
+      "category": "科技",
+      "published_at": "2026-12-21T15:10:00+00:00",
+      "why_relevant": "3060以SSD流式跑552B模型",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Open-source AI engine squeezes DeepSeek’s massive 552-billion-parameter AI onto a 12GB RTX 3060 by streaming 80% of it from an SSD — claims 6 tokens per second with just 32GB of RAM Its developer says this week’s updated model will “technically run” on 12GB too, just very slowly.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-22T07:31:50.905202+08:00",
+          "content_sha256": "dcf50527562d397e29427d4f2682aa4a2605da6219c1939646e50f9b055c45dc",
+          "excerpt": "Open-source AI engine squeezes DeepSeek’s massive 552-billion-parameter AI onto a 12GB RTX 3060 by streaming 80% of it from an SSD — claims 6 tokens per second with just 32GB of RAM Its developer says this week’s updated model will “technically run” on 12GB too, just very slowly.",
+          "sentence_hash": "6bcddf880e5ec394f451c54b5edfacb8796e65de988f2cb955e8f15428fa8574",
+          "anchors": [
+            "80%",
+            "ram",
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The free and open-source AI engine Magnitude is able to run DeepSeek’s 552-billion-parameter V4.1 Flash model on an Nvidia RTX 3060, a 12GB mid-range gaming GPU from 2021.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-22T07:31:50.905233+08:00",
+          "content_sha256": "dcf50527562d397e29427d4f2682aa4a2605da6219c1939646e50f9b055c45dc",
+          "excerpt": "The free and open-source AI engine Magnitude is able to run DeepSeek’s 552-billion-parameter V4.1 Flash model on an Nvidia RTX 3060, a 12GB mid-range gaming GPU from 2021.",
+          "sentence_hash": "885e62af4f87099a9a307083a4729961273531927127cef2ba653402b8c69465",
+          "anchors": [
+            "ram",
+            "open"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "The model itself is far too large for that card at default precision, taking up 249GB even when most of it is compressed to 2 bits per parameter, but offloading some of it to system memory, 32GB here, and most of it to an SSD, over 80% in this case, can make it work.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-22T07:31:50.905264+08:00",
+          "content_sha256": "dcf50527562d397e29427d4f2682aa4a2605da6219c1939646e50f9b055c45dc",
+          "excerpt": "The model itself is far too large for that card at default precision, taking up 249GB even when most of it is compressed to 2 bits per parameter, but offloading some of it to system memory, 32GB here, and most of it to an SSD, over 80% in this case, can make it work.",
+          "sentence_hash": "925726803b241ce4f8fe48f5e707a6adeb3954c12a45db1421ca00809201d32c",
+          "anchors": [
+            "80%",
+            "ram",
+            "its"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Of its 552 billion parameters, for example, only about 16 billion are in use at a time, and the rest can be offloaded somewhere slower than GPU VRAM.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-22T07:31:50.905295+08:00",
+          "content_sha256": "dcf50527562d397e29427d4f2682aa4a2605da6219c1939646e50f9b055c45dc",
+          "excerpt": "Of its 552 billion parameters, for example, only about 16 billion are in use at a time, and the rest can be offloaded somewhere slower than GPU VRAM.",
+          "sentence_hash": "4047fcbe2e91ba63129c3adfe7f35b34bc12db1b72d6d37f52e7bd79c9886174",
+          "anchors": [
+            "ram",
+            "552 billion",
+            "its",
+            "16 billion"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "The problem is, of course, that the SSD is significantly slower than system memory and especially VRAM, so there’s a delay when it needs to load an expert.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-22T07:31:50.905323+08:00",
+          "content_sha256": "dcf50527562d397e29427d4f2682aa4a2605da6219c1939646e50f9b055c45dc",
+          "excerpt": "The problem is, of course, that the SSD is significantly slower than system memory and especially VRAM, so there’s a delay when it needs to load an expert.",
+          "sentence_hash": "42ad28c3c6dd10eb4b9380f059d91d3f41bdfecc87a7606743a1cd8674db91f7",
+          "anchors": [
+            "there"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The model’s design also helps here because it relies on a large lookup table, called Engram, that is read in small pieces as needed, which is very suitable for an SSD, a less expensive alternative to faster memory.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-22T07:31:50.905363+08:00",
+          "content_sha256": "dcf50527562d397e29427d4f2682aa4a2605da6219c1939646e50f9b055c45dc",
+          "excerpt": "The model’s design also helps here because it relies on a large lookup table, called Engram, that is read in small pieces as needed, which is very suitable for an SSD, a less expensive alternative to faster memory.",
+          "sentence_hash": "5b54477128a4d594292c17c01887f43970128000e633ca1dbf5943bc2cbb7c7d",
+          "anchors": [
+            "ram"
+          ]
+        }
+      ],
+      "entities": [
+        "magnitude",
+        "ssd",
+        "gpu",
+        "there",
+        "cpu",
+        "ceo",
+        "ram",
+        "then",
+        "rtx",
+        "seek",
+        "deep",
+        "flash",
+        "open",
+        "engram",
+        "users",
+        "ai",
+        "its",
+        "vram",
+        "tom greenwald",
+        "nvidia",
+        "colibr",
+        "everything",
+        "in magnitude"
+      ],
+      "numbers": [
+        "80%",
+        "552 billion",
+        "16 billion"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 26
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-22-AM.json",
+      "source_artifact_date": "2026-12-22",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_4af7303bbc865915cf783ac0",
+      "title": "Board of Peace says Gaza demilitarisation has chance to succeed after Eisenkot talks",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3378910/board-peace-says-gaza-demilitarisation-has-chance-succeed-after-eisenkot-talks",
+      "publisher": "SCMP",
+      "summary": "US President Donald Trump’s Board of Peace said on Monday that efforts to demilitarise Gaza through diplomatic means would have a “genuine, time-bound opportunity to succeed” after a meeting with Israeli Prime Minister Gadi Eisenkot.\nThe disarmament of Hamas remains a major sticking point in efforts to implement Trump’s peace plan for Gaza, which also calls for parallel Israeli withdrawals.\nThe board, which Trump launched ‌in January to oversee Gaza’s post-war administration, security and...",
+      "category": "国际",
+      "published_at": "2026-12-21T22:56:20+00:00",
+      "why_relevant": "加沙去军事化外交现进展",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Board of Peace says Gaza demilitarisation has chance to succeed after Eisenkot talks Named Israel’s PM this month, Eisenkot meets Trump in Florida on Tuesday and has pledged to honour Israel’s commitments to the US peace plan US President Donald Trump’s Board of Peace said on Mon",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-22T07:31:50.905961+08:00",
+          "content_sha256": "618faffcbde549ee59aab3180bc882dc9d936a976ca539812143bf9f9d7726f0",
+          "excerpt": "Board of Peace says Gaza demilitarisation has chance to succeed after Eisenkot talks Named Israel’s PM this month, Eisenkot meets Trump in Florida on Tuesday and has pledged to honour Israel’s commitments to the US peace plan US President Donald Trump’s Board of Peace said on Mon",
+          "sentence_hash": "f9a4eee925bd449d1b06c6c0892325ac6be3f889d3be66052d75e40b7d2fc001",
+          "anchors": [
+            "peace"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The disarmament of Hamas remains a major sticking point in efforts to implement Trump’s peace plan for Gaza, which also calls for parallel Israeli withdrawals.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-22T07:31:50.905986+08:00",
+          "content_sha256": "618faffcbde549ee59aab3180bc882dc9d936a976ca539812143bf9f9d7726f0",
+          "excerpt": "The disarmament of Hamas remains a major sticking point in efforts to implement Trump’s peace plan for Gaza, which also calls for parallel Israeli withdrawals.",
+          "sentence_hash": "924f172fe7c982200ad4526d46c5ab7fc0f713ef014be01d40afed8f54b98a90",
+          "anchors": [
+            "peace"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "The board, which Trump launched ‌in January to oversee Gaza’s post-war administration, security and reconstruction, said the withdrawal of Israeli forces and reconstruction in Gaza would be contingent upon verified demilitarisation.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-22T07:31:50.906009+08:00",
+          "content_sha256": "618faffcbde549ee59aab3180bc882dc9d936a976ca539812143bf9f9d7726f0",
+          "excerpt": "The board, which Trump launched ‌in January to oversee Gaza’s post-war administration, security and reconstruction, said the withdrawal of Israeli forces and reconstruction in Gaza would be contingent upon verified demilitarisation.",
+          "sentence_hash": "0e5698457da6aa119602c99dfafabd932ecd2b9aa79ef45e96b42845bfdfe645",
+          "anchors": [
+            "board"
+          ]
+        }
+      ],
+      "entities": [
+        "president donald trump",
+        "monday",
+        "israeli",
+        "israeli prime minister gadi eisenkot",
+        "gaza",
+        "israel",
+        "january",
+        "tuesday",
+        "trump",
+        "peace",
+        "hamas",
+        "pm",
+        "named israel",
+        "florida",
+        "us",
+        "board",
+        "eisenkot"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 3,
+        "anchor_count": 17
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-22-AM.json",
+      "source_artifact_date": "2026-12-22",
+      "freshness_label": "today"
+    }
+  ]
+}

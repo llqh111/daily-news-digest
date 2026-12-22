@@ -1,0 +1,232 @@
+{
+  "schema_version": 2,
+  "total_items": 13,
+  "items_without_fulltext": 0,
+  "limited_evidence_ratio": 0.0,
+  "items_with_headline_only_numbers": 0,
+  "number_check_counts": {
+    "extraction_miss": 2
+  },
+  "items_with_unsupported_numbers": 0,
+  "items_with_missing_evidence": 0,
+  "unmatched_evidence_ids": [],
+  "validation_complete": true,
+  "unsupported_ratio": 0.0,
+  "items": [
+    {
+      "article_id": "a1_1e5eac8c0f7a17943502b2d8",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_3b8b07496880d0abc3925cb2",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_588a8db4952ada5cfae294ad",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_3c01b2cd3ee9934744450b33",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_80b6138d38bce74cdaf0ef1c",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_35e034c2b52a5979c67c6783",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_8b7ccb17ec7259c764f39340",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_8d7f5e1e3882f3294922871a",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_46b29959e1493ea7431fdee7",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_d14e14eb79f67ed9e196ed1f",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_7b3e0ab523afc60195d1bb8a",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_cac882fd5d7569b243c77c2e",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_aac59734ea45b27947b965f1",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [
+        {
+          "text": "5%",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "extraction_miss",
+          "evidence": [
+            {
+              "text": "5%",
+              "source_id": "source:primary",
+              "content_level": "summary"
+            },
+            {
+              "text": "5%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            },
+            {
+              "text": "5%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "5%",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "extraction_miss",
+          "evidence": [
+            {
+              "text": "5%",
+              "source_id": "source:primary",
+              "content_level": "summary"
+            },
+            {
+              "text": "5%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            },
+            {
+              "text": "5%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        }
+      ],
+      "has_fulltext": true
+    }
+  ],
+  "rewrite": {
+    "triggered": true,
+    "status": "complete",
+    "mode": "evidence_items",
+    "judge_status": "complete",
+    "judge_score": 6.0,
+    "judge_model": "deepseek-flash",
+    "items": [
+      {
+        "article_id": "a1_1e5eac8c0f7a17943502b2d8",
+        "status": "accepted"
+      },
+      {
+        "article_id": "a1_3b8b07496880d0abc3925cb2",
+        "status": "accepted"
+      },
+      {
+        "article_id": "a1_588a8db4952ada5cfae294ad",
+        "status": "accepted"
+      },
+      {
+        "article_id": "a1_3c01b2cd3ee9934744450b33",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_80b6138d38bce74cdaf0ef1c",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_35e034c2b52a5979c67c6783",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_8b7ccb17ec7259c764f39340",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_8d7f5e1e3882f3294922871a",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_46b29959e1493ea7431fdee7",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_d14e14eb79f67ed9e196ed1f",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_7b3e0ab523afc60195d1bb8a",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_cac882fd5d7569b243c77c2e",
+        "status": "source_fallback"
+      },
+      {
+        "article_id": "a1_aac59734ea45b27947b965f1",
+        "status": "source_fallback"
+      }
+    ],
+    "unmapped_judge_issues": []
+  },
+  "layout_contract": {
+    "no_placeholder_url": true,
+    "all_sources_have_http_url": true,
+    "invalid_source_article_ids": [],
+    "no_empty_section_filler": true,
+    "no_duplicate_section_headers": true,
+    "chars": 7598,
+    "chinese_chars": 2229,
+    "utf8_bytes": 13055,
+    "within_chinese_char_goal": false,
+    "within_serverchan_single_chunk": true,
+    "within_target_budget": true,
+    "within_mobile_goal": true
+  }
+}

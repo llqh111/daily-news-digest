@@ -1,6 +1,79 @@
 # 活跃事件总览
 
-> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-22 07:33。
+> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-23 07:34。
+
+## Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you
+- 状态：更新中；首见 2026-12-23；最近更新 2026-12-23
+- 最新事实：Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you 21st December 2026 Anthropic released two new models today, presumably their last releases before Christmas.
+- 事件 ID：`evt_20261223_55c9ff6a0e3e`
+
+## SpaceX makes historic double catch of Starship rocket
+- 状态：更新中；首见 2026-12-23；最近更新 2026-12-23
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261223_d6210fff05b4`
+
+## S&P downgrades Nvidia credit rating over Jensen Huang scandal
+- 状态：更新中；首见 2026-12-23；最近更新 2026-12-23
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261223_b11a9999bbba`
+
+## Bringing real-time security oversight to AI agents
+- 状态：更新中；首见 2026-12-23；最近更新 2026-12-23
+- 最新事实：Bringing real-time security oversight to AI agents Securing agent actions by combining AI reasoning, classic security rules, and Google security ecosystem tools Unlike traditional chatbots, autonomous AI agents take real actionsârunning commands, reading external content, and acc
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261223_183d9b479383`
+
+## Stock Market Today, Dec. 22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions
+- 状态：更新中；首见 2026-12-23；最近更新 2026-12-23
+- 最新事实：22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions A sweeping crackdown on semiconductor exports to China is rattling Wall Street, raising fresh concerns about the growth outlook for some of the market's biggest technology companies.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261223_d800dcfccc75`
+
+## Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire
+- 状态：更新中；首见 2026-12-23；最近更新 2026-12-23
+- 最新事实：Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire - Published Russia and Ukraine have stepped up attacks on bridges ahead of the first of three 48-hour ceasefires that starts on Wednesday night.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261223_a6d994deebb4`
+
+## New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda
+- 状态：更新中；首见 2026-12-23；最近更新 2026-12-23
+- 最新事实：New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda - Published Israel's new Prime Minister Gadi Eisenkot is in Florida meeting US President Donald Trump for the first time since taking power 12 days ago.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261223_1ec8292f6a29`
+
+## Epic’s Daniel Vogel Used AI GPT-Ada to Build an Impressive Unreal Engine 5.9 Recreation of Malé in Four Days After His GTA VI Claim Drew Flak
+- 状态：更新中；首见 2026-12-23；最近更新 2026-12-23
+- 最新事实：Daniel Vogel, Chief Operating Officer at Epic Games, has shown exactly what he meant when he waxed praise on GPT-Ada as OpenAI announced the new frontier model's capabilities for gaming.
+- 事件 ID：`evt_20261223_fefbb219ff04`
+
+## Mathematicians challenge OpenAI to show its receipts
+- 状态：更新中；首见 2026-12-23；最近更新 2026-12-23
+- 最新事实：OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261223_202e4623300f`
+
+## Stock futures tick higher as release of Fed’s preferred inflation gauge looms: Live updates
+- 状态：更新中；首见 2026-12-23；最近更新 2026-12-23
+- 最新事实：Stock futures inched higher Tuesday evening as investors await the release of the personal consumption expenditures price index.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261223_1011f23af0e3`
+
+## Gaza's Board of Peace ceasefire process stalls amid political deadlock
+- 状态：更新中；首见 2026-12-23；最近更新 2026-12-23
+- 最新事实：Gaza's Board of Peace ceasefire process stalls amid political deadlock December 22, 2026 As US President Donald Trump prepares to host Israel's new prime minister, Gadi Eisenkot thousands of miles away in Florida, Palestinians in Gaza remain in limbo as the ceasefire process stal
+- 事件 ID：`evt_20261223_6c776332a197`
+
+## US Congress passes bill to ban prediction market bets on war and death
+- 状态：更新中；首见 2026-12-23；最近更新 2026-12-23
+- 最新事实：Advertisement US Congress passes bill to ban prediction market bets on war and death Bets tied to war and death described as immoral, as they open the door to insider trading and put US national security at risk 3-MIN READ3-MIN Listen Han Liin Washington US lawmakers drew an expl
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261223_f20e32a46cc6`
+
+## Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?
+- 状态：更新中；首见 2026-12-23；最近更新 2026-12-23
+- 最新事实：Morning Minute is a daily newsletter written by Tyler Warner.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261223_983a19ecb5ac`
 
 ## US Congress passes AI chip export restrictions in wake of Nvidia scandal
 - 状态：更新中；首见 2026-12-22；最近更新 2026-12-22
