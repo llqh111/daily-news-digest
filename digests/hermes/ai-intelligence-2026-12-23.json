@@ -1,0 +1,754 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T23:33:30.733426+00:00",
+  "sources": {
+    "daily_news_digest": {
+      "status": "present",
+      "path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-23-AM.json",
+      "count": "13"
+    },
+    "youtube_digest": {
+      "status": "missing",
+      "path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-23.json",
+      "previous_night_status": "missing",
+      "previous_night_path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-22.json"
+    },
+    "llm_wiki": {
+      "status": "missing",
+      "path": "D:\\Documents\\llm-wiki/03_review/candidates",
+      "candidate_count": "0",
+      "raw_context_count": "0"
+    }
+  },
+  "items": [
+    {
+      "article_id": "a1_1e5eac8c0f7a17943502b2d8",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "publisher": "Simon Willison",
+      "summary": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period.\nThe release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthrop",
+      "category": "科技",
+      "published_at": "2026-12-21T23:47:39+00:00",
+      "why_relevant": "Claude 5.6双模型发布，编程党必看",
+      "relevance_score": 9.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you 21st December 2026 Anthropic released two new models today, presumably their last releases before Christmas.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-23T07:32:35.470348+08:00",
+          "content_sha256": "c75d8bb8d49e57022f1a8ab3d727e81646672a82875b26efa79326694925eda7",
+          "excerpt": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you 21st December 2026 Anthropic released two new models today, presumably their last releases before Christmas.",
+          "sentence_hash": "9296c911af6285bca747fa943f24d0c0761b94e787717a18c1b74fa21421f5ad",
+          "anchors": [
+            "December 20"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "They’re accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-23T07:32:35.470389+08:00",
+          "content_sha256": "c75d8bb8d49e57022f1a8ab3d727e81646672a82875b26efa79326694925eda7",
+          "excerpt": "They’re accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period.",
+          "sentence_hash": "f0e6a6d72f2f3953d18e439091596612d4d89fa4f045bc027b009427fbc8e363",
+          "anchors": [
+            "mit"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "The release is overshadowed by Anthropic’s recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish: Starting with our next Opus model, we’ll block research on LLM pretraining.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-23T07:32:35.470424+08:00",
+          "content_sha256": "c75d8bb8d49e57022f1a8ab3d727e81646672a82875b26efa79326694925eda7",
+          "excerpt": "The release is overshadowed by Anthropic’s recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish: Starting with our next Opus model, we’ll block research on LLM pretraining.",
+          "sentence_hash": "321416e0d17ba41fb3baa86469ee82b72bb885c9b3d0b0502ff32cba463aaab2",
+          "anchors": [
+            "no",
+            "our",
+            "research",
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "[...] Our own research models don’t have these limits.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-23T07:32:35.470470+08:00",
+          "content_sha256": "c75d8bb8d49e57022f1a8ab3d727e81646672a82875b26efa79326694925eda7",
+          "excerpt": "[...] Our own research models don’t have these limits.",
+          "sentence_hash": "6ca11b7b6b0e714fca09c974fd2038181a66bf1fb01e614b2e24a3ce46ff1106",
+          "anchors": [
+            "mit",
+            "research"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-23T07:32:35.470505+08:00",
+          "content_sha256": "c75d8bb8d49e57022f1a8ab3d727e81646672a82875b26efa79326694925eda7",
+          "excerpt": "The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to.",
+          "sentence_hash": "acd1b72e7b278fa7391d29a7043b8e09e0787416ae7eda49aa929daa7335a8da",
+          "anchors": [
+            "our"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "This appears to be all about RSI—Recursive Self-Improvement.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-23T07:32:35.470521+08:00",
+          "content_sha256": "c75d8bb8d49e57022f1a8ab3d727e81646672a82875b26efa79326694925eda7",
+          "excerpt": "This appears to be all about RSI—Recursive Self-Improvement.",
+          "sentence_hash": "fa95317aa3912893a5482b2f4ae450d8eb53f547fcd677135064ce7fc6f0f483",
+          "anchors": [
+            "rsi"
+          ]
+        }
+      ],
+      "entities": [
+        "recursive self",
+        "ai",
+        "anthropic",
+        "san francisco",
+        "gpt",
+        "candlish",
+        "starting",
+        "given",
+        "no",
+        "gemini",
+        "carbon",
+        "medium",
+        "llm",
+        "claude sonnet",
+        "december",
+        "they",
+        "turning",
+        "astra",
+        "our",
+        "claude fable",
+        "improvement",
+        "open source",
+        "research",
+        "sam mc",
+        "claude",
+        "rsi",
+        "phone",
+        "mitnc",
+        "claude opus",
+        "mit",
+        "opus",
+        "sonnet",
+        "christmas",
+        "neon",
+        "sfo"
+      ],
+      "numbers": [],
+      "dates": [
+        "December 20"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 36
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-23-AM.json",
+      "source_artifact_date": "2026-12-23",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_3c01b2cd3ee9934744450b33",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "publisher": "DeepMind 博客",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "category": "科技",
+      "published_at": "2026-12-22T14:02:46+00:00",
+      "why_relevant": "DeepMind给AI智能体加实时安全监管",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Bringing real-time security oversight to AI agents Securing agent actions by combining AI reasoning, classic security rules, and Google security ecosystem tools Unlike traditional chatbots, autonomous AI agents take real actionsârunning commands, reading external content, and acc",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-23T07:32:35.472507+08:00",
+          "content_sha256": "1b97dcc2ca372065eb8ce6057b51de9d6a78eb229450f2716c8ce2a8cbd60c8f",
+          "excerpt": "Bringing real-time security oversight to AI agents Securing agent actions by combining AI reasoning, classic security rules, and Google security ecosystem tools Unlike traditional chatbots, autonomous AI agents take real actionsârunning commands, reading external content, and acc",
+          "sentence_hash": "21045a228178a9086dd28e87517824cd1f6d1e5ef75e4197616d135aba474743",
+          "anchors": [
+            "across",
+            "auto",
+            "low"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Because static security rules struggle with open-ended tasks and standalone AI monitors can themselves be fooled, defending agents calls for a hybrid approachâpairing rule-based code and security tools with selective AI reasoning.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-23T07:32:35.472539+08:00",
+          "content_sha256": "1b97dcc2ca372065eb8ce6057b51de9d6a78eb229450f2716c8ce2a8cbd60c8f",
+          "excerpt": "Because static security rules struggle with open-ended tasks and standalone AI monitors can themselves be fooled, defending agents calls for a hybrid approachâpairing rule-based code and security tools with selective AI reasoning.",
+          "sentence_hash": "5cb91560dad72b55af67da51dfaa7ebb77ea251a52fce7df07df04d266d98761",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Thatâs why today weâre sharing an early assessment of Google DeepMindâs built-in security oversight agent, along with a technical white paper that describes how it defends against prompt injection attacks.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-23T07:32:35.472560+08:00",
+          "content_sha256": "1b97dcc2ca372065eb8ce6057b51de9d6a78eb229450f2716c8ce2a8cbd60c8f",
+          "excerpt": "Thatâs why today weâre sharing an early assessment of Google DeepMindâs built-in security oversight agent, along with a technical white paper that describes how it defends against prompt injection attacks.",
+          "sentence_hash": "13251c856d1314f952002e46716e8ed944a601a4fd822e88c7c7cf8c7b0b00df",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Working alongside Google DeepMindâs existing model-level and system-level safeguards, our security oversight agent is an active defense that governs what an autonomous agent does before it actsâinspecting real actions across multi-step workflows rather than just checking prompts ",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-23T07:32:35.472583+08:00",
+          "content_sha256": "1b97dcc2ca372065eb8ce6057b51de9d6a78eb229450f2716c8ce2a8cbd60c8f",
+          "excerpt": "Working alongside Google DeepMindâs existing model-level and system-level safeguards, our security oversight agent is an active defense that governs what an autonomous agent does before it actsâinspecting real actions across multi-step workflows rather than just checking prompts ",
+          "sentence_hash": "e197f50b914a2f0db1b50ceeb6b0383c71232f3f798def78ddc2276c8097e5a5",
+          "anchors": [
+            "across",
+            "auto",
+            "low"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Routine work passes silently, detected threats are designed to be blocked automatically, and high-stakes movesâlike sending data to an unfamiliar site or deleting unsaved workâare designed to pause for approval or stop outright.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-23T07:32:35.472604+08:00",
+          "content_sha256": "1b97dcc2ca372065eb8ce6057b51de9d6a78eb229450f2716c8ce2a8cbd60c8f",
+          "excerpt": "Routine work passes silently, detected threats are designed to be blocked automatically, and high-stakes movesâlike sending data to an unfamiliar site or deleting unsaved workâare designed to pause for approval or stop outright.",
+          "sentence_hash": "bc93e7b67d05f0aa54bd0e915d78439c88205f33a3fb98c2a51edb42bc2ca239",
+          "anchors": [
+            "auto"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "It already protects tens of millions of live internal developer actions at Google, and weâve begun an initial rollout for individuals in Google Antigravityâs Auto modeâstarting with key actions like running commands and accessing web linksâas well as for code execution in the Gem",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-23T07:32:35.472628+08:00",
+          "content_sha256": "1b97dcc2ca372065eb8ce6057b51de9d6a78eb229450f2716c8ce2a8cbd60c8f",
+          "excerpt": "It already protects tens of millions of live internal developer actions at Google, and weâve begun an initial rollout for individuals in Google Antigravityâs Auto modeâstarting with key actions like running commands and accessing web linksâas well as for code execution in the Gem",
+          "sentence_hash": "f79b2117e9c7ac1c2ab8cadc200f5e49875bf5d1ed0a76ed96ca6fa85ac38a5b",
+          "anchors": [
+            "key"
+          ]
+        }
+      ],
+      "entities": [
+        "across",
+        "auto",
+        "in gray swan",
+        "ai",
+        "nearly",
+        "while",
+        "low",
+        "bringing",
+        "flash",
+        "securing",
+        "unlike",
+        "because",
+        "gemini",
+        "increased",
+        "working",
+        "key",
+        "google",
+        "mind",
+        "routine",
+        "google antigravity",
+        "google deep"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 21
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-23-AM.json",
+      "source_artifact_date": "2026-12-23",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_7b3e0ab523afc60195d1bb8a",
+      "title": "Stock Market Today, Dec. 22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions/?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "summary": "A sweeping crackdown on semiconductor exports to China is rattling Wall Street, raising fresh concerns about the growth outlook for some of the market's biggest technology companies.",
+      "category": "财经",
+      "published_at": "2026-12-22T23:14:02+00:00",
+      "why_relevant": "芯片出口禁令重挫AI股，市场主线",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions A sweeping crackdown on semiconductor exports to China is rattling Wall Street, raising fresh concerns about the growth outlook for some of the market's biggest technology companies.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-23T07:32:35.473971+08:00",
+          "content_sha256": "bcfaee99f451c5e3fae67b0275a034cea16d3f5da56c26c9d578179cc0c4515a",
+          "excerpt": "22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions A sweeping crackdown on semiconductor exports to China is rattling Wall Street, raising fresh concerns about the growth outlook for some of the market's biggest technology companies.",
+          "sentence_hash": "01ab13e37d61d7d02945cb5da70ee950f86dff4ced02aab111a6d6f90f56feb7",
+          "anchors": [
+            "companies",
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "By RJ Fulton – Wall Street finished lower Tuesday as tighter U.S.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-23T07:32:35.473994+08:00",
+          "content_sha256": "bcfaee99f451c5e3fae67b0275a034cea16d3f5da56c26c9d578179cc0c4515a",
+          "excerpt": "By RJ Fulton – Wall Street finished lower Tuesday as tighter U.S.",
+          "sentence_hash": "81de378c695a1bcc84155e127f3bf87bdea8eb470f96d4aa31332d3fd543f267",
+          "anchors": [
+            "tighter"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "The Nasdaq Composite (^IXIC -1.08%) led the decline, falling 1.08% to 24,746, while the S&P 500 (^GSPC -0.42%) slipped 0.44% to 7,317.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-23T07:32:35.474022+08:00",
+          "content_sha256": "bcfaee99f451c5e3fae67b0275a034cea16d3f5da56c26c9d578179cc0c4515a",
+          "excerpt": "The Nasdaq Composite (^IXIC -1.08%) led the decline, falling 1.08% to 24,746, while the S&P 500 (^GSPC -0.42%) slipped 0.44% to 7,317.",
+          "sentence_hash": "e3559ef745bd6c2657b075da98ce5bcbc79a74ba0a7df2dededd6072833c0467",
+          "anchors": [
+            "0.42%",
+            "dec",
+            "0.44%",
+            "1.08%"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "The Dow Jones Industrial Average (^DJI -0.04%) fared comparatively better, edging down 0.04% to 49,781.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-23T07:32:35.474039+08:00",
+          "content_sha256": "bcfaee99f451c5e3fae67b0275a034cea16d3f5da56c26c9d578179cc0c4515a",
+          "excerpt": "The Dow Jones Industrial Average (^DJI -0.04%) fared comparatively better, edging down 0.04% to 49,781.",
+          "sentence_hash": "50a7460cac93d9adbb63a6de34f525f7ef7801397d9cb4cc33e9cf21a7f0fd50",
+          "anchors": [
+            "0.04%"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Elsewhere, gold declined 0.56% to $3,615.70, while the 10-year Treasury yield climbed to 5.02%, adding pressure to interest rate-sensitive sectors.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-23T07:32:35.474058+08:00",
+          "content_sha256": "bcfaee99f451c5e3fae67b0275a034cea16d3f5da56c26c9d578179cc0c4515a",
+          "excerpt": "Elsewhere, gold declined 0.56% to $3,615.70, while the 10-year Treasury yield climbed to 5.02%, adding pressure to interest rate-sensitive sectors.",
+          "sentence_hash": "1007fc482892d03152875fceac14cc8f766884bc7db2c9be7fa3bf8e4732e10a",
+          "anchors": [
+            "dec",
+            "5.02%",
+            "0.56%",
+            "$3,615.70"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Energy stocks outperformed amid rising oil prices and geopolitical tensions, while utilities gained 0.55% and industrials fell 1.31%.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-23T07:32:35.474078+08:00",
+          "content_sha256": "bcfaee99f451c5e3fae67b0275a034cea16d3f5da56c26c9d578179cc0c4515a",
+          "excerpt": "Energy stocks outperformed amid rising oil prices and geopolitical tensions, while utilities gained 0.55% and industrials fell 1.31%.",
+          "sentence_hash": "494b29962ed825ebc55b3f6a80c4b72742cab73ccfb322381e05db75939fa2d8",
+          "anchors": [
+            "1.31%",
+            "0.55%",
+            "ai"
+          ]
+        }
+      ],
+      "entities": [
+        "fulton",
+        "companies",
+        "flowers foods",
+        "nvda",
+        "ai",
+        "global ratings",
+        "the dow jones industrial average",
+        "meanwhile",
+        "china",
+        "gild",
+        "tuesday",
+        "the nasdaq composite",
+        "american",
+        "gilead sciences",
+        "flo",
+        "zenddmya",
+        "export controls modernization act",
+        "stock market today",
+        "wall street",
+        "elsewhere",
+        "congress passes sweeping china chip restrictions",
+        "dji",
+        "investors",
+        "cadence design systems",
+        "congress",
+        "cdns",
+        "stocks tumble",
+        "dec",
+        "ixic",
+        "rj",
+        "hestia capital management",
+        "nvidia",
+        "chinese",
+        "tighter",
+        "energy",
+        "treasury",
+        "today",
+        "house",
+        "fda",
+        "gspc",
+        "monday",
+        "more"
+      ],
+      "numbers": [
+        "16.89%",
+        "0.04%",
+        "1.08%",
+        "0.44%",
+        "0.56%",
+        "5.02%",
+        "0.55%",
+        "4.62%",
+        "13.86%",
+        "$3,615.70",
+        "3.76%",
+        "1.31%",
+        "4.60%",
+        "0.42%"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 56
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-23-AM.json",
+      "source_artifact_date": "2026-12-23",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_80b6138d38bce74cdaf0ef1c",
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC World",
+      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+      "category": "国际",
+      "published_at": "2026-12-22T21:32:03+00:00",
+      "why_relevant": "俄乌互袭桥梁，圣诞停火前博弈",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire - Published Russia and Ukraine have stepped up attacks on bridges ahead of the first of three 48-hour ceasefires that starts on Wednesday night.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-23T07:32:35.475754+08:00",
+          "content_sha256": "c7a2dc8084717327f4d5fab257928862f2f5688cebb3a8a3f499a7c2fea69ffa",
+          "excerpt": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire - Published Russia and Ukraine have stepped up attacks on bridges ahead of the first of three 48-hour ceasefires that starts on Wednesday night.",
+          "sentence_hash": "a3a69aaf8ca0923d1ead20890ac5e89374893937685fab00fbb2c3dd78ee0ec4",
+          "anchors": [
+            "fire"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "It comes as six people have been killed in a Russian air attack on Tuesday in the southern city of Zaporizhzhia, according to Ukrainian authorities.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-23T07:32:35.475791+08:00",
+          "content_sha256": "c7a2dc8084717327f4d5fab257928862f2f5688cebb3a8a3f499a7c2fea69ffa",
+          "excerpt": "It comes as six people have been killed in a Russian air attack on Tuesday in the southern city of Zaporizhzhia, according to Ukrainian authorities.",
+          "sentence_hash": "4187274981d7e6f0e45aef7b9b375d0e607d4ce00dbd02702a5397b257d2498d",
+          "anchors": [
+            "according"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Following the attacks, almost 60,000 households were left without electricity, the acting head of Zaporizhzhia's Military Administration, Mykhailo Semikin, said.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-23T07:32:35.475822+08:00",
+          "content_sha256": "c7a2dc8084717327f4d5fab257928862f2f5688cebb3a8a3f499a7c2fea69ffa",
+          "excerpt": "Following the attacks, almost 60,000 households were left without electricity, the acting head of Zaporizhzhia's Military Administration, Mykhailo Semikin, said.",
+          "sentence_hash": "6f3906672cc504f700a049af2accf685718fe257d28cc09bae07e54c054d1301",
+          "anchors": [
+            "with"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "\"The enemy wants to create two Zaporizhzhias,\" echoed President Volodymyr Zelensky.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-23T07:32:35.475850+08:00",
+          "content_sha256": "c7a2dc8084717327f4d5fab257928862f2f5688cebb3a8a3f499a7c2fea69ffa",
+          "excerpt": "\"The enemy wants to create two Zaporizhzhias,\" echoed President Volodymyr Zelensky.",
+          "sentence_hash": "e6e0fc7e39baadc11d4558f0445476ae3e5e826219a0e86f6651115860cd1f42",
+          "anchors": [
+            "two"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Traffic was also suspended following strikes on a bridge over the Dnipro river in the central Ukrainian city of Kremenchuk, said local mayor Vitalii Maletskyi.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-23T07:32:35.475884+08:00",
+          "content_sha256": "c7a2dc8084717327f4d5fab257928862f2f5688cebb3a8a3f499a7c2fea69ffa",
+          "excerpt": "Traffic was also suspended following strikes on a bridge over the Dnipro river in the central Ukrainian city of Kremenchuk, said local mayor Vitalii Maletskyi.",
+          "sentence_hash": "c858d64721eda03417cb67297a9beb2e4291f5a8209b7e87f7f35078d1382c7a",
+          "anchors": [
+            "following"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The first of three short ceasefires is due to come into force at 23:00 (21:00 GMT) on 24 December and last for 48 hours.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-23T07:32:35.475900+08:00",
+          "content_sha256": "c7a2dc8084717327f4d5fab257928862f2f5688cebb3a8a3f499a7c2fea69ffa",
+          "excerpt": "The first of three short ceasefires is due to come into force at 23:00 (21:00 GMT) on 24 December and last for 48 hours.",
+          "sentence_hash": "ed5a0b4e36e7d0c267a2efa7d4f490bff7d58f0279740743ae2db6a830d80aed",
+          "anchors": [
+            "fire"
+          ]
+        }
+      ],
+      "entities": [
+        "zaporizhzhia",
+        "russia",
+        "another",
+        "links",
+        "vitalii maletskyi",
+        "kremenchuk",
+        "ukrainian",
+        "dnipro",
+        "tuesday",
+        "on tuesday zelensky",
+        "zaporizhzhias",
+        "military administration",
+        "traffic",
+        "crimea",
+        "ukraine",
+        "ballistic",
+        "december",
+        "two",
+        "vladimir saldo",
+        "published\nrussia",
+        "dsns",
+        "orthodox christmas",
+        "with",
+        "gmt",
+        "wednesday",
+        "fire",
+        "president volodymyr zelensky",
+        "russian",
+        "following",
+        "january",
+        "kherson",
+        "kerch",
+        "mykhailo semikin",
+        "crimean",
+        "new year",
+        "fp",
+        "christmas",
+        "point",
+        "semikin",
+        "moscow",
+        "according"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 41
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-23-AM.json",
+      "source_artifact_date": "2026-12-23",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_35e034c2b52a5979c67c6783",
+      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC World",
+      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+      "category": "国际",
+      "published_at": "2026-12-22T22:17:03+00:00",
+      "why_relevant": "以色列新总理首会特朗普，涉伊朗",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda - Published Israel's new Prime Minister Gadi Eisenkot is in Florida meeting US President Donald Trump for the first time since taking power 12 days ago.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-23T07:32:35.477026+08:00",
+          "content_sha256": "98e0373b4e89cd4b5d30f46139dae14d370488457aee5b57ba5bbef307500c82",
+          "excerpt": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda - Published Israel's new Prime Minister Gadi Eisenkot is in Florida meeting US President Donald Trump for the first time since taking power 12 days ago.",
+          "sentence_hash": "a721f5196f1fedcc03bfe04383bf641e5a74297416d5e1909240bc34d6769763",
+          "anchors": [
+            "for"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Like Trump, Eisenkot appears less eager than his predecessor Benjamin Netanyahu to quickly resume attacks.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-23T07:32:35.477050+08:00",
+          "content_sha256": "98e0373b4e89cd4b5d30f46139dae14d370488457aee5b57ba5bbef307500c82",
+          "excerpt": "Like Trump, Eisenkot appears less eager than his predecessor Benjamin Netanyahu to quickly resume attacks.",
+          "sentence_hash": "4a00ead32614357d944a61361b88171594dc112d76901426ddff814d42495af2",
+          "anchors": [
+            "less"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "\"My uncompromising position for decades has been that Iran must not possess nuclear weapons,\" he said, \"and we will do everything in our power to prevent Iran from acquiring nuclear and unconventional weapons.\" The two leaders are also expected to discuss how to move forward with",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-23T07:32:35.477084+08:00",
+          "content_sha256": "98e0373b4e89cd4b5d30f46139dae14d370488457aee5b57ba5bbef307500c82",
+          "excerpt": "\"My uncompromising position for decades has been that Iran must not possess nuclear weapons,\" he said, \"and we will do everything in our power to prevent Iran from acquiring nuclear and unconventional weapons.\" The two leaders are also expected to discuss how to move forward with",
+          "sentence_hash": "faa98fc160a5a73e78ebcef3f1702f1641bd564711b110062dd8d8e3037b3bfd",
+          "anchors": [
+            "for",
+            "un",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Eisenkot has previously insisted reconstruction there cannot begin until Hamas has been disarmed, and has ruled out withdrawing troops in the foreseeable future - steps that are cornerstones of Trump's plan.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-23T07:32:35.477107+08:00",
+          "content_sha256": "98e0373b4e89cd4b5d30f46139dae14d370488457aee5b57ba5bbef307500c82",
+          "excerpt": "Eisenkot has previously insisted reconstruction there cannot begin until Hamas has been disarmed, and has ruled out withdrawing troops in the foreseeable future - steps that are cornerstones of Trump's plan.",
+          "sentence_hash": "b9c86f4de4401d0a1f2ed450e28f8b9b75c66a915a413163a95654621caa39cd",
+          "anchors": [
+            "for",
+            "un",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Since Eisenkot took office, around 50 Palestinians, including women and children, have been killed in Israeli attacks, according to health officials in Gaza.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-23T07:32:35.477126+08:00",
+          "content_sha256": "98e0373b4e89cd4b5d30f46139dae14d370488457aee5b57ba5bbef307500c82",
+          "excerpt": "Since Eisenkot took office, around 50 Palestinians, including women and children, have been killed in Israeli attacks, according to health officials in Gaza.",
+          "sentence_hash": "a822a04111b1790f7c0ea45f82302533e8d7b539bc806c000259788fd7a24ba1",
+          "anchors": [
+            "un"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Meanwhile, nearly 1.4 million people are living in tents and makeshift shelters, according to the UN, with tens of thousands of families struggling to protect themselves from the bitter cold and repeated flooding.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-23T07:32:35.477149+08:00",
+          "content_sha256": "98e0373b4e89cd4b5d30f46139dae14d370488457aee5b57ba5bbef307500c82",
+          "excerpt": "Meanwhile, nearly 1.4 million people are living in tents and makeshift shelters, according to the UN, with tens of thousands of families struggling to protect themselves from the bitter cold and repeated flooding.",
+          "sentence_hash": "83f0d604e782dc29902e6dcd4ef62298b01623a9872a5050c8297236f759b0e9",
+          "anchors": [
+            "1.4 million",
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "new israeli",
+        "meanwhile",
+        "un",
+        "hamas",
+        "gaza",
+        "israelis",
+        "president donald trump",
+        "white house",
+        "florida",
+        "palestinians",
+        "less",
+        "trump",
+        "on tuesday",
+        "december\nthis",
+        "prime minister gadi eisenkot",
+        "israel",
+        "pm",
+        "gadi eisenkot",
+        "israeli",
+        "iran",
+        "for trump",
+        "for",
+        "published",
+        "published\nisrael",
+        "since eisenkot",
+        "like trump",
+        "netanyahu",
+        "us",
+        "middle east",
+        "mar",
+        "america",
+        "benjamin netanyahu",
+        "lago",
+        "but",
+        "eisenkot"
+      ],
+      "numbers": [
+        "1.4 million"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 36
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-23-AM.json",
+      "source_artifact_date": "2026-12-23",
+      "freshness_label": "today"
+    }
+  ]
+}

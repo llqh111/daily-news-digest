@@ -1,6 +1,76 @@
 # 活跃事件总览
 
-> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-23 07:34。
+> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-24 07:33。
+
+## Russian attacks kill at least 19 in Ukraine, hours before Christmas ceasefire
+- 状态：更新中；首见 2026-12-24；最近更新 2026-12-24
+- 最新事实：Advertisement Russian attacks kill at least 19 in Ukraine, hours before Christmas ceasefire Moscow’s forces launched 76 missiles and 240 drones in the overnight barrage, Ukraine leader Zelensky says 3-MIN READ3-MIN 3 Listen Russia launched missiles and drones at Ukraine’s capital
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261224_d8bf1a80f0e9`
+
+## US-China trade truce extended 6 months to July 10, Bessent says
+- 状态：更新中；首见 2026-12-24；最近更新 2026-12-24
+- 最新事实：President Donald Trump shakes hands with China's President Xi Jinping during the G20 Leaders' Summit in Doral, Florida, on December 15.
+- 事件 ID：`evt_20261224_80172dd1b95f`
+
+## Quoting Boris Cherny
+- 状态：更新中；首见 2026-12-24；最近更新 2026-12-24
+- 最新事实：23rd December 2026 When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic.
+- 事件 ID：`evt_20261224_ddc4f04fe5e2`
+
+## S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade
+- 状态：更新中；首见 2026-12-24；最近更新 2026-12-24
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261224_e7f39e1b3e5e`
+
+## Trump administration blocked from deporting Somali immigrants admitted as refugees
+- 状态：更新中；首见 2026-12-24；最近更新 2026-12-24
+- 最新事实：A US federal judge has temporarily blocked the Trump administration from making more than 4,400 Somali immigrants who were admitted as refugees subject to deportation.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261224_062e3c92265a`
+
+## US military kills two people in strike on alleged drug boat in Caribbean
+- 状态：更新中；首见 2026-12-24；最近更新 2026-12-24
+- 最新事实：The latest attack brings the number of people who have been killed in such boat strikes to at least 259 since the administration began targeting those it calls “narco-terrorists” in September 2025.
+- 事件 ID：`evt_20261224_610b21118adc`
+
+## Finland says unmanned object shot down after crossing eastern border with Russia
+- 状态：更新中；首见 2026-12-24；最近更新 2026-12-24
+- 最新事实：The senior defence officials refused to mention on whether the object originated in Russia, with which Finland shares a long land border, but they said there was no risk to civilians and no military threat to the Nordic country.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261224_6071982d1d54`
+
+## Afghan forces carry out strikes in Pakistan, ministry says
+- 状态：更新中；首见 2026-12-24；最近更新 2026-12-24
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261224_ccf42fea7398`
+
+## HKUDS/Vibe-Trading
+- 状态：更新中；首见 2026-12-24；最近更新 2026-12-24
+- 最新事实：English | 中文 | 日本語 | 한국어 | العربية | Español | Bahasa Indonesia One Command to Empower Your Agent with Comprehensive Trading Capabilities GitHub topic rankings by stars · Nov 4, 2026 #1 Backtesting · #3 Algorithmic Trading · #4 Quantitative Finance Website · Docs · News · Feature
+- 事件 ID：`evt_20261224_d8a9a5089ce7`
+
+## PewDiePie's 'uncensored' Odysseus AI agent hit by critical prompt injection flaw
+- 状态：更新中；首见 2026-12-24；最近更新 2026-12-24
+- 最新事实：PewDiePie's 'uncensored' Odysseus AI agent hit by critical prompt injection flaw — RSS headlines and calendar invites can execute malicious commands, with no stable patch yet This article's headline is fine, of course.
+- 事件 ID：`evt_20261224_00746590e2d0`
+
+## NVIDIA/NOCA
+- 状态：更新中；首见 2026-12-24；最近更新 2026-12-24
+- 最新事实：Docs · Quick Start · CLI Reference · Examples · Paper · Blog · Security NOCA is an experimental toolkit for researchers studying secure computer use by AI agents across desktop applications, browsers and terminals.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261224_c9296c8efc3d`
+
+## High PCE inflation reinforces hawkish Fed stance
+- 状态：更新中；首见 2026-12-24；最近更新 2026-12-24
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261224_7a245909a55d`
+
+## Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts
+- 状态：更新中；首见 2026-12-24；最近更新 2026-12-24
+- 最新事实：In brief - Zcash jumped double digits Wednesday, leading gains across the crypto majors.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261224_417e60190149`
 
 ## Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you
 - 状态：更新中；首见 2026-12-23；最近更新 2026-12-23
@@ -2044,63 +2114,4 @@
 - 最新事实：New York Federal Reserve President John Williams said Monday that policymakers have more work to do to bring inflation under control, though he indicated that further action can unfold over time as the economy continues to grow.
 - 仍待观察：缺少明确时间
 - 事件 ID：`evt_20261124_8e357a793565`
-
-## US seeks answers on Nvidia’s sale of chips to China, Bessent says
-- 状态：更新中；首见 2026-11-23；最近更新 2026-11-23
-- 最新事实：The US ⁠is seeking answers from Nvidia on ⁠its chip sales to China and will find out who was in charge of compliance at the company formerly led by Jensen Huang, who resigned following an affair with a suspected Chinese spy, US Treasury Secretary ‌Scott Bessent said on Sunday.
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261123_5e1a3fcbd0d2`
-
-## Suspected Ukrainian sea drones hit Russian warship at a Libyan naval base, officials say
-- 状态：更新中；首见 2026-11-23；最近更新 2026-11-23
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261123_cd019a3b490d`
-
-## Unreal Engine 5.9 Preview 2 Brings Browser-Based Gaming To Blueprint-Only Projects, Enables AI Workflows By Default And Improves Rendering
-- 状态：更新中；首见 2026-11-23；最近更新 2026-11-23
-- 最新事实：According to Epic Games' official release notes, one of the biggest changes is that developers can now package Blueprint-only projects for web browsers without adding C++ classes.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261123_19bd2fd0dd73`
-
-## Russia-bound ship towed away after it was attacked in Gulf of Finland
-- 状态：更新中；首见 2026-11-23；最近更新 2026-11-23
-- 最新事实：Russia-bound ship towed away after it was attacked in Gulf of Finland - Published A Russian cargo vessel that was hit by a drone attack in the eastern Gulf of Finland is being towed away, authorities have said.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261123_f68f2d28139c`
-
-## Crypto exchange's collapse hits Chinese investors hunting for yield
-- 状态：更新中；首见 2026-11-23；最近更新 2026-11-23
-- 最新事实：HONG KONG -- For two weeks, Venus thought he had made a smart investment.
-- 事件 ID：`evt_20261123_73cdb5a818b9`
-
-## Token fraud is here and it’s BAD (YouTube)
-- 状态：更新中；首见 2026-11-23；最近更新 2026-11-23
-- 最新事实：20th November 2026 - Link Blog Token fraud is here and it’s BAD (YouTube).
-- 事件 ID：`evt_20261123_6c2bda97abe5`
-
-## Dip Buyers Hesitate to Step In as Nasdaq 100 Nears a Bear Market
-- 状态：更新中；首见 2026-11-23；最近更新 2026-11-23
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261123_d7567f86096e`
-
-## Bessent refuses to rule out Huang’s return to Nvidia
-- 状态：更新中；首见 2026-11-23；最近更新 2026-11-23
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261123_dedc78a8359c`
-
-## Bitcoin's quantum security challenge extends to bridges, custodians and millions of coins
-- 状态：更新中；首见 2026-11-23；最近更新 2026-11-23
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261123_d64639060018`
-
-## US Democrats clinch a historic House majority of at least 258 seats, the largest since 1992
-- 状态：更新中；首见 2026-11-23；最近更新 2026-11-23
-- 最新事实：House Democrats have secured their best general election result in decades, winning at least 258 seats in an election sweep unseen since 1992 that creates not only vast opportunities to govern but also intense pressure to deliver on campaign promises and priorities.
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261123_605c6f81778a`
-
-## Yemen's Houthis say they attacked Saudi Rabigh oil refinery
-- 状态：更新中；首见 2026-11-23；最近更新 2026-11-23
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261123_75964ce1edc7`
 
