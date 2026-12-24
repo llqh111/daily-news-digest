@@ -1,0 +1,1103 @@
+{
+  "schema_version": 1,
+  "source": "daily-news-digest",
+  "run_key": "2026-12-25-AM",
+  "date": "2026-12-25",
+  "session": "AM",
+  "delivered_at": "2026-12-25T07:33:42.661965+08:00",
+  "delivery_successful": true,
+  "exported_at": "2026-12-24T23:33:42.664541+00:00",
+  "quality": {
+    "schema_version": 2,
+    "total_items": 13,
+    "items_with_unsupported_numbers": 0,
+    "unsupported_ratio": 0.0,
+    "items_without_fulltext": 5,
+    "items_with_headline_only_numbers": 0,
+    "rewrite": {
+      "triggered": true,
+      "status": "complete",
+      "mode": "evidence_items",
+      "judge_status": "complete",
+      "judge_score": 5.0,
+      "judge_model": "deepseek-flash",
+      "items": [
+        {
+          "article_id": "a1_dbf126798143f1bca911261b",
+          "status": "accepted"
+        },
+        {
+          "article_id": "a1_927489449b4c3a7ab9e6cf2f",
+          "status": "source_fallback"
+        },
+        {
+          "article_id": "a1_9e1fa76c5224516ea16a8af7",
+          "status": "accepted"
+        },
+        {
+          "article_id": "a1_d790583db2ad8e5a755636fa",
+          "status": "source_fallback"
+        },
+        {
+          "article_id": "a1_b9f36009f313cea7a3a2956a",
+          "status": "source_fallback"
+        }
+      ],
+      "unmapped_judge_issues": [
+        "全局（“1 分钟看懂今天”导语）：整段是“效率与合规取代规模”“政策工具挂多个目标”“价格还没定价”等正确废话，没有落到具体事实、数据、因果；情绪温度计 55/100 无口径、无来源。应改为 2–3 条可验证事实加一条明确传导影响，否则删除。"
+      ]
+    }
+  },
+  "items": [
+    {
+      "article_id": "a1_dbf126798143f1bca911261b",
+      "title": "Quoting Artificial Analysis",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "publisher": "Simon Willison",
+      "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2\nClaude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55).\n&mdash; Artificial Analysis\n\n    Tags: anthropic, claude, artifici",
+      "category": "科技",
+      "published_at": "2026-12-21T23:59:32+00:00",
+      "why_relevant": "Claude新模型登顶且成本减半",
+      "relevance_score": 9.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "21st December 2026 Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 poi",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.454637+08:00",
+          "content_sha256": "21a9ce443f5ff107496cdd1edcc715466d03ad85e52fe64274d0908b3735bfd5",
+          "excerpt": "21st December 2026 Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 poi",
+          "sentence_hash": "dc85e3de7f9beb336dc12092c1522d2366f33b61771d361b34ed98a6fa95fb94",
+          "anchors": [
+            "December 20",
+            "at"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.454663+08:00",
+          "content_sha256": "21a9ce443f5ff107496cdd1edcc715466d03ad85e52fe64274d0908b3735bfd5",
+          "excerpt": "It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs.",
+          "sentence_hash": "3b86cd06da30db994ee05ecc1a974767a81baadbdc01e5408e53d2958a42a4f6",
+          "anchors": [
+            "at"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Recent articles - Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you - 21st December 2026 - GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026 - dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December ",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.454712+08:00",
+          "content_sha256": "21a9ce443f5ff107496cdd1edcc715466d03ad85e52fe64274d0908b3735bfd5",
+          "excerpt": "Recent articles - Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you - 21st December 2026 - GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026 - dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December ",
+          "sentence_hash": "334e82335ca26498baad9d6e1fb16332bf2ebe5a53de3f11e766484202ab4a3c",
+          "anchors": [
+            "December 20",
+            "at"
+          ]
+        }
+      ],
+      "entities": [
+        "gpt",
+        "lite",
+        "artificial analysis intelligence index",
+        "protocol",
+        "cohere transcribe",
+        "bluesky",
+        "claude opus",
+        "cost",
+        "fable",
+        "recent",
+        "sonnet",
+        "claude",
+        "anthropic",
+        "claude sonnet",
+        "december",
+        "at",
+        "opus",
+        "task",
+        "intelligence index",
+        "astra"
+      ],
+      "numbers": [],
+      "dates": [
+        "December 20"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 3,
+        "anchor_count": 21
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_8bcdd124888e45d68f1f0860",
+      "title": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures",
+      "publisher": "SCMP",
+      "summary": "US President Donald Trump on Thursday said that he will reluctantly sign a package of sweeping China-specific export control bills, a day after Washington and Beijing extended their trade agreement for six more months.\n“I think it’s a bill that can cause lots of problems, but I’m going to sign it,” Trump said while speaking to NBC News.\n“I’m not going to do a veto,” Trump added, saying that he would sign the legislation “soon, as it gets sent to me.”\nThe US and China agreed on Wednesday to...",
+      "category": "国际",
+      "published_at": "2026-12-24T21:07:24+00:00",
+      "why_relevant": "特朗普签芯片法案，中方反制",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "“I think it’s a bill that can cause lots of problems, but I’m going to sign it,” Trump said while speaking to NBC News.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.455278+08:00",
+          "content_sha256": "915a3aa84e9a1acd4284666a0815c3a65c9de56267e427659e7ff32e7b86e72d",
+          "excerpt": "“I think it’s a bill that can cause lots of problems, but I’m going to sign it,” Trump said while speaking to NBC News.",
+          "sentence_hash": "95c3508483b4e940c2f0ae448dd7c3c7a6b82702019079530bca2d4e1a208ddf",
+          "anchors": [
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "listen\nnayan sethin washington",
+        "nbc",
+        "china",
+        "extensive",
+        "washington",
+        "us",
+        "min",
+        "trump",
+        "advertisement\ntrump",
+        "thursday",
+        "beijing",
+        "president donald trump"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 1,
+        "anchor_count": 12
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_927489449b4c3a7ab9e6cf2f",
+      "title": "Developer Rebuilds Windows Shell in Rust, Slashing RAM Usage by 87% and Delivering Up to 185x Faster File Searches",
+      "url": "https://wccftech.com/developer-rebuilds-windows-shell-in-rust-slashing-ram-usage-by-87-and-delivering-up-to-185x-faster-file-searches/",
+      "publisher": "Wccftech",
+      "summary": "With Windows 11's increasingly bloated interface remaining a point of contention among PC enthusiasts, an independent developer has taken matters into their own hands with WinRust, an open-source project that rebuilds several core Windows interface components using the Rust programming language, promising substantially lower memory consumption and improved responsiveness. The project, which recently gained traction on Reddit, has already amassed over 12,800 stars on GitHub, highlighting the grow",
+      "category": "科技",
+      "published_at": "2026-12-24T21:09:06+00:00",
+      "why_relevant": "Rust重写Windows外壳，提速降内存",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "The project, which recently gained traction on Reddit, has already amassed over 12,800 stars on GitHub, highlighting the growing appetite for a leaner Windows experience.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.456574+08:00",
+          "content_sha256": "6a3ae0ff93e1339021e841037d8ca3925a88fcd435dba8b525aadd5a4c939f0d",
+          "excerpt": "The project, which recently gained traction on Reddit, has already amassed over 12,800 stars on GitHub, highlighting the growing appetite for a leaner Windows experience.",
+          "sentence_hash": "517ebddfad43560e2c40df2f0c830eaa8238c6744e1b122af37064b2ac79faba",
+          "anchors": [
+            "win"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "WinRust Replaces Several Core Windows Components With Lightweight, Native Rust Alternatives Rather than developing an entirely new operating system, WinRust replaces several user-facing components of Microsoft's existing OS with lightweight, native Win32 alternatives written in R",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.456608+08:00",
+          "content_sha256": "6a3ae0ff93e1339021e841037d8ca3925a88fcd435dba8b525aadd5a4c939f0d",
+          "excerpt": "WinRust Replaces Several Core Windows Components With Lightweight, Native Rust Alternatives Rather than developing an entirely new operating system, WinRust replaces several user-facing components of Microsoft's existing OS with lightweight, native Win32 alternatives written in R",
+          "sentence_hash": "8f75e12998b0646a7cc094af93940a7d5502d3dd96e071b142391d262f5799d4",
+          "anchors": [
+            "os"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Available for both Windows 10 and Windows 11 (64-bit), the project includes replacements for the taskbar, Start menu, File Explorer, file search, Task Manager, and several other built-in Windows utilities.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.456637+08:00",
+          "content_sha256": "6a3ae0ff93e1339021e841037d8ca3925a88fcd435dba8b525aadd5a4c939f0d",
+          "excerpt": "Available for both Windows 10 and Windows 11 (64-bit), the project includes replacements for the taskbar, Start menu, File Explorer, file search, Task Manager, and several other built-in Windows utilities.",
+          "sentence_hash": "706a2c0b7e3b6f5913201927510416b16183e9c8d5d57c04e189fcd1a0cfb496",
+          "anchors": [
+            "file"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "- Folder window opening: 60 ms vs.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.456660+08:00",
+          "content_sha256": "6a3ae0ff93e1339021e841037d8ca3925a88fcd435dba8b525aadd5a4c939f0d",
+          "excerpt": "- Folder window opening: 60 ms vs.",
+          "sentence_hash": "a229c57636964a831cfa44e2b165cce48a111780fea4993e574049e2ce02cfb3",
+          "anchors": [
+            "win"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "366 MB (87% reduction).",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.456690+08:00",
+          "content_sha256": "6a3ae0ff93e1339021e841037d8ca3925a88fcd435dba8b525aadd5a4c939f0d",
+          "excerpt": "366 MB (87% reduction).",
+          "sentence_hash": "04a04f31d4e4da9cd1a1d699be419f02c5b034c2dde7c16dd4102ae1501ac89a",
+          "anchors": [
+            "87%"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "- Copying 5,000 small files: 2.3 seconds vs.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.456719+08:00",
+          "content_sha256": "6a3ae0ff93e1339021e841037d8ca3925a88fcd435dba8b525aadd5a4c939f0d",
+          "excerpt": "- Copying 5,000 small files: 2.3 seconds vs.",
+          "sentence_hash": "6e7ca81d020d473ae59e5652836038d8d0b9618714e595f8b0f108db2c5df9c3",
+          "anchors": [
+            "file"
+          ]
+        }
+      ],
+      "entities": [
+        "file explorer",
+        "according",
+        "nevertheless",
+        "win",
+        "growing demand",
+        "hub",
+        "start",
+        "its",
+        "windows",
+        "task manager",
+        "pc",
+        "mb",
+        "git",
+        "furthermore",
+        "shell",
+        "zip",
+        "rust",
+        "ntfs",
+        "there",
+        "electron",
+        "compressing",
+        "faster",
+        "native rust alternatives\nrather",
+        "copying",
+        "with windows",
+        "reddit",
+        "file",
+        "master file table",
+        "available",
+        "microsoft",
+        "net",
+        "while microsoft",
+        "rust replaces several core windows components with lightweight",
+        "mft",
+        "rust highlights",
+        "less bloated windows experience\nthe",
+        "explorer",
+        "os",
+        "folder"
+      ],
+      "numbers": [
+        "87%"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 40
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_b9f36009f313cea7a3a2956a",
+      "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers",
+      "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
+      "publisher": "Tom's Hardware",
+      "summary": "New government restrictions on AI chip exports have created a sudden high-supply window for Nvidia chips, disrupting operations for resellers and brokers who'd export chips to Chinese companies.",
+      "category": "科技",
+      "published_at": "2026-12-24T21:30:00+00:00",
+      "why_relevant": "出口管制致英伟达芯片过剩",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers Consumer market spot pricing is unchanged, but buying from export resellers in the US is significantly easier Nvidia CEO Jensen Huang's affair with a",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.457985+08:00",
+          "content_sha256": "8d372159b198115f44e241052c9c8e66513fcdf508c021e531479a77884f10d8",
+          "excerpt": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers Consumer market spot pricing is unchanged, but buying from export resellers in the US is significantly easier Nvidia CEO Jensen Huang's affair with a",
+          "sentence_hash": "3db741fcb69b9643faa23b84f8f2d72b5896493f5f84e2ec07ba58556f8184fa",
+          "anchors": [
+            "ai",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "These new directives limit the export of chips from the US, even through intermediaries and brokers, to serve companies operating in China.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.458009+08:00",
+          "content_sha256": "8d372159b198115f44e241052c9c8e66513fcdf508c021e531479a77884f10d8",
+          "excerpt": "These new directives limit the export of chips from the US, even through intermediaries and brokers, to serve companies operating in China.",
+          "sentence_hash": "242ed61b4c0cb8665ed316243c8ac088c6ae70cef43eacf16c1983b7aa0f031d",
+          "anchors": [
+            "even"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "These restrictions have sent the emerging market for used GPUs reeling, with several resellers stuck with chips and nowhere to export them legally.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.458027+08:00",
+          "content_sha256": "8d372159b198115f44e241052c9c8e66513fcdf508c021e531479a77884f10d8",
+          "excerpt": "These restrictions have sent the emerging market for used GPUs reeling, with several resellers stuck with chips and nowhere to export them legally.",
+          "sentence_hash": "57bf927898b39ad6a8eb9220f225bd1496645d287c202c15b6e2879f29da8988",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "The weekend before Christmas, the US Senate passed five-act legislation last week preventing NVIDIA Blackwell GPUs and AMD chips from landing in Chinese hands, with hopes to stem the flow of AI models, GPUs, and chipmaking tools.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.458049+08:00",
+          "content_sha256": "8d372159b198115f44e241052c9c8e66513fcdf508c021e531479a77884f10d8",
+          "excerpt": "The weekend before Christmas, the US Senate passed five-act legislation last week preventing NVIDIA Blackwell GPUs and AMD chips from landing in Chinese hands, with hopes to stem the flow of AI models, GPUs, and chipmaking tools.",
+          "sentence_hash": "c296e0dc5d8d9a4fcd17b36abf990adff7c1480d1fb31e1c4c74606cbaa53956",
+          "anchors": [
+            "even"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Earlier this week, Congress passed that three-bill package unanimously, imposing additional export controls on China's access to AI hardware and production tech developed in the US.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.458068+08:00",
+          "content_sha256": "8d372159b198115f44e241052c9c8e66513fcdf508c021e531479a77884f10d8",
+          "excerpt": "Earlier this week, Congress passed that three-bill package unanimously, imposing additional export controls on China's access to AI hardware and production tech developed in the US.",
+          "sentence_hash": "133e648d977ca99302ff40c5ca8ec57efcb1ebba7ae62a79e75b49b96b1a7d61",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Exporters who held chips suddenly don't have t big-ticket spot buyers who can complete these purchases.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.458088+08:00",
+          "content_sha256": "8d372159b198115f44e241052c9c8e66513fcdf508c021e531479a77884f10d8",
+          "excerpt": "Exporters who held chips suddenly don't have t big-ticket spot buyers who can complete these purchases.",
+          "sentence_hash": "42975e98ab789414d5d23378d821d21ac22d62bcc7f410a3b79294f7d87c4c93",
+          "anchors": [
+            "these"
+          ]
+        }
+      ],
+      "entities": [
+        "though duhamel",
+        "earlier",
+        "ai",
+        "china",
+        "guardian",
+        "these",
+        "analysts",
+        "jensen huang",
+        "even",
+        "consumer",
+        "christmas",
+        "congress",
+        "chinese",
+        "blackwell",
+        "los angeles",
+        "senate",
+        "us",
+        "there",
+        "nvidia",
+        "jack duhamel",
+        "understandably",
+        "gpu",
+        "exporters",
+        "ceo",
+        "mart",
+        "amd"
+      ],
+      "numbers": [
+        "1 billion",
+        "$25 ",
+        "30 billion",
+        "$1 billion",
+        "$30 billion"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 31
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_9e1fa76c5224516ea16a8af7",
+      "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
+      "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+      "publisher": "The Guardian",
+      "summary": "Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from dronesZelenskyy calls for two-week Christmas ceasefireUkraine received the bodies of 251 slain soldiers in an exchange with Russia, according to the Ukrainian security service (SBU), while Moscow reported it brought home 22 military personnel killed in the war.Writing on Telegram, the SBU said “251 bodies of the fallen defenders of Ukraine were returned”. Continue reading.",
+      "category": "国际",
+      "published_at": "2026-12-24T14:06:53+00:00",
+      "why_relevant": "乌停火脆弱，泽连斯基表态",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Zelenskyy says Russia has violated ceasefire but most parts are 'calm' Volodymyr Zelenskyy has accused Russia of violating the ceasefire, saying people have been killed in frontline communities, but added that most parts are “calm”.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.459418+08:00",
+          "content_sha256": "e56e1b814d32e38030e6640c131894201aeec46b53e3318d3b8a74132ac8a3bb",
+          "excerpt": "Zelenskyy says Russia has violated ceasefire but most parts are 'calm' Volodymyr Zelenskyy has accused Russia of violating the ceasefire, saying people have been killed in frontline communities, but added that most parts are “calm”.",
+          "sentence_hash": "56c6b8b5d2aeb4b91fd01ede9ca93ccb504002c8d479cf55d4e8456bd1b1fac2",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "In a post on X, the Ukrainian president said: As of now, no Russian missile strikes, use of aerial bombs, or massive drone attacks have been recorded since the start of the day.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.459443+08:00",
+          "content_sha256": "e56e1b814d32e38030e6640c131894201aeec46b53e3318d3b8a74132ac8a3bb",
+          "excerpt": "In a post on X, the Ukrainian president said: As of now, no Russian missile strikes, use of aerial bombs, or massive drone attacks have been recorded since the start of the day.",
+          "sentence_hash": "4606d36d59a2a55d73b1a935b49f54f48ea3c7ab1e169e25f0678dfe3cc078b5",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Unfortunately, however, violations by the Russian side are also being recorded.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.459460+08:00",
+          "content_sha256": "e56e1b814d32e38030e6640c131894201aeec46b53e3318d3b8a74132ac8a3bb",
+          "excerpt": "Unfortunately, however, violations by the Russian side are also being recorded.",
+          "sentence_hash": "4494b09af90dab408ed250f6f7f36da449b7cf75c44475847c63b53d342baaf5",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "There have been FPV drone strikes, artillery shelling, munitions dropped from drones, and the use of small arms.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.459474+08:00",
+          "content_sha256": "e56e1b814d32e38030e6640c131894201aeec46b53e3318d3b8a74132ac8a3bb",
+          "excerpt": "There have been FPV drone strikes, artillery shelling, munitions dropped from drones, and the use of small arms.",
+          "sentence_hash": "63f579b086ad52cd61799c856b24cb268ca628c9f70c70de42e6727e3f8cf073",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "- Ukraine and Russia accused each other of violating the two-day Christmas ceasefire, which came into effect on Wednesday night.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.459504+08:00",
+          "content_sha256": "e56e1b814d32e38030e6640c131894201aeec46b53e3318d3b8a74132ac8a3bb",
+          "excerpt": "- Ukraine and Russia accused each other of violating the two-day Christmas ceasefire, which came into effect on Wednesday night.",
+          "sentence_hash": "f6cb10b01df92084a49943093cd57f6f59e365bb1948868957a807a17767e360",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "- Russia’s defence ministry meanwhile claimed it had recorded 346 Ukrainian violations, saying its forces have “strictly observed” the truce.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.459530+08:00",
+          "content_sha256": "e56e1b814d32e38030e6640c131894201aeec46b53e3318d3b8a74132ac8a3bb",
+          "excerpt": "- Russia’s defence ministry meanwhile claimed it had recorded 346 Ukrainian violations, saying its forces have “strictly observed” the truce.",
+          "sentence_hash": "8072ddde0bb45ac879c4c8e3844ae1c3d2143a6e19c90cf2cf3557e727350e79",
+          "anchors": [
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "jared kushner",
+        "volodymyr zelenskyy",
+        "russian",
+        "donald trump",
+        "dmitry peskov",
+        "germany",
+        "moscow",
+        "us",
+        "there",
+        "january",
+        "wednesday",
+        "italy",
+        "russia",
+        "virtually",
+        "france",
+        "zelenskyy",
+        "sbu",
+        "kyiv",
+        "kremlin",
+        "poland",
+        "christmas day",
+        "the ukrainian",
+        "eu",
+        "christmas eve",
+        "orthodox christmas",
+        "ukrainian",
+        "david arakhamia",
+        "unfortunately",
+        "ukrenergo",
+        "ukraine",
+        "european",
+        "fpv",
+        "uk",
+        "christmas",
+        "new year"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 35
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_a2b37910ac34fdb1d2781c01",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC World",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "category": "国际",
+      "published_at": "2026-12-24T16:40:54+00:00",
+      "why_relevant": "荷兰禁售Meta智能眼镜",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Sale of Meta smart glasses banned in Netherlands - Published Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.460757+08:00",
+          "content_sha256": "f28a6c526bcc9e4193784c3d47bd98702a812e0a043b4490e54a87082f1be701",
+          "excerpt": "Sale of Meta smart glasses banned in Netherlands - Published Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.",
+          "sentence_hash": "c174fb54b2b47b532811df177c322cb82efdc8708c6b881f79788464d520b8d7",
+          "anchors": [
+            "our",
+            "ban"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The tech giant was \"responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others,\" Amsterdam District Court said.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.460779+08:00",
+          "content_sha256": "f28a6c526bcc9e4193784c3d47bd98702a812e0a043b4490e54a87082f1be701",
+          "excerpt": "The tech giant was \"responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others,\" Amsterdam District Court said.",
+          "sentence_hash": "6ed7e848cfed6e11cbda9380ddbc7e487a05850316b8573f80846b68696ede29",
+          "anchors": [
+            "our",
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "The AI-powered glasses, which have a camera in them, have been at the centre of privacy concerns from consumer groups around the world, but this is one of the toughest restrictions imposed on the product yet.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.460801+08:00",
+          "content_sha256": "f28a6c526bcc9e4193784c3d47bd98702a812e0a043b4490e54a87082f1be701",
+          "excerpt": "The AI-powered glasses, which have a camera in them, have been at the centre of privacy concerns from consumer groups around the world, but this is one of the toughest restrictions imposed on the product yet.",
+          "sentence_hash": "e767180a6dec524e2e6170d0dbb6068d158360e6d7ad17b9786f1a3661b694fc",
+          "anchors": [
+            "but"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Meta said it would appeal the interim decision, which it said was \"based on an incorrect assessment of how our products and privacy protections work\".",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.460819+08:00",
+          "content_sha256": "f28a6c526bcc9e4193784c3d47bd98702a812e0a043b4490e54a87082f1be701",
+          "excerpt": "Meta said it would appeal the interim decision, which it said was \"based on an incorrect assessment of how our products and privacy protections work\".",
+          "sentence_hash": "2bd8be0e72687a78ddcd75ddd0d1c4d8825fdc659dd74c6e895f2074e867bdeb",
+          "anchors": [
+            "our",
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "The ruling also bans Meta from using videos of people who live in the Netherlands to train AI.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.460833+08:00",
+          "content_sha256": "f28a6c526bcc9e4193784c3d47bd98702a812e0a043b4490e54a87082f1be701",
+          "excerpt": "The ruling also bans Meta from using videos of people who live in the Netherlands to train AI.",
+          "sentence_hash": "8298462372f143b85a765268d8b1f9e803280ae6412c64ae770d1e81ae9abf50",
+          "anchors": [
+            "ban",
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The case was brought to the court by consumer association Consumentenbond and rights groups Offlimits and The Firewall.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.460856+08:00",
+          "content_sha256": "f28a6c526bcc9e4193784c3d47bd98702a812e0a043b4490e54a87082f1be701",
+          "excerpt": "The case was brought to the court by consumer association Consumentenbond and rights groups Offlimits and The Firewall.",
+          "sentence_hash": "ff7f3cba01d7d0f83295dea65709b2eba522d84fa328938fa4af746b080903c8",
+          "anchors": [
+            "our"
+          ]
+        }
+      ],
+      "entities": [
+        "netherlands",
+        "gdpr",
+        "consumentenbond",
+        "eu",
+        "dutch",
+        "ai",
+        "but",
+        "offlimits",
+        "chris pratt",
+        "kris",
+        "chris hemsworth",
+        "our",
+        "ray",
+        "sale",
+        "the immersive wire",
+        "ban",
+        "tom ffiske",
+        "witte",
+        "amsterdam district court",
+        "january",
+        "reuters",
+        "while",
+        "published\nmeta",
+        "oakley",
+        "mirjam",
+        "kendall jenner",
+        "the firewall",
+        "in november",
+        "meta"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 29
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_d790583db2ad8e5a755636fa",
+      "title": "US military to support deportation efforts with planes and National Guard, memos say",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379295/us-military-support-deportation-efforts-planes-and-national-guard-memos-say",
+      "publisher": "SCMP",
+      "summary": "The US military agreed this week to provide planes for hundreds of hours to support the Trump administration’s deportation efforts, with the Defence Department authorising nine flights a week to transport immigrants in the country illegally, according to a memorandum of understanding obtained by Associated Press.\nIt appears to be the latest in a series of agreements made between the military and Department of Homeland Security in 2026 that have granted DHS the use of military planes and...",
+      "category": "国际",
+      "published_at": "2026-12-24T22:33:11+00:00",
+      "why_relevant": "美军机与国民警卫队助遣返",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "It appears to be the latest in a series of agreements made between the military and Department of Homeland Security in 2026 that have granted DHS the use of military planes and troops.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.461384+08:00",
+          "content_sha256": "acba9de0b51c7146f9a884af09590ec61659a271870a2e792bd6bf2ab05195fe",
+          "excerpt": "It appears to be the latest in a series of agreements made between the military and Department of Homeland Security in 2026 that have granted DHS the use of military planes and troops.",
+          "sentence_hash": "d5027a7de15e6ffb0ee79491fc54c6ada8222659c299caa163d4399fc250da92",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The documents reveal a far closer relationship between the US military and officials charged with safeguarding the American homeland than was previously known.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.461399+08:00",
+          "content_sha256": "acba9de0b51c7146f9a884af09590ec61659a271870a2e792bd6bf2ab05195fe",
+          "excerpt": "The documents reveal a far closer relationship between the US military and officials charged with safeguarding the American homeland than was previously known.",
+          "sentence_hash": "7983f681f33903f371c3e559f21e1e55b9f936c119639d75a65e114d1d341bbf",
+          "anchors": [
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "homeland security",
+        "department",
+        "dhs",
+        "us",
+        "the pentagon",
+        "associated press",
+        "defence department",
+        "trump",
+        "american",
+        "national guard"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 2,
+        "anchor_count": 10
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_46e438aba5bc91006aab1e21",
+      "title": "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmp2WUlYcVlsXzRMNGtZV2c4M1NHS2NPdnZvN0IzYTVRdlRoRzRzQUlRd2lKdno2RnBiOTBzcnQ2SFpfSXp4WjVQcVdTSUVHMHhDSU1JcTVMeVBMUmpWWEhBVV9yNVd5VjdneWRSQ005YXgtTGc1TktPbGtLX3p5QzJTWHk4MzM5VkFuS0ZqOW1sX21zZHVFZWFxTC1KUnUxMFNLaW9YMG9DMk1OcVB3SjdkcmdfdHRraGFOU1pZQ2stcnhB?oc=5",
+      "publisher": "Reuters",
+      "summary": "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say&nbsp;&nbsp;Reuters",
+      "category": "国际",
+      "published_at": "2026-12-24T20:52:38+00:00",
+      "why_relevant": "土耳其向印尼转交S-400",
+      "relevance_score": 7.0,
+      "confirmed_facts": [],
+      "entities": [
+        "russian",
+        "indonesia",
+        "turkey",
+        "reuters"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "正文未抓到",
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": false,
+        "has_multiple_sources": false,
+        "fact_count": 0,
+        "anchor_count": 4
+      },
+      "evidence_complete": false
+    },
+    {
+      "article_id": "a1_11ab680faba76bf1af9787dd",
+      "title": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "publisher": "GitHub Trending",
+      "summary": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.Fire-Flyer File System (3FS) \n  \n\n \n  \n   \n  Note\n Compared with main, this vnext branch adds erasure coding (EC) support and a dedicated KVCache client. Whereas KVCache was previously stored as regular files, the new client accesses the storage service directly via its chunk API. \n \nThe Fire-Flyer File System (3FS) is a high-performance distributed file system designed to address",
+      "category": "科技",
+      "published_at": "",
+      "why_relevant": "DeepSeek开源高性能分布式文件系统",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Note Compared with main, this vnext branch adds erasure coding (EC) support and a dedicated KVCache client.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.462810+08:00",
+          "content_sha256": "92e0d1251b225e3093be8aacbb8dfcac443f7c10691fce0ab62b2f9039a80450",
+          "excerpt": "Note Compared with main, this vnext branch adds erasure coding (EC) support and a dedicated KVCache client.",
+          "sentence_hash": "0de90337caae747246d7b2374d3b18984daecf4ac28b969ce0c319aefe4df654",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Whereas KVCache was previously stored as regular files, the new client accesses the storage service directly via its chunk API.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.462833+08:00",
+          "content_sha256": "92e0d1251b225e3093be8aacbb8dfcac443f7c10691fce0ab62b2f9039a80450",
+          "excerpt": "Whereas KVCache was previously stored as regular files, the new client accesses the storage service directly via its chunk API.",
+          "sentence_hash": "abd01bc0a9509323e2e3e7254bd3a53a17539aea8bd1276b39d83e862c5374f6",
+          "anchors": [
+            "ec"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "The Fire-Flyer File System (3FS) is a high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.462854+08:00",
+          "content_sha256": "92e0d1251b225e3093be8aacbb8dfcac443f7c10691fce0ab62b2f9039a80450",
+          "excerpt": "The Fire-Flyer File System (3FS) is a high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+          "sentence_hash": "71a0cb573f8f013b4176a268cde7ae1cd74ea8e5f14940353603999d575f21b2",
+          "anchors": [
+            "high",
+            "inference",
+            "ai",
+            "performance"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Key features and benefits of 3FS include: - Performance and Usability - Disaggregated Architecture: Combines the throughput of thousands of SSDs and the network bandwidth of hundreds of storage nodes, enabling applications to access storage resources in a locality-oblivious manne",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.462890+08:00",
+          "content_sha256": "92e0d1251b225e3093be8aacbb8dfcac443f7c10691fce0ab62b2f9039a80450",
+          "excerpt": "Key features and benefits of 3FS include: - Performance and Usability - Disaggregated Architecture: Combines the throughput of thousands of SSDs and the network bandwidth of hundreds of storage nodes, enabling applications to access storage resources in a locality-oblivious manne",
+          "sentence_hash": "7082497296e59161130dc9fc5525a5b0f7b09fcf639479bc9b02edd74f24ac5f",
+          "anchors": [
+            "aggregate",
+            "ec"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "- Strong Consistency: Implements Chain Replication with Apportioned Queries (CRAQ) for strong consistency, making application code simple and easy to reason about.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.462909+08:00",
+          "content_sha256": "92e0d1251b225e3093be8aacbb8dfcac443f7c10691fce0ab62b2f9039a80450",
+          "excerpt": "- Strong Consistency: Implements Chain Replication with Apportioned Queries (CRAQ) for strong consistency, making application code simple and easy to reason about.",
+          "sentence_hash": "19b499c4682f43ef5cfda1bd657f944e67701ec66b8afd1bb149a98008f15729",
+          "anchors": [
+            "strong consistency",
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "- File Interfaces: Develops stateless metadata services backed by a transactional key-value store (e.g., FoundationDB).",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.462925+08:00",
+          "content_sha256": "92e0d1251b225e3093be8aacbb8dfcac443f7c10691fce0ab62b2f9039a80450",
+          "excerpt": "- File Interfaces: Develops stateless metadata services backed by a transactional key-value store (e.g., FoundationDB).",
+          "sentence_hash": "08884849b4b2c3d43e0281c4d73b5caff884ad0f9875479698e4b61c7bec8432",
+          "anchors": [
+            "key"
+          ]
+        }
+      ],
+      "entities": [
+        "usability",
+        "llm",
+        "apportioned queries",
+        "ai",
+        "usrbio",
+        "eliminates",
+        "ram",
+        "organizes",
+        "strong consistency",
+        "implements chain replication",
+        "additional",
+        "cache",
+        "provides",
+        "rdma",
+        "dram",
+        "note\ncompared",
+        "there",
+        "high",
+        "dataloaders",
+        "diverse workloads",
+        "supports",
+        "fuse",
+        "craq",
+        "inference",
+        "combines",
+        "gbps",
+        "the fire",
+        "data preparation",
+        "ec",
+        "cpu",
+        "foundation",
+        "key",
+        "flyer file system",
+        "develops",
+        "interfaces",
+        "performance",
+        "checkpointing",
+        "aggregate",
+        "file interfaces",
+        "api",
+        "whereas",
+        "disaggregated architecture",
+        "each"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 43
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_02a7d7b078ee0c7bc8452321",
+      "title": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZW1IZzRhUjBQYThMOEtyOGhKTEd2Zkk2QWw2R3ViNG9xZE9ISHJXNU9ZeXlEckFwMzc4aHNjNE1lSGtZaVhIY0hWWFN1MW8yTlJaNkRMYlBJOGFIOVlnY29qaEk1NlRLaGNXdjliQWw0SGZGMXFQR0owRDhZZURtV1JJNDNjRlAzZFlfb2ZpSlN5aFhLX1ZjQ2ZkOWRKcU1XYjBkNGVrTi1MX1QyWTJObVdYMA?oc=5",
+      "publisher": "Bloomberg",
+      "summary": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease&nbsp;&nbsp;Bloomberg.com",
+      "category": "财经",
+      "published_at": "2026-12-24T17:10:03+00:00",
+      "why_relevant": "比特币回升破4.8万美元",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease&nbsp;&nbsp;Bloomberg.com",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.463094+08:00",
+          "content_sha256": "87f5793d440bdc91113874dbd26133c65aba0058523687bca195111afd86fe8e",
+          "excerpt": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease&nbsp;&nbsp;Bloomberg.com",
+          "sentence_hash": "fea71d37ff032ed68097a2d00caee48073a33306b4d90c8ff72ebdc57457429b",
+          "anchors": [
+            "$48,000 "
+          ]
+        }
+      ],
+      "entities": [
+        "oil drops",
+        "bitcoin climbs above",
+        "bloomberg",
+        "quantum concerns ease"
+      ],
+      "numbers": [
+        "$48,000 "
+      ],
+      "dates": [],
+      "unknowns": [
+        "正文未抓到",
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": false,
+        "has_multiple_sources": false,
+        "fact_count": 1,
+        "anchor_count": 5
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_0ca0869ab6528b30a03894aa",
+      "title": "Libya's Khalifa Haftar formally hands command to son, consolidating family's grip on power",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMmtoVlRfaS1qamJZd1EwY0xUTlgwTncxWnhIWEhjUUdoTEZ2NEhVY0h4Qy1hR0pJa0t1NHRwM21lZHMzUnp6a3dLMDJpRWN6VXcyUmYzN2F6Z3d1NVYyQ0pkd1VjeTRqSmFWMXdaRTh3YVR1VUFKSXRUTFJZMWozMktDaUpsMFMtME40NVFsdDhDUUMxSWNMUmdHVXBSZUR3anJMYU1wVlpEMW1LSTRYNThoSDhJaEpaVlhn?oc=5",
+      "publisher": "Reuters",
+      "summary": "Libya's Khalifa Haftar formally hands command to son, consolidating family's grip on power&nbsp;&nbsp;Reuters",
+      "category": "国际",
+      "published_at": "2026-12-24T18:52:05+00:00",
+      "why_relevant": "哈夫塔尔交权其子",
+      "relevance_score": 6.0,
+      "confirmed_facts": [],
+      "entities": [
+        "libya",
+        "khalifa haftar",
+        "reuters"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "正文未抓到",
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": false,
+        "has_multiple_sources": false,
+        "fact_count": 0,
+        "anchor_count": 3
+      },
+      "evidence_complete": false
+    },
+    {
+      "article_id": "a1_3344423c86e20b4c96962864",
+      "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRWphYURCLU93bWx4YWhhN1Vib1JmSy1ZSmRBTExEdnFDcFA4U2VjSmJNNVd6bkNncWptbXBvN0lGUHIwWEl5ZF94U0JJYVJmTmdscFB3RTlrOWdrOXVWWDdvM3VmQkdCejFGTTRObHo4WENsMHVydEtmUFo0US1qY21OV0J6OVVad1JicUxBNk5sLWtmQ3dUOHZyRmh2QW1ORVg3X1MyeTZyMWhER05EYmNYTldrWDNYOFZpOUxWaTI?oc=5",
+      "publisher": "Reuters Business",
+      "summary": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year&nbsp;&nbsp;Reuters",
+      "category": "财经",
+      "published_at": "2026-12-24T10:03:44+00:00",
+      "why_relevant": "关注美联储纪要指引",
+      "relevance_score": 6.0,
+      "confirmed_facts": [],
+      "entities": [
+        "wall st week ahead investors",
+        "fed",
+        "us",
+        "reuters"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "正文未抓到",
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": false,
+        "has_multiple_sources": true,
+        "fact_count": 0,
+        "anchor_count": 4
+      },
+      "evidence_complete": false
+    },
+    {
+      "article_id": "a1_5dc95160ccc9c9017e63e8c8",
+      "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
+      "publisher": "Reuters Business",
+      "summary": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution&nbsp;&nbsp;Reuters",
+      "category": "财经",
+      "published_at": "2026-12-24T00:33:24+00:00",
+      "why_relevant": "美股受英伟达带动收高",
+      "relevance_score": 6.0,
+      "confirmed_facts": [],
+      "entities": [
+        "nvidia",
+        "wall st",
+        "reuters"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "正文未抓到",
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": false,
+        "has_multiple_sources": true,
+        "fact_count": 0,
+        "anchor_count": 3
+      },
+      "evidence_complete": false
+    }
+  ]
+}

@@ -1,6 +1,79 @@
 # 活跃事件总览
 
-> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-24 07:33。
+> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-25 07:33。
+
+## Quoting Artificial Analysis
+- 状态：更新中；首见 2026-12-25；最近更新 2026-12-25
+- 最新事实：21st December 2026 Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 poi
+- 事件 ID：`evt_20261225_4c99f95e4e7a`
+
+## Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’
+- 状态：更新中；首见 2026-12-25；最近更新 2026-12-25
+- 最新事实：“I think it’s a bill that can cause lots of problems, but I’m going to sign it,” Trump said while speaking to NBC News.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261225_c54078ef91e8`
+
+## Developer Rebuilds Windows Shell in Rust, Slashing RAM Usage by 87% and Delivering Up to 185x Faster File Searches
+- 状态：更新中；首见 2026-12-25；最近更新 2026-12-25
+- 最新事实：The project, which recently gained traction on Reddit, has already amassed over 12,800 stars on GitHub, highlighting the growing appetite for a leaner Windows experience.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261225_0168d032e3a3`
+
+## Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers
+- 状态：更新中；首见 2026-12-25；最近更新 2026-12-25
+- 最新事实：Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers Consumer market spot pricing is unchanged, but buying from export resellers in the US is significantly easier Nvidia CEO Jensen Huang's affair with a
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261225_230cf97cc338`
+
+## Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened
+- 状态：更新中；首见 2026-12-25；最近更新 2026-12-25
+- 最新事实：Zelenskyy says Russia has violated ceasefire but most parts are 'calm' Volodymyr Zelenskyy has accused Russia of violating the ceasefire, saying people have been killed in frontline communities, but added that most parts are “calm”.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261225_5af7ec90429f`
+
+## Sale of Meta smart glasses banned in Netherlands
+- 状态：更新中；首见 2026-12-25；最近更新 2026-12-25
+- 最新事实：Sale of Meta smart glasses banned in Netherlands - Published Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261225_1a869c05aa63`
+
+## US military to support deportation efforts with planes and National Guard, memos say
+- 状态：更新中；首见 2026-12-25；最近更新 2026-12-25
+- 最新事实：It appears to be the latest in a series of agreements made between the military and Department of Homeland Security in 2026 that have granted DHS the use of military planes and troops.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261225_0e8315f3c7df`
+
+## EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say
+- 状态：更新中；首见 2026-12-25；最近更新 2026-12-25
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261225_e5b27f408416`
+
+## deepseek-ai/3FS
+- 状态：更新中；首见 2026-12-25；最近更新 2026-12-25
+- 最新事实：Note Compared with main, this vnext branch adds erasure coding (EC) support and a dedicated KVCache client.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261225_cb5c20fe50b2`
+
+## Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease
+- 状态：更新中；首见 2026-12-25；最近更新 2026-12-25
+- 最新事实：Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease&nbsp;&nbsp;Bloomberg.com
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261225_3f6cbe8f8247`
+
+## Libya's Khalifa Haftar formally hands command to son, consolidating family's grip on power
+- 状态：更新中；首见 2026-12-25；最近更新 2026-12-25
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261225_bebf855ec20d`
+
+## Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year
+- 状态：更新中；首见 2026-12-25；最近更新 2026-12-25
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261225_60e8dad7c007`
+
+## Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution
+- 状态：更新中；首见 2026-12-25；最近更新 2026-12-25
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261225_950df6fb1b3a`
 
 ## Russian attacks kill at least 19 in Ukraine, hours before Christmas ceasefire
 - 状态：更新中；首见 2026-12-24；最近更新 2026-12-24
@@ -2051,67 +2124,4 @@
 - 状态：更新中；首见 2026-11-25；最近更新 2026-11-25
 - 最新事实：How cautious investors are struggling to avoid the AI bubble November 24, 2026 The tech-heavy Nasdaq stock index roared back to life this week after a worrying sell-off recently that saw huge falls in technology and artificial intelligence (AI)-related stocks.
 - 事件 ID：`evt_20261125_6eae578c6d6c`
-
-## NariQ: BF16-level Qwen3.8-27B in a 10 GB file
-- 状态：更新中；首见 2026-11-24；最近更新 2026-11-24
-- 最新事实：NariQ: Qwen3.8-27B in a 10 GB file, BF16-level on long-horizon agentic tasks (Nov 20, 2026) We are releasing NariQ v1 GGUFs of Qwen3.8-27B at 3, 2.5 and 2 bits per weight.
-- 事件 ID：`evt_20261124_065daf94636e`
-
-## US to blacklist Asian AI firm Megaspeed after Nvidia scandal
-- 状态：更新中；首见 2026-11-24；最近更新 2026-11-24
-- 最新事实：US to blacklist Asian AI firm Megaspeed after Nvidia scandal - Published The US has said it intends to ban a Singaporean artificial intelligence (AI) company allegedly tied to the Nvidia scandal from doing business in America.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261124_357e545875ef`
-
-## Ladybird's first alpha release
-- 状态：更新中；首见 2026-11-24；最近更新 2026-11-24
-- 最新事实：Ladybird’s first alpha release 23rd November 2026 Ladybird is an astonishingly ambitious project: a new browser, in 2026, with its own implementation of most of the key components—HTML parsing, CSS engine, layout, JavaScript, even WebAssembly.
-- 事件 ID：`evt_20261124_62178e19309c`
-
-## Nasdaq jumps 7% as Nvidia shares soar
-- 状态：更新中；首见 2026-11-24；最近更新 2026-11-24
-- 最新事实：Chip giant gains 31.5% after Huang reinstated while S&P rises 4.7%
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261124_58d11aad03b6`
-
-## What strike on Russian ship in Libya says about spread of Ukraine war
-- 状态：更新中；首见 2026-11-24；最近更新 2026-11-24
-- 最新事实：It's not just Russia that will be alarmed by this latest Ukrainian operation in Benghazi harbour.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261124_b9459883ab74`
-
-## Trump saw Nvidia's Huang as protector of open-weight AI models, sources say
-- 状态：更新中；首见 2026-11-24；最近更新 2026-11-24
-- 最新事实：Several other factors also set the stage for Huang's return and accelerated discussions with him over the weekend, said the people, who spoke on condition of anonymity to discuss internal deliberations close to Nvidia's board.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261124_42461e489368`
-
-## Jensen Huang’s stunning return in 11 days – 5 key takeaways
-- 状态：更新中；首见 2026-11-24；最近更新 2026-11-24
-- 最新事实：What began with US media reports of his alleged affair with Alice Huang, a former executive at Singapore-based Megaspeed, quickly morphed into a wider saga involving spying allegations, suspected AI chip smuggling to China, tighter export controls...
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261124_37a2fa01db5d`
-
-## Supertake raises $20M to let AI agents turn your market predictions into stock portfolios
-- 状态：更新中；首见 2026-11-24；最近更新 2026-11-24
-- 最新事实：Now, the company has raised $20 million in seed funding to grow its business.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261124_f5f17291dc22`
-
-## Bitcoin rebound already losing steam as AI trade returns with a bang
-- 状态：更新中；首见 2026-11-24；最近更新 2026-11-24
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261124_44211bc42ff5`
-
-## EU plans sports ban in sweeping new Russia sanctions proposal
-- 状态：更新中；首见 2026-11-24；最近更新 2026-11-24
-- 最新事实：EU plans sports ban in sweeping new Russia sanctions proposal Proposed sanctions aim to curb Russian crypto financing and ‘propaganda’ in sports.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261124_0f293b77199a`
-
-## Fed's John Williams indicates higher interest rates likely 'over time' to address inflation
-- 状态：更新中；首见 2026-11-24；最近更新 2026-11-24
-- 最新事实：New York Federal Reserve President John Williams said Monday that policymakers have more work to do to bring inflation under control, though he indicated that further action can unfold over time as the economy continues to grow.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261124_8e357a793565`
 

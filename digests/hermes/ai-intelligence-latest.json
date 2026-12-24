@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T23:33:30.733426+00:00",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T23:33:42.680132+00:00",
   "sources": {
     "daily_news_digest": {
       "status": "present",
-      "path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-23-AM.json",
+      "path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-24-AM.json",
       "count": "13"
     },
     "youtube_digest": {
       "status": "missing",
-      "path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-23.json",
+      "path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-24.json",
       "previous_night_status": "missing",
-      "previous_night_path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-22.json"
+      "previous_night_path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-23.json"
     },
     "llm_wiki": {
       "status": "missing",
@@ -23,132 +23,237 @@
   },
   "items": [
     {
-      "article_id": "a1_1e5eac8c0f7a17943502b2d8",
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "publisher": "Simon Willison",
-      "summary": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period.\nThe release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthrop",
-      "category": "科技",
-      "published_at": "2026-12-21T23:47:39+00:00",
-      "why_relevant": "Claude 5.6双模型发布，编程党必看",
+      "article_id": "a1_d414288474e73f6c794d03f0",
+      "title": "Russian attacks kill at least 19 in Ukraine, hours before Christmas ceasefire",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379174/russian-attacks-kill-least-19-ukraine-hours-christmas-ceasefire",
+      "publisher": "SCMP",
+      "summary": "Russia launched missiles and drones at Ukraine’s capital Kyiv and other major cities on Wednesday just hours before a Christmas ceasefire was due to begin, after a heavy night of attacks that killed at least ‌19 people and left dozens injured.\nIn the southeastern city of Zaporizhzhia, under increasingly ferocious attack in recent weeks, nine people were killed in overnight and morning attacks, local authorities said. The city is close to the war’s 1,250km (775-mile) front line.\nUkrainian...",
+      "category": "国际",
+      "published_at": "2026-12-23T16:34:26+00:00",
+      "why_relevant": "俄乌圣诞停火前大规模空袭致死19人",
       "relevance_score": 9.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you 21st December 2026 Anthropic released two new models today, presumably their last releases before Christmas.",
+          "text": "Advertisement Russian attacks kill at least 19 in Ukraine, hours before Christmas ceasefire Moscow’s forces launched 76 missiles and 240 drones in the overnight barrage, Ukraine leader Zelensky says 3-MIN READ3-MIN 3 Listen Russia launched missiles and drones at Ukraine’s capital",
           "source_id": "source:primary",
-          "captured_at": "2026-12-23T07:32:35.470348+08:00",
-          "content_sha256": "c75d8bb8d49e57022f1a8ab3d727e81646672a82875b26efa79326694925eda7",
-          "excerpt": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you 21st December 2026 Anthropic released two new models today, presumably their last releases before Christmas.",
-          "sentence_hash": "9296c911af6285bca747fa943f24d0c0761b94e787717a18c1b74fa21421f5ad",
+          "captured_at": "2026-12-24T07:31:58.655850+08:00",
+          "content_sha256": "f1bdc9f20a87d4263b42145f87b7f70af1af9911d8ba4d81ce0ec4ccaf21c49a",
+          "excerpt": "Advertisement Russian attacks kill at least 19 in Ukraine, hours before Christmas ceasefire Moscow’s forces launched 76 missiles and 240 drones in the overnight barrage, Ukraine leader Zelensky says 3-MIN READ3-MIN 3 Listen Russia launched missiles and drones at Ukraine’s capital",
+          "sentence_hash": "880cab2c14563500600802c9e6953a74f18c9a110ad75c6f7b09aaa8f8115725",
           "anchors": [
+            "19 people"
+          ]
+        }
+      ],
+      "entities": [
+        "advertisement\nrussian",
+        "zaporizhzhia",
+        "kyiv",
+        "min",
+        "ukraine",
+        "wednesday",
+        "ukrainian president volodymyr zelensky",
+        "moscow",
+        "zelensky",
+        "christmas",
+        "listen\nrussia",
+        "russia"
+      ],
+      "numbers": [
+        "19 people"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 1,
+        "anchor_count": 13
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-24-AM.json",
+      "source_artifact_date": "2026-12-24",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_f049e63e98eab1ae75fed795",
+      "title": "US-China trade truce extended 6 months to July 10, Bessent says",
+      "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-trade-truce-extended-6-months-to-july-10-bessent-says",
+      "publisher": "Nikkei Asia",
+      "summary": "",
+      "category": "国际",
+      "published_at": "",
+      "why_relevant": "美中贸易休战延长至7月，宏观关键",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "President Donald Trump shakes hands with China's President Xi Jinping during the G20 Leaders' Summit in Doral, Florida, on December 15.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-24T07:31:58.656113+08:00",
+          "content_sha256": "77f4c77121317c705dfe3982ba8e209c2a0e8f86f92367be603d51be988297a3",
+          "excerpt": "President Donald Trump shakes hands with China's President Xi Jinping during the G20 Leaders' Summit in Doral, Florida, on December 15.",
+          "sentence_hash": "23dc922d5df83cf4ae8059cddf24e126b19e5fd1677bff15308167a87477c9dd",
+          "anchors": [
+            "December 15"
+          ]
+        }
+      ],
+      "entities": [
+        "july",
+        "president donald trump",
+        "extension",
+        "leaders",
+        "december",
+        "york",
+        "wednesday",
+        "president xi jinping",
+        "us",
+        "florida",
+        "doral",
+        "reuters",
+        "treasury secretary scott bessent",
+        "china",
+        "summit"
+      ],
+      "numbers": [],
+      "dates": [
+        "December 15"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 1,
+        "anchor_count": 16
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-24-AM.json",
+      "source_artifact_date": "2026-12-24",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_3cac44cfc1a3130b7edfc727",
+      "title": "Quoting Boris Cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "publisher": "Simon Willison",
+      "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100%, and I haven’t written a line by hand in over a year. [...]\nWhen I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadm",
+      "category": "科技",
+      "published_at": "2026-12-23T10:29:47+00:00",
+      "why_relevant": "Claude Code已写近100%代码",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "23rd December 2026 When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-24T07:31:58.656675+08:00",
+          "content_sha256": "a38e1ebede45c1e4a8789aa548e73940f9b2f8281e9e9ff85c344255b40a8bd2",
+          "excerpt": "23rd December 2026 When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic.",
+          "sentence_hash": "e0ecd9e9b353b6ac9c21ba0bff8d61574157ed7f111ed2cffafe0a27d1617c99",
+          "anchors": [
+            "February 20",
+            "at",
             "December 20"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "They’re accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period.",
+          "text": "Fifteen months later, it wrote more than 80%.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-23T07:32:35.470389+08:00",
-          "content_sha256": "c75d8bb8d49e57022f1a8ab3d727e81646672a82875b26efa79326694925eda7",
-          "excerpt": "They’re accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period.",
-          "sentence_hash": "f0e6a6d72f2f3953d18e439091596612d4d89fa4f045bc027b009427fbc8e363",
+          "captured_at": "2026-12-24T07:31:58.656684+08:00",
+          "content_sha256": "a38e1ebede45c1e4a8789aa548e73940f9b2f8281e9e9ff85c344255b40a8bd2",
+          "excerpt": "Fifteen months later, it wrote more than 80%.",
+          "sentence_hash": "e3bedbba5422357c89ab681705333a505bccbe8185ec42b016e5440bbe13b3bc",
           "anchors": [
-            "mit"
+            "at",
+            "80%"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "The release is overshadowed by Anthropic’s recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish: Starting with our next Opus model, we’ll block research on LLM pretraining.",
+          "text": "Today it’s nearly 100%, and I haven’t written a line by hand in over a year.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-23T07:32:35.470424+08:00",
-          "content_sha256": "c75d8bb8d49e57022f1a8ab3d727e81646672a82875b26efa79326694925eda7",
-          "excerpt": "The release is overshadowed by Anthropic’s recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish: Starting with our next Opus model, we’ll block research on LLM pretraining.",
-          "sentence_hash": "321416e0d17ba41fb3baa86469ee82b72bb885c9b3d0b0502ff32cba463aaab2",
+          "captured_at": "2026-12-24T07:31:58.656695+08:00",
+          "content_sha256": "a38e1ebede45c1e4a8789aa548e73940f9b2f8281e9e9ff85c344255b40a8bd2",
+          "excerpt": "Today it’s nearly 100%, and I haven’t written a line by hand in over a year.",
+          "sentence_hash": "56b7625733087cc1eb429ffe9d7c9b28e98462b4a0e03a35bd33e8366b74285c",
           "anchors": [
-            "no",
-            "our",
-            "research",
-            "ai"
+            "100%"
           ]
         },
         {
           "fact_id": "f4",
-          "text": "[...] Our own research models don’t have these limits.",
+          "text": "[...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-23T07:32:35.470470+08:00",
-          "content_sha256": "c75d8bb8d49e57022f1a8ab3d727e81646672a82875b26efa79326694925eda7",
-          "excerpt": "[...] Our own research models don’t have these limits.",
-          "sentence_hash": "6ca11b7b6b0e714fca09c974fd2038181a66bf1fb01e614b2e24a3ce46ff1106",
-          "anchors": [
-            "mit",
-            "research"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-23T07:32:35.470505+08:00",
-          "content_sha256": "c75d8bb8d49e57022f1a8ab3d727e81646672a82875b26efa79326694925eda7",
-          "excerpt": "The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to.",
-          "sentence_hash": "acd1b72e7b278fa7391d29a7043b8e09e0787416ae7eda49aa929daa7335a8da",
+          "captured_at": "2026-12-24T07:31:58.656707+08:00",
+          "content_sha256": "a38e1ebede45c1e4a8789aa548e73940f9b2f8281e9e9ff85c344255b40a8bd2",
+          "excerpt": "[...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going.",
+          "sentence_hash": "aac3403d85bce5abde79bd77dbb4a7e71a3f42db878ceadcd2e762c4cdefd3dd",
           "anchors": [
             "our"
           ]
         },
         {
-          "fact_id": "f6",
-          "text": "This appears to be all about RSI—Recursive Self-Improvement.",
+          "fact_id": "f5",
+          "text": "Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build next.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-23T07:32:35.470521+08:00",
-          "content_sha256": "c75d8bb8d49e57022f1a8ab3d727e81646672a82875b26efa79326694925eda7",
-          "excerpt": "This appears to be all about RSI—Recursive Self-Improvement.",
-          "sentence_hash": "fa95317aa3912893a5482b2f4ae450d8eb53f547fcd677135064ce7fc6f0f483",
+          "captured_at": "2026-12-24T07:31:58.656724+08:00",
+          "content_sha256": "a38e1ebede45c1e4a8789aa548e73940f9b2f8281e9e9ff85c344255b40a8bd2",
+          "excerpt": "Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build next.",
+          "sentence_hash": "4978d8a56bd2a9c0383c22eff8610837d8b18df5f71f17693c0e3e7cd6c914df",
           "anchors": [
-            "rsi"
+            "our",
+            "at"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "— Boris Cherny, We are entering the software singularity Recent articles - Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you - 21st December 2026 - GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026 - dbshare.town publishes SQL",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-24T07:31:58.656748+08:00",
+          "content_sha256": "a38e1ebede45c1e4a8789aa548e73940f9b2f8281e9e9ff85c344255b40a8bd2",
+          "excerpt": "— Boris Cherny, We are entering the software singularity Recent articles - Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you - 21st December 2026 - GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026 - dbshare.town publishes SQL",
+          "sentence_hash": "6f17b34f17530f6d9eba1b903c9e41da8f9ad8cb30de44fa30bf93e523a30b65",
+          "anchors": [
+            "at",
+            "December 20"
           ]
         }
       ],
       "entities": [
-        "recursive self",
-        "ai",
-        "anthropic",
-        "san francisco",
-        "gpt",
-        "candlish",
-        "starting",
-        "given",
-        "no",
-        "gemini",
-        "carbon",
-        "medium",
-        "llm",
-        "claude sonnet",
+        "today",
+        "bluesky",
         "december",
-        "they",
-        "turning",
-        "astra",
+        "lite",
+        "anthropic",
+        "protocol",
         "our",
-        "claude fable",
-        "improvement",
-        "open source",
-        "research",
-        "sam mc",
-        "claude",
-        "rsi",
-        "phone",
-        "mitnc",
-        "claude opus",
-        "mit",
-        "opus",
         "sonnet",
-        "christmas",
-        "neon",
-        "sfo"
+        "cohere transcribe",
+        "boris cherny",
+        "recent",
+        "february",
+        "when claude code",
+        "claude code",
+        "opus",
+        "astra",
+        "fifteen",
+        "claude",
+        "gpt",
+        "at"
       ],
-      "numbers": [],
+      "numbers": [
+        "80%",
+        "100%"
+      ],
       "dates": [
+        "February 20",
         "December 20"
       ],
       "unknowns": [],
@@ -156,126 +261,133 @@
         "has_fulltext": true,
         "has_multiple_sources": false,
         "fact_count": 6,
-        "anchor_count": 36
+        "anchor_count": 24
       },
       "evidence_complete": true,
       "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-23-AM.json",
-      "source_artifact_date": "2026-12-23",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-24-AM.json",
+      "source_artifact_date": "2026-12-24",
       "freshness_label": "today"
     },
     {
-      "article_id": "a1_3c01b2cd3ee9934744450b33",
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "publisher": "DeepMind 博客",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "category": "科技",
-      "published_at": "2026-12-22T14:02:46+00:00",
-      "why_relevant": "DeepMind给AI智能体加实时安全监管",
-      "relevance_score": 8.0,
+      "article_id": "a1_732b3350cdc77f0fa9d6452d",
+      "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+      "publisher": "The Guardian",
+      "summary": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groupsA US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali immigrants who were ​admitted as refugees subject to deportation.In an order issued on Wednesday, US district Judge Myong Joun in Boston halted the move until 8 January while he considers a legal challenge. Continue reading...",
+      "category": "国际",
+      "published_at": "2026-12-23T20:55:41+00:00",
+      "why_relevant": "联邦法官叫停遣返，5家媒体关注",
+      "relevance_score": 7.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "Bringing real-time security oversight to AI agents Securing agent actions by combining AI reasoning, classic security rules, and Google security ecosystem tools Unlike traditional chatbots, autonomous AI agents take real actionsârunning commands, reading external content, and acc",
+          "text": "A US federal judge has temporarily blocked the Trump administration from making more than 4,400 Somali immigrants who were admitted as refugees subject to deportation.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-23T07:32:35.472507+08:00",
-          "content_sha256": "1b97dcc2ca372065eb8ce6057b51de9d6a78eb229450f2716c8ce2a8cbd60c8f",
-          "excerpt": "Bringing real-time security oversight to AI agents Securing agent actions by combining AI reasoning, classic security rules, and Google security ecosystem tools Unlike traditional chatbots, autonomous AI agents take real actionsârunning commands, reading external content, and acc",
-          "sentence_hash": "21045a228178a9086dd28e87517824cd1f6d1e5ef75e4197616d135aba474743",
+          "captured_at": "2026-12-24T07:31:58.657570+08:00",
+          "content_sha256": "f51d69a9922ebea1a4b2dd774bc6874cbc947e5577e64f3248576d66608297d9",
+          "excerpt": "A US federal judge has temporarily blocked the Trump administration from making more than 4,400 Somali immigrants who were admitted as refugees subject to deportation.",
+          "sentence_hash": "91384d967f967ab88b3958d0ed82af2b30ceeb11d87b8dcaef5d27bf22b94996",
           "anchors": [
-            "across",
-            "auto",
-            "low"
+            "refugee"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "Because static security rules struggle with open-ended tasks and standalone AI monitors can themselves be fooled, defending agents calls for a hybrid approachâpairing rule-based code and security tools with selective AI reasoning.",
+          "text": "A day earlier, the secretary of homeland security, Markwayne Mullin, declared his department was giving the refugees until 15 February to leave voluntarily or face deportation.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-23T07:32:35.472539+08:00",
-          "content_sha256": "1b97dcc2ca372065eb8ce6057b51de9d6a78eb229450f2716c8ce2a8cbd60c8f",
-          "excerpt": "Because static security rules struggle with open-ended tasks and standalone AI monitors can themselves be fooled, defending agents calls for a hybrid approachâpairing rule-based code and security tools with selective AI reasoning.",
-          "sentence_hash": "5cb91560dad72b55af67da51dfaa7ebb77ea251a52fce7df07df04d266d98761",
+          "captured_at": "2026-12-24T07:31:58.657589+08:00",
+          "content_sha256": "f51d69a9922ebea1a4b2dd774bc6874cbc947e5577e64f3248576d66608297d9",
+          "excerpt": "A day earlier, the secretary of homeland security, Markwayne Mullin, declared his department was giving the refugees until 15 February to leave voluntarily or face deportation.",
+          "sentence_hash": "72ccdcc6458eed01fadc4ca8f3d7e646e63c158ddce0bdf0659ac5787e64d66d",
           "anchors": [
-            "ai"
+            "refugee",
+            "homeland security"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "Thatâs why today weâre sharing an early assessment of Google DeepMindâs built-in security oversight agent, along with a technical white paper that describes how it defends against prompt injection attacks.",
+          "text": "Those who go voluntarily would be offered $3,000 to travel out of the US.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-23T07:32:35.472560+08:00",
-          "content_sha256": "1b97dcc2ca372065eb8ce6057b51de9d6a78eb229450f2716c8ce2a8cbd60c8f",
-          "excerpt": "Thatâs why today weâre sharing an early assessment of Google DeepMindâs built-in security oversight agent, along with a technical white paper that describes how it defends against prompt injection attacks.",
-          "sentence_hash": "13251c856d1314f952002e46716e8ed944a601a4fd822e88c7c7cf8c7b0b00df",
+          "captured_at": "2026-12-24T07:31:58.657598+08:00",
+          "content_sha256": "f51d69a9922ebea1a4b2dd774bc6874cbc947e5577e64f3248576d66608297d9",
+          "excerpt": "Those who go voluntarily would be offered $3,000 to travel out of the US.",
+          "sentence_hash": "2e1b70f395323df4428f72bc4a4300775ab2fbc6e9958c0ce4dc9a032b166bf4",
           "anchors": [
-            "ai"
+            "$3,000 "
           ]
         },
         {
           "fact_id": "f4",
-          "text": "Working alongside Google DeepMindâs existing model-level and system-level safeguards, our security oversight agent is an active defense that governs what an autonomous agent does before it actsâinspecting real actions across multi-step workflows rather than just checking prompts ",
+          "text": "Marco Rubio, the US secretary of state, claimed last week that Somali refugees’ continued presence in the US posed “serious foreign policy consequences”, determining on Friday that thousands admitted to the US who have not acquired permanent residence status are a potential natio",
           "source_id": "source:primary",
-          "captured_at": "2026-12-23T07:32:35.472583+08:00",
-          "content_sha256": "1b97dcc2ca372065eb8ce6057b51de9d6a78eb229450f2716c8ce2a8cbd60c8f",
-          "excerpt": "Working alongside Google DeepMindâs existing model-level and system-level safeguards, our security oversight agent is an active defense that governs what an autonomous agent does before it actsâinspecting real actions across multi-step workflows rather than just checking prompts ",
-          "sentence_hash": "e197f50b914a2f0db1b50ceeb6b0383c71232f3f798def78ddc2276c8097e5a5",
+          "captured_at": "2026-12-24T07:31:58.657621+08:00",
+          "content_sha256": "f51d69a9922ebea1a4b2dd774bc6874cbc947e5577e64f3248576d66608297d9",
+          "excerpt": "Marco Rubio, the US secretary of state, claimed last week that Somali refugees’ continued presence in the US posed “serious foreign policy consequences”, determining on Friday that thousands admitted to the US who have not acquired permanent residence status are a potential natio",
+          "sentence_hash": "d5c87e0be7a1d7f0b53c36fb4cd537d23e3ed921e8b0c4ccbc8fce3c072bdbc0",
           "anchors": [
-            "across",
-            "auto",
-            "low"
+            "refugee",
+            "us"
           ]
         },
         {
           "fact_id": "f5",
-          "text": "Routine work passes silently, detected threats are designed to be blocked automatically, and high-stakes movesâlike sending data to an unfamiliar site or deleting unsaved workâare designed to pause for approval or stop outright.",
+          "text": "They argued the state department directive violates Somali refugees’ rights to due process and equal protection under the law.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-23T07:32:35.472604+08:00",
-          "content_sha256": "1b97dcc2ca372065eb8ce6057b51de9d6a78eb229450f2716c8ce2a8cbd60c8f",
-          "excerpt": "Routine work passes silently, detected threats are designed to be blocked automatically, and high-stakes movesâlike sending data to an unfamiliar site or deleting unsaved workâare designed to pause for approval or stop outright.",
-          "sentence_hash": "bc93e7b67d05f0aa54bd0e915d78439c88205f33a3fb98c2a51edb42bc2ca239",
+          "captured_at": "2026-12-24T07:31:58.657638+08:00",
+          "content_sha256": "f51d69a9922ebea1a4b2dd774bc6874cbc947e5577e64f3248576d66608297d9",
+          "excerpt": "They argued the state department directive violates Somali refugees’ rights to due process and equal protection under the law.",
+          "sentence_hash": "25f68fa4125a9a1c2267ad02c264a50eb834148fb5e2e493c4cb1e3b98c5084f",
           "anchors": [
-            "auto"
+            "under",
+            "refugee"
           ]
         },
         {
           "fact_id": "f6",
-          "text": "It already protects tens of millions of live internal developer actions at Google, and weâve begun an initial rollout for individuals in Google Antigravityâs Auto modeâstarting with key actions like running commands and accessing web linksâas well as for code execution in the Gem",
+          "text": "The Department of Homeland Security’s plan for Somali refugees has drawn intense criticism from immigrant advocacy groups and leaders across the US.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-23T07:32:35.472628+08:00",
-          "content_sha256": "1b97dcc2ca372065eb8ce6057b51de9d6a78eb229450f2716c8ce2a8cbd60c8f",
-          "excerpt": "It already protects tens of millions of live internal developer actions at Google, and weâve begun an initial rollout for individuals in Google Antigravityâs Auto modeâstarting with key actions like running commands and accessing web linksâas well as for code execution in the Gem",
-          "sentence_hash": "f79b2117e9c7ac1c2ab8cadc200f5e49875bf5d1ed0a76ed96ca6fa85ac38a5b",
+          "captured_at": "2026-12-24T07:31:58.657652+08:00",
+          "content_sha256": "f51d69a9922ebea1a4b2dd774bc6874cbc947e5577e64f3248576d66608297d9",
+          "excerpt": "The Department of Homeland Security’s plan for Somali refugees has drawn intense criticism from immigrant advocacy groups and leaders across the US.",
+          "sentence_hash": "1e2b90faf16ee6aa11680bd977553dc2fef1b3e6f2ceba87aec83dca25ea2485",
           "anchors": [
-            "key"
+            "refugee"
           ]
         }
       ],
       "entities": [
-        "across",
-        "auto",
-        "in gray swan",
-        "ai",
-        "nearly",
-        "while",
-        "low",
-        "bringing",
-        "flash",
-        "securing",
-        "unlike",
-        "because",
-        "gemini",
-        "increased",
-        "working",
-        "key",
-        "google",
-        "mind",
-        "routine",
-        "google antigravity",
-        "google deep"
+        "refugee",
+        "immigration services",
+        "united states",
+        "under",
+        "wednesday",
+        "citizenship",
+        "us",
+        "marco rubio",
+        "judge myong joun",
+        "friday",
+        "boston",
+        "minnesota",
+        "homeland security",
+        "jenny stohl powell",
+        "february",
+        "african",
+        "markwayne mullin",
+        "those",
+        "stohl",
+        "they",
+        "these",
+        "immigration law center",
+        "somalis",
+        "the department",
+        "somali",
+        "january",
+        "trump"
       ],
-      "numbers": [],
+      "numbers": [
+        "$3,000 "
+      ],
       "dates": [],
       "unknowns": [
         "缺少明确时间"
@@ -284,470 +396,86 @@
         "has_fulltext": true,
         "has_multiple_sources": true,
         "fact_count": 6,
-        "anchor_count": 21
+        "anchor_count": 28
       },
       "evidence_complete": true,
       "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-23-AM.json",
-      "source_artifact_date": "2026-12-23",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-24-AM.json",
+      "source_artifact_date": "2026-12-24",
       "freshness_label": "today"
     },
     {
-      "article_id": "a1_7b3e0ab523afc60195d1bb8a",
-      "title": "Stock Market Today, Dec. 22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions/?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "summary": "A sweeping crackdown on semiconductor exports to China is rattling Wall Street, raising fresh concerns about the growth outlook for some of the market's biggest technology companies.",
-      "category": "财经",
-      "published_at": "2026-12-22T23:14:02+00:00",
-      "why_relevant": "芯片出口禁令重挫AI股，市场主线",
-      "relevance_score": 8.0,
+      "article_id": "a1_60c7d27f9f2fd21955e2166b",
+      "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
+      "publisher": "The Guardian",
+      "summary": "Latest attack brings number killed in boat strikes to at least 259 since Trump administration began campaign in 2025The US military said it killed two people in a strike on Tuesday on a small boat in the Caribbean Sea, continuing the Trump administration’s campaign against alleged drug traffickers in Latin America.The latest attack brings the number of people who have been killed in such boat strikes to at least 259 since the administration began targeting those it calls “narco-terrorists” in Se",
+      "category": "国际",
+      "published_at": "2026-12-23T13:35:13+00:00",
+      "why_relevant": "美军加勒比船只打击致259死",
+      "relevance_score": 7.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions A sweeping crackdown on semiconductor exports to China is rattling Wall Street, raising fresh concerns about the growth outlook for some of the market's biggest technology companies.",
+          "text": "The latest attack brings the number of people who have been killed in such boat strikes to at least 259 since the administration began targeting those it calls “narco-terrorists” in September 2025.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-23T07:32:35.473971+08:00",
-          "content_sha256": "bcfaee99f451c5e3fae67b0275a034cea16d3f5da56c26c9d578179cc0c4515a",
-          "excerpt": "22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions A sweeping crackdown on semiconductor exports to China is rattling Wall Street, raising fresh concerns about the growth outlook for some of the market's biggest technology companies.",
-          "sentence_hash": "01ab13e37d61d7d02945cb5da70ee950f86dff4ced02aab111a6d6f90f56feb7",
+          "captured_at": "2026-12-24T07:31:58.658226+08:00",
+          "content_sha256": "b13de4d7a7c04e6b4259622fe6f0fc6ae0416d5121b88dcfec91a857d019d1ad",
+          "excerpt": "The latest attack brings the number of people who have been killed in such boat strikes to at least 259 since the administration began targeting those it calls “narco-terrorists” in September 2025.",
+          "sentence_hash": "e50e9607272237079acb928c21d3b5e7e14a29167b042fae1fc72d34f24f7611",
           "anchors": [
-            "companies",
-            "ai"
+            "September 20"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "By RJ Fulton – Wall Street finished lower Tuesday as tighter U.S.",
+          "text": "Critics have questioned the legality of the boat strikes as well as their effectiveness, in part because the fentanyl behind many drug deaths is typically trafficked to the United States over land from Mexico, where it is produced with chemicals imported from China and India.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-23T07:32:35.473994+08:00",
-          "content_sha256": "bcfaee99f451c5e3fae67b0275a034cea16d3f5da56c26c9d578179cc0c4515a",
-          "excerpt": "By RJ Fulton – Wall Street finished lower Tuesday as tighter U.S.",
-          "sentence_hash": "81de378c695a1bcc84155e127f3bf87bdea8eb470f96d4aa31332d3fd543f267",
+          "captured_at": "2026-12-24T07:31:58.658258+08:00",
+          "content_sha256": "b13de4d7a7c04e6b4259622fe6f0fc6ae0416d5121b88dcfec91a857d019d1ad",
+          "excerpt": "Critics have questioned the legality of the boat strikes as well as their effectiveness, in part because the fentanyl behind many drug deaths is typically trafficked to the United States over land from Mexico, where it is produced with chemicals imported from China and India.",
+          "sentence_hash": "8ca7f1dd0d5e2f105b6cc2febfb220b7f75062b21935e5938736c50018954fb9",
           "anchors": [
-            "tighter"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "The Nasdaq Composite (^IXIC -1.08%) led the decline, falling 1.08% to 24,746, while the S&P 500 (^GSPC -0.42%) slipped 0.44% to 7,317.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-23T07:32:35.474022+08:00",
-          "content_sha256": "bcfaee99f451c5e3fae67b0275a034cea16d3f5da56c26c9d578179cc0c4515a",
-          "excerpt": "The Nasdaq Composite (^IXIC -1.08%) led the decline, falling 1.08% to 24,746, while the S&P 500 (^GSPC -0.42%) slipped 0.44% to 7,317.",
-          "sentence_hash": "e3559ef745bd6c2657b075da98ce5bcbc79a74ba0a7df2dededd6072833c0467",
-          "anchors": [
-            "0.42%",
-            "dec",
-            "0.44%",
-            "1.08%"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "The Dow Jones Industrial Average (^DJI -0.04%) fared comparatively better, edging down 0.04% to 49,781.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-23T07:32:35.474039+08:00",
-          "content_sha256": "bcfaee99f451c5e3fae67b0275a034cea16d3f5da56c26c9d578179cc0c4515a",
-          "excerpt": "The Dow Jones Industrial Average (^DJI -0.04%) fared comparatively better, edging down 0.04% to 49,781.",
-          "sentence_hash": "50a7460cac93d9adbb63a6de34f525f7ef7801397d9cb4cc33e9cf21a7f0fd50",
-          "anchors": [
-            "0.04%"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "Elsewhere, gold declined 0.56% to $3,615.70, while the 10-year Treasury yield climbed to 5.02%, adding pressure to interest rate-sensitive sectors.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-23T07:32:35.474058+08:00",
-          "content_sha256": "bcfaee99f451c5e3fae67b0275a034cea16d3f5da56c26c9d578179cc0c4515a",
-          "excerpt": "Elsewhere, gold declined 0.56% to $3,615.70, while the 10-year Treasury yield climbed to 5.02%, adding pressure to interest rate-sensitive sectors.",
-          "sentence_hash": "1007fc482892d03152875fceac14cc8f766884bc7db2c9be7fa3bf8e4732e10a",
-          "anchors": [
-            "dec",
-            "5.02%",
-            "0.56%",
-            "$3,615.70"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "Energy stocks outperformed amid rising oil prices and geopolitical tensions, while utilities gained 0.55% and industrials fell 1.31%.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-23T07:32:35.474078+08:00",
-          "content_sha256": "bcfaee99f451c5e3fae67b0275a034cea16d3f5da56c26c9d578179cc0c4515a",
-          "excerpt": "Energy stocks outperformed amid rising oil prices and geopolitical tensions, while utilities gained 0.55% and industrials fell 1.31%.",
-          "sentence_hash": "494b29962ed825ebc55b3f6a80c4b72742cab73ccfb322381e05db75939fa2d8",
-          "anchors": [
-            "1.31%",
-            "0.55%",
-            "ai"
+            "us"
           ]
         }
       ],
       "entities": [
-        "fulton",
-        "companies",
-        "flowers foods",
-        "nvda",
-        "ai",
-        "global ratings",
-        "the dow jones industrial average",
-        "meanwhile",
-        "china",
-        "gild",
+        "caribbean",
+        "united states",
+        "donald trump",
+        "us",
         "tuesday",
-        "the nasdaq composite",
-        "american",
-        "gilead sciences",
-        "flo",
-        "zenddmya",
-        "export controls modernization act",
-        "stock market today",
-        "wall street",
-        "elsewhere",
-        "congress passes sweeping china chip restrictions",
-        "dji",
-        "investors",
-        "cadence design systems",
-        "congress",
-        "cdns",
-        "stocks tumble",
-        "dec",
-        "ixic",
-        "rj",
-        "hestia capital management",
-        "nvidia",
-        "chinese",
-        "tighter",
-        "energy",
-        "treasury",
-        "today",
-        "house",
-        "fda",
-        "gspc",
-        "monday",
-        "more"
+        "september",
+        "americans",
+        "democratic",
+        "but",
+        "china",
+        "india",
+        "mexico",
+        "caribbean sea",
+        "critics",
+        "trinidadian",
+        "southern command",
+        "ecuadorian",
+        "trump",
+        "latin america"
       ],
-      "numbers": [
-        "16.89%",
-        "0.04%",
-        "1.08%",
-        "0.44%",
-        "0.56%",
-        "5.02%",
-        "0.55%",
-        "4.62%",
-        "13.86%",
-        "$3,615.70",
-        "3.76%",
-        "1.31%",
-        "4.60%",
-        "0.42%"
+      "numbers": [],
+      "dates": [
+        "September 20"
       ],
-      "dates": [],
-      "unknowns": [
-        "缺少明确时间"
-      ],
+      "unknowns": [],
       "coverage": {
         "has_fulltext": true,
         "has_multiple_sources": false,
-        "fact_count": 6,
-        "anchor_count": 56
+        "fact_count": 2,
+        "anchor_count": 20
       },
       "evidence_complete": true,
       "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-23-AM.json",
-      "source_artifact_date": "2026-12-23",
-      "freshness_label": "today"
-    },
-    {
-      "article_id": "a1_80b6138d38bce74cdaf0ef1c",
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC World",
-      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-      "category": "国际",
-      "published_at": "2026-12-22T21:32:03+00:00",
-      "why_relevant": "俄乌互袭桥梁，圣诞停火前博弈",
-      "relevance_score": 7.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire - Published Russia and Ukraine have stepped up attacks on bridges ahead of the first of three 48-hour ceasefires that starts on Wednesday night.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-23T07:32:35.475754+08:00",
-          "content_sha256": "c7a2dc8084717327f4d5fab257928862f2f5688cebb3a8a3f499a7c2fea69ffa",
-          "excerpt": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire - Published Russia and Ukraine have stepped up attacks on bridges ahead of the first of three 48-hour ceasefires that starts on Wednesday night.",
-          "sentence_hash": "a3a69aaf8ca0923d1ead20890ac5e89374893937685fab00fbb2c3dd78ee0ec4",
-          "anchors": [
-            "fire"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "It comes as six people have been killed in a Russian air attack on Tuesday in the southern city of Zaporizhzhia, according to Ukrainian authorities.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-23T07:32:35.475791+08:00",
-          "content_sha256": "c7a2dc8084717327f4d5fab257928862f2f5688cebb3a8a3f499a7c2fea69ffa",
-          "excerpt": "It comes as six people have been killed in a Russian air attack on Tuesday in the southern city of Zaporizhzhia, according to Ukrainian authorities.",
-          "sentence_hash": "4187274981d7e6f0e45aef7b9b375d0e607d4ce00dbd02702a5397b257d2498d",
-          "anchors": [
-            "according"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "Following the attacks, almost 60,000 households were left without electricity, the acting head of Zaporizhzhia's Military Administration, Mykhailo Semikin, said.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-23T07:32:35.475822+08:00",
-          "content_sha256": "c7a2dc8084717327f4d5fab257928862f2f5688cebb3a8a3f499a7c2fea69ffa",
-          "excerpt": "Following the attacks, almost 60,000 households were left without electricity, the acting head of Zaporizhzhia's Military Administration, Mykhailo Semikin, said.",
-          "sentence_hash": "6f3906672cc504f700a049af2accf685718fe257d28cc09bae07e54c054d1301",
-          "anchors": [
-            "with"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "\"The enemy wants to create two Zaporizhzhias,\" echoed President Volodymyr Zelensky.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-23T07:32:35.475850+08:00",
-          "content_sha256": "c7a2dc8084717327f4d5fab257928862f2f5688cebb3a8a3f499a7c2fea69ffa",
-          "excerpt": "\"The enemy wants to create two Zaporizhzhias,\" echoed President Volodymyr Zelensky.",
-          "sentence_hash": "e6e0fc7e39baadc11d4558f0445476ae3e5e826219a0e86f6651115860cd1f42",
-          "anchors": [
-            "two"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "Traffic was also suspended following strikes on a bridge over the Dnipro river in the central Ukrainian city of Kremenchuk, said local mayor Vitalii Maletskyi.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-23T07:32:35.475884+08:00",
-          "content_sha256": "c7a2dc8084717327f4d5fab257928862f2f5688cebb3a8a3f499a7c2fea69ffa",
-          "excerpt": "Traffic was also suspended following strikes on a bridge over the Dnipro river in the central Ukrainian city of Kremenchuk, said local mayor Vitalii Maletskyi.",
-          "sentence_hash": "c858d64721eda03417cb67297a9beb2e4291f5a8209b7e87f7f35078d1382c7a",
-          "anchors": [
-            "following"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "The first of three short ceasefires is due to come into force at 23:00 (21:00 GMT) on 24 December and last for 48 hours.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-23T07:32:35.475900+08:00",
-          "content_sha256": "c7a2dc8084717327f4d5fab257928862f2f5688cebb3a8a3f499a7c2fea69ffa",
-          "excerpt": "The first of three short ceasefires is due to come into force at 23:00 (21:00 GMT) on 24 December and last for 48 hours.",
-          "sentence_hash": "ed5a0b4e36e7d0c267a2efa7d4f490bff7d58f0279740743ae2db6a830d80aed",
-          "anchors": [
-            "fire"
-          ]
-        }
-      ],
-      "entities": [
-        "zaporizhzhia",
-        "russia",
-        "another",
-        "links",
-        "vitalii maletskyi",
-        "kremenchuk",
-        "ukrainian",
-        "dnipro",
-        "tuesday",
-        "on tuesday zelensky",
-        "zaporizhzhias",
-        "military administration",
-        "traffic",
-        "crimea",
-        "ukraine",
-        "ballistic",
-        "december",
-        "two",
-        "vladimir saldo",
-        "published\nrussia",
-        "dsns",
-        "orthodox christmas",
-        "with",
-        "gmt",
-        "wednesday",
-        "fire",
-        "president volodymyr zelensky",
-        "russian",
-        "following",
-        "january",
-        "kherson",
-        "kerch",
-        "mykhailo semikin",
-        "crimean",
-        "new year",
-        "fp",
-        "christmas",
-        "point",
-        "semikin",
-        "moscow",
-        "according"
-      ],
-      "numbers": [],
-      "dates": [],
-      "unknowns": [
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": true,
-        "fact_count": 6,
-        "anchor_count": 41
-      },
-      "evidence_complete": true,
-      "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-23-AM.json",
-      "source_artifact_date": "2026-12-23",
-      "freshness_label": "today"
-    },
-    {
-      "article_id": "a1_35e034c2b52a5979c67c6783",
-      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC World",
-      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-      "category": "国际",
-      "published_at": "2026-12-22T22:17:03+00:00",
-      "why_relevant": "以色列新总理首会特朗普，涉伊朗",
-      "relevance_score": 7.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda - Published Israel's new Prime Minister Gadi Eisenkot is in Florida meeting US President Donald Trump for the first time since taking power 12 days ago.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-23T07:32:35.477026+08:00",
-          "content_sha256": "98e0373b4e89cd4b5d30f46139dae14d370488457aee5b57ba5bbef307500c82",
-          "excerpt": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda - Published Israel's new Prime Minister Gadi Eisenkot is in Florida meeting US President Donald Trump for the first time since taking power 12 days ago.",
-          "sentence_hash": "a721f5196f1fedcc03bfe04383bf641e5a74297416d5e1909240bc34d6769763",
-          "anchors": [
-            "for"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "Like Trump, Eisenkot appears less eager than his predecessor Benjamin Netanyahu to quickly resume attacks.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-23T07:32:35.477050+08:00",
-          "content_sha256": "98e0373b4e89cd4b5d30f46139dae14d370488457aee5b57ba5bbef307500c82",
-          "excerpt": "Like Trump, Eisenkot appears less eager than his predecessor Benjamin Netanyahu to quickly resume attacks.",
-          "sentence_hash": "4a00ead32614357d944a61361b88171594dc112d76901426ddff814d42495af2",
-          "anchors": [
-            "less"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "\"My uncompromising position for decades has been that Iran must not possess nuclear weapons,\" he said, \"and we will do everything in our power to prevent Iran from acquiring nuclear and unconventional weapons.\" The two leaders are also expected to discuss how to move forward with",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-23T07:32:35.477084+08:00",
-          "content_sha256": "98e0373b4e89cd4b5d30f46139dae14d370488457aee5b57ba5bbef307500c82",
-          "excerpt": "\"My uncompromising position for decades has been that Iran must not possess nuclear weapons,\" he said, \"and we will do everything in our power to prevent Iran from acquiring nuclear and unconventional weapons.\" The two leaders are also expected to discuss how to move forward with",
-          "sentence_hash": "faa98fc160a5a73e78ebcef3f1702f1641bd564711b110062dd8d8e3037b3bfd",
-          "anchors": [
-            "for",
-            "un",
-            "us"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "Eisenkot has previously insisted reconstruction there cannot begin until Hamas has been disarmed, and has ruled out withdrawing troops in the foreseeable future - steps that are cornerstones of Trump's plan.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-23T07:32:35.477107+08:00",
-          "content_sha256": "98e0373b4e89cd4b5d30f46139dae14d370488457aee5b57ba5bbef307500c82",
-          "excerpt": "Eisenkot has previously insisted reconstruction there cannot begin until Hamas has been disarmed, and has ruled out withdrawing troops in the foreseeable future - steps that are cornerstones of Trump's plan.",
-          "sentence_hash": "b9c86f4de4401d0a1f2ed450e28f8b9b75c66a915a413163a95654621caa39cd",
-          "anchors": [
-            "for",
-            "un",
-            "us"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "Since Eisenkot took office, around 50 Palestinians, including women and children, have been killed in Israeli attacks, according to health officials in Gaza.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-23T07:32:35.477126+08:00",
-          "content_sha256": "98e0373b4e89cd4b5d30f46139dae14d370488457aee5b57ba5bbef307500c82",
-          "excerpt": "Since Eisenkot took office, around 50 Palestinians, including women and children, have been killed in Israeli attacks, according to health officials in Gaza.",
-          "sentence_hash": "a822a04111b1790f7c0ea45f82302533e8d7b539bc806c000259788fd7a24ba1",
-          "anchors": [
-            "un"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "Meanwhile, nearly 1.4 million people are living in tents and makeshift shelters, according to the UN, with tens of thousands of families struggling to protect themselves from the bitter cold and repeated flooding.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-23T07:32:35.477149+08:00",
-          "content_sha256": "98e0373b4e89cd4b5d30f46139dae14d370488457aee5b57ba5bbef307500c82",
-          "excerpt": "Meanwhile, nearly 1.4 million people are living in tents and makeshift shelters, according to the UN, with tens of thousands of families struggling to protect themselves from the bitter cold and repeated flooding.",
-          "sentence_hash": "83f0d604e782dc29902e6dcd4ef62298b01623a9872a5050c8297236f759b0e9",
-          "anchors": [
-            "1.4 million",
-            "us"
-          ]
-        }
-      ],
-      "entities": [
-        "new israeli",
-        "meanwhile",
-        "un",
-        "hamas",
-        "gaza",
-        "israelis",
-        "president donald trump",
-        "white house",
-        "florida",
-        "palestinians",
-        "less",
-        "trump",
-        "on tuesday",
-        "december\nthis",
-        "prime minister gadi eisenkot",
-        "israel",
-        "pm",
-        "gadi eisenkot",
-        "israeli",
-        "iran",
-        "for trump",
-        "for",
-        "published",
-        "published\nisrael",
-        "since eisenkot",
-        "like trump",
-        "netanyahu",
-        "us",
-        "middle east",
-        "mar",
-        "america",
-        "benjamin netanyahu",
-        "lago",
-        "but",
-        "eisenkot"
-      ],
-      "numbers": [
-        "1.4 million"
-      ],
-      "dates": [],
-      "unknowns": [
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": true,
-        "fact_count": 6,
-        "anchor_count": 36
-      },
-      "evidence_complete": true,
-      "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-23-AM.json",
-      "source_artifact_date": "2026-12-23",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-24-AM.json",
+      "source_artifact_date": "2026-12-24",
       "freshness_label": "today"
     }
   ]
