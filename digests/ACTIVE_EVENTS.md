@@ -1,6 +1,78 @@
 # 活跃事件总览
 
-> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-25 07:33。
+> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-26 07:33。
+
+## Russia launches missile attack on Kyiv after Christmas ceasefire expires
+- 状态：更新中；首见 2026-12-26；最近更新 2026-12-26
+- 最新事实：Russia launches missile attack on Kyiv after Christmas ceasefire expires - Published Ukraine's capital Kyiv has come under a ballistic missile attack, a little over an hour after a two-day Christmas ceasefire between Ukraine and Russia expired.
+- 事件 ID：`evt_20261226_0a9facf120fa`
+
+## Nato to bolster defences after suspected Russian missile shot down over Finland
+- 状态：更新中；首见 2026-12-26；最近更新 2026-12-26
+- 最新事实：“Nato stands in full solidarity with our ally, Finland.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261226_c32db14c6b81`
+
+## kalil0321/reverse-api-engineer
+- 状态：更新中；首见 2026-12-26；最近更新 2026-12-26
+- 最新事实：Turn websites into APIs.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261226_f528539ce6c0`
+
+## Trump to sign sweeping AI chip and tool export bill despite economic warnings
+- 状态：更新中；首见 2026-12-26；最近更新 2026-12-26
+- 最新事实：Trump to sign sweeping AI chip and tool export bill despite economic warnings — calls it unnecessary as China threatens ‘resolute countermeasures’ ‘We can live with it.’ Congress just passed a sweeping bill that would impose tighter export controls on AI chips, chipmaking tools, 
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261226_06fd5143abad`
+
+## Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash
+- 状态：更新中；首见 2026-12-26；最近更新 2026-12-26
+- 最新事实：Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash — ‘What if I stole this guy’s game?’, dev fears more AI copycats will follow xQc doesn't plan to release the game, but his actions might make others think it's a viable way to make a quick buck.
+- 事件 ID：`evt_20261226_2110ad5f2c5b`
+
+## As Trump again threatens Iran, what are the war’s prospects in 2027?
+- 状态：更新中；首见 2026-12-26；最近更新 2026-12-26
+- 最新事实：Terrible thing to say at Christmas time, but if they don’t behave, they’re not going to be around very long, I can tell you that.” Trump’s warning came just days after his first meeting with new Israeli Prime Minister Gadi Eisenkot.
+- 事件 ID：`evt_20261226_3919cfca18c6`
+
+## Japan automakers log record China investment deficit as sales drop
+- 状态：更新中；首见 2026-12-26；最近更新 2026-12-26
+- 最新事实：Japan automakers log record China investment deficit as sales drop EV-driven shift sends once-brisk expansion in growth market into reverse Honda Motor hopes to turn around its fortunes in China with electric vehicles.
+- 事件 ID：`evt_20261226_31c6529ceba0`
+
+## US-China AI rivalry spreads to training data as American suppliers exit market
+- 状态：更新中；首见 2026-12-26；最近更新 2026-12-26
+- 最新事实：US-China AI rivalry spreads to training data as American suppliers exit market Retreat comes as Washington steps up scrutiny of the industry over potential national security concerns A growing number of American AI data suppliers are pulling out of China under mounting political 
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261226_d929130580f4`
+
+## Iran-backed Iraq militia says it attacked US base in Kuwait
+- 状态：更新中；首见 2026-12-26；最近更新 2026-12-26
+- 仍待观察：正文未抓到；缺少明确时间
+- 事件 ID：`evt_20261226_3dd991dc20ce`
+
+## google/skills
+- 状态：更新中；首见 2026-12-26；最近更新 2026-12-26
+- 最新事实：npx skills add google/skills When prompted, select specific skills or all skills, the target agents to configure, and the installation scope (project or global).
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261226_d9f179ecf770`
+
+## The 10 Most-Hyped Crypto Projects of 2026
+- 状态：更新中；首见 2026-12-26；最近更新 2026-12-26
+- 最新事实：- Robinhood-related categories accounted for 22.3% of the interest CoinGecko tracked in the third quarter.
+- 事件 ID：`evt_20261226_2443cb94db83`
+
+## Every S&P 500 Sector Is Up This Quarter Except Tech, and It’s Dragging the Whole Market Down
+- 状态：更新中；首见 2026-12-26；最近更新 2026-12-26
+- 最新事实：Every S&P 500 Sector Is Up This Quarter Except Tech, and It’s Dragging the Whole Market Down The slide in NVIDIA (NASDAQ:NVDA | NVDA Price Prediction) alone took about 3.2 points off the S&P 500 so far in the fourth quarter.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261226_bd143456f302`
+
+## The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990
+- 状态：更新中；首见 2026-12-26；最近更新 2026-12-26
+- 最新事实：The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990 The Cboe Volatility Index (VIX) closed at 14.82 on Dec.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261226_1489dba3b5d8`
 
 ## Quoting Artificial Analysis
 - 状态：更新中；首见 2026-12-25；最近更新 2026-12-25
@@ -2060,68 +2132,4 @@
 - 最新事实：Programming note: there will be no The Pulse tomorrow.
 - 仍待观察：缺少明确时间
 - 事件 ID：`evt_20261126_6b1971e91c39`
-
-## Three LLM inflection points in twelve months
-- 状态：更新中；首见 2026-11-25；最近更新 2026-11-25
-- 最新事实：Three LLM inflection points in twelve months 24th November 2026 I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelv
-- 事件 ID：`evt_20261125_2443e54aa0b3`
-
-## GLM-5.4: Toward Generalized Coding with Our First Loop Transformer
-- 状态：更新中；首见 2026-11-25；最近更新 2026-11-25
-- 最新事实：23rd November 2026 - Link Blog GLM-5.4: Toward Generalized Coding with Our First Loop Transformer.
-- 事件 ID：`evt_20261125_1cd0ca6d3935`
-
-## Nvidia’s Jensen Huang says he is in therapy, as comeback rally fades
-- 状态：更新中；首见 2026-11-25；最近更新 2026-11-25
-- 最新事实：Jensen Huang apologised to Nvidia staff and said he was in therapy on Tuesday, as a stock rally triggered by his shock return as CEO faltered amid persistent doubts over the probes he faces and the fate of the AI investment boom.
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261125_993439d1f4fc`
-
-## US attorney general dodges questions about Nvidia investigation
-- 状态：更新中；首见 2026-11-25；最近更新 2026-11-25
-- 最新事实：US attorney general dodges questions about Nvidia investigation - Published US Attorney General Todd Blanche has backed Nvidia as a "good corporate citizen" while refusing to comment on whether the AI chipmaker was under federal investigation.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261125_3bc50bb970e2`
-
-## US soldier Jian Zhao admits selling military information to Chinese buyers
-- 状态：更新中；首见 2026-11-25；最近更新 2026-11-25
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261125_44ef2c3414c6`
-
-## openvinotoolkit/openvino
-- 状态：更新中；首见 2026-11-25；最近更新 2026-11-25
-- 最新事实：- Inference Optimization: Boost deep learning performance in computer vision, automatic speech recognition, generative AI, natural language processing with large and small language models, and many other common tasks.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261125_d4167de1c396`
-
-## Nasdaq slumps about 1.5% as Nvidia comeback reverses course and Anthropic breaks IPO price: Live updates
-- 状态：更新中；首见 2026-11-25；最近更新 2026-11-25
-- 最新事实：The Nasdaq Composite fell on Tuesday, giving back some of the sharp gains from the previous session that were sparked by Jensen Huang's return as Nvidia CEO.
-- 事件 ID：`evt_20261125_d88cdcd50283`
-
-## Bitcoin drops as November spot ETF outflows increase to record $4.71 billion
-- 状态：更新中；首见 2026-11-25；最近更新 2026-11-25
-- 最新事实：Bitcoin drops as November spot ETF outflows increase to record $4.71 billion
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261125_911e8b7bbdb8`
-
-## Houthi attack on Riyadh’s PIF Tower injures 11
-- 状态：更新中；首见 2026-11-25；最近更新 2026-11-25
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261125_8f134afbcb91`
-
-## Why Asia’s AI rally faces a tougher road even after Jensen Huang’s comeback
-- 状态：更新中；首见 2026-11-25；最近更新 2026-11-25
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261125_bd9e54dcc8bd`
-
-## A Russian strike on Ukraine kills 2 and wounds 48 as Kyiv explains its attack in Libya
-- 状态：更新中；首见 2026-11-25；最近更新 2026-11-25
-- 最新事实：Published On 24 Nov 2026 This live page is now closed.
-- 事件 ID：`evt_20261125_9ff934ae7c35`
-
-## How cautious investors are struggling to avoid the AI bubble
-- 状态：更新中；首见 2026-11-25；最近更新 2026-11-25
-- 最新事实：How cautious investors are struggling to avoid the AI bubble November 24, 2026 The tech-heavy Nasdaq stock index roared back to life this week after a worrying sell-off recently that saw huge falls in technology and artificial intelligence (AI)-related stocks.
-- 事件 ID：`evt_20261125_6eae578c6d6c`
 

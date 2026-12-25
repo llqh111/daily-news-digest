@@ -1,0 +1,1697 @@
+{
+  "schema_version": 1,
+  "source": "daily-news-digest",
+  "run_key": "2026-12-26-AM",
+  "date": "2026-12-26",
+  "session": "AM",
+  "delivered_at": "2026-12-26T07:33:36.881737+08:00",
+  "delivery_successful": true,
+  "exported_at": "2026-12-25T23:33:36.884002+00:00",
+  "quality": {
+    "schema_version": 2,
+    "total_items": 13,
+    "items_with_unsupported_numbers": 0,
+    "unsupported_ratio": 0.0,
+    "items_without_fulltext": 1,
+    "items_with_headline_only_numbers": 0,
+    "rewrite": {
+      "triggered": true,
+      "status": "complete",
+      "mode": "evidence_items",
+      "judge_status": "complete",
+      "judge_score": 5.0,
+      "judge_model": "deepseek-flash",
+      "items": [
+        {
+          "article_id": "a1_70cca356868909e5d218b67f",
+          "status": "accepted"
+        },
+        {
+          "article_id": "a1_2c20aed4136b4ad854e37bdc",
+          "status": "accepted"
+        },
+        {
+          "article_id": "a1_e268b1f26020cfdee5a8dfb0",
+          "status": "accepted"
+        },
+        {
+          "article_id": "a1_fbaeb8b608280fcf290a5d3f",
+          "status": "source_fallback"
+        },
+        {
+          "article_id": "a1_035d9f0b4f3817d8089ef08c",
+          "status": "source_fallback"
+        },
+        {
+          "article_id": "a1_e2b8c5af78dad653aa96fcf5",
+          "status": "source_fallback"
+        },
+        {
+          "article_id": "a1_88774eb97a9a0449227e1f98",
+          "status": "source_fallback"
+        }
+      ],
+      "unmapped_judge_issues": []
+    }
+  },
+  "items": [
+    {
+      "article_id": "a1_ffc91d24d919a51fcf056ea9",
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC World",
+      "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+      "category": "国际",
+      "published_at": "2026-12-25T23:21:36+00:00",
+      "why_relevant": "停火到期，俄导弹袭击基辅",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Russia launches missile attack on Kyiv after Christmas ceasefire expires - Published Ukraine's capital Kyiv has come under a ballistic missile attack, a little over an hour after a two-day Christmas ceasefire between Ukraine and Russia expired.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.201473+08:00",
+          "content_sha256": "a1f18c0c7590aac17a942c19f11f485073376780975f367d05b5b706b53512b0",
+          "excerpt": "Russia launches missile attack on Kyiv after Christmas ceasefire expires - Published Ukraine's capital Kyiv has come under a ballistic missile attack, a little over an hour after a two-day Christmas ceasefire between Ukraine and Russia expired.",
+          "sentence_hash": "697f6684ec8dceb786e64cfb85b225847cd61915669ee3e50f1e9dbc1ff708b7",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The two warring sides reported no major strikes during the ceasefire that ended at 21:01 GMT (23:01 Kyiv time) on Friday - although both accused each other of repeated violations.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.201516+08:00",
+          "content_sha256": "a1f18c0c7590aac17a942c19f11f485073376780975f367d05b5b706b53512b0",
+          "excerpt": "The two warring sides reported no major strikes during the ceasefire that ended at 21:01 GMT (23:01 Kyiv time) on Friday - although both accused each other of repeated violations.",
+          "sentence_hash": "9ebddda3003a8b92d808473cd71d030ae3d9acd32eca135ddc5ea5e066dedc2c",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Kyiv and its allies had called for a \"full and continuous\" truce - but Moscow refused an extension.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.201541+08:00",
+          "content_sha256": "a1f18c0c7590aac17a942c19f11f485073376780975f367d05b5b706b53512b0",
+          "excerpt": "Kyiv and its allies had called for a \"full and continuous\" truce - but Moscow refused an extension.",
+          "sentence_hash": "3fc9e0550d77eebf0e5601ad8ce2d7ff71ccbbc0276c51cf83ab5e4232f53490",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Russia launched a full-scale invasion of Ukraine in February 2022 and currently controls about 20% of Ukrainian territory.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.201561+08:00",
+          "content_sha256": "a1f18c0c7590aac17a942c19f11f485073376780975f367d05b5b706b53512b0",
+          "excerpt": "Russia launched a full-scale invasion of Ukraine in February 2022 and currently controls about 20% of Ukrainian territory.",
+          "sentence_hash": "7456544ed4947d4a91684d4d164958da912947d468ff30c335e2bcb65112d628",
+          "anchors": [
+            "20%",
+            "February 20",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Sirens sounded in Kyiv just after midnight on Saturday.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.201574+08:00",
+          "content_sha256": "a1f18c0c7590aac17a942c19f11f485073376780975f367d05b5b706b53512b0",
+          "excerpt": "Sirens sounded in Kyiv just after midnight on Saturday.",
+          "sentence_hash": "827939b58e5047460168eba076b79dd28d73cff172e84fb9a4321d900d62223f",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Moments later came the first of a series of explosions.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.201588+08:00",
+          "content_sha256": "a1f18c0c7590aac17a942c19f11f485073376780975f367d05b5b706b53512b0",
+          "excerpt": "Moments later came the first of a series of explosions.",
+          "sentence_hash": "8ba434b122423bcadb93efe9ce16eaf66c79d527ab5f4e13a409cf3040753969",
+          "anchors": [
+            "explosions"
+          ]
+        }
+      ],
+      "entities": [
+        "orthodox christmas",
+        "dmitry peskov",
+        "porvoo",
+        "finland",
+        "kyiv",
+        "sloviansk",
+        "zaporizhzhia",
+        "vadym filashkin",
+        "russia",
+        "us",
+        "new year",
+        "ukraine",
+        "in ukraine",
+        "moscow",
+        "december",
+        "earlier",
+        "moments",
+        "ukrainian",
+        "saturday",
+        "february",
+        "friday",
+        "finnish",
+        "christmas",
+        "sirens",
+        "mayor vitaly klitschko",
+        "kremlin",
+        "donetsk",
+        "finnish president alexander stubb",
+        "january",
+        "russian",
+        "gulf",
+        "international",
+        "shortly",
+        "bbc",
+        "afp",
+        "gmt",
+        "explosions",
+        "orikhiv",
+        "published\nukraine"
+      ],
+      "numbers": [
+        "20%",
+        "16 people"
+      ],
+      "dates": [
+        "February 20"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 42
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_70cca356868909e5d218b67f",
+      "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+      "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+      "publisher": "The Guardian",
+      "summary": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursionNato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was likely ​to ‌have been ‌a Russian cruise missile.“While ‌Finland’s air force safely and successfully intercepted the threat, this is yet another dangerous incident resulting from Russia’s ‌war on Ukraine,” Mark Rutte, the military alliance’s secretary ge",
+      "category": "国际",
+      "published_at": "2026-12-25T22:54:57+00:00",
+      "why_relevant": "北约因疑俄导弹加强东翼防务",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "“Nato stands in full solidarity with our ally, Finland.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.203096+08:00",
+          "content_sha256": "8766ff8d4747fed201ff6e033ec0e64622059ccf20aa67fa47759a669feb9abb",
+          "excerpt": "“Nato stands in full solidarity with our ally, Finland.",
+          "sentence_hash": "9ef2fcf1885acb7f2c04527daa072f65eff02cfcc99fb088f52a3032c5cdea75",
+          "anchors": [
+            "our"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "We will continue to strengthen our defences along the eastern flank and ‌will continue our support to Ukraine as we press for peace,” he added in a post on social media.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.203127+08:00",
+          "content_sha256": "8766ff8d4747fed201ff6e033ec0e64622059ccf20aa67fa47759a669feb9abb",
+          "excerpt": "We will continue to strengthen our defences along the eastern flank and ‌will continue our support to Ukraine as we press for peace,” he added in a post on social media.",
+          "sentence_hash": "4e6bcae08ca55af9c992833cefe108a6f67185c344fe94c736f3c81cf8069efd",
+          "anchors": [
+            "our"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "If confirmed, it would be the first downing of a Russian cruise missile in the Nordic-Baltic region during the war in Ukraine, though there have been drone incursions before.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.203157+08:00",
+          "content_sha256": "8766ff8d4747fed201ff6e033ec0e64622059ccf20aa67fa47759a669feb9abb",
+          "excerpt": "If confirmed, it would be the first downing of a Russian cruise missile in the Nordic-Baltic region during the war in Ukraine, though there have been drone incursions before.",
+          "sentence_hash": "47dabc2b5195ea38138a567023aa7209251a03a2b0625e9072409f6a84669f62",
+          "anchors": [
+            "there"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Stubb said there were no grounds to assume the incident was a “deliberate act against Finland”.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.203175+08:00",
+          "content_sha256": "8766ff8d4747fed201ff6e033ec0e64622059ccf20aa67fa47759a669feb9abb",
+          "excerpt": "Stubb said there were no grounds to assume the incident was a “deliberate act against Finland”.",
+          "sentence_hash": "fc23e0a92880656ddf875818915bdcc709efdb6dfc6fb5a0ee118e64a65caa19",
+          "anchors": [
+            "there"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "“Russia’s war of aggression in Ukraine has reached our neighbourhood and is leading to reckless and dangerous situations like this,” Stubb said.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.203207+08:00",
+          "content_sha256": "8766ff8d4747fed201ff6e033ec0e64622059ccf20aa67fa47759a669feb9abb",
+          "excerpt": "“Russia’s war of aggression in Ukraine has reached our neighbourhood and is leading to reckless and dangerous situations like this,” Stubb said.",
+          "sentence_hash": "b7449b533879b4854dbcf965e557151f55f414d9938f6099f096872f098647bb",
+          "anchors": [
+            "our"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "She said she had summoned Russia’s ambassador to demand an explanation.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.203234+08:00",
+          "content_sha256": "8766ff8d4747fed201ff6e033ec0e64622059ccf20aa67fa47759a669feb9abb",
+          "excerpt": "She said she had summoned Russia’s ambassador to demand an explanation.",
+          "sentence_hash": "d9e6b150f6de8ad20e708b448770fc1e2ffa284e44a0e03efc80507ca8bbf59b",
+          "anchors": [
+            "she"
+          ]
+        }
+      ],
+      "entities": [
+        "mark rutte",
+        "alexander stubb",
+        "european",
+        "nordic",
+        "eu",
+        "friday",
+        "these",
+        "times",
+        "while",
+        "stubb",
+        "leyen",
+        "finland",
+        "elina valtonen",
+        "russia",
+        "ukraine",
+        "moscow",
+        "baltic",
+        "russian",
+        "the european commission",
+        "ed miliband",
+        "there",
+        "nato",
+        "uk",
+        "our",
+        "ursula",
+        "europe",
+        "kaja kallas",
+        "she",
+        "wednesday",
+        "nevertheless",
+        "russian kh"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 31
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_9b9903ae9c126ca25333693e",
+      "title": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "publisher": "GitHub Trending",
+      "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.https://reverseapi.dev \n  \n \n  \n  \n  \n  \n  \n  \n \nReverse API Engineer \n \n Turn websites into APIs. Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. \n \n   Agent mode  \n \nHow it works \n \n You give it a website and a goal (\"fetch all Apple jobs\"). \n A browser visits the site, either driven by you or by an AI agent. \n Network traffic is capt",
+      "category": "科技",
+      "published_at": "",
+      "why_relevant": "将网站逆向为API客户端，适合AI编程",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Turn websites into APIs.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.204699+08:00",
+          "content_sha256": "e0dfc52340ccf8180a4e509c89551c0eb17e432fb9da1f8ffaeb9c2bf5b34250",
+          "excerpt": "Turn websites into APIs.",
+          "sentence_hash": "2bfd50213045d26339a48a47e015160957705fe3b617e158b14b92f8ffe645e9",
+          "anchors": [
+            "sites"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.204724+08:00",
+          "content_sha256": "e0dfc52340ccf8180a4e509c89551c0eb17e432fb9da1f8ffaeb9c2bf5b34250",
+          "excerpt": "Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses.",
+          "sentence_hash": "a05e0fd87b060620eae0d9b80ffa04684a4636825b3c2c86539ce2e3defd785b",
+          "anchors": [
+            "agent",
+            "type",
+            "browse",
+            "cli"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "- A browser visits the site, either driven by you or by an AI agent.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.204746+08:00",
+          "content_sha256": "e0dfc52340ccf8180a4e509c89551c0eb17e432fb9da1f8ffaeb9c2bf5b34250",
+          "excerpt": "- A browser visits the site, either driven by you or by an AI agent.",
+          "sentence_hash": "b1c2ebd43432f0cd6cac2770dc338ecca159af42dc135ea1364733f1c9c960b6",
+          "anchors": [
+            "agent",
+            "browse",
+            "you",
+            "browser"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "- Your configured model reads the traffic and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.204772+08:00",
+          "content_sha256": "e0dfc52340ccf8180a4e509c89551c0eb17e432fb9da1f8ffaeb9c2bf5b34250",
+          "excerpt": "- Your configured model reads the traffic and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell.",
+          "sentence_hash": "285aab58b45b4050a425d8a94d47ae4e4560b166c2674faa33b95a66f7aec398",
+          "anchors": [
+            "cli"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "No more manually opening DevTools, copying cURL commands, and gluing together a client.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.204788+08:00",
+          "content_sha256": "e0dfc52340ccf8180a4e509c89551c0eb17e432fb9da1f8ffaeb9c2bf5b34250",
+          "excerpt": "No more manually opening DevTools, copying cURL commands, and gluing together a client.",
+          "sentence_hash": "48d56a56ea63b3d110cc1c4523f0530c6b2a1cebad6304990de17cd65d6f7b0f",
+          "anchors": [
+            "open",
+            "manual",
+            "cli"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Watch RAE Desktop turn an Airbnb search into a Python client that returns 18 New York City stays with prices and ratings.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.204809+08:00",
+          "content_sha256": "e0dfc52340ccf8180a4e509c89551c0eb17e432fb9da1f8ffaeb9c2bf5b34250",
+          "excerpt": "Watch RAE Desktop turn an Airbnb search into a Python client that returns 18 New York City stays with prices and ratings.",
+          "sentence_hash": "d44489f63b5f86b7545ef78ceffc17618c24d54eeec5513264f9ccb91f237f95",
+          "anchors": [
+            "turn",
+            "cli"
+          ]
+        }
+      ],
+      "entities": [
+        "airbnb",
+        "apple",
+        "ai",
+        "playwright",
+        "your",
+        "chrome",
+        "windows",
+        "tools",
+        "rae",
+        "you",
+        "then",
+        "api",
+        "python",
+        "navigate",
+        "claude code",
+        "desktop",
+        "sites",
+        "dev",
+        "manual",
+        "cli",
+        "shell",
+        "mcp",
+        "type",
+        "allow",
+        "node",
+        "cursor",
+        "watch",
+        "installing",
+        "intel",
+        "vercel",
+        "new york city",
+        "browser",
+        "network",
+        "install",
+        "cycle",
+        "ruby",
+        "power",
+        "har",
+        "mb",
+        "turn",
+        "google chrome",
+        "agent",
+        "php",
+        "java",
+        "readme",
+        "rust",
+        "codex",
+        "use linux",
+        "open",
+        "shift",
+        "chro",
+        "script",
+        "browse",
+        "code",
+        "tab",
+        "apple silicon",
+        "chrome dev",
+        "see"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 58
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_deb6f263b172482034c5bdb9",
+      "title": "Trump to sign sweeping AI chip and tool export bill despite economic warnings",
+      "url": "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures",
+      "publisher": "Tom's Hardware",
+      "summary": "President Trump said that the bill would hurt the U.S. economy.",
+      "category": "科技",
+      "published_at": "2026-12-25T12:37:27+00:00",
+      "why_relevant": "美AI芯片出口法案即将签署",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Trump to sign sweeping AI chip and tool export bill despite economic warnings — calls it unnecessary as China threatens ‘resolute countermeasures’ ‘We can live with it.’ Congress just passed a sweeping bill that would impose tighter export controls on AI chips, chipmaking tools, ",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.206164+08:00",
+          "content_sha256": "5f5121ecd995a38537b6cd7b891c2da5392534298d05c2c8302a3cba91d74811",
+          "excerpt": "Trump to sign sweeping AI chip and tool export bill despite economic warnings — calls it unnecessary as China threatens ‘resolute countermeasures’ ‘We can live with it.’ Congress just passed a sweeping bill that would impose tighter export controls on AI chips, chipmaking tools, ",
+          "sentence_hash": "318fdcf2c48ffc353f09756ea0f538c116833b1b1c08189c44b180752d46ffc5",
+          "anchors": [
+            "chipmaking",
+            "and",
+            "despite"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Nevertheless, the president said that he would still sign the bill into law, despite China’s warning.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.206198+08:00",
+          "content_sha256": "5f5121ecd995a38537b6cd7b891c2da5392534298d05c2c8302a3cba91d74811",
+          "excerpt": "Nevertheless, the president said that he would still sign the bill into law, despite China’s warning.",
+          "sentence_hash": "d3a5d7ed1f4e1535256fbe24196a6a08a3c22bfb519ca0bfaf582247e47debb6",
+          "anchors": [
+            "still",
+            "despite",
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "“We want to sell all over the world, the chips,” Trump said in a Christmas Eve interview.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.206217+08:00",
+          "content_sha256": "5f5121ecd995a38537b6cd7b891c2da5392534298d05c2c8302a3cba91d74811",
+          "excerpt": "“We want to sell all over the world, the chips,” Trump said in a Christmas Eve interview.",
+          "sentence_hash": "2ab80b71f2af903ae159cfa2a2bcdc2467f2e3a9435156375d45514fb72e1238",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "“But these are chips that are more standard, also very good, very high quality, but more standard.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.206237+08:00",
+          "content_sha256": "5f5121ecd995a38537b6cd7b891c2da5392534298d05c2c8302a3cba91d74811",
+          "excerpt": "“But these are chips that are more standard, also very good, very high quality, but more standard.",
+          "sentence_hash": "12799e97dc36efda35486ad327c25028f8f3c2ed1172e27a9ce077c1a18b68e0",
+          "anchors": [
+            "also",
+            "but",
+            "and"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "And those we sell, and that’s what the bill says.” He added, “I’ll be reading it shortly before Christmas,” and that “a lot of the details are up to the president.” Chipmaking tool manufacturer ASML and the Dutch government raised concerns about the bill a couple of weeks before ",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.206274+08:00",
+          "content_sha256": "5f5121ecd995a38537b6cd7b891c2da5392534298d05c2c8302a3cba91d74811",
+          "excerpt": "And those we sell, and that’s what the bill says.” He added, “I’ll be reading it shortly before Christmas,” and that “a lot of the details are up to the president.” Chipmaking tool manufacturer ASML and the Dutch government raised concerns about the bill a couple of weeks before ",
+          "sentence_hash": "e71a83976c0fac1811a6b1c51c33ef10c1b21ae96b3bd68867329af8242dff6c",
+          "anchors": [
+            "and",
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The EU also condemned the bill shortly after it passed, saying that it’s concerned about the extraterritorial application of U.S.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.206295+08:00",
+          "content_sha256": "5f5121ecd995a38537b6cd7b891c2da5392534298d05c2c8302a3cba91d74811",
+          "excerpt": "The EU also condemned the bill shortly after it passed, saying that it’s concerned about the extraterritorial application of U.S.",
+          "sentence_hash": "cf5aa267122b6708090a31cd2ebd6186d105fb1d43ddd3663e5bc942503f3238",
+          "anchors": [
+            "also"
+          ]
+        }
+      ],
+      "entities": [
+        "despite",
+        "ai",
+        "president xi",
+        "however",
+        "and",
+        "beijing",
+        "google",
+        "android",
+        "china",
+        "nbc",
+        "christmas eve",
+        "presidents",
+        "ursula",
+        "according",
+        "nevertheless",
+        "but",
+        "hardware",
+        "download",
+        "favorite",
+        "still",
+        "eu",
+        "christmas",
+        "leyen",
+        "chinese",
+        "discover",
+        "get tom",
+        "tom",
+        "president donald trump",
+        "european commission",
+        "dutch",
+        "chipmaking",
+        "our",
+        "washington",
+        "trump",
+        "brussels",
+        "asml",
+        "also",
+        "congress"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 38
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_db8a8ecdf5804855558b7e71",
+      "title": "Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow",
+      "publisher": "Tom's Hardware",
+      "summary": "xQc rips off an upcoming Steam game using Claude and has the original game's indie developer \"disappointed and stressed out\"",
+      "category": "科技",
+      "published_at": "2026-12-25T13:29:07+00:00",
+      "why_relevant": "主播用Claude克隆未发行游戏引争议",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash — ‘What if I stole this guy’s game?’, dev fears more AI copycats will follow xQc doesn't plan to release the game, but his actions might make others think it's a viable way to make a quick buck.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.207724+08:00",
+          "content_sha256": "247135ec8b3dd1c4a71f15e3a5cee568a6ef282c87db7c58f4817e876f71d351",
+          "excerpt": "Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash — ‘What if I stole this guy’s game?’, dev fears more AI copycats will follow xQc doesn't plan to release the game, but his actions might make others think it's a viable way to make a quick buck.",
+          "sentence_hash": "bc49fd01ef931f6a560af0997a3d1de338ef023c5b571b712deba48f57fbe884",
+          "anchors": [
+            "do",
+            "indie",
+            "it"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Kick streamer Félix \"xQc\" Lengyel used generative AI to recreate an unreleased Steam game from an itch.io demo.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.207748+08:00",
+          "content_sha256": "247135ec8b3dd1c4a71f15e3a5cee568a6ef282c87db7c58f4817e876f71d351",
+          "excerpt": "Kick streamer Félix \"xQc\" Lengyel used generative AI to recreate an unreleased Steam game from an itch.io demo.",
+          "sentence_hash": "68c1f6314733bb3a4b9cd3e78b8270f49dfec5f82c4323f604845a7fa8cfc6ee",
+          "anchors": [
+            "streamer",
+            "it"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "xQc acknowledged the act of stealing the game, but as his viewers egged him on to “do it,” he went on to quickly recreate the basic gameplay of Basement to the Sky in a matter of minutes using Anthropic’s Claude.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.207776+08:00",
+          "content_sha256": "247135ec8b3dd1c4a71f15e3a5cee568a6ef282c87db7c58f4817e876f71d351",
+          "excerpt": "xQc acknowledged the act of stealing the game, but as his viewers egged him on to “do it,” he went on to quickly recreate the basic gameplay of Basement to the Sky in a matter of minutes using Anthropic’s Claude.",
+          "sentence_hash": "ff9fb3eddd3b032d1cc43a97b640c62eb50e8e659c6b4091b94c84f8330b2049",
+          "anchors": [
+            "do",
+            "it"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Despite xQc not planning to release the game, the original developer and the publisher's CEO have expressed disappointment that his game was cloned for entertainment purposes.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.207797+08:00",
+          "content_sha256": "247135ec8b3dd1c4a71f15e3a5cee568a6ef282c87db7c58f4817e876f71d351",
+          "excerpt": "Despite xQc not planning to release the game, the original developer and the publisher's CEO have expressed disappointment that his game was cloned for entertainment purposes.",
+          "sentence_hash": "e6fb40cdd57e203910c6b0518973865dae13d2d2fae4311f0fe1b5ab38b2c14b",
+          "anchors": [
+            "ai",
+            "it"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "xQc held a Kick livestream on December 21, exploring various things with Claude, asking it to make a skateboarding game, a physics-based 3D mouse platformer, and even an anime episode.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.207819+08:00",
+          "content_sha256": "247135ec8b3dd1c4a71f15e3a5cee568a6ef282c87db7c58f4817e876f71d351",
+          "excerpt": "xQc held a Kick livestream on December 21, exploring various things with Claude, asking it to make a skateboarding game, a physics-based 3D mouse platformer, and even an anime episode.",
+          "sentence_hash": "52752b134f851f4eaf5218b129b0a7e8930d0ee53535352733e0eab7f986b168",
+          "anchors": [
+            "December 21",
+            "it"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "While xQc took inspiration from various sources throughout the livestream, “Basement to the Sky” appears to be the first game he planned on ripping off, asking his viewers, “What if I stole this guy’s game?” and adding, “I would feel terrible about it.” He acknowledged that the g",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.207872+08:00",
+          "content_sha256": "247135ec8b3dd1c4a71f15e3a5cee568a6ef282c87db7c58f4817e876f71d351",
+          "excerpt": "While xQc took inspiration from various sources throughout the livestream, “Basement to the Sky” appears to be the first game he planned on ripping off, asking his viewers, “What if I stole this guy’s game?” and adding, “I would feel terrible about it.” He acknowledged that the g",
+          "sentence_hash": "da1528f4bfcbe29c3faa50d0fb2959955fb44a5ac0f5ea07647536b860c16f75",
+          "anchors": [
+            "after",
+            "it"
+          ]
+        }
+      ],
+      "entities": [
+        "reddit",
+        "despite",
+        "ai",
+        "however",
+        "while",
+        "anthropic",
+        "after",
+        "orange",
+        "claude",
+        "ceo",
+        "kerbal space program",
+        "gaming",
+        "radkowski",
+        "december",
+        "pretty soon",
+        "jakub radkowski",
+        "sky",
+        "streamer",
+        "do",
+        "basement",
+        "indie",
+        "steam",
+        "pov",
+        "kick",
+        "lengyel",
+        "bgm",
+        "it"
+      ],
+      "numbers": [],
+      "dates": [
+        "December 21"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 28
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_2c20aed4136b4ad854e37bdc",
+      "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+      "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "summary": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
+      "category": "国际",
+      "published_at": "2026-12-25T20:12:52+00:00",
+      "why_relevant": "特朗普再威胁伊朗，2027前景",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Terrible thing to say at Christmas time, but if they don’t behave, they’re not going to be around very long, I can tell you that.” Trump’s warning came just days after his first meeting with new Israeli Prime Minister Gadi Eisenkot.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.209342+08:00",
+          "content_sha256": "f82800732a4ed065ac3910fea2b812e9d3df6fd453ae07366cbf37c7a428913d",
+          "excerpt": "Terrible thing to say at Christmas time, but if they don’t behave, they’re not going to be around very long, I can tell you that.” Trump’s warning came just days after his first meeting with new Israeli Prime Minister Gadi Eisenkot.",
+          "sentence_hash": "dc750d9c17b417e09921f136a04f40fddd272a2b5dbe63ba6a6fe57714d249a4",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Speaking after their talks at Mar-a-Lago in Florida on Tuesday, Trump reiterated that the US would not allow Iran to acquire a nuclear weapon, but added that there was no “immediate plan” for further action.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.209375+08:00",
+          "content_sha256": "f82800732a4ed065ac3910fea2b812e9d3df6fd453ae07366cbf37c7a428913d",
+          "excerpt": "Speaking after their talks at Mar-a-Lago in Florida on Tuesday, Trump reiterated that the US would not allow Iran to acquire a nuclear weapon, but added that there was no “immediate plan” for further action.",
+          "sentence_hash": "8965302f5d2fed95aecb97dcd9099a49b387619ccb899879c0cdda8a8e2f7447",
+          "anchors": [
+            "here"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Here’s what we know about where the war could be headed in 2027: Did Iran respond to Trump?",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.209394+08:00",
+          "content_sha256": "f82800732a4ed065ac3910fea2b812e9d3df6fd453ae07366cbf37c7a428913d",
+          "excerpt": "Here’s what we know about where the war could be headed in 2027: Did Iran respond to Trump?",
+          "sentence_hash": "32fa353fccbf8cdcf987bbfa493a1a733b44de97c830f163ed146ef1035731d2",
+          "anchors": [
+            "here"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "An unnamed Iranian intelligence officer, speaking to Iran’s Press TV on Thursday, said Tehran did not trust US claims that there were no plans for military escalation, and that Iran’s response would be “swift, firm and without limits”.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.209462+08:00",
+          "content_sha256": "f82800732a4ed065ac3910fea2b812e9d3df6fd453ae07366cbf37c7a428913d",
+          "excerpt": "An unnamed Iranian intelligence officer, speaking to Iran’s Press TV on Thursday, said Tehran did not trust US claims that there were no plans for military escalation, and that Iran’s response would be “swift, firm and without limits”.",
+          "sentence_hash": "0ea8029cfe5ecb1b4578ae8af3a16b7456e47c550996140e013782a2e074525e",
+          "anchors": [
+            "speaking",
+            "here",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "“Experience over the past two years tells us that we must absolutely not trust their words, particularly since they have attacked us twice in the middle of negotiations,” the official said.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.209487+08:00",
+          "content_sha256": "f82800732a4ed065ac3910fea2b812e9d3df6fd453ae07366cbf37c7a428913d",
+          "excerpt": "“Experience over the past two years tells us that we must absolutely not trust their words, particularly since they have attacked us twice in the middle of negotiations,” the official said.",
+          "sentence_hash": "832639258ffb03f2b5eaa926cdb4271e26a604724dcd262671a1ff0bde5d687c",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "“We will never forget Trump’s tweet in the early hours of June 13, 2025, when, just hours before the first missiles and bombs struck Iran, he claimed that he was determined to advance negotiations with Iran.” What’s the latest on war and diplomacy?",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.209518+08:00",
+          "content_sha256": "f82800732a4ed065ac3910fea2b812e9d3df6fd453ae07366cbf37c7a428913d",
+          "excerpt": "“We will never forget Trump’s tweet in the early hours of June 13, 2025, when, just hours before the first missiles and bombs struck Iran, he claimed that he was determined to advance negotiations with Iran.” What’s the latest on war and diplomacy?",
+          "sentence_hash": "b975bd22c43a53de82c1cb5f9d9e59719cbfd20a259c99cec01f7aabe4cf8b5d",
+          "anchors": [
+            "June 13",
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "did iran",
+        "on thursday",
+        "florida",
+        "us",
+        "iranian",
+        "foreign minister abbas araghchi",
+        "as trump",
+        "christmas eve",
+        "thursday",
+        "lago",
+        "uzbekistan",
+        "israeli prime minister gadi eisenkot",
+        "iran",
+        "araghchi",
+        "hormuz strait",
+        "terrible",
+        "tuesday",
+        "june",
+        "friday",
+        "christmas",
+        "press",
+        "middle east",
+        "speaking",
+        "united states president donald trump",
+        "tv",
+        "united states",
+        "experience",
+        "ebrahim azizi",
+        "here",
+        "mar",
+        "washington",
+        "tehran",
+        "trump",
+        "first lady melania trump"
+      ],
+      "numbers": [],
+      "dates": [
+        "June 13"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 35
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_9cbacc47c86e48d3180c9af3",
+      "title": "Japan automakers log record China investment deficit as sales drop",
+      "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-log-record-china-investment-deficit-as-sales-drop",
+      "publisher": "Nikkei Asia",
+      "summary": "",
+      "category": "国际",
+      "published_at": "",
+      "why_relevant": "日系车企在华投资巨亏",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Japan automakers log record China investment deficit as sales drop EV-driven shift sends once-brisk expansion in growth market into reverse Honda Motor hopes to turn around its fortunes in China with electric vehicles.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.210173+08:00",
+          "content_sha256": "7fde5ff2c0938d04a05e3f94a4e77a35f3c5a08c3d70aefdc82c7ec74d58368c",
+          "excerpt": "Japan automakers log record China investment deficit as sales drop EV-driven shift sends once-brisk expansion in growth market into reverse Honda Motor hopes to turn around its fortunes in China with electric vehicles.",
+          "sentence_hash": "e5a51cd38f18c5e882631b4c7ae8867195d091f31eb78aca97b647bcd19aa1ec",
+          "anchors": [
+            "ev"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "(Photo by Shinya Sawai) RYO MUKANO December 26, 2026 01:31 JST TOKYO -- Japan's auto industry repatriated 47.8 billion yen ($295 million) more in Chinese investments than it made between January and June, the largest net withdrawal to date, as sluggish sales bring expansion to a ",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.210206+08:00",
+          "content_sha256": "7fde5ff2c0938d04a05e3f94a4e77a35f3c5a08c3d70aefdc82c7ec74d58368c",
+          "excerpt": "(Photo by Shinya Sawai) RYO MUKANO December 26, 2026 01:31 JST TOKYO -- Japan's auto industry repatriated 47.8 billion yen ($295 million) more in Chinese investments than it made between January and June, the largest net withdrawal to date, as sluggish sales bring expansion to a ",
+          "sentence_hash": "5030bcdcc5898631cb46c7f1e11f5655600918bc7151ff75e84e5a88c3b73039",
+          "anchors": [
+            "$295 million",
+            "47.8 billion",
+            "December 26",
+            "295 million"
+          ]
+        }
+      ],
+      "entities": [
+        "january",
+        "december",
+        "photo",
+        "june",
+        "mukano",
+        "ev",
+        "shinya sawai",
+        "jst",
+        "honda motor",
+        "chinese",
+        "ryo",
+        "tokyo",
+        "japan",
+        "china"
+      ],
+      "numbers": [
+        "$295 million",
+        "47.8 billion",
+        "295 million"
+      ],
+      "dates": [
+        "December 26"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 2,
+        "anchor_count": 18
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_e268b1f26020cfdee5a8dfb0",
+      "title": "US-China AI rivalry spreads to training data as American suppliers exit market",
+      "url": "https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market",
+      "publisher": "SCMP",
+      "summary": "A growing number of American AI data suppliers are pulling out of China under mounting political pressure, as the technological rivalry between Washington and Beijing spreads beyond advanced chips to the human expertise required to train models.\nUS-based artificial intelligence data start-up SourceX told the South China Morning Post that it had stopped business dealings with Chinese companies, joining a group of American suppliers doing the same.\n“Given the regulatory environment, SourceX has...",
+      "category": "国际",
+      "published_at": "2026-12-25T12:30:08+00:00",
+      "why_relevant": "美中AI竞争蔓延至训练数据",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "US-China AI rivalry spreads to training data as American suppliers exit market Retreat comes as Washington steps up scrutiny of the industry over potential national security concerns A growing number of American AI data suppliers are pulling out of China under mounting political ",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.210799+08:00",
+          "content_sha256": "e0ff1fdda234d007bcbd889a328197bd5455059ec94a8d1e88640877572e6542",
+          "excerpt": "US-China AI rivalry spreads to training data as American suppliers exit market Retreat comes as Washington steps up scrutiny of the industry over potential national security concerns A growing number of American AI data suppliers are pulling out of China under mounting political ",
+          "sentence_hash": "744d4aac0f4e2346c74f99ece126f790ea87c94f02610d739590508800b7845b",
+          "anchors": [
+            "ai",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "US-based artificial intelligence data start-up SourceX told the South China Morning Post that it had stopped business dealings with Chinese companies, joining a group of American suppliers doing the same.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.210821+08:00",
+          "content_sha256": "e0ff1fdda234d007bcbd889a328197bd5455059ec94a8d1e88640877572e6542",
+          "excerpt": "US-based artificial intelligence data start-up SourceX told the South China Morning Post that it had stopped business dealings with Chinese companies, joining a group of American suppliers doing the same.",
+          "sentence_hash": "098058f5d7ccfbc3a873e481201b5c5525097391cfbb2b3dbf66b8f3b0985ed2",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "“Given the regulatory environment, SourceX has decided to halt all discussions and business with Chinese companies,” founder Noah Loal said in a statement on Wednesday.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.210856+08:00",
+          "content_sha256": "e0ff1fdda234d007bcbd889a328197bd5455059ec94a8d1e88640877572e6542",
+          "excerpt": "“Given the regulatory environment, SourceX has decided to halt all discussions and business with Chinese companies,” founder Noah Loal said in a statement on Wednesday.",
+          "sentence_hash": "7e7ab06dd3a38ea03b340a716a0f3005d53b2b8c1730d5ea54404fb027aef9b3",
+          "anchors": [
+            "ai",
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "american",
+        "given",
+        "ai",
+        "retreat",
+        "beijing",
+        "south china morning post",
+        "chinese",
+        "source",
+        "noah loal",
+        "washington",
+        "wednesday",
+        "us",
+        "china"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 3,
+        "anchor_count": 13
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_07ab2ae25d0eb17cb566ce7c",
+      "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
+      "publisher": "Reuters",
+      "summary": "Iran-backed Iraq militia says it attacked US base in Kuwait&nbsp;&nbsp;Reuters",
+      "category": "国际",
+      "published_at": "2026-12-25T20:32:24+00:00",
+      "why_relevant": "亲伊朗民兵袭美驻科威特基地",
+      "relevance_score": 7.0,
+      "confirmed_facts": [],
+      "entities": [
+        "iran",
+        "iraq",
+        "us",
+        "reuters",
+        "kuwait"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "正文未抓到",
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": false,
+        "has_multiple_sources": true,
+        "fact_count": 0,
+        "anchor_count": 5
+      },
+      "evidence_complete": false
+    },
+    {
+      "article_id": "a1_fbaeb8b608280fcf290a5d3f",
+      "title": "google/skills",
+      "url": "https://github.com/google/skills",
+      "publisher": "GitHub Trending",
+      "summary": "Agent Skills for Google products and technologiesAgent Skills \n \nThis repository contains Agent Skills for Google products and technologies, including Google Cloud. \nInstallation \nnpx skills add google/skills\n \nWhen prompted, select specific skills or all skills, the target agents to configure, and the installation scope (project or global). \nIf npx is not available in your environment, install Node.js, which includes npm and npx. \nUpdating Skills \nTo update previously installed skills to the la",
+      "category": "科技",
+      "published_at": "",
+      "why_relevant": "Google官方Agent Skills仓库",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "npx skills add google/skills When prompted, select specific skills or all skills, the target agents to configure, and the installation scope (project or global).",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.211613+08:00",
+          "content_sha256": "61cece94cd221a80c5d61888509b9b1825b01ebaf231fe6d24ff3b9784d627fb",
+          "excerpt": "npx skills add google/skills When prompted, select specific skills or all skills, the target agents to configure, and the installation scope (project or global).",
+          "sentence_hash": "3ef30413f342d23ed08db4160801f1fe780db9049fe9d8b7e2d6b2e8930230a8",
+          "anchors": [
+            "google",
+            "skills"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "If npx is not available in your environment, install Node.js, which includes npm and npx.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.211629+08:00",
+          "content_sha256": "61cece94cd221a80c5d61888509b9b1825b01ebaf231fe6d24ff3b9784d627fb",
+          "excerpt": "If npx is not available in your environment, install Node.js, which includes npm and npx.",
+          "sentence_hash": "87643a9be7d2d7b66bd27e221094642a5def7ed08ca534f90dc88ec9eebd9db4",
+          "anchors": [
+            "you"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "To update previously installed skills to the latest versions, run the following command.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.211642+08:00",
+          "content_sha256": "61cece94cd221a80c5d61888509b9b1825b01ebaf231fe6d24ff3b9784d627fb",
+          "excerpt": "To update previously installed skills to the latest versions, run the following command.",
+          "sentence_hash": "427f638babd4ced680b2d3acc7f8684998090b4acd6bc093136cbe4a57aa8709",
+          "anchors": [
+            "skills"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "npx skills update This command gives you an option to also remove obsolete skills.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.211654+08:00",
+          "content_sha256": "61cece94cd221a80c5d61888509b9b1825b01ebaf231fe6d24ff3b9784d627fb",
+          "excerpt": "npx skills update This command gives you an option to also remove obsolete skills.",
+          "sentence_hash": "f9dde2789dbb5c82d2cd02256d77c66ea9d80f2fdb447167ddf2bed61cba7a85",
+          "anchors": [
+            "you",
+            "skills"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "If you need help or encounter issues with these skills, search for existing issues or open a new one in the GitHub Issue Tracker.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.211672+08:00",
+          "content_sha256": "61cece94cd221a80c5d61888509b9b1825b01ebaf231fe6d24ff3b9784d627fb",
+          "excerpt": "If you need help or encounter issues with these skills, search for existing issues or open a new one in the GitHub Issue Tracker.",
+          "sentence_hash": "f5ff9abd39524208e672d890ff59e525de706951e0c04a32ba33f11cab365e16",
+          "anchors": [
+            "you",
+            "skills"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "We welcome contributions to improve our skills.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.211682+08:00",
+          "content_sha256": "61cece94cd221a80c5d61888509b9b1825b01ebaf231fe6d24ff3b9784d627fb",
+          "excerpt": "We welcome contributions to improve our skills.",
+          "sentence_hash": "87d023e37dd1c133dcaea645682dc085eb5eb850d3565f8215ddde7c7f09e67c",
+          "anchors": [
+            "skills"
+          ]
+        }
+      ],
+      "entities": [
+        "hub issue tracker",
+        "node",
+        "google cloud",
+        "agent skills",
+        "reporting",
+        "skills",
+        "mcp",
+        "google",
+        "git",
+        "apache",
+        "markdown",
+        "you",
+        "see",
+        "suggesting"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 14
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_035d9f0b4f3817d8089ef08c",
+      "title": "The 10 Most-Hyped Crypto Projects of 2026",
+      "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
+      "publisher": "Decrypt",
+      "summary": "Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coins.",
+      "category": "财经",
+      "published_at": "2026-12-25T18:01:02+00:00",
+      "why_relevant": "2026加密热门项目盘点",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "- Robinhood-related categories accounted for 22.3% of the interest CoinGecko tracked in the third quarter.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.213208+08:00",
+          "content_sha256": "7f69e21ec7be474ad5aefc5b86f1efe1b93e76661cd8256ce3afab0e6e56bde9",
+          "excerpt": "- Robinhood-related categories accounted for 22.3% of the interest CoinGecko tracked in the third quarter.",
+          "sentence_hash": "8a01ba95a1258c4ec09ff1fcd954b6fb1da6caef4774f8c9944282e545f9b8a0",
+          "anchors": [
+            "cat",
+            "22.3%",
+            "for"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "- Venice AI landed a $1 billion valuation in July.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.213230+08:00",
+          "content_sha256": "7f69e21ec7be474ad5aefc5b86f1efe1b93e76661cd8256ce3afab0e6e56bde9",
+          "excerpt": "- Venice AI landed a $1 billion valuation in July.",
+          "sentence_hash": "f7c379cc018fcbe4e133ae559ff3883c3b2fa1fad17a2d1ccfe41b48e430dbee",
+          "anchors": [
+            "$1 billion",
+            "1 billion"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "By September, its VVV token was up roughly 3,000% for the year.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.213246+08:00",
+          "content_sha256": "7f69e21ec7be474ad5aefc5b86f1efe1b93e76661cd8256ce3afab0e6e56bde9",
+          "excerpt": "By September, its VVV token was up roughly 3,000% for the year.",
+          "sentence_hash": "cf26c26c6017f9e8f712d6ba10279af797a05d56672ef1bc1a2b718d91ba420a",
+          "anchors": [
+            "000%",
+            "for"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "For a brief period in March, the second most traded asset on Hyperliquid, one of crypto’s biggest decentralized exchanges, was crude oil.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.213273+08:00",
+          "content_sha256": "7f69e21ec7be474ad5aefc5b86f1efe1b93e76661cd8256ce3afab0e6e56bde9",
+          "excerpt": "For a brief period in March, the second most traded asset on Hyperliquid, one of crypto’s biggest decentralized exchanges, was crude oil.",
+          "sentence_hash": "38cdbdb0f9f1a9edb1983423962b671ba9d28871328a2a2be8db263c64358f90",
+          "anchors": [
+            "decentralized",
+            "crude"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Bitcoin was still number one.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.213286+08:00",
+          "content_sha256": "7f69e21ec7be474ad5aefc5b86f1efe1b93e76661cd8256ce3afab0e6e56bde9",
+          "excerpt": "Bitcoin was still number one.",
+          "sentence_hash": "14dc32be9dc371ad70e9ffe56323880f8c3b795eec8b6d3c8fcde6eb489268a7",
+          "anchors": [
+            "coin"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Ethereum, on the other hand, was doing about half a billion dollars less in daily trading volume than a commodity nobody on Hyperliquid was ever going to take delivery of.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.213310+08:00",
+          "content_sha256": "7f69e21ec7be474ad5aefc5b86f1efe1b93e76661cd8256ce3afab0e6e56bde9",
+          "excerpt": "Ethereum, on the other hand, was doing about half a billion dollars less in daily trading volume than a commodity nobody on Hyperliquid was ever going to take delivery of.",
+          "sentence_hash": "6baa29e0d1553b3868cb553dbb0375edf0c0a95f388e0612bb8881230269fc09",
+          "anchors": [
+            "ai"
+          ]
+        }
+      ],
+      "entities": [
+        "bitcoin",
+        "venice",
+        "ai",
+        "march",
+        "space",
+        "by september",
+        "anyone",
+        "you",
+        "decrypt money account",
+        "december",
+        "cat",
+        "grayscale",
+        "coin",
+        "iran",
+        "vvv",
+        "eligible",
+        "crude",
+        "cash",
+        "zcash",
+        "robinhood",
+        "on dec",
+        "hype",
+        "on march",
+        "meme",
+        "in september",
+        "in august",
+        "hyperliquid",
+        "by june",
+        "decentralized",
+        "back",
+        "wall street",
+        "robinhood chain\nrobinhood",
+        "for",
+        "did",
+        "etf",
+        "developers",
+        "ethereum",
+        "july",
+        "gecko",
+        "zec",
+        "some"
+      ],
+      "numbers": [
+        "$172 million",
+        "1.39 billion",
+        "172 million",
+        "$1,000",
+        "$1.4 billion",
+        "1.4 billion",
+        "$1.39 billion",
+        "$1 billion",
+        "898 million",
+        "$898 million",
+        "$16",
+        "22.3%",
+        "1 billion",
+        "000%"
+      ],
+      "dates": [
+        "December 16"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 56
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_e2b8c5af78dad653aa96fcf5",
+      "title": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It’s Dragging the Whole Market Down",
+      "url": "https://247wallst.com/investing/2026/12/25/every-sp-500-sector-is-up-this-quarter-except-tech-and-its-dragging-the-whole-market-down/?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "summary": "Ten of eleven sectors are climbing, yet the index is sinking, and a handful of chip stocks hold the blame. Inside one popular tech fund, the real culprit may not be what most holders think they own.",
+      "category": "财经",
+      "published_at": "2026-12-25T21:02:45+00:00",
+      "why_relevant": "标普仅科技板块独跌",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It’s Dragging the Whole Market Down The slide in NVIDIA (NASDAQ:NVDA | NVDA Price Prediction) alone took about 3.2 points off the S&P 500 so far in the fourth quarter.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.215358+08:00",
+          "content_sha256": "5ad74b534273767c14c5840600d07f78e30c3b79f933f2300dd2a28bb9658339",
+          "excerpt": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It’s Dragging the Whole Market Down The slide in NVIDIA (NASDAQ:NVDA | NVDA Price Prediction) alone took about 3.2 points off the S&P 500 so far in the fourth quarter.",
+          "sentence_hash": "5c607adaa8d0bf432482d81a72b639aec948096926971ac7224aab65b95fd8a6",
+          "anchors": [
+            "four"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "That is more than the index’s entire 2.9% loss from the Sept.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.215384+08:00",
+          "content_sha256": "5ad74b534273767c14c5840600d07f78e30c3b79f933f2300dd2a28bb9658339",
+          "excerpt": "That is more than the index’s entire 2.9% loss from the Sept.",
+          "sentence_hash": "058f9cb7b59d3c4c0f6a5fbbd3ccea5e3c09eb41b57f2e6f96215f18f072c2c4",
+          "anchors": [
+            "2.9%"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "The State Street Technology Select Sector SPDR ETF (NYSEARCA:XLK) fell 14.27%, from $195.45 to a $167.56 close on Dec.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.215421+08:00",
+          "content_sha256": "5ad74b534273767c14c5840600d07f78e30c3b79f933f2300dd2a28bb9658339",
+          "excerpt": "The State Street Technology Select Sector SPDR ETF (NYSEARCA:XLK) fell 14.27%, from $195.45 to a $167.56 close on Dec.",
+          "sentence_hash": "997bfcff2f87ef0faddadafcae5c7bb533966856e4497e73be221b3d832445aa",
+          "anchors": [
+            "14.27%",
+            "$195.45 ",
+            "$167.56 "
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Tech stocks took about 5.6 points off the index, and the other ten sectors added back about 2.7.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.215443+08:00",
+          "content_sha256": "5ad74b534273767c14c5840600d07f78e30c3b79f933f2300dd2a28bb9658339",
+          "excerpt": "Tech stocks took about 5.6 points off the index, and the other ten sectors added back about 2.7.",
+          "sentence_hash": "e900506e98d6206031dd4b81e82d3a4853bac543421f2381a9e49156ab5e7206",
+          "anchors": [
+            "ten"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "NVIDIA is down 37.9% since Sept.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.215455+08:00",
+          "content_sha256": "5ad74b534273767c14c5840600d07f78e30c3b79f933f2300dd2a28bb9658339",
+          "excerpt": "NVIDIA is down 37.9% since Sept.",
+          "sentence_hash": "eab33ed6b146e6dffce59fde873a6c3b0f8918ca50cd3280186181c944775aa4",
+          "anchors": [
+            "since",
+            "37.9%"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Four sessions remain in the quarter, Dec.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.215476+08:00",
+          "content_sha256": "5ad74b534273767c14c5840600d07f78e30c3b79f933f2300dd2a28bb9658339",
+          "excerpt": "Four sessions remain in the quarter, Dec.",
+          "sentence_hash": "c15ff425a0e476313497651feeeb08bd30c11a03e0f96767ba52cfaf470592a9",
+          "anchors": [
+            "ai"
+          ]
+        }
+      ],
+      "entities": [
+        "apple",
+        "dragging",
+        "lam research",
+        "whole market down\nthe",
+        "xlk",
+        "ai",
+        "sector is up this quarter except tech",
+        "broadcom",
+        "nasdaq",
+        "price prediction",
+        "utilities",
+        "energy",
+        "semiconductors",
+        "equal weight",
+        "the state street technology select sector",
+        "amd",
+        "december",
+        "the invesco",
+        "why one sector outweighs ten\ntech",
+        "spdr",
+        "ibm",
+        "intel",
+        "split with few precedents\nabout",
+        "applied materials",
+        "cisco",
+        "etf",
+        "for",
+        "nvidia",
+        "dec",
+        "nvda",
+        "aapl",
+        "most stocks are up",
+        "every",
+        "rsp",
+        "palo alto networks",
+        "four",
+        "micron",
+        "the state street energy select sector",
+        "ten",
+        "financials",
+        "sept",
+        "microsoft",
+        "technology",
+        "chip stocks did most",
+        "its",
+        "since",
+        "xle",
+        "tech",
+        "damage inside"
+      ],
+      "numbers": [
+        "2.14%",
+        "7.8%",
+        "14.27%",
+        "$62.08",
+        "37.9%",
+        "16.98%",
+        "12.27%",
+        "$195.45 ",
+        "35.30%",
+        "10.4%",
+        "10.8%",
+        "$61.50 ",
+        "2.9%",
+        "8.6%",
+        "$167.56 "
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 64
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_88774eb97a9a0449227e1f98",
+      "title": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990",
+      "url": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "summary": "Wall Street's fear gauge has collapsed at a pace not seen on weekly closes in 36 years, and history says stocks usually rally afterward. A few overlooked cases tell a darker story, and a January test looms.",
+      "category": "财经",
+      "published_at": "2026-12-25T20:32:44+00:00",
+      "why_relevant": "VIX五周暴跌59%，创纪录",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990 The Cboe Volatility Index (VIX) closed at 14.82 on Dec.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.217533+08:00",
+          "content_sha256": "07dfc2ec41b84ed69780053d240ae6d0b443f050f4f8e8f6f5e02026518236aa",
+          "excerpt": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990 The Cboe Volatility Index (VIX) closed at 14.82 on Dec.",
+          "sentence_hash": "3c35407d7ee0599823f95de445c558c8e950ed93bd0de4a63e7cd786db6b2f83",
+          "anchors": [
+            "59%"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "That close was 59% below its Friday, Nov.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.217566+08:00",
+          "content_sha256": "07dfc2ec41b84ed69780053d240ae6d0b443f050f4f8e8f6f5e02026518236aa",
+          "excerpt": "That close was 59% below its Friday, Nov.",
+          "sentence_hash": "263ca8863c04b5ec4e07f1604a169be2eadd87a3beb8432d08f1e4c381dfece7",
+          "anchors": [
+            "59%"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Measured from one week’s final close to another five weeks later, it is the biggest five-week drop in Cboe data going back to January 1990.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.217595+08:00",
+          "content_sha256": "07dfc2ec41b84ed69780053d240ae6d0b443f050f4f8e8f6f5e02026518236aa",
+          "excerpt": "Measured from one week’s final close to another five weeks later, it is the biggest five-week drop in Cboe data going back to January 1990.",
+          "sentence_hash": "1841baafb7a6e8181134e212873a5e71f517a7effe0789b6b9bd621405edcde2",
+          "anchors": [
+            "week drop",
+            "five weeks",
+            "biggest five"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "The SPDR S&P 500 ETF Trust (NYSEARCA:SPY) rose 0.79% to $740.23.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.217621+08:00",
+          "content_sha256": "07dfc2ec41b84ed69780053d240ae6d0b443f050f4f8e8f6f5e02026518236aa",
+          "excerpt": "The SPDR S&P 500 ETF Trust (NYSEARCA:SPY) rose 0.79% to $740.23.",
+          "sentence_hash": "916232a6bd44a28f90c225939ed6d977f6777d0ac799084a0373afc680b3a7a7",
+          "anchors": [
+            "0.79%",
+            "$740.23"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "For holders, the open question is whether vanishing fear points to more gains or only means protection got cheap before the next shock.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.217643+08:00",
+          "content_sha256": "07dfc2ec41b84ed69780053d240ae6d0b443f050f4f8e8f6f5e02026518236aa",
+          "excerpt": "For holders, the open question is whether vanishing fear points to more gains or only means protection got cheap before the next shock.",
+          "sentence_hash": "4e5e69fd54058747e20b9ea1062c16419c6bfc6d84dea60c2972976a74159c9c",
+          "anchors": [
+            "for"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "That day the S&P 500 fell 3.7% to 6,910.39, its seventh straight loss, and finished 11.6% below its record.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.217674+08:00",
+          "content_sha256": "07dfc2ec41b84ed69780053d240ae6d0b443f050f4f8e8f6f5e02026518236aa",
+          "excerpt": "That day the S&P 500 fell 3.7% to 6,910.39, its seventh straight loss, and finished 11.6% below its record.",
+          "sentence_hash": "47715d69d7be7af86301d92c08c2447c648ecac3b6111dbed0815af418d1f56f",
+          "anchors": [
+            "11.6%",
+            "3.7%"
+          ]
+        }
+      ],
+      "entities": [
+        "cboe",
+        "fear left",
+        "weekly closes since",
+        "nasdaq",
+        "price prediction",
+        "vix",
+        "market",
+        "spy",
+        "spdr",
+        "measured",
+        "record\nthe",
+        "neil sethi",
+        "vvix",
+        "biggest five",
+        "creative planning",
+        "his",
+        "the cboe volatility index",
+        "june",
+        "trust",
+        "nov",
+        "friday",
+        "two steps\nthe",
+        "third",
+        "markets",
+        "wall street",
+        "etf",
+        "for",
+        "nvidia",
+        "dec",
+        "nvda",
+        "july",
+        "oct",
+        "five weeks",
+        "january",
+        "with fine print\ncharlie bilello",
+        "panic high set up",
+        "history favors owners",
+        "sept",
+        "just fell",
+        "week drop",
+        "perfect record can mislead\nthe",
+        "april"
+      ],
+      "numbers": [
+        "53.9%",
+        "11.6%",
+        "3.7%",
+        "42%",
+        "0.79%",
+        "63%",
+        "65.2%",
+        "0.71%",
+        "$740.23",
+        "14%",
+        "59%",
+        "23%",
+        "39.9%",
+        "7.5%",
+        "54.1%"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 57
+      },
+      "evidence_complete": true
+    }
+  ]
+}

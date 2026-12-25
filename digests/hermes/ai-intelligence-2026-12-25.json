@@ -1,0 +1,588 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T23:33:36.905647+00:00",
+  "sources": {
+    "daily_news_digest": {
+      "status": "present",
+      "path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-25-AM.json",
+      "count": "13"
+    },
+    "youtube_digest": {
+      "status": "missing",
+      "path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-25.json",
+      "previous_night_status": "missing",
+      "previous_night_path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-24.json"
+    },
+    "llm_wiki": {
+      "status": "missing",
+      "path": "D:\\Documents\\llm-wiki/03_review/candidates",
+      "candidate_count": "0",
+      "raw_context_count": "0"
+    }
+  },
+  "items": [
+    {
+      "article_id": "a1_dbf126798143f1bca911261b",
+      "title": "Quoting Artificial Analysis",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "publisher": "Simon Willison",
+      "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2\nClaude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55).\n&mdash; Artificial Analysis\n\n    Tags: anthropic, claude, artifici",
+      "category": "科技",
+      "published_at": "2026-12-21T23:59:32+00:00",
+      "why_relevant": "Claude新模型登顶且成本减半",
+      "relevance_score": 9.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "21st December 2026 Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 poi",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.454637+08:00",
+          "content_sha256": "21a9ce443f5ff107496cdd1edcc715466d03ad85e52fe64274d0908b3735bfd5",
+          "excerpt": "21st December 2026 Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 poi",
+          "sentence_hash": "dc85e3de7f9beb336dc12092c1522d2366f33b61771d361b34ed98a6fa95fb94",
+          "anchors": [
+            "December 20",
+            "at"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.454663+08:00",
+          "content_sha256": "21a9ce443f5ff107496cdd1edcc715466d03ad85e52fe64274d0908b3735bfd5",
+          "excerpt": "It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs.",
+          "sentence_hash": "3b86cd06da30db994ee05ecc1a974767a81baadbdc01e5408e53d2958a42a4f6",
+          "anchors": [
+            "at"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Recent articles - Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you - 21st December 2026 - GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026 - dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December ",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.454712+08:00",
+          "content_sha256": "21a9ce443f5ff107496cdd1edcc715466d03ad85e52fe64274d0908b3735bfd5",
+          "excerpt": "Recent articles - Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you - 21st December 2026 - GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026 - dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December ",
+          "sentence_hash": "334e82335ca26498baad9d6e1fb16332bf2ebe5a53de3f11e766484202ab4a3c",
+          "anchors": [
+            "December 20",
+            "at"
+          ]
+        }
+      ],
+      "entities": [
+        "gpt",
+        "lite",
+        "artificial analysis intelligence index",
+        "protocol",
+        "cohere transcribe",
+        "bluesky",
+        "claude opus",
+        "cost",
+        "fable",
+        "recent",
+        "sonnet",
+        "claude",
+        "anthropic",
+        "claude sonnet",
+        "december",
+        "at",
+        "opus",
+        "task",
+        "intelligence index",
+        "astra"
+      ],
+      "numbers": [],
+      "dates": [
+        "December 20"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 3,
+        "anchor_count": 21
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-25-AM.json",
+      "source_artifact_date": "2026-12-25",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_8bcdd124888e45d68f1f0860",
+      "title": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures",
+      "publisher": "SCMP",
+      "summary": "US President Donald Trump on Thursday said that he will reluctantly sign a package of sweeping China-specific export control bills, a day after Washington and Beijing extended their trade agreement for six more months.\n“I think it’s a bill that can cause lots of problems, but I’m going to sign it,” Trump said while speaking to NBC News.\n“I’m not going to do a veto,” Trump added, saying that he would sign the legislation “soon, as it gets sent to me.”\nThe US and China agreed on Wednesday to...",
+      "category": "国际",
+      "published_at": "2026-12-24T21:07:24+00:00",
+      "why_relevant": "特朗普签芯片法案，中方反制",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "“I think it’s a bill that can cause lots of problems, but I’m going to sign it,” Trump said while speaking to NBC News.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.455278+08:00",
+          "content_sha256": "915a3aa84e9a1acd4284666a0815c3a65c9de56267e427659e7ff32e7b86e72d",
+          "excerpt": "“I think it’s a bill that can cause lots of problems, but I’m going to sign it,” Trump said while speaking to NBC News.",
+          "sentence_hash": "95c3508483b4e940c2f0ae448dd7c3c7a6b82702019079530bca2d4e1a208ddf",
+          "anchors": [
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "listen\nnayan sethin washington",
+        "nbc",
+        "china",
+        "extensive",
+        "washington",
+        "us",
+        "min",
+        "trump",
+        "advertisement\ntrump",
+        "thursday",
+        "beijing",
+        "president donald trump"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 1,
+        "anchor_count": 12
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-25-AM.json",
+      "source_artifact_date": "2026-12-25",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_927489449b4c3a7ab9e6cf2f",
+      "title": "Developer Rebuilds Windows Shell in Rust, Slashing RAM Usage by 87% and Delivering Up to 185x Faster File Searches",
+      "url": "https://wccftech.com/developer-rebuilds-windows-shell-in-rust-slashing-ram-usage-by-87-and-delivering-up-to-185x-faster-file-searches/",
+      "publisher": "Wccftech",
+      "summary": "With Windows 11's increasingly bloated interface remaining a point of contention among PC enthusiasts, an independent developer has taken matters into their own hands with WinRust, an open-source project that rebuilds several core Windows interface components using the Rust programming language, promising substantially lower memory consumption and improved responsiveness. The project, which recently gained traction on Reddit, has already amassed over 12,800 stars on GitHub, highlighting the grow",
+      "category": "科技",
+      "published_at": "2026-12-24T21:09:06+00:00",
+      "why_relevant": "Rust重写Windows外壳，提速降内存",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "The project, which recently gained traction on Reddit, has already amassed over 12,800 stars on GitHub, highlighting the growing appetite for a leaner Windows experience.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.456574+08:00",
+          "content_sha256": "6a3ae0ff93e1339021e841037d8ca3925a88fcd435dba8b525aadd5a4c939f0d",
+          "excerpt": "The project, which recently gained traction on Reddit, has already amassed over 12,800 stars on GitHub, highlighting the growing appetite for a leaner Windows experience.",
+          "sentence_hash": "517ebddfad43560e2c40df2f0c830eaa8238c6744e1b122af37064b2ac79faba",
+          "anchors": [
+            "win"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "WinRust Replaces Several Core Windows Components With Lightweight, Native Rust Alternatives Rather than developing an entirely new operating system, WinRust replaces several user-facing components of Microsoft's existing OS with lightweight, native Win32 alternatives written in R",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.456608+08:00",
+          "content_sha256": "6a3ae0ff93e1339021e841037d8ca3925a88fcd435dba8b525aadd5a4c939f0d",
+          "excerpt": "WinRust Replaces Several Core Windows Components With Lightweight, Native Rust Alternatives Rather than developing an entirely new operating system, WinRust replaces several user-facing components of Microsoft's existing OS with lightweight, native Win32 alternatives written in R",
+          "sentence_hash": "8f75e12998b0646a7cc094af93940a7d5502d3dd96e071b142391d262f5799d4",
+          "anchors": [
+            "os"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Available for both Windows 10 and Windows 11 (64-bit), the project includes replacements for the taskbar, Start menu, File Explorer, file search, Task Manager, and several other built-in Windows utilities.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.456637+08:00",
+          "content_sha256": "6a3ae0ff93e1339021e841037d8ca3925a88fcd435dba8b525aadd5a4c939f0d",
+          "excerpt": "Available for both Windows 10 and Windows 11 (64-bit), the project includes replacements for the taskbar, Start menu, File Explorer, file search, Task Manager, and several other built-in Windows utilities.",
+          "sentence_hash": "706a2c0b7e3b6f5913201927510416b16183e9c8d5d57c04e189fcd1a0cfb496",
+          "anchors": [
+            "file"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "- Folder window opening: 60 ms vs.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.456660+08:00",
+          "content_sha256": "6a3ae0ff93e1339021e841037d8ca3925a88fcd435dba8b525aadd5a4c939f0d",
+          "excerpt": "- Folder window opening: 60 ms vs.",
+          "sentence_hash": "a229c57636964a831cfa44e2b165cce48a111780fea4993e574049e2ce02cfb3",
+          "anchors": [
+            "win"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "366 MB (87% reduction).",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.456690+08:00",
+          "content_sha256": "6a3ae0ff93e1339021e841037d8ca3925a88fcd435dba8b525aadd5a4c939f0d",
+          "excerpt": "366 MB (87% reduction).",
+          "sentence_hash": "04a04f31d4e4da9cd1a1d699be419f02c5b034c2dde7c16dd4102ae1501ac89a",
+          "anchors": [
+            "87%"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "- Copying 5,000 small files: 2.3 seconds vs.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.456719+08:00",
+          "content_sha256": "6a3ae0ff93e1339021e841037d8ca3925a88fcd435dba8b525aadd5a4c939f0d",
+          "excerpt": "- Copying 5,000 small files: 2.3 seconds vs.",
+          "sentence_hash": "6e7ca81d020d473ae59e5652836038d8d0b9618714e595f8b0f108db2c5df9c3",
+          "anchors": [
+            "file"
+          ]
+        }
+      ],
+      "entities": [
+        "file explorer",
+        "according",
+        "nevertheless",
+        "win",
+        "growing demand",
+        "hub",
+        "start",
+        "its",
+        "windows",
+        "task manager",
+        "pc",
+        "mb",
+        "git",
+        "furthermore",
+        "shell",
+        "zip",
+        "rust",
+        "ntfs",
+        "there",
+        "electron",
+        "compressing",
+        "faster",
+        "native rust alternatives\nrather",
+        "copying",
+        "with windows",
+        "reddit",
+        "file",
+        "master file table",
+        "available",
+        "microsoft",
+        "net",
+        "while microsoft",
+        "rust replaces several core windows components with lightweight",
+        "mft",
+        "rust highlights",
+        "less bloated windows experience\nthe",
+        "explorer",
+        "os",
+        "folder"
+      ],
+      "numbers": [
+        "87%"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 40
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-25-AM.json",
+      "source_artifact_date": "2026-12-25",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_b9f36009f313cea7a3a2956a",
+      "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers",
+      "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
+      "publisher": "Tom's Hardware",
+      "summary": "New government restrictions on AI chip exports have created a sudden high-supply window for Nvidia chips, disrupting operations for resellers and brokers who'd export chips to Chinese companies.",
+      "category": "科技",
+      "published_at": "2026-12-24T21:30:00+00:00",
+      "why_relevant": "出口管制致英伟达芯片过剩",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers Consumer market spot pricing is unchanged, but buying from export resellers in the US is significantly easier Nvidia CEO Jensen Huang's affair with a",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.457985+08:00",
+          "content_sha256": "8d372159b198115f44e241052c9c8e66513fcdf508c021e531479a77884f10d8",
+          "excerpt": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers Consumer market spot pricing is unchanged, but buying from export resellers in the US is significantly easier Nvidia CEO Jensen Huang's affair with a",
+          "sentence_hash": "3db741fcb69b9643faa23b84f8f2d72b5896493f5f84e2ec07ba58556f8184fa",
+          "anchors": [
+            "ai",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "These new directives limit the export of chips from the US, even through intermediaries and brokers, to serve companies operating in China.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.458009+08:00",
+          "content_sha256": "8d372159b198115f44e241052c9c8e66513fcdf508c021e531479a77884f10d8",
+          "excerpt": "These new directives limit the export of chips from the US, even through intermediaries and brokers, to serve companies operating in China.",
+          "sentence_hash": "242ed61b4c0cb8665ed316243c8ac088c6ae70cef43eacf16c1983b7aa0f031d",
+          "anchors": [
+            "even"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "These restrictions have sent the emerging market for used GPUs reeling, with several resellers stuck with chips and nowhere to export them legally.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.458027+08:00",
+          "content_sha256": "8d372159b198115f44e241052c9c8e66513fcdf508c021e531479a77884f10d8",
+          "excerpt": "These restrictions have sent the emerging market for used GPUs reeling, with several resellers stuck with chips and nowhere to export them legally.",
+          "sentence_hash": "57bf927898b39ad6a8eb9220f225bd1496645d287c202c15b6e2879f29da8988",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "The weekend before Christmas, the US Senate passed five-act legislation last week preventing NVIDIA Blackwell GPUs and AMD chips from landing in Chinese hands, with hopes to stem the flow of AI models, GPUs, and chipmaking tools.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.458049+08:00",
+          "content_sha256": "8d372159b198115f44e241052c9c8e66513fcdf508c021e531479a77884f10d8",
+          "excerpt": "The weekend before Christmas, the US Senate passed five-act legislation last week preventing NVIDIA Blackwell GPUs and AMD chips from landing in Chinese hands, with hopes to stem the flow of AI models, GPUs, and chipmaking tools.",
+          "sentence_hash": "c296e0dc5d8d9a4fcd17b36abf990adff7c1480d1fb31e1c4c74606cbaa53956",
+          "anchors": [
+            "even"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Earlier this week, Congress passed that three-bill package unanimously, imposing additional export controls on China's access to AI hardware and production tech developed in the US.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.458068+08:00",
+          "content_sha256": "8d372159b198115f44e241052c9c8e66513fcdf508c021e531479a77884f10d8",
+          "excerpt": "Earlier this week, Congress passed that three-bill package unanimously, imposing additional export controls on China's access to AI hardware and production tech developed in the US.",
+          "sentence_hash": "133e648d977ca99302ff40c5ca8ec57efcb1ebba7ae62a79e75b49b96b1a7d61",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Exporters who held chips suddenly don't have t big-ticket spot buyers who can complete these purchases.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.458088+08:00",
+          "content_sha256": "8d372159b198115f44e241052c9c8e66513fcdf508c021e531479a77884f10d8",
+          "excerpt": "Exporters who held chips suddenly don't have t big-ticket spot buyers who can complete these purchases.",
+          "sentence_hash": "42975e98ab789414d5d23378d821d21ac22d62bcc7f410a3b79294f7d87c4c93",
+          "anchors": [
+            "these"
+          ]
+        }
+      ],
+      "entities": [
+        "though duhamel",
+        "earlier",
+        "ai",
+        "china",
+        "guardian",
+        "these",
+        "analysts",
+        "jensen huang",
+        "even",
+        "consumer",
+        "christmas",
+        "congress",
+        "chinese",
+        "blackwell",
+        "los angeles",
+        "senate",
+        "us",
+        "there",
+        "nvidia",
+        "jack duhamel",
+        "understandably",
+        "gpu",
+        "exporters",
+        "ceo",
+        "mart",
+        "amd"
+      ],
+      "numbers": [
+        "1 billion",
+        "$25 ",
+        "30 billion",
+        "$1 billion",
+        "$30 billion"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 31
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-25-AM.json",
+      "source_artifact_date": "2026-12-25",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_9e1fa76c5224516ea16a8af7",
+      "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
+      "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+      "publisher": "The Guardian",
+      "summary": "Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from dronesZelenskyy calls for two-week Christmas ceasefireUkraine received the bodies of 251 slain soldiers in an exchange with Russia, according to the Ukrainian security service (SBU), while Moscow reported it brought home 22 military personnel killed in the war.Writing on Telegram, the SBU said “251 bodies of the fallen defenders of Ukraine were returned”. Continue reading.",
+      "category": "国际",
+      "published_at": "2026-12-24T14:06:53+00:00",
+      "why_relevant": "乌停火脆弱，泽连斯基表态",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Zelenskyy says Russia has violated ceasefire but most parts are 'calm' Volodymyr Zelenskyy has accused Russia of violating the ceasefire, saying people have been killed in frontline communities, but added that most parts are “calm”.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.459418+08:00",
+          "content_sha256": "e56e1b814d32e38030e6640c131894201aeec46b53e3318d3b8a74132ac8a3bb",
+          "excerpt": "Zelenskyy says Russia has violated ceasefire but most parts are 'calm' Volodymyr Zelenskyy has accused Russia of violating the ceasefire, saying people have been killed in frontline communities, but added that most parts are “calm”.",
+          "sentence_hash": "56c6b8b5d2aeb4b91fd01ede9ca93ccb504002c8d479cf55d4e8456bd1b1fac2",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "In a post on X, the Ukrainian president said: As of now, no Russian missile strikes, use of aerial bombs, or massive drone attacks have been recorded since the start of the day.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.459443+08:00",
+          "content_sha256": "e56e1b814d32e38030e6640c131894201aeec46b53e3318d3b8a74132ac8a3bb",
+          "excerpt": "In a post on X, the Ukrainian president said: As of now, no Russian missile strikes, use of aerial bombs, or massive drone attacks have been recorded since the start of the day.",
+          "sentence_hash": "4606d36d59a2a55d73b1a935b49f54f48ea3c7ab1e169e25f0678dfe3cc078b5",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Unfortunately, however, violations by the Russian side are also being recorded.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.459460+08:00",
+          "content_sha256": "e56e1b814d32e38030e6640c131894201aeec46b53e3318d3b8a74132ac8a3bb",
+          "excerpt": "Unfortunately, however, violations by the Russian side are also being recorded.",
+          "sentence_hash": "4494b09af90dab408ed250f6f7f36da449b7cf75c44475847c63b53d342baaf5",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "There have been FPV drone strikes, artillery shelling, munitions dropped from drones, and the use of small arms.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.459474+08:00",
+          "content_sha256": "e56e1b814d32e38030e6640c131894201aeec46b53e3318d3b8a74132ac8a3bb",
+          "excerpt": "There have been FPV drone strikes, artillery shelling, munitions dropped from drones, and the use of small arms.",
+          "sentence_hash": "63f579b086ad52cd61799c856b24cb268ca628c9f70c70de42e6727e3f8cf073",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "- Ukraine and Russia accused each other of violating the two-day Christmas ceasefire, which came into effect on Wednesday night.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.459504+08:00",
+          "content_sha256": "e56e1b814d32e38030e6640c131894201aeec46b53e3318d3b8a74132ac8a3bb",
+          "excerpt": "- Ukraine and Russia accused each other of violating the two-day Christmas ceasefire, which came into effect on Wednesday night.",
+          "sentence_hash": "f6cb10b01df92084a49943093cd57f6f59e365bb1948868957a807a17767e360",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "- Russia’s defence ministry meanwhile claimed it had recorded 346 Ukrainian violations, saying its forces have “strictly observed” the truce.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-25T07:31:59.459530+08:00",
+          "content_sha256": "e56e1b814d32e38030e6640c131894201aeec46b53e3318d3b8a74132ac8a3bb",
+          "excerpt": "- Russia’s defence ministry meanwhile claimed it had recorded 346 Ukrainian violations, saying its forces have “strictly observed” the truce.",
+          "sentence_hash": "8072ddde0bb45ac879c4c8e3844ae1c3d2143a6e19c90cf2cf3557e727350e79",
+          "anchors": [
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "jared kushner",
+        "volodymyr zelenskyy",
+        "russian",
+        "donald trump",
+        "dmitry peskov",
+        "germany",
+        "moscow",
+        "us",
+        "there",
+        "january",
+        "wednesday",
+        "italy",
+        "russia",
+        "virtually",
+        "france",
+        "zelenskyy",
+        "sbu",
+        "kyiv",
+        "kremlin",
+        "poland",
+        "christmas day",
+        "the ukrainian",
+        "eu",
+        "christmas eve",
+        "orthodox christmas",
+        "ukrainian",
+        "david arakhamia",
+        "unfortunately",
+        "ukrenergo",
+        "ukraine",
+        "european",
+        "fpv",
+        "uk",
+        "christmas",
+        "new year"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 35
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-25-AM.json",
+      "source_artifact_date": "2026-12-25",
+      "freshness_label": "today"
+    }
+  ]
+}
