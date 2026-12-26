@@ -1,6 +1,68 @@
 # 活跃事件总览
 
-> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-26 07:33。
+> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-27 07:33。
+
+## NVIDIA’s RTX 3090 Runs Alibaba’s Qwen4 35B AI at Over 300 Tokens per Second Without Windows, Linux, or CUDA, 2.6x Faster Than llama.cpp
+- 状态：更新中；首见 2026-12-27；最近更新 2026-12-27
+- 最新事实：Six years after its debut, NVIDIA's GeForce RTX 3090 continues to prove remarkably capable of running sophisticated local AI models.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261227_b5ecf40ee2ca`
+
+## Price Hikes Cause Steam Deck Sales To Plummet By 75%, With Estimated Shipments Falling To Just 270,000 Units In 2026
+- 状态：更新中；首见 2026-12-27；最近更新 2026-12-27
+- 最新事实：Significant price hikes had a huge impact on the popular budget gaming handheld sales, with new data estimating less than 300K sales this year.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261227_af7e57ca65aa`
+
+## 41% of S&P 500 Stocks Couldn’t Beat Treasury Bills This Year
+- 状态：更新中；首见 2026-12-27；最近更新 2026-12-27
+- 最新事实：41% of S&P 500 Stocks Couldn’t Beat Treasury Bills This Year A fund that owns only U.S.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261227_8ccebcb9b964`
+
+## Israel says it killed Hezbollah chief of staff in Lebanon
+- 状态：更新中；首见 2026-12-27；最近更新 2026-12-27
+- 最新事实：Advertisement Israel says it killed Hezbollah chief of staff in Lebanon Israel is on alert for Hezbollah or Iran retaliation after targeting Bilal Abu Issa in its first strike near Beirut under PM Gadi Eisenkot 2-MIN READ2-MIN Listen The Israeli army said on Saturday it had kille
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261227_59ec94c5b398`
+
+## Poland and Finland report new Russian military airspace violations
+- 状态：更新中；首见 2026-12-27；最近更新 2026-12-27
+- 最新事实：A team was dispatched to search for the drone south of Hrubieszow, a town in southeastern Poland, where the military believes it came down.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261227_37376bb7cbae`
+
+## Quoting Sholto Douglas, Anthropic
+- 状态：更新中；首见 2026-12-27；最近更新 2026-12-27
+- 最新事实：26th December 2026 5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails.
+- 事件 ID：`evt_20261227_3786dfceddf4`
+
+## Regional Bank Stocks Just Hit Their Weakest Point vs. the S&P 500 in KRE’s 20-Year History
+- 状态：更新中；首见 2026-12-27；最近更新 2026-12-27
+- 最新事实：21, 2026, the State Street SPDR S&P Regional Banking ETF (NYSEARCA:KRE) closed at $60.70 while the S&P 500 finished at 7,349.16.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261227_db6905073ec5`
+
+## Boko Haram kills 56 Chad soldiers near Niger border, army says
+- 状态：更新中；首见 2026-12-27；最近更新 2026-12-27
+- 最新事实：Chadian soldiers are frequently targeted by the Nigeria-based group in the Lake Chad region, a water source for millions in West Africa that borders Nigeria, Chad, Niger and Cameroon.
+- 事件 ID：`evt_20261227_ad1cd2dd0ca7`
+
+## Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return
+- 状态：更新中；首见 2026-12-27；最近更新 2026-12-27
+- 最新事实：Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return - Published Thousands of supporters of ousted former Bangladeshi Prime Minister Sheikh Hasina have blocked major roads, as unrest intensifies ahead of her planned return to the country on Monday.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261227_b328f46430a9`
+
+## Iraq on high alert after Kataib Hezbollah threatens US embassy
+- 状态：更新中；首见 2026-12-27；最近更新 2026-12-27
+- 最新事实：Published On 26 Dec 2026
+- 事件 ID：`evt_20261227_b825880f89e1`
+
+## SpaceX Is Worth $2 Trillion but Isn't in the S&P 500. Here's What It Needs to Get In.
+- 状态：更新中；首见 2026-12-27；最近更新 2026-12-27
+- 最新事实：SpaceX Is Worth $2 Trillion but Isn't in the S&P 500.
+- 事件 ID：`evt_20261227_bf9f3b86b024`
 
 ## Russia launches missile attack on Kyiv after Christmas ceasefire expires
 - 状态：更新中；首见 2026-12-26；最近更新 2026-12-26
@@ -2066,70 +2128,4 @@
 - 状态：更新中；首见 2026-11-27；最近更新 2026-11-27
 - 仍待观察：正文未抓到；缺少明确时间
 - 事件 ID：`evt_20261127_1ca0ade20f67`
-
-## US trading partners’ patience wears thin as Trump slaps on new tariffs
-- 状态：更新中；首见 2026-11-26；最近更新 2026-11-26
-- 最新事实：Major US trading partners and companies on the economic front lines decried US President Donald Trump’s latest tariff salvo on Wednesday, even as they expressed resignation, as his playbook has become more predictable and better telegraphed with repeated use.
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261126_531166001e44`
-
-## Nvidia turmoil casts pall over high-flying global AI chip industry
-- 状态：更新中；首见 2026-11-26；最近更新 2026-11-26
-- 最新事实：TOKYO -- Uncertainty has entered the booming global chip market following the scandal surrounding Nvidia CEO Jensen Huang and the Democrats' big gains in the midterm elections that could slow data center expansion.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261126_0dbf5343a99c`
-
-## US federal court blocks new Trump birthright citizenship executive order
-- 状态：更新中；首见 2026-11-26；最近更新 2026-11-26
-- 最新事实：“Enough is enough,” said Cody Wofsy, deputy director of the American Civil Liberties Union’s Immigrants’ Rights Project.
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261126_9178761a1254`
-
-## Apex Neural Rendering Gives NVIDIA DLSS A Run For Its Money In Digital Foundry’s Testing, Introduces Game-Changing Comparison Tool
-- 状态：更新中；首见 2026-11-26；最近更新 2026-11-26
-- 最新事实：Almost two weeks ago, we reported on Apex Neural Rendering (ANR), an ambitious open-source alternative to NVIDIA DLSS promising superior image quality, faster frame generation processing, and considerably lower VRAM consumption across a wide range of GPUs.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261126_89c7f8b4e639`
-
-## Crypto Long & Short: Bitcoin investors can’t keep ignoring Japan
-- 状态：更新中；首见 2026-11-26；最近更新 2026-11-26
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261126_e17c6aa3d69c`
-
-## 'This time actually seems different': Crypto veterans brace for more pain as bitcoin tumbles
-- 状态：更新中；首见 2026-11-26；最近更新 2026-11-26
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261126_434458cf9b41`
-
-## US economy roars ahead in third quarter, inflation remains high in October
-- 状态：更新中；首见 2026-11-26；最近更新 2026-11-26
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261126_425f80ad4aa0`
-
-## Why Indian nationals are still ending up in Russia's war on Ukraine
-- 状态：更新中；首见 2026-11-26；最近更新 2026-11-26
-- 最新事实：Why Indian nationals are still ending up in Russia's war on Ukraine November 25, 2026 Gurpreet Singh Randhawa, a 40-year-old from Jalandhar in India's northern Punjab state, said he traveled to Russia for work after responding to a Facebook advertisement for a driving job at a ga
-- 事件 ID：`evt_20261126_0102564a992e`
-
-## China widens graft crackdown, putting ex-officials, crypto in crosshairs
-- 状态：更新中；首见 2026-11-26；最近更新 2026-11-26
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261126_855901d2998a`
-
-## Israeli judges recommend dropping most serious charges against Netanyahu
-- 状态：更新中；首见 2026-11-26；最近更新 2026-11-26
-- 最新事实：Israeli judges recommend dropping most serious charges against Netanyahu - Published Judges in Israel have suggested prosecutors drop bribery charges against Benjamin Netanyahu, potentially handing the caretaker prime minister a boost as he fights for his political survival.
-- 事件 ID：`evt_20261126_4d31695c8ab1`
-
-## mjmirza/app-store-compliance
-- 状态：更新中；首见 2026-11-26；最近更新 2026-11-26
-- 最新事实：A reference and a pre-submission guard for iOS and Android apps that is plain about what a scan can prove and what still needs a person.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261126_404a8c9519c7`
-
-## How Anthropic builds software in 2026 with Katelyn Lesse
-- 状态：更新中；首见 2026-11-26；最近更新 2026-11-26
-- 最新事实：Programming note: there will be no The Pulse tomorrow.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261126_6b1971e91c39`
 

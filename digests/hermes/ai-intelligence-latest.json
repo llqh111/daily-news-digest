@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T23:33:36.905647+00:00",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T23:33:00.638455+00:00",
   "sources": {
     "daily_news_digest": {
       "status": "present",
-      "path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-25-AM.json",
+      "path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-26-AM.json",
       "count": "13"
     },
     "youtube_digest": {
       "status": "missing",
-      "path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-25.json",
+      "path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-26.json",
       "previous_night_status": "missing",
-      "previous_night_path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-24.json"
+      "previous_night_path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-25.json"
     },
     "llm_wiki": {
       "status": "missing",
@@ -23,413 +23,270 @@
   },
   "items": [
     {
-      "article_id": "a1_dbf126798143f1bca911261b",
-      "title": "Quoting Artificial Analysis",
-      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
-      "publisher": "Simon Willison",
-      "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2\nClaude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55).\n&mdash; Artificial Analysis\n\n    Tags: anthropic, claude, artifici",
-      "category": "科技",
-      "published_at": "2026-12-21T23:59:32+00:00",
-      "why_relevant": "Claude新模型登顶且成本减半",
-      "relevance_score": 9.0,
+      "article_id": "a1_ffc91d24d919a51fcf056ea9",
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC World",
+      "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+      "category": "国际",
+      "published_at": "2026-12-25T23:21:36+00:00",
+      "why_relevant": "停火到期，俄导弹袭击基辅",
+      "relevance_score": 8.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "21st December 2026 Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 poi",
+          "text": "Russia launches missile attack on Kyiv after Christmas ceasefire expires - Published Ukraine's capital Kyiv has come under a ballistic missile attack, a little over an hour after a two-day Christmas ceasefire between Ukraine and Russia expired.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-25T07:31:59.454637+08:00",
-          "content_sha256": "21a9ce443f5ff107496cdd1edcc715466d03ad85e52fe64274d0908b3735bfd5",
-          "excerpt": "21st December 2026 Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 poi",
-          "sentence_hash": "dc85e3de7f9beb336dc12092c1522d2366f33b61771d361b34ed98a6fa95fb94",
+          "captured_at": "2026-12-26T07:31:47.201473+08:00",
+          "content_sha256": "a1f18c0c7590aac17a942c19f11f485073376780975f367d05b5b706b53512b0",
+          "excerpt": "Russia launches missile attack on Kyiv after Christmas ceasefire expires - Published Ukraine's capital Kyiv has come under a ballistic missile attack, a little over an hour after a two-day Christmas ceasefire between Ukraine and Russia expired.",
+          "sentence_hash": "697f6684ec8dceb786e64cfb85b225847cd61915669ee3e50f1e9dbc1ff708b7",
           "anchors": [
-            "December 20",
-            "at"
+            "us"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs.",
+          "text": "The two warring sides reported no major strikes during the ceasefire that ended at 21:01 GMT (23:01 Kyiv time) on Friday - although both accused each other of repeated violations.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-25T07:31:59.454663+08:00",
-          "content_sha256": "21a9ce443f5ff107496cdd1edcc715466d03ad85e52fe64274d0908b3735bfd5",
-          "excerpt": "It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs.",
-          "sentence_hash": "3b86cd06da30db994ee05ecc1a974767a81baadbdc01e5408e53d2958a42a4f6",
+          "captured_at": "2026-12-26T07:31:47.201516+08:00",
+          "content_sha256": "a1f18c0c7590aac17a942c19f11f485073376780975f367d05b5b706b53512b0",
+          "excerpt": "The two warring sides reported no major strikes during the ceasefire that ended at 21:01 GMT (23:01 Kyiv time) on Friday - although both accused each other of repeated violations.",
+          "sentence_hash": "9ebddda3003a8b92d808473cd71d030ae3d9acd32eca135ddc5ea5e066dedc2c",
           "anchors": [
-            "at"
+            "us"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "Recent articles - Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you - 21st December 2026 - GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026 - dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December ",
+          "text": "Kyiv and its allies had called for a \"full and continuous\" truce - but Moscow refused an extension.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-25T07:31:59.454712+08:00",
-          "content_sha256": "21a9ce443f5ff107496cdd1edcc715466d03ad85e52fe64274d0908b3735bfd5",
-          "excerpt": "Recent articles - Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you - 21st December 2026 - GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026 - dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December ",
-          "sentence_hash": "334e82335ca26498baad9d6e1fb16332bf2ebe5a53de3f11e766484202ab4a3c",
+          "captured_at": "2026-12-26T07:31:47.201541+08:00",
+          "content_sha256": "a1f18c0c7590aac17a942c19f11f485073376780975f367d05b5b706b53512b0",
+          "excerpt": "Kyiv and its allies had called for a \"full and continuous\" truce - but Moscow refused an extension.",
+          "sentence_hash": "3fc9e0550d77eebf0e5601ad8ce2d7ff71ccbbc0276c51cf83ab5e4232f53490",
           "anchors": [
-            "December 20",
-            "at"
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Russia launched a full-scale invasion of Ukraine in February 2022 and currently controls about 20% of Ukrainian territory.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.201561+08:00",
+          "content_sha256": "a1f18c0c7590aac17a942c19f11f485073376780975f367d05b5b706b53512b0",
+          "excerpt": "Russia launched a full-scale invasion of Ukraine in February 2022 and currently controls about 20% of Ukrainian territory.",
+          "sentence_hash": "7456544ed4947d4a91684d4d164958da912947d468ff30c335e2bcb65112d628",
+          "anchors": [
+            "20%",
+            "February 20",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Sirens sounded in Kyiv just after midnight on Saturday.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.201574+08:00",
+          "content_sha256": "a1f18c0c7590aac17a942c19f11f485073376780975f367d05b5b706b53512b0",
+          "excerpt": "Sirens sounded in Kyiv just after midnight on Saturday.",
+          "sentence_hash": "827939b58e5047460168eba076b79dd28d73cff172e84fb9a4321d900d62223f",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Moments later came the first of a series of explosions.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.201588+08:00",
+          "content_sha256": "a1f18c0c7590aac17a942c19f11f485073376780975f367d05b5b706b53512b0",
+          "excerpt": "Moments later came the first of a series of explosions.",
+          "sentence_hash": "8ba434b122423bcadb93efe9ce16eaf66c79d527ab5f4e13a409cf3040753969",
+          "anchors": [
+            "explosions"
           ]
         }
       ],
       "entities": [
-        "gpt",
-        "lite",
-        "artificial analysis intelligence index",
-        "protocol",
-        "cohere transcribe",
-        "bluesky",
-        "claude opus",
-        "cost",
-        "fable",
-        "recent",
-        "sonnet",
-        "claude",
-        "anthropic",
-        "claude sonnet",
+        "orthodox christmas",
+        "dmitry peskov",
+        "porvoo",
+        "finland",
+        "kyiv",
+        "sloviansk",
+        "zaporizhzhia",
+        "vadym filashkin",
+        "russia",
+        "us",
+        "new year",
+        "ukraine",
+        "in ukraine",
+        "moscow",
         "december",
-        "at",
-        "opus",
-        "task",
-        "intelligence index",
-        "astra"
+        "earlier",
+        "moments",
+        "ukrainian",
+        "saturday",
+        "february",
+        "friday",
+        "finnish",
+        "christmas",
+        "sirens",
+        "mayor vitaly klitschko",
+        "kremlin",
+        "donetsk",
+        "finnish president alexander stubb",
+        "january",
+        "russian",
+        "gulf",
+        "international",
+        "shortly",
+        "bbc",
+        "afp",
+        "gmt",
+        "explosions",
+        "orikhiv",
+        "published\nukraine"
       ],
-      "numbers": [],
+      "numbers": [
+        "20%",
+        "16 people"
+      ],
       "dates": [
-        "December 20"
+        "February 20"
       ],
       "unknowns": [],
       "coverage": {
         "has_fulltext": true,
-        "has_multiple_sources": false,
-        "fact_count": 3,
-        "anchor_count": 21
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 42
       },
       "evidence_complete": true,
       "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-25-AM.json",
-      "source_artifact_date": "2026-12-25",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-26-AM.json",
+      "source_artifact_date": "2026-12-26",
       "freshness_label": "today"
     },
     {
-      "article_id": "a1_8bcdd124888e45d68f1f0860",
-      "title": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures",
-      "publisher": "SCMP",
-      "summary": "US President Donald Trump on Thursday said that he will reluctantly sign a package of sweeping China-specific export control bills, a day after Washington and Beijing extended their trade agreement for six more months.\n“I think it’s a bill that can cause lots of problems, but I’m going to sign it,” Trump said while speaking to NBC News.\n“I’m not going to do a veto,” Trump added, saying that he would sign the legislation “soon, as it gets sent to me.”\nThe US and China agreed on Wednesday to...",
+      "article_id": "a1_70cca356868909e5d218b67f",
+      "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+      "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+      "publisher": "The Guardian",
+      "summary": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursionNato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was likely ​to ‌have been ‌a Russian cruise missile.“While ‌Finland’s air force safely and successfully intercepted the threat, this is yet another dangerous incident resulting from Russia’s ‌war on Ukraine,” Mark Rutte, the military alliance’s secretary ge",
       "category": "国际",
-      "published_at": "2026-12-24T21:07:24+00:00",
-      "why_relevant": "特朗普签芯片法案，中方反制",
+      "published_at": "2026-12-25T22:54:57+00:00",
+      "why_relevant": "北约因疑俄导弹加强东翼防务",
       "relevance_score": 8.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "“I think it’s a bill that can cause lots of problems, but I’m going to sign it,” Trump said while speaking to NBC News.",
+          "text": "“Nato stands in full solidarity with our ally, Finland.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-25T07:31:59.455278+08:00",
-          "content_sha256": "915a3aa84e9a1acd4284666a0815c3a65c9de56267e427659e7ff32e7b86e72d",
-          "excerpt": "“I think it’s a bill that can cause lots of problems, but I’m going to sign it,” Trump said while speaking to NBC News.",
-          "sentence_hash": "95c3508483b4e940c2f0ae448dd7c3c7a6b82702019079530bca2d4e1a208ddf",
+          "captured_at": "2026-12-26T07:31:47.203096+08:00",
+          "content_sha256": "8766ff8d4747fed201ff6e033ec0e64622059ccf20aa67fa47759a669feb9abb",
+          "excerpt": "“Nato stands in full solidarity with our ally, Finland.",
+          "sentence_hash": "9ef2fcf1885acb7f2c04527daa072f65eff02cfcc99fb088f52a3032c5cdea75",
           "anchors": [
-            "us"
+            "our"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "We will continue to strengthen our defences along the eastern flank and ‌will continue our support to Ukraine as we press for peace,” he added in a post on social media.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.203127+08:00",
+          "content_sha256": "8766ff8d4747fed201ff6e033ec0e64622059ccf20aa67fa47759a669feb9abb",
+          "excerpt": "We will continue to strengthen our defences along the eastern flank and ‌will continue our support to Ukraine as we press for peace,” he added in a post on social media.",
+          "sentence_hash": "4e6bcae08ca55af9c992833cefe108a6f67185c344fe94c736f3c81cf8069efd",
+          "anchors": [
+            "our"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "If confirmed, it would be the first downing of a Russian cruise missile in the Nordic-Baltic region during the war in Ukraine, though there have been drone incursions before.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.203157+08:00",
+          "content_sha256": "8766ff8d4747fed201ff6e033ec0e64622059ccf20aa67fa47759a669feb9abb",
+          "excerpt": "If confirmed, it would be the first downing of a Russian cruise missile in the Nordic-Baltic region during the war in Ukraine, though there have been drone incursions before.",
+          "sentence_hash": "47dabc2b5195ea38138a567023aa7209251a03a2b0625e9072409f6a84669f62",
+          "anchors": [
+            "there"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Stubb said there were no grounds to assume the incident was a “deliberate act against Finland”.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.203175+08:00",
+          "content_sha256": "8766ff8d4747fed201ff6e033ec0e64622059ccf20aa67fa47759a669feb9abb",
+          "excerpt": "Stubb said there were no grounds to assume the incident was a “deliberate act against Finland”.",
+          "sentence_hash": "fc23e0a92880656ddf875818915bdcc709efdb6dfc6fb5a0ee118e64a65caa19",
+          "anchors": [
+            "there"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "“Russia’s war of aggression in Ukraine has reached our neighbourhood and is leading to reckless and dangerous situations like this,” Stubb said.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.203207+08:00",
+          "content_sha256": "8766ff8d4747fed201ff6e033ec0e64622059ccf20aa67fa47759a669feb9abb",
+          "excerpt": "“Russia’s war of aggression in Ukraine has reached our neighbourhood and is leading to reckless and dangerous situations like this,” Stubb said.",
+          "sentence_hash": "b7449b533879b4854dbcf965e557151f55f414d9938f6099f096872f098647bb",
+          "anchors": [
+            "our"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "She said she had summoned Russia’s ambassador to demand an explanation.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.203234+08:00",
+          "content_sha256": "8766ff8d4747fed201ff6e033ec0e64622059ccf20aa67fa47759a669feb9abb",
+          "excerpt": "She said she had summoned Russia’s ambassador to demand an explanation.",
+          "sentence_hash": "d9e6b150f6de8ad20e708b448770fc1e2ffa284e44a0e03efc80507ca8bbf59b",
+          "anchors": [
+            "she"
           ]
         }
       ],
       "entities": [
-        "listen\nnayan sethin washington",
-        "nbc",
-        "china",
-        "extensive",
-        "washington",
-        "us",
-        "min",
-        "trump",
-        "advertisement\ntrump",
-        "thursday",
-        "beijing",
-        "president donald trump"
+        "mark rutte",
+        "alexander stubb",
+        "european",
+        "nordic",
+        "eu",
+        "friday",
+        "these",
+        "times",
+        "while",
+        "stubb",
+        "leyen",
+        "finland",
+        "elina valtonen",
+        "russia",
+        "ukraine",
+        "moscow",
+        "baltic",
+        "russian",
+        "the european commission",
+        "ed miliband",
+        "there",
+        "nato",
+        "uk",
+        "our",
+        "ursula",
+        "europe",
+        "kaja kallas",
+        "she",
+        "wednesday",
+        "nevertheless",
+        "russian kh"
       ],
       "numbers": [],
-      "dates": [],
-      "unknowns": [
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": true,
-        "fact_count": 1,
-        "anchor_count": 12
-      },
-      "evidence_complete": true,
-      "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-25-AM.json",
-      "source_artifact_date": "2026-12-25",
-      "freshness_label": "today"
-    },
-    {
-      "article_id": "a1_927489449b4c3a7ab9e6cf2f",
-      "title": "Developer Rebuilds Windows Shell in Rust, Slashing RAM Usage by 87% and Delivering Up to 185x Faster File Searches",
-      "url": "https://wccftech.com/developer-rebuilds-windows-shell-in-rust-slashing-ram-usage-by-87-and-delivering-up-to-185x-faster-file-searches/",
-      "publisher": "Wccftech",
-      "summary": "With Windows 11's increasingly bloated interface remaining a point of contention among PC enthusiasts, an independent developer has taken matters into their own hands with WinRust, an open-source project that rebuilds several core Windows interface components using the Rust programming language, promising substantially lower memory consumption and improved responsiveness. The project, which recently gained traction on Reddit, has already amassed over 12,800 stars on GitHub, highlighting the grow",
-      "category": "科技",
-      "published_at": "2026-12-24T21:09:06+00:00",
-      "why_relevant": "Rust重写Windows外壳，提速降内存",
-      "relevance_score": 8.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "The project, which recently gained traction on Reddit, has already amassed over 12,800 stars on GitHub, highlighting the growing appetite for a leaner Windows experience.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-25T07:31:59.456574+08:00",
-          "content_sha256": "6a3ae0ff93e1339021e841037d8ca3925a88fcd435dba8b525aadd5a4c939f0d",
-          "excerpt": "The project, which recently gained traction on Reddit, has already amassed over 12,800 stars on GitHub, highlighting the growing appetite for a leaner Windows experience.",
-          "sentence_hash": "517ebddfad43560e2c40df2f0c830eaa8238c6744e1b122af37064b2ac79faba",
-          "anchors": [
-            "win"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "WinRust Replaces Several Core Windows Components With Lightweight, Native Rust Alternatives Rather than developing an entirely new operating system, WinRust replaces several user-facing components of Microsoft's existing OS with lightweight, native Win32 alternatives written in R",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-25T07:31:59.456608+08:00",
-          "content_sha256": "6a3ae0ff93e1339021e841037d8ca3925a88fcd435dba8b525aadd5a4c939f0d",
-          "excerpt": "WinRust Replaces Several Core Windows Components With Lightweight, Native Rust Alternatives Rather than developing an entirely new operating system, WinRust replaces several user-facing components of Microsoft's existing OS with lightweight, native Win32 alternatives written in R",
-          "sentence_hash": "8f75e12998b0646a7cc094af93940a7d5502d3dd96e071b142391d262f5799d4",
-          "anchors": [
-            "os"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "Available for both Windows 10 and Windows 11 (64-bit), the project includes replacements for the taskbar, Start menu, File Explorer, file search, Task Manager, and several other built-in Windows utilities.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-25T07:31:59.456637+08:00",
-          "content_sha256": "6a3ae0ff93e1339021e841037d8ca3925a88fcd435dba8b525aadd5a4c939f0d",
-          "excerpt": "Available for both Windows 10 and Windows 11 (64-bit), the project includes replacements for the taskbar, Start menu, File Explorer, file search, Task Manager, and several other built-in Windows utilities.",
-          "sentence_hash": "706a2c0b7e3b6f5913201927510416b16183e9c8d5d57c04e189fcd1a0cfb496",
-          "anchors": [
-            "file"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "- Folder window opening: 60 ms vs.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-25T07:31:59.456660+08:00",
-          "content_sha256": "6a3ae0ff93e1339021e841037d8ca3925a88fcd435dba8b525aadd5a4c939f0d",
-          "excerpt": "- Folder window opening: 60 ms vs.",
-          "sentence_hash": "a229c57636964a831cfa44e2b165cce48a111780fea4993e574049e2ce02cfb3",
-          "anchors": [
-            "win"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "366 MB (87% reduction).",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-25T07:31:59.456690+08:00",
-          "content_sha256": "6a3ae0ff93e1339021e841037d8ca3925a88fcd435dba8b525aadd5a4c939f0d",
-          "excerpt": "366 MB (87% reduction).",
-          "sentence_hash": "04a04f31d4e4da9cd1a1d699be419f02c5b034c2dde7c16dd4102ae1501ac89a",
-          "anchors": [
-            "87%"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "- Copying 5,000 small files: 2.3 seconds vs.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-25T07:31:59.456719+08:00",
-          "content_sha256": "6a3ae0ff93e1339021e841037d8ca3925a88fcd435dba8b525aadd5a4c939f0d",
-          "excerpt": "- Copying 5,000 small files: 2.3 seconds vs.",
-          "sentence_hash": "6e7ca81d020d473ae59e5652836038d8d0b9618714e595f8b0f108db2c5df9c3",
-          "anchors": [
-            "file"
-          ]
-        }
-      ],
-      "entities": [
-        "file explorer",
-        "according",
-        "nevertheless",
-        "win",
-        "growing demand",
-        "hub",
-        "start",
-        "its",
-        "windows",
-        "task manager",
-        "pc",
-        "mb",
-        "git",
-        "furthermore",
-        "shell",
-        "zip",
-        "rust",
-        "ntfs",
-        "there",
-        "electron",
-        "compressing",
-        "faster",
-        "native rust alternatives\nrather",
-        "copying",
-        "with windows",
-        "reddit",
-        "file",
-        "master file table",
-        "available",
-        "microsoft",
-        "net",
-        "while microsoft",
-        "rust replaces several core windows components with lightweight",
-        "mft",
-        "rust highlights",
-        "less bloated windows experience\nthe",
-        "explorer",
-        "os",
-        "folder"
-      ],
-      "numbers": [
-        "87%"
-      ],
-      "dates": [],
-      "unknowns": [
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": false,
-        "fact_count": 6,
-        "anchor_count": 40
-      },
-      "evidence_complete": true,
-      "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-25-AM.json",
-      "source_artifact_date": "2026-12-25",
-      "freshness_label": "today"
-    },
-    {
-      "article_id": "a1_b9f36009f313cea7a3a2956a",
-      "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers",
-      "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
-      "publisher": "Tom's Hardware",
-      "summary": "New government restrictions on AI chip exports have created a sudden high-supply window for Nvidia chips, disrupting operations for resellers and brokers who'd export chips to Chinese companies.",
-      "category": "科技",
-      "published_at": "2026-12-24T21:30:00+00:00",
-      "why_relevant": "出口管制致英伟达芯片过剩",
-      "relevance_score": 8.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers Consumer market spot pricing is unchanged, but buying from export resellers in the US is significantly easier Nvidia CEO Jensen Huang's affair with a",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-25T07:31:59.457985+08:00",
-          "content_sha256": "8d372159b198115f44e241052c9c8e66513fcdf508c021e531479a77884f10d8",
-          "excerpt": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers Consumer market spot pricing is unchanged, but buying from export resellers in the US is significantly easier Nvidia CEO Jensen Huang's affair with a",
-          "sentence_hash": "3db741fcb69b9643faa23b84f8f2d72b5896493f5f84e2ec07ba58556f8184fa",
-          "anchors": [
-            "ai",
-            "us"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "These new directives limit the export of chips from the US, even through intermediaries and brokers, to serve companies operating in China.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-25T07:31:59.458009+08:00",
-          "content_sha256": "8d372159b198115f44e241052c9c8e66513fcdf508c021e531479a77884f10d8",
-          "excerpt": "These new directives limit the export of chips from the US, even through intermediaries and brokers, to serve companies operating in China.",
-          "sentence_hash": "242ed61b4c0cb8665ed316243c8ac088c6ae70cef43eacf16c1983b7aa0f031d",
-          "anchors": [
-            "even"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "These restrictions have sent the emerging market for used GPUs reeling, with several resellers stuck with chips and nowhere to export them legally.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-25T07:31:59.458027+08:00",
-          "content_sha256": "8d372159b198115f44e241052c9c8e66513fcdf508c021e531479a77884f10d8",
-          "excerpt": "These restrictions have sent the emerging market for used GPUs reeling, with several resellers stuck with chips and nowhere to export them legally.",
-          "sentence_hash": "57bf927898b39ad6a8eb9220f225bd1496645d287c202c15b6e2879f29da8988",
-          "anchors": [
-            "us"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "The weekend before Christmas, the US Senate passed five-act legislation last week preventing NVIDIA Blackwell GPUs and AMD chips from landing in Chinese hands, with hopes to stem the flow of AI models, GPUs, and chipmaking tools.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-25T07:31:59.458049+08:00",
-          "content_sha256": "8d372159b198115f44e241052c9c8e66513fcdf508c021e531479a77884f10d8",
-          "excerpt": "The weekend before Christmas, the US Senate passed five-act legislation last week preventing NVIDIA Blackwell GPUs and AMD chips from landing in Chinese hands, with hopes to stem the flow of AI models, GPUs, and chipmaking tools.",
-          "sentence_hash": "c296e0dc5d8d9a4fcd17b36abf990adff7c1480d1fb31e1c4c74606cbaa53956",
-          "anchors": [
-            "even"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "Earlier this week, Congress passed that three-bill package unanimously, imposing additional export controls on China's access to AI hardware and production tech developed in the US.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-25T07:31:59.458068+08:00",
-          "content_sha256": "8d372159b198115f44e241052c9c8e66513fcdf508c021e531479a77884f10d8",
-          "excerpt": "Earlier this week, Congress passed that three-bill package unanimously, imposing additional export controls on China's access to AI hardware and production tech developed in the US.",
-          "sentence_hash": "133e648d977ca99302ff40c5ca8ec57efcb1ebba7ae62a79e75b49b96b1a7d61",
-          "anchors": [
-            "us"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "Exporters who held chips suddenly don't have t big-ticket spot buyers who can complete these purchases.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-25T07:31:59.458088+08:00",
-          "content_sha256": "8d372159b198115f44e241052c9c8e66513fcdf508c021e531479a77884f10d8",
-          "excerpt": "Exporters who held chips suddenly don't have t big-ticket spot buyers who can complete these purchases.",
-          "sentence_hash": "42975e98ab789414d5d23378d821d21ac22d62bcc7f410a3b79294f7d87c4c93",
-          "anchors": [
-            "these"
-          ]
-        }
-      ],
-      "entities": [
-        "though duhamel",
-        "earlier",
-        "ai",
-        "china",
-        "guardian",
-        "these",
-        "analysts",
-        "jensen huang",
-        "even",
-        "consumer",
-        "christmas",
-        "congress",
-        "chinese",
-        "blackwell",
-        "los angeles",
-        "senate",
-        "us",
-        "there",
-        "nvidia",
-        "jack duhamel",
-        "understandably",
-        "gpu",
-        "exporters",
-        "ceo",
-        "mart",
-        "amd"
-      ],
-      "numbers": [
-        "1 billion",
-        "$25 ",
-        "30 billion",
-        "$1 billion",
-        "$30 billion"
-      ],
       "dates": [],
       "unknowns": [
         "缺少明确时间"
@@ -442,130 +299,310 @@
       },
       "evidence_complete": true,
       "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-25-AM.json",
-      "source_artifact_date": "2026-12-25",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-26-AM.json",
+      "source_artifact_date": "2026-12-26",
       "freshness_label": "today"
     },
     {
-      "article_id": "a1_9e1fa76c5224516ea16a8af7",
-      "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
-      "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
-      "publisher": "The Guardian",
-      "summary": "Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from dronesZelenskyy calls for two-week Christmas ceasefireUkraine received the bodies of 251 slain soldiers in an exchange with Russia, according to the Ukrainian security service (SBU), while Moscow reported it brought home 22 military personnel killed in the war.Writing on Telegram, the SBU said “251 bodies of the fallen defenders of Ukraine were returned”. Continue reading.",
-      "category": "国际",
-      "published_at": "2026-12-24T14:06:53+00:00",
-      "why_relevant": "乌停火脆弱，泽连斯基表态",
-      "relevance_score": 7.0,
+      "article_id": "a1_9b9903ae9c126ca25333693e",
+      "title": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "publisher": "GitHub Trending",
+      "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.https://reverseapi.dev \n  \n \n  \n  \n  \n  \n  \n  \n \nReverse API Engineer \n \n Turn websites into APIs. Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. \n \n   Agent mode  \n \nHow it works \n \n You give it a website and a goal (\"fetch all Apple jobs\"). \n A browser visits the site, either driven by you or by an AI agent. \n Network traffic is capt",
+      "category": "科技",
+      "published_at": "",
+      "why_relevant": "将网站逆向为API客户端，适合AI编程",
+      "relevance_score": 8.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "Zelenskyy says Russia has violated ceasefire but most parts are 'calm' Volodymyr Zelenskyy has accused Russia of violating the ceasefire, saying people have been killed in frontline communities, but added that most parts are “calm”.",
+          "text": "Turn websites into APIs.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-25T07:31:59.459418+08:00",
-          "content_sha256": "e56e1b814d32e38030e6640c131894201aeec46b53e3318d3b8a74132ac8a3bb",
-          "excerpt": "Zelenskyy says Russia has violated ceasefire but most parts are 'calm' Volodymyr Zelenskyy has accused Russia of violating the ceasefire, saying people have been killed in frontline communities, but added that most parts are “calm”.",
-          "sentence_hash": "56c6b8b5d2aeb4b91fd01ede9ca93ccb504002c8d479cf55d4e8456bd1b1fac2",
+          "captured_at": "2026-12-26T07:31:47.204699+08:00",
+          "content_sha256": "e0dfc52340ccf8180a4e509c89551c0eb17e432fb9da1f8ffaeb9c2bf5b34250",
+          "excerpt": "Turn websites into APIs.",
+          "sentence_hash": "2bfd50213045d26339a48a47e015160957705fe3b617e158b14b92f8ffe645e9",
           "anchors": [
-            "us"
+            "sites"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "In a post on X, the Ukrainian president said: As of now, no Russian missile strikes, use of aerial bombs, or massive drone attacks have been recorded since the start of the day.",
+          "text": "Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-25T07:31:59.459443+08:00",
-          "content_sha256": "e56e1b814d32e38030e6640c131894201aeec46b53e3318d3b8a74132ac8a3bb",
-          "excerpt": "In a post on X, the Ukrainian president said: As of now, no Russian missile strikes, use of aerial bombs, or massive drone attacks have been recorded since the start of the day.",
-          "sentence_hash": "4606d36d59a2a55d73b1a935b49f54f48ea3c7ab1e169e25f0678dfe3cc078b5",
+          "captured_at": "2026-12-26T07:31:47.204724+08:00",
+          "content_sha256": "e0dfc52340ccf8180a4e509c89551c0eb17e432fb9da1f8ffaeb9c2bf5b34250",
+          "excerpt": "Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses.",
+          "sentence_hash": "a05e0fd87b060620eae0d9b80ffa04684a4636825b3c2c86539ce2e3defd785b",
           "anchors": [
-            "us"
+            "agent",
+            "type",
+            "browse",
+            "cli"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "Unfortunately, however, violations by the Russian side are also being recorded.",
+          "text": "- A browser visits the site, either driven by you or by an AI agent.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-25T07:31:59.459460+08:00",
-          "content_sha256": "e56e1b814d32e38030e6640c131894201aeec46b53e3318d3b8a74132ac8a3bb",
-          "excerpt": "Unfortunately, however, violations by the Russian side are also being recorded.",
-          "sentence_hash": "4494b09af90dab408ed250f6f7f36da449b7cf75c44475847c63b53d342baaf5",
+          "captured_at": "2026-12-26T07:31:47.204746+08:00",
+          "content_sha256": "e0dfc52340ccf8180a4e509c89551c0eb17e432fb9da1f8ffaeb9c2bf5b34250",
+          "excerpt": "- A browser visits the site, either driven by you or by an AI agent.",
+          "sentence_hash": "b1c2ebd43432f0cd6cac2770dc338ecca159af42dc135ea1364733f1c9c960b6",
           "anchors": [
-            "us"
+            "agent",
+            "browse",
+            "you",
+            "browser"
           ]
         },
         {
           "fact_id": "f4",
-          "text": "There have been FPV drone strikes, artillery shelling, munitions dropped from drones, and the use of small arms.",
+          "text": "- Your configured model reads the traffic and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-25T07:31:59.459474+08:00",
-          "content_sha256": "e56e1b814d32e38030e6640c131894201aeec46b53e3318d3b8a74132ac8a3bb",
-          "excerpt": "There have been FPV drone strikes, artillery shelling, munitions dropped from drones, and the use of small arms.",
-          "sentence_hash": "63f579b086ad52cd61799c856b24cb268ca628c9f70c70de42e6727e3f8cf073",
+          "captured_at": "2026-12-26T07:31:47.204772+08:00",
+          "content_sha256": "e0dfc52340ccf8180a4e509c89551c0eb17e432fb9da1f8ffaeb9c2bf5b34250",
+          "excerpt": "- Your configured model reads the traffic and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell.",
+          "sentence_hash": "285aab58b45b4050a425d8a94d47ae4e4560b166c2674faa33b95a66f7aec398",
           "anchors": [
-            "us"
+            "cli"
           ]
         },
         {
           "fact_id": "f5",
-          "text": "- Ukraine and Russia accused each other of violating the two-day Christmas ceasefire, which came into effect on Wednesday night.",
+          "text": "No more manually opening DevTools, copying cURL commands, and gluing together a client.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-25T07:31:59.459504+08:00",
-          "content_sha256": "e56e1b814d32e38030e6640c131894201aeec46b53e3318d3b8a74132ac8a3bb",
-          "excerpt": "- Ukraine and Russia accused each other of violating the two-day Christmas ceasefire, which came into effect on Wednesday night.",
-          "sentence_hash": "f6cb10b01df92084a49943093cd57f6f59e365bb1948868957a807a17767e360",
+          "captured_at": "2026-12-26T07:31:47.204788+08:00",
+          "content_sha256": "e0dfc52340ccf8180a4e509c89551c0eb17e432fb9da1f8ffaeb9c2bf5b34250",
+          "excerpt": "No more manually opening DevTools, copying cURL commands, and gluing together a client.",
+          "sentence_hash": "48d56a56ea63b3d110cc1c4523f0530c6b2a1cebad6304990de17cd65d6f7b0f",
           "anchors": [
-            "us"
+            "open",
+            "manual",
+            "cli"
           ]
         },
         {
           "fact_id": "f6",
-          "text": "- Russia’s defence ministry meanwhile claimed it had recorded 346 Ukrainian violations, saying its forces have “strictly observed” the truce.",
+          "text": "Watch RAE Desktop turn an Airbnb search into a Python client that returns 18 New York City stays with prices and ratings.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-25T07:31:59.459530+08:00",
-          "content_sha256": "e56e1b814d32e38030e6640c131894201aeec46b53e3318d3b8a74132ac8a3bb",
-          "excerpt": "- Russia’s defence ministry meanwhile claimed it had recorded 346 Ukrainian violations, saying its forces have “strictly observed” the truce.",
-          "sentence_hash": "8072ddde0bb45ac879c4c8e3844ae1c3d2143a6e19c90cf2cf3557e727350e79",
+          "captured_at": "2026-12-26T07:31:47.204809+08:00",
+          "content_sha256": "e0dfc52340ccf8180a4e509c89551c0eb17e432fb9da1f8ffaeb9c2bf5b34250",
+          "excerpt": "Watch RAE Desktop turn an Airbnb search into a Python client that returns 18 New York City stays with prices and ratings.",
+          "sentence_hash": "d44489f63b5f86b7545ef78ceffc17618c24d54eeec5513264f9ccb91f237f95",
           "anchors": [
-            "us"
+            "turn",
+            "cli"
           ]
         }
       ],
       "entities": [
-        "jared kushner",
-        "volodymyr zelenskyy",
-        "russian",
-        "donald trump",
-        "dmitry peskov",
-        "germany",
-        "moscow",
-        "us",
-        "there",
-        "january",
-        "wednesday",
-        "italy",
-        "russia",
-        "virtually",
-        "france",
-        "zelenskyy",
-        "sbu",
-        "kyiv",
-        "kremlin",
-        "poland",
-        "christmas day",
-        "the ukrainian",
-        "eu",
+        "airbnb",
+        "apple",
+        "ai",
+        "playwright",
+        "your",
+        "chrome",
+        "windows",
+        "tools",
+        "rae",
+        "you",
+        "then",
+        "api",
+        "python",
+        "navigate",
+        "claude code",
+        "desktop",
+        "sites",
+        "dev",
+        "manual",
+        "cli",
+        "shell",
+        "mcp",
+        "type",
+        "allow",
+        "node",
+        "cursor",
+        "watch",
+        "installing",
+        "intel",
+        "vercel",
+        "new york city",
+        "browser",
+        "network",
+        "install",
+        "cycle",
+        "ruby",
+        "power",
+        "har",
+        "mb",
+        "turn",
+        "google chrome",
+        "agent",
+        "php",
+        "java",
+        "readme",
+        "rust",
+        "codex",
+        "use linux",
+        "open",
+        "shift",
+        "chro",
+        "script",
+        "browse",
+        "code",
+        "tab",
+        "apple silicon",
+        "chrome dev",
+        "see"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 58
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-26-AM.json",
+      "source_artifact_date": "2026-12-26",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_deb6f263b172482034c5bdb9",
+      "title": "Trump to sign sweeping AI chip and tool export bill despite economic warnings",
+      "url": "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures",
+      "publisher": "Tom's Hardware",
+      "summary": "President Trump said that the bill would hurt the U.S. economy.",
+      "category": "科技",
+      "published_at": "2026-12-25T12:37:27+00:00",
+      "why_relevant": "美AI芯片出口法案即将签署",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Trump to sign sweeping AI chip and tool export bill despite economic warnings — calls it unnecessary as China threatens ‘resolute countermeasures’ ‘We can live with it.’ Congress just passed a sweeping bill that would impose tighter export controls on AI chips, chipmaking tools, ",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.206164+08:00",
+          "content_sha256": "5f5121ecd995a38537b6cd7b891c2da5392534298d05c2c8302a3cba91d74811",
+          "excerpt": "Trump to sign sweeping AI chip and tool export bill despite economic warnings — calls it unnecessary as China threatens ‘resolute countermeasures’ ‘We can live with it.’ Congress just passed a sweeping bill that would impose tighter export controls on AI chips, chipmaking tools, ",
+          "sentence_hash": "318fdcf2c48ffc353f09756ea0f538c116833b1b1c08189c44b180752d46ffc5",
+          "anchors": [
+            "chipmaking",
+            "and",
+            "despite"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Nevertheless, the president said that he would still sign the bill into law, despite China’s warning.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.206198+08:00",
+          "content_sha256": "5f5121ecd995a38537b6cd7b891c2da5392534298d05c2c8302a3cba91d74811",
+          "excerpt": "Nevertheless, the president said that he would still sign the bill into law, despite China’s warning.",
+          "sentence_hash": "d3a5d7ed1f4e1535256fbe24196a6a08a3c22bfb519ca0bfaf582247e47debb6",
+          "anchors": [
+            "still",
+            "despite",
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "“We want to sell all over the world, the chips,” Trump said in a Christmas Eve interview.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.206217+08:00",
+          "content_sha256": "5f5121ecd995a38537b6cd7b891c2da5392534298d05c2c8302a3cba91d74811",
+          "excerpt": "“We want to sell all over the world, the chips,” Trump said in a Christmas Eve interview.",
+          "sentence_hash": "2ab80b71f2af903ae159cfa2a2bcdc2467f2e3a9435156375d45514fb72e1238",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "“But these are chips that are more standard, also very good, very high quality, but more standard.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.206237+08:00",
+          "content_sha256": "5f5121ecd995a38537b6cd7b891c2da5392534298d05c2c8302a3cba91d74811",
+          "excerpt": "“But these are chips that are more standard, also very good, very high quality, but more standard.",
+          "sentence_hash": "12799e97dc36efda35486ad327c25028f8f3c2ed1172e27a9ce077c1a18b68e0",
+          "anchors": [
+            "also",
+            "but",
+            "and"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "And those we sell, and that’s what the bill says.” He added, “I’ll be reading it shortly before Christmas,” and that “a lot of the details are up to the president.” Chipmaking tool manufacturer ASML and the Dutch government raised concerns about the bill a couple of weeks before ",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.206274+08:00",
+          "content_sha256": "5f5121ecd995a38537b6cd7b891c2da5392534298d05c2c8302a3cba91d74811",
+          "excerpt": "And those we sell, and that’s what the bill says.” He added, “I’ll be reading it shortly before Christmas,” and that “a lot of the details are up to the president.” Chipmaking tool manufacturer ASML and the Dutch government raised concerns about the bill a couple of weeks before ",
+          "sentence_hash": "e71a83976c0fac1811a6b1c51c33ef10c1b21ae96b3bd68867329af8242dff6c",
+          "anchors": [
+            "and",
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The EU also condemned the bill shortly after it passed, saying that it’s concerned about the extraterritorial application of U.S.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.206295+08:00",
+          "content_sha256": "5f5121ecd995a38537b6cd7b891c2da5392534298d05c2c8302a3cba91d74811",
+          "excerpt": "The EU also condemned the bill shortly after it passed, saying that it’s concerned about the extraterritorial application of U.S.",
+          "sentence_hash": "cf5aa267122b6708090a31cd2ebd6186d105fb1d43ddd3663e5bc942503f3238",
+          "anchors": [
+            "also"
+          ]
+        }
+      ],
+      "entities": [
+        "despite",
+        "ai",
+        "president xi",
+        "however",
+        "and",
+        "beijing",
+        "google",
+        "android",
+        "china",
+        "nbc",
         "christmas eve",
-        "orthodox christmas",
-        "ukrainian",
-        "david arakhamia",
-        "unfortunately",
-        "ukrenergo",
-        "ukraine",
-        "european",
-        "fpv",
-        "uk",
+        "presidents",
+        "ursula",
+        "according",
+        "nevertheless",
+        "but",
+        "hardware",
+        "download",
+        "favorite",
+        "still",
+        "eu",
         "christmas",
-        "new year"
+        "leyen",
+        "chinese",
+        "discover",
+        "get tom",
+        "tom",
+        "president donald trump",
+        "european commission",
+        "dutch",
+        "chipmaking",
+        "our",
+        "washington",
+        "trump",
+        "brussels",
+        "asml",
+        "also",
+        "congress"
       ],
       "numbers": [],
       "dates": [],
@@ -576,12 +613,149 @@
         "has_fulltext": true,
         "has_multiple_sources": true,
         "fact_count": 6,
-        "anchor_count": 35
+        "anchor_count": 38
       },
       "evidence_complete": true,
       "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-25-AM.json",
-      "source_artifact_date": "2026-12-25",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-26-AM.json",
+      "source_artifact_date": "2026-12-26",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_db8a8ecdf5804855558b7e71",
+      "title": "Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow",
+      "publisher": "Tom's Hardware",
+      "summary": "xQc rips off an upcoming Steam game using Claude and has the original game's indie developer \"disappointed and stressed out\"",
+      "category": "科技",
+      "published_at": "2026-12-25T13:29:07+00:00",
+      "why_relevant": "主播用Claude克隆未发行游戏引争议",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash — ‘What if I stole this guy’s game?’, dev fears more AI copycats will follow xQc doesn't plan to release the game, but his actions might make others think it's a viable way to make a quick buck.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.207724+08:00",
+          "content_sha256": "247135ec8b3dd1c4a71f15e3a5cee568a6ef282c87db7c58f4817e876f71d351",
+          "excerpt": "Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash — ‘What if I stole this guy’s game?’, dev fears more AI copycats will follow xQc doesn't plan to release the game, but his actions might make others think it's a viable way to make a quick buck.",
+          "sentence_hash": "bc49fd01ef931f6a560af0997a3d1de338ef023c5b571b712deba48f57fbe884",
+          "anchors": [
+            "do",
+            "indie",
+            "it"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Kick streamer Félix \"xQc\" Lengyel used generative AI to recreate an unreleased Steam game from an itch.io demo.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.207748+08:00",
+          "content_sha256": "247135ec8b3dd1c4a71f15e3a5cee568a6ef282c87db7c58f4817e876f71d351",
+          "excerpt": "Kick streamer Félix \"xQc\" Lengyel used generative AI to recreate an unreleased Steam game from an itch.io demo.",
+          "sentence_hash": "68c1f6314733bb3a4b9cd3e78b8270f49dfec5f82c4323f604845a7fa8cfc6ee",
+          "anchors": [
+            "streamer",
+            "it"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "xQc acknowledged the act of stealing the game, but as his viewers egged him on to “do it,” he went on to quickly recreate the basic gameplay of Basement to the Sky in a matter of minutes using Anthropic’s Claude.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.207776+08:00",
+          "content_sha256": "247135ec8b3dd1c4a71f15e3a5cee568a6ef282c87db7c58f4817e876f71d351",
+          "excerpt": "xQc acknowledged the act of stealing the game, but as his viewers egged him on to “do it,” he went on to quickly recreate the basic gameplay of Basement to the Sky in a matter of minutes using Anthropic’s Claude.",
+          "sentence_hash": "ff9fb3eddd3b032d1cc43a97b640c62eb50e8e659c6b4091b94c84f8330b2049",
+          "anchors": [
+            "do",
+            "it"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Despite xQc not planning to release the game, the original developer and the publisher's CEO have expressed disappointment that his game was cloned for entertainment purposes.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.207797+08:00",
+          "content_sha256": "247135ec8b3dd1c4a71f15e3a5cee568a6ef282c87db7c58f4817e876f71d351",
+          "excerpt": "Despite xQc not planning to release the game, the original developer and the publisher's CEO have expressed disappointment that his game was cloned for entertainment purposes.",
+          "sentence_hash": "e6fb40cdd57e203910c6b0518973865dae13d2d2fae4311f0fe1b5ab38b2c14b",
+          "anchors": [
+            "ai",
+            "it"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "xQc held a Kick livestream on December 21, exploring various things with Claude, asking it to make a skateboarding game, a physics-based 3D mouse platformer, and even an anime episode.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.207819+08:00",
+          "content_sha256": "247135ec8b3dd1c4a71f15e3a5cee568a6ef282c87db7c58f4817e876f71d351",
+          "excerpt": "xQc held a Kick livestream on December 21, exploring various things with Claude, asking it to make a skateboarding game, a physics-based 3D mouse platformer, and even an anime episode.",
+          "sentence_hash": "52752b134f851f4eaf5218b129b0a7e8930d0ee53535352733e0eab7f986b168",
+          "anchors": [
+            "December 21",
+            "it"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "While xQc took inspiration from various sources throughout the livestream, “Basement to the Sky” appears to be the first game he planned on ripping off, asking his viewers, “What if I stole this guy’s game?” and adding, “I would feel terrible about it.” He acknowledged that the g",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-26T07:31:47.207872+08:00",
+          "content_sha256": "247135ec8b3dd1c4a71f15e3a5cee568a6ef282c87db7c58f4817e876f71d351",
+          "excerpt": "While xQc took inspiration from various sources throughout the livestream, “Basement to the Sky” appears to be the first game he planned on ripping off, asking his viewers, “What if I stole this guy’s game?” and adding, “I would feel terrible about it.” He acknowledged that the g",
+          "sentence_hash": "da1528f4bfcbe29c3faa50d0fb2959955fb44a5ac0f5ea07647536b860c16f75",
+          "anchors": [
+            "after",
+            "it"
+          ]
+        }
+      ],
+      "entities": [
+        "reddit",
+        "despite",
+        "ai",
+        "however",
+        "while",
+        "anthropic",
+        "after",
+        "orange",
+        "claude",
+        "ceo",
+        "kerbal space program",
+        "gaming",
+        "radkowski",
+        "december",
+        "pretty soon",
+        "jakub radkowski",
+        "sky",
+        "streamer",
+        "do",
+        "basement",
+        "indie",
+        "steam",
+        "pov",
+        "kick",
+        "lengyel",
+        "bgm",
+        "it"
+      ],
+      "numbers": [],
+      "dates": [
+        "December 21"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 28
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-26-AM.json",
+      "source_artifact_date": "2026-12-26",
       "freshness_label": "today"
     }
   ]

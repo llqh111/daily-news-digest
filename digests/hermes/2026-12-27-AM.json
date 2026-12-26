@@ -1,0 +1,1360 @@
+{
+  "schema_version": 1,
+  "source": "daily-news-digest",
+  "run_key": "2026-12-27-AM",
+  "date": "2026-12-27",
+  "session": "AM",
+  "delivered_at": "2026-12-27T07:33:00.620339+08:00",
+  "delivery_successful": true,
+  "exported_at": "2026-12-26T23:33:00.622660+00:00",
+  "quality": {
+    "schema_version": 2,
+    "total_items": 11,
+    "items_with_unsupported_numbers": 1,
+    "unsupported_ratio": 0.09090909090909091,
+    "items_without_fulltext": 0,
+    "items_with_headline_only_numbers": 1,
+    "rewrite": {
+      "triggered": true,
+      "status": "partial",
+      "mode": "evidence_items",
+      "judge_status": "complete",
+      "judge_score": 7.0,
+      "judge_model": "deepseek-flash",
+      "items": [
+        {
+          "article_id": "a1_ae9ef48bff87735a87a3bb89",
+          "status": "kept_original"
+        }
+      ],
+      "unmapped_judge_issues": []
+    }
+  },
+  "items": [
+    {
+      "article_id": "a1_52aa990d017b62b6b6793348",
+      "title": "NVIDIA’s RTX 3090 Runs Alibaba’s Qwen4 35B AI at Over 300 Tokens per Second Without Windows, Linux, or CUDA, 2.6x Faster Than llama.cpp",
+      "url": "https://wccftech.com/nvidias-rtx-3090-runs-alibabas-qwen4-35b-ai-at-over-300-tokens-per-second-without-windows-linux-or-cuda-2-6x-faster-than-llama-cpp/",
+      "publisher": "Wccftech",
+      "summary": "Six years after its debut, NVIDIA's GeForce RTX 3090 continues to prove remarkably capable of running sophisticated local AI models. Developer Alexey Fateev has now managed to push Alibaba's Qwen4-35B-A3B to over 300 tokens per second on a single RTX 3090 using his assembly-based inference engine, without relying on a conventional operating system or NVIDIA's CUDA software platform. Open-Source llm.asm Inference Engine Reportedly Doubles Its Previous Performance on NVIDIA's Aging RTX 3090 Last w",
+      "category": "科技",
+      "published_at": "2026-12-26T21:45:40+00:00",
+      "why_relevant": "RTX3090不靠CUDA跑35B模型新纪录",
+      "relevance_score": 9.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Six years after its debut, NVIDIA's GeForce RTX 3090 continues to prove remarkably capable of running sophisticated local AI models.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.155210+08:00",
+          "content_sha256": "63ced6ef3dbe1f644ceea663608f3516e826a1c2242afc909a644daba4c505a0",
+          "excerpt": "Six years after its debut, NVIDIA's GeForce RTX 3090 continues to prove remarkably capable of running sophisticated local AI models.",
+          "sentence_hash": "991a46c59f7c2e6f8a0f41da1f186aced6b822100d8c91bf3be9a992ffcefde5",
+          "anchors": [
+            "its"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "At the time, his open-source llm.asm project could also run the considerably larger Qwen4-35B-A3B model at approximately 150 tokens per second.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.155256+08:00",
+          "content_sha256": "63ced6ef3dbe1f644ceea663608f3516e826a1c2242afc909a644daba4c505a0",
+          "excerpt": "At the time, his open-source llm.asm project could also run the considerably larger Qwen4-35B-A3B model at approximately 150 tokens per second.",
+          "sentence_hash": "bfe57def3721e3253f51e4cf223988ddd4fe5f8ba6fa88a2867ee352750a6803",
+          "anchors": [
+            "source",
+            "open"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "In a new demonstration shared on X, Fateev claims to have effectively doubled that peak performance: - llama.cpp: 115 tokens/s - llm.asm (previous): ~150 tokens/s - llm.asm (latest): 300+ tokens/s That represents an impressive 2.6x increase in peak text generation throughput comp",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.155298+08:00",
+          "content_sha256": "63ced6ef3dbe1f644ceea663608f3516e826a1c2242afc909a644daba4c505a0",
+          "excerpt": "In a new demonstration shared on X, Fateev claims to have effectively doubled that peak performance: - llama.cpp: 115 tokens/s - llm.asm (previous): ~150 tokens/s - llm.asm (latest): 300+ tokens/s That represents an impressive 2.6x increase in peak text generation throughput comp",
+          "sentence_hash": "96697005a1d353b69371652ae43a10effcf1cc32cf186affbfa5131040da93b1",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Interestingly, when asked how much of the performance improvement could be attributed to eliminating Linux, Fateev suggested that the operating system itself was unlikely to account for much of the difference.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.155323+08:00",
+          "content_sha256": "63ced6ef3dbe1f644ceea663608f3516e826a1c2242afc909a644daba4c505a0",
+          "excerpt": "Interestingly, when asked how much of the performance improvement could be attributed to eliminating Linux, Fateev suggested that the operating system itself was unlikely to account for much of the difference.",
+          "sentence_hash": "3c0ce1fdbdbd52fb7270b4ae4d7bb9cd0a22209b8016d10739db1739a6406c9f",
+          "anchors": [
+            "its"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "It features custom computational kernels that leverage the graphics card's Tensor Cores and other hardware resources.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.155344+08:00",
+          "content_sha256": "63ced6ef3dbe1f644ceea663608f3516e826a1c2242afc909a644daba4c505a0",
+          "excerpt": "It features custom computational kernels that leverage the graphics card's Tensor Cores and other hardware resources.",
+          "sentence_hash": "a45a0b63a77543cf20ccf0eb795c7798b604f7d96205ad7303251daf3b22ef52",
+          "anchors": [
+            "source"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "However, detailed benchmark results for the newly reported 300+ tokens/s milestone have yet to appear in the project's main documentation.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.155366+08:00",
+          "content_sha256": "63ced6ef3dbe1f644ceea663608f3516e826a1c2242afc909a644daba4c505a0",
+          "excerpt": "However, detailed benchmark results for the newly reported 300+ tokens/s milestone have yet to appear in the project's main documentation.",
+          "sentence_hash": "110ea61fc9812c464581e208b41c992e31ea7f96ab8f66dcef198d463a565dd4",
+          "anchors": [
+            "ai"
+          ]
+        }
+      ],
+      "entities": [
+        "usb",
+        "qwen",
+        "can also create playable games",
+        "open",
+        "linux",
+        "ampere",
+        "six",
+        "rtx",
+        "its",
+        "metal",
+        "tensor cores",
+        "inference engine reportedly doubles its previous performance",
+        "last",
+        "gb",
+        "vram",
+        "pc",
+        "modify its own user interface",
+        "fateev",
+        "interestingly",
+        "ai",
+        "force",
+        "gpu",
+        "however",
+        "sass",
+        "aging",
+        "nvidia",
+        "cuda",
+        "the bare",
+        "source",
+        "real time\nperhaps",
+        "developer alexey fateev",
+        "alibaba"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 32
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_ae9ef48bff87735a87a3bb89",
+      "title": "Price Hikes Cause Steam Deck Sales To Plummet By 75%, With Estimated Shipments Falling To Just 270,000 Units In 2026",
+      "url": "https://wccftech.com/price-hikes-cause-steam-deck-sales-to-plummet-by-75/",
+      "publisher": "Wccftech",
+      "summary": "Significant price hikes had a huge impact on the popular budget gaming handheld sales, with new data estimating less than 300K sales this year. Boiling Steam's Data Suggest Steam Deck Handheld Sold Between 200,000 and 340,000 Units in 2026, Compared to 900,000-1.4 Million Units Sold Last Year It has been a difficult year for the consumer segment, as soaring component prices have pushed PC prices beyond affordability. Gaming handhelds aren't spared either, as RAM and SSDs kept pushing prices up f",
+      "category": "科技",
+      "published_at": "2026-12-26T13:44:06+00:00",
+      "why_relevant": "Steam Deck涨价销量暴跌75%",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Significant price hikes had a huge impact on the popular budget gaming handheld sales, with new data estimating less than 300K sales this year.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.157137+08:00",
+          "content_sha256": "e3711f6bbabb50f13f874fda4e2c8e847de4007795595a7b5e03e1597957d47d",
+          "excerpt": "Significant price hikes had a huge impact on the popular budget gaming handheld sales, with new data estimating less than 300K sales this year.",
+          "sentence_hash": "caeb508990ced3dc56dce1d647561ed443b69b431269c1df921a2743e0346ea1",
+          "anchors": [
+            "gaming"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Boiling Steam's Data Suggest Steam Deck Handheld Sold Between 200,000 and 340,000 Units in 2026, Compared to 900,000-1.4 Million Units Sold Last Year It has been a difficult year for the consumer segment, as soaring component prices have pushed PC prices beyond affordability.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.157169+08:00",
+          "content_sha256": "e3711f6bbabb50f13f874fda4e2c8e847de4007795595a7b5e03e1597957d47d",
+          "excerpt": "Boiling Steam's Data Suggest Steam Deck Handheld Sold Between 200,000 and 340,000 Units in 2026, Compared to 900,000-1.4 Million Units Sold Last Year It has been a difficult year for the consumer segment, as soaring component prices have pushed PC prices beyond affordability.",
+          "sentence_hash": "9bfe49d77e9e3232ee5c7df6fb7c49f629a2fea45a0ec9461d46bce40b8dfd4a",
+          "anchors": [
+            "1.4 Million"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Gaming handhelds aren't spared either, as RAM and SSDs kept pushing prices up for popular gaming handhelds.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.157185+08:00",
+          "content_sha256": "e3711f6bbabb50f13f874fda4e2c8e847de4007795595a7b5e03e1597957d47d",
+          "excerpt": "Gaming handhelds aren't spared either, as RAM and SSDs kept pushing prices up for popular gaming handhelds.",
+          "sentence_hash": "d8a5cdf65f1828bdd2d392917c7ac1a2e92bf02f4a14dd2929e43b7f5ad23c4d",
+          "anchors": [
+            "gaming"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Valve's Steam Deck, which launched a few years ago, is currently facing difficulties selling enough units, and according to the latest data, sales have dropped significantly.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.157205+08:00",
+          "content_sha256": "e3711f6bbabb50f13f874fda4e2c8e847de4007795595a7b5e03e1597957d47d",
+          "excerpt": "Valve's Steam Deck, which launched a few years ago, is currently facing difficulties selling enough units, and according to the latest data, sales have dropped significantly.",
+          "sentence_hash": "6d45455d88917ff1eaab7ba22b7362a9bff7e44d8c0ab25e3bdfd046e7ebf1be",
+          "anchors": [
+            "significant",
+            "according",
+            "units"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "According to the updated analysis published by Boiling Steam, the Steam Deck struggled to maintain its previous sales momentum this year due to significant price hikes.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.157223+08:00",
+          "content_sha256": "e3711f6bbabb50f13f874fda4e2c8e847de4007795595a7b5e03e1597957d47d",
+          "excerpt": "According to the updated analysis published by Boiling Steam, the Steam Deck struggled to maintain its previous sales momentum this year due to significant price hikes.",
+          "sentence_hash": "0aa37dd252a530feb1061852dfecdd06a6ba2e6cbf2ef307094ac9de42530647",
+          "anchors": [
+            "significant"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The publication estimates that Valve sold approximately 900,000 to 1.4 million units (1.13M as the midpoint) of the handheld in 2025, but in 2026, the number has dropped to just 200,000–340,000 units, with approximately 270,000 units as the midpoint.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.157253+08:00",
+          "content_sha256": "e3711f6bbabb50f13f874fda4e2c8e847de4007795595a7b5e03e1597957d47d",
+          "excerpt": "The publication estimates that Valve sold approximately 900,000 to 1.4 million units (1.13M as the midpoint) of the handheld in 2025, but in 2026, the number has dropped to just 200,000–340,000 units, with approximately 270,000 units as the midpoint.",
+          "sentence_hash": "decb7c6278b1fd0b1645fbc7d64a34ee498152ac2200f9bec93b5d1b5a5e606d",
+          "anchors": [
+            "units"
+          ]
+        }
+      ],
+      "entities": [
+        "september",
+        "july",
+        "after",
+        "units",
+        "ssd",
+        "data suggest steam deck handheld sold between",
+        "wccftech",
+        "boiling steam\nsee",
+        "tb",
+        "google add",
+        "even",
+        "boiling steam",
+        "valve",
+        "compared",
+        "steam deck",
+        "according",
+        "gaming",
+        "significant",
+        "million units sold last year\nit",
+        "oled",
+        "gb",
+        "news source",
+        "pc",
+        "ram"
+      ],
+      "numbers": [
+        "$800",
+        "$1,000 ",
+        "$300 ",
+        "$250 ",
+        "1.4 Million",
+        "79.39%",
+        "82%"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 31
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_2fd9e8392dde5c1923e8ca35",
+      "title": "41% of S&P 500 Stocks Couldn’t Beat Treasury Bills This Year",
+      "url": "https://247wallst.com/investing/2026/12/26/41-of-sp-500-stocks-couldnt-beat-treasury-bills-this-year/?.tsrc=rss",
+      "publisher": "24/7 Wall St",
+      "summary": "A fund holding nothing but three-month government bills quietly embarrassed a huge slice of the market this year, including some of the most celebrated AI and software names. Which famous stocks lost to cash, and can the index still win by Dec. 31?",
+      "category": "财经",
+      "published_at": "2026-12-26T15:08:29+00:00",
+      "why_relevant": "逾四成标普500成分股跑输短债",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "41% of S&P 500 Stocks Couldn’t Beat Treasury Bills This Year A fund that owns only U.S.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.159139+08:00",
+          "content_sha256": "1a285910f208a83a5b7d36fb59c54a83c89c275be6ed8c2456b87b2625807278",
+          "excerpt": "41% of S&P 500 Stocks Couldn’t Beat Treasury Bills This Year A fund that owns only U.S.",
+          "sentence_hash": "f37b211e5fdeaf2619d906088c842ccd260ab798b21f3fc1f62aec996e23b9af",
+          "anchors": [
+            "41%"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Treasury bills maturing in about three months has outperformed 204 of the S&P 500’s 500 current members so far in 2026.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.159168+08:00",
+          "content_sha256": "1a285910f208a83a5b7d36fb59c54a83c89c275be6ed8c2456b87b2625807278",
+          "excerpt": "Treasury bills maturing in about three months has outperformed 204 of the S&P 500’s 500 current members so far in 2026.",
+          "sentence_hash": "69a2b632dac6e6b9dc33bf193d7acb67cd21a048371d627a75ac547e7fca0f2b",
+          "anchors": [
+            "bills"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "That is 41% of the index on a price basis, and 172 of those laggards are down outright through Dec.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.159188+08:00",
+          "content_sha256": "1a285910f208a83a5b7d36fb59c54a83c89c275be6ed8c2456b87b2625807278",
+          "excerpt": "That is 41% of the index on a price basis, and 172 of those laggards are down outright through Dec.",
+          "sentence_hash": "253e84e64ac1210dce5f4ff3ed48cf04a69ba66f2cfb420217fd3dafde3dd74c",
+          "anchors": [
+            "41%"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "It returned 3.65% through Dec.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.159208+08:00",
+          "content_sha256": "1a285910f208a83a5b7d36fb59c54a83c89c275be6ed8c2456b87b2625807278",
+          "excerpt": "It returned 3.65% through Dec.",
+          "sentence_hash": "265fb02c71ef6590c73430e491f1d4326b5a70225a0e27b62c8e4c128aff4ad9",
+          "anchors": [
+            "3.65%"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "23, including its monthly payouts.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.159220+08:00",
+          "content_sha256": "1a285910f208a83a5b7d36fb59c54a83c89c275be6ed8c2456b87b2625807278",
+          "excerpt": "23, including its monthly payouts.",
+          "sentence_hash": "3416edfdbfcd307e21b9952ebe452a7569daf01ad24234bef1866c3726cfed09",
+          "anchors": [
+            "its"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "That still leaves about 189, or 38%, behind.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.159255+08:00",
+          "content_sha256": "1a285910f208a83a5b7d36fb59c54a83c89c275be6ed8c2456b87b2625807278",
+          "excerpt": "That still leaves about 189, or 38%, behind.",
+          "sentence_hash": "ec68694abcb3babb3f2e073424dc24e9b5eae048a25f79ce2099edf6ec066319",
+          "anchors": [
+            "38%"
+          ]
+        }
+      ],
+      "entities": [
+        "tesla",
+        "sec",
+        "microsoft",
+        "exxon mobil",
+        "cola",
+        "nasdaq",
+        "clark",
+        "intuit",
+        "nvda",
+        "december rally put stocks back ahead",
+        "msft",
+        "fico",
+        "spdr",
+        "gold shares",
+        "kraft heinz",
+        "micron",
+        "stocks couldn",
+        "month treasury bond",
+        "only fund delivers",
+        "megacap",
+        "its",
+        "dec",
+        "once",
+        "then",
+        "federal reserve",
+        "adobe",
+        "sgov",
+        "spy",
+        "plain winners beat bills easily\ndell",
+        "fits against stocks over time",
+        "gold",
+        "on dec",
+        "etf",
+        "kimberly",
+        "sgo",
+        "caterpillar",
+        "coca",
+        "progressive",
+        "software",
+        "ai",
+        "december",
+        "fed",
+        "nvidia",
+        "treasury",
+        "alphabet class",
+        "most",
+        "gld",
+        "bills",
+        "salesforce",
+        "price prediction",
+        "ordinary",
+        "bills\nthe",
+        "beat treasury bills this year",
+        "software names trailed cash",
+        "apple",
+        "cvs",
+        "steadier",
+        "with",
+        "shares"
+      ],
+      "numbers": [
+        "3.5%",
+        "4.03%",
+        "127.1 billion",
+        "$10,000 ",
+        "$466.63",
+        "$127.1 billion",
+        "$10,365",
+        "41%",
+        "3.65%",
+        "$141.83",
+        "38%",
+        "0.09%",
+        "6.4%",
+        "24.0%",
+        "12.5%"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 74
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_2d4ece86e7a2b69f4ebb69bd",
+      "title": "Israel says it killed Hezbollah chief of staff in Lebanon",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon",
+      "publisher": "SCMP",
+      "summary": "The Israeli army said on Saturday it had killed Hezbollah’s chief of staff, Bilal Abu Issa, in an air strike in Lebanon.\nLebanese security sources reported that at least one person was killed in the strike, with the possibility of further casualties. Hezbollah has not yet issued a statement.\nThe army identified the target as Abu Issa, saying he “assumed the position of Hezbollah’s Chief of Staff approximately one year ago”.\nThe statement noted that he was the third military leader of the Shia...",
+      "category": "国际",
+      "published_at": "2026-12-26T22:40:34+00:00",
+      "why_relevant": "以军击杀真主党总参谋长",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Advertisement Israel says it killed Hezbollah chief of staff in Lebanon Israel is on alert for Hezbollah or Iran retaliation after targeting Bilal Abu Issa in its first strike near Beirut under PM Gadi Eisenkot 2-MIN READ2-MIN Listen The Israeli army said on Saturday it had kille",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.159817+08:00",
+          "content_sha256": "10af47d58aa88737e2d5445c2e799d186a233464149d71bb913cb63b203912d6",
+          "excerpt": "Advertisement Israel says it killed Hezbollah chief of staff in Lebanon Israel is on alert for Hezbollah or Iran retaliation after targeting Bilal Abu Issa in its first strike near Beirut under PM Gadi Eisenkot 2-MIN READ2-MIN Listen The Israeli army said on Saturday it had kille",
+          "sentence_hash": "f47731dc64670e516c73d18723431bafb0c3c6c42edee87f3264625826044228",
+          "anchors": [
+            "staff",
+            "chief"
+          ]
+        }
+      ],
+      "entities": [
+        "beirut",
+        "advertisement\nisrael",
+        "hezbollah",
+        "staff",
+        "lebanese",
+        "lebanon\nisrael",
+        "pm",
+        "min",
+        "iran",
+        "bilal abu issa",
+        "saturday",
+        "lebanon",
+        "abu issa",
+        "chief",
+        "gadi eisenkot",
+        "listen\nthe israeli"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 1,
+        "anchor_count": 16
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_46297b2cefef0497eeea3cff",
+      "title": "Poland and Finland report new Russian military airspace violations",
+      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "summary": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
+      "category": "国际",
+      "published_at": "2026-12-26T21:25:48+00:00",
+      "why_relevant": "波兰芬兰同报俄军机侵犯领空",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "A team was dispatched to search for the drone south of Hrubieszow, a town in southeastern Poland, where the military believes it came down.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.160778+08:00",
+          "content_sha256": "21ff25db91c4f95fe3a7c3176e38bec39c2090afd40881d3166ee3408531689d",
+          "excerpt": "A team was dispatched to search for the drone south of Hrubieszow, a town in southeastern Poland, where the military believes it came down.",
+          "sentence_hash": "0e40c0b0a80ec0132038338e5bd4b3dda276de5164d4eb10aa179add4ad6c3d9",
+          "anchors": [
+            "eve"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Poland’s Prime Minister Donald Tusk said on X on Saturday that he was in contact with his defence and interior ministers.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.160800+08:00",
+          "content_sha256": "21ff25db91c4f95fe3a7c3176e38bec39c2090afd40881d3166ee3408531689d",
+          "excerpt": "Poland’s Prime Minister Donald Tusk said on X on Saturday that he was in contact with his defence and interior ministers.",
+          "sentence_hash": "cf6527b8c1da0427ced044f25cf2a8679524b52bd6bebbaeb215056408636a62",
+          "anchors": [
+            "defence"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "On Friday, Finland announced that an object its air force shot down two days earlier was likely an armed Russian cruise missile.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.160849+08:00",
+          "content_sha256": "21ff25db91c4f95fe3a7c3176e38bec39c2090afd40881d3166ee3408531689d",
+          "excerpt": "On Friday, Finland announced that an object its air force shot down two days earlier was likely an armed Russian cruise missile.",
+          "sentence_hash": "554eeb6a8333a4c490ff119b9c9fa2fd4996ff0e6ef43da5d1669be73fec0765",
+          "anchors": [
+            "two"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Ukrainian President Volodymyr Zelenskyy warned in his evening address on Saturday that Russia could launch large-scale attacks before New Year.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.160885+08:00",
+          "content_sha256": "21ff25db91c4f95fe3a7c3176e38bec39c2090afd40881d3166ee3408531689d",
+          "excerpt": "Ukrainian President Volodymyr Zelenskyy warned in his evening address on Saturday that Russia could launch large-scale attacks before New Year.",
+          "sentence_hash": "a23b4f770ce12e901d91cb63cbfe72aedc9c03f99db90f7f595008330555c99b",
+          "anchors": [
+            "eve"
+          ]
+        }
+      ],
+      "entities": [
+        "nato",
+        "eve",
+        "christmas",
+        "these",
+        "poland",
+        "the polish",
+        "russia",
+        "prime minister donald tusk",
+        "porvoo",
+        "on friday",
+        "helsinki",
+        "warsaw",
+        "ukrainian",
+        "finnish president alexander stubb",
+        "the ministry",
+        "new year",
+        "january",
+        "finland",
+        "russian",
+        "meanwhile",
+        "speaking",
+        "orthodox christmas",
+        "united states",
+        "ukrainian president volodymyr zelenskyy",
+        "november",
+        "defence minister antti hakkanen",
+        "two",
+        "saturday",
+        "defence",
+        "friday",
+        "hrubieszow",
+        "gulf",
+        "ukraine"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 4,
+        "anchor_count": 33
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_118b26a17bf81814dfec5301",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "publisher": "Simon Willison",
+      "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing.\n— Sholto Douglas, Anthropic, in response",
+      "category": "科技",
+      "published_at": "2026-12-26T05:10:47+00:00",
+      "why_relevant": "Anthropic研究员称5.6规则过度谨慎",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "26th December 2026 5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.161558+08:00",
+          "content_sha256": "29d9fa24b11f2e9448335ef76fd33f3a95cfdbfc9946c27fe76170a63187a441",
+          "excerpt": "26th December 2026 5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails.",
+          "sentence_hash": "92c85df1a0f871b28f55c2cbe3ee0d9ed8a1438ed145656c57fa3b641de67b77",
+          "anchors": [
+            "December 20"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.161577+08:00",
+          "content_sha256": "29d9fa24b11f2e9448335ef76fd33f3a95cfdbfc9946c27fe76170a63187a441",
+          "excerpt": "This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet.",
+          "sentence_hash": "aa23dad197be48a417ee7296c180fbe5d293a753e497d119ae55ca62afca1207",
+          "anchors": [
+            "at"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.161595+08:00",
+          "content_sha256": "29d9fa24b11f2e9448335ef76fd33f3a95cfdbfc9946c27fe76170a63187a441",
+          "excerpt": "To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing.",
+          "sentence_hash": "fd93024dbcd766c14771e3c4bbfdb70a43c12e8d0eda3c505075935eae00115e",
+          "anchors": [
+            "at"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "— Sholto Douglas, Anthropic, in response to Fang Wu's complaint that Opus 5.6 had \"silently removed full protein sequences from our mutation SFT data\" Recent articles - Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you - 21st December 2026 - GPT-6.3 Astra ",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.161624+08:00",
+          "content_sha256": "29d9fa24b11f2e9448335ef76fd33f3a95cfdbfc9946c27fe76170a63187a441",
+          "excerpt": "— Sholto Douglas, Anthropic, in response to Fang Wu's complaint that Opus 5.6 had \"silently removed full protein sequences from our mutation SFT data\" Recent articles - Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you - 21st December 2026 - GPT-6.3 Astra ",
+          "sentence_hash": "898a9851c8deca831399a3e1a031dddc384e3f5bacfeface304f094f9f4ba216",
+          "anchors": [
+            "at",
+            "December 20"
+          ]
+        }
+      ],
+      "entities": [
+        "bluesky",
+        "december",
+        "astra",
+        "cohere transcribe",
+        "opus",
+        "at",
+        "recent",
+        "fang wu",
+        "lite",
+        "anthropic",
+        "sholto douglas",
+        "sonnet",
+        "gpt",
+        "claude",
+        "sft",
+        "protocol"
+      ],
+      "numbers": [],
+      "dates": [
+        "December 20"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 4,
+        "anchor_count": 17
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_38fdc9021b8dfa9bc0854555",
+      "title": "Regional Bank Stocks Just Hit Their Weakest Point vs. the S&P 500 in KRE’s 20-Year History",
+      "url": "https://247wallst.com/investing/2026/12/26/regional-bank-stocks-just-hit-their-weakest-point-vs-the-sp-500-in-kres-20-year-history/?.tsrc=rss",
+      "publisher": "24/7 Wall St",
+      "summary": "Bank profits are climbing and loans are growing at the fastest pace in years, yet regional bank shares keep sinking against the market. A flat yield curve, a record losing streak and a failed Indiana lender all play a part in the puzzle.",
+      "category": "财经",
+      "published_at": "2026-12-26T17:43:36+00:00",
+      "why_relevant": "地区银行股创20年最弱相对表现",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "21, 2026, the State Street SPDR S&P Regional Banking ETF (NYSEARCA:KRE) closed at $60.70 while the S&P 500 finished at 7,349.16.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.163311+08:00",
+          "content_sha256": "4c1a1e776a5ee71630ca9926a4570d1596cc0b7a7678933aa9c9b4d585876966",
+          "excerpt": "21, 2026, the State Street SPDR S&P Regional Banking ETF (NYSEARCA:KRE) closed at $60.70 while the S&P 500 finished at 7,349.16.",
+          "sentence_hash": "792881f1fd2a167516c042fefdd150c32d9b9b5cabed12a2ec673c0b78e0f5aa",
+          "anchors": [
+            "$60.70 "
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "One KRE share was worth 0.826% of the index, the lowest reading since the fund began trading in June 2006.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.163333+08:00",
+          "content_sha256": "4c1a1e776a5ee71630ca9926a4570d1596cc0b7a7678933aa9c9b4d585876966",
+          "excerpt": "One KRE share was worth 0.826% of the index, the lowest reading since the fund began trading in June 2006.",
+          "sentence_hash": "11451ce77ebe018ac3daa82285cc8ca09a380eb4efc5557ac77a508b55bf6e2e",
+          "anchors": [
+            "0.826%",
+            "since"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "24, the ratio was 0.828%, only 0.3% above that low.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.163350+08:00",
+          "content_sha256": "4c1a1e776a5ee71630ca9926a4570d1596cc0b7a7678933aa9c9b4d585876966",
+          "excerpt": "24, the ratio was 0.828%, only 0.3% above that low.",
+          "sentence_hash": "7fd52f90319bf872eef5d752e35a30cdfe633f55abde5964f4f85b2bca617dea",
+          "anchors": [
+            "0.3%",
+            "0.828%"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "The previous floor of 0.849% came on June 14, 2024, and when KRE first traded, the ratio stood at 3.84%.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.163368+08:00",
+          "content_sha256": "4c1a1e776a5ee71630ca9926a4570d1596cc0b7a7678933aa9c9b4d585876966",
+          "excerpt": "The previous floor of 0.849% came on June 14, 2024, and when KRE first traded, the ratio stood at 3.84%.",
+          "sentence_hash": "f4bc0d3741e65b1c5dd9792815f682e5720c5ebaabd25093962ae4756dadd02b",
+          "anchors": [
+            "0.849%",
+            "3.84%",
+            "first"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "KRE itself is above its 2026 closing low of $60.24 from Dec.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.163386+08:00",
+          "content_sha256": "4c1a1e776a5ee71630ca9926a4570d1596cc0b7a7678933aa9c9b4d585876966",
+          "excerpt": "KRE itself is above its 2026 closing low of $60.24 from Dec.",
+          "sentence_hash": "e1db1d8cc52b2aed47566526bfe02e9e06dbc4ef1040f7acd65e9eba6fcce915",
+          "anchors": [
+            "$60.24 "
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "KRE rose 0.87% on Thursday to $61.54, but it is down 5.0% in price as of 2026, while the SPDR S&P 500 ETF Trust (NYSEARCA:SPY) gained 8.55%.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.163416+08:00",
+          "content_sha256": "4c1a1e776a5ee71630ca9926a4570d1596cc0b7a7678933aa9c9b4d585876966",
+          "excerpt": "KRE rose 0.87% on Thursday to $61.54, but it is down 5.0% in price as of 2026, while the SPDR S&P 500 ETF Trust (NYSEARCA:SPY) gained 8.55%.",
+          "sentence_hash": "dd6ae9893bc25416a2fc5eedecc90436348b32ff44d6ff7d6ffaf53f9679a694",
+          "anchors": [
+            "5.0%",
+            "8.55%",
+            "$61.54",
+            "0.87%"
+          ]
+        }
+      ],
+      "entities": [
+        "indiana",
+        "regional bank stocks just hit their weakest point",
+        "because",
+        "jan",
+        "trust",
+        "evansville",
+        "spdr",
+        "citizens bank",
+        "credit trouble looks contained\nunited fidelity bank",
+        "falling behind",
+        "nov",
+        "then",
+        "dec",
+        "spy",
+        "flat curve",
+        "thursday",
+        "weak rebound",
+        "higher",
+        "rate hikes",
+        "on thursday",
+        "tandem investment advisors",
+        "record losing streak",
+        "etf",
+        "year history\non monday",
+        "jordan watson",
+        "twenty years",
+        "december",
+        "state street",
+        "the federal reserve",
+        "first",
+        "treasury",
+        "since",
+        "index\nfrom",
+        "one",
+        "june",
+        "march",
+        "cyber fears\nthe",
+        "regional banking",
+        "apartment",
+        "kre",
+        "oct"
+      ],
+      "numbers": [
+        "0.828%",
+        "$60.24 ",
+        "$60.70 ",
+        "$78.78 ",
+        "0.87%",
+        "$70.35 ",
+        "5.0%",
+        "8.55%",
+        "0.3%",
+        "0.849%",
+        "0.826%",
+        "$61.86 ",
+        "$47.87 ",
+        "$61.54",
+        "3.84%"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 56
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_3b1bc74e4ef8d828390650b6",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC World",
+      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "category": "国际",
+      "published_at": "2026-12-26T15:19:58+00:00",
+      "why_relevant": "博科圣地袭杀56名乍得士兵",
+      "relevance_score": 6.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Chadian soldiers are frequently targeted by the Nigeria-based group in the Lake Chad region, a water source for millions in West Africa that borders Nigeria, Chad, Niger and Cameroon.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.164624+08:00",
+          "content_sha256": "c661198acfdf4c384a9a22670d1779938911ece2da47cf21392eeb759918d251",
+          "excerpt": "Chadian soldiers are frequently targeted by the Nigeria-based group in the Lake Chad region, a water source for millions in West Africa that borders Nigeria, Chad, Niger and Cameroon.",
+          "sentence_hash": "165dd6780c43a085699a7f22c4cda90658f87fb3dd4ad128a0881562d1a9dd00",
+          "anchors": [
+            "for"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "France, of which Chad was once a colony, has condemned the attack and pledged solidarity with its people.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.164646+08:00",
+          "content_sha256": "c661198acfdf4c384a9a22670d1779938911ece2da47cf21392eeb759918d251",
+          "excerpt": "France, of which Chad was once a colony, has condemned the attack and pledged solidarity with its people.",
+          "sentence_hash": "8156710a9e30070b457db72a45631ac70c547c02254a25d558c5fa630bb81b8e",
+          "anchors": [
+            "its"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "\"We mourn 56 martyrs who fell in the field of honour and 145 wounded, three of them seriously,\" Acheikha said.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.164662+08:00",
+          "content_sha256": "c661198acfdf4c384a9a22670d1779938911ece2da47cf21392eeb759918d251",
+          "excerpt": "\"We mourn 56 martyrs who fell in the field of honour and 145 wounded, three of them seriously,\" Acheikha said.",
+          "sentence_hash": "ee6a62c5e50c18dea0cac63af7d1562003cbabf5f454192b83432190dc0e3b3c",
+          "anchors": [
+            "145 wounded"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "It said the fighting lasted for five hours.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.164685+08:00",
+          "content_sha256": "c661198acfdf4c384a9a22670d1779938911ece2da47cf21392eeb759918d251",
+          "excerpt": "It said the fighting lasted for five hours.",
+          "sentence_hash": "0c88987ed026b2ab88e64221b52c11735b5f7554c2e9aa8e0474de2fd53d386c",
+          "anchors": [
+            "for"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "For more than a decade, the Lake Chad region has been a stronghold for jihadist groups, including Boko Haram, and has played host to a resurgence of attacks recently.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.164715+08:00",
+          "content_sha256": "c661198acfdf4c384a9a22670d1779938911ece2da47cf21392eeb759918d251",
+          "excerpt": "For more than a decade, the Lake Chad region has been a stronghold for jihadist groups, including Boko Haram, and has played host to a resurgence of attacks recently.",
+          "sentence_hash": "c73c46765af9828f202f3c29819cf548112098377add6289beaca3423acadfd9",
+          "anchors": [
+            "for",
+            "more"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The Chadian army said 23 soldiers were killed and 26 others injured.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.164731+08:00",
+          "content_sha256": "c661198acfdf4c384a9a22670d1779938911ece2da47cf21392eeb759918d251",
+          "excerpt": "The Chadian army said 23 soldiers were killed and 26 others injured.",
+          "sentence_hash": "5cfd2ab93c9894993f8aede2ece01e9c442a504b7688265a25f2f66a616ef580",
+          "anchors": [
+            "23 soldiers"
+          ]
+        }
+      ],
+      "entities": [
+        "diplomatic",
+        "chad",
+        "mahmoud ali youssouf",
+        "for",
+        "acheikha",
+        "iswap",
+        "nigeria",
+        "french president emmanuel macron",
+        "its",
+        "barka tolorom",
+        "niger",
+        "published\nboko haram",
+        "cameroon",
+        "thursday",
+        "the chadian",
+        "terrorism",
+        "gen chanane issakha acheikha",
+        "mnjtf",
+        "west africa",
+        "boko haram",
+        "african union commission",
+        "lake chad",
+        "islamic state west africa province",
+        "speaking",
+        "france",
+        "in may",
+        "more",
+        "president mahamat idriss",
+        "the multinational joint task force",
+        "saturday",
+        "march",
+        "friday",
+        "chadian"
+      ],
+      "numbers": [
+        "23 soldiers",
+        "145 wounded"
+      ],
+      "dates": [
+        "March 20"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 36
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_be7325fd202761d735c2bd07",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC World",
+      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+      "category": "国际",
+      "published_at": "2026-12-26T16:14:23+00:00",
+      "why_relevant": "孟加拉动荡，哈西娜计划回国",
+      "relevance_score": 6.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return - Published Thousands of supporters of ousted former Bangladeshi Prime Minister Sheikh Hasina have blocked major roads, as unrest intensifies ahead of her planned return to the country on Monday.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.165935+08:00",
+          "content_sha256": "dd0aee2d5b1bd05bbc925a396d9e02b01f4e944f78be63799d29251af182d4d0",
+          "excerpt": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return - Published Thousands of supporters of ousted former Bangladeshi Prime Minister Sheikh Hasina have blocked major roads, as unrest intensifies ahead of her planned return to the country on Monday.",
+          "sentence_hash": "18b5796da440f380856fc5e9db88e5dff62fb157d0dcc66a29ed0fa89d021bf1",
+          "anchors": [
+            "she",
+            "unrest",
+            "un"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "More than 20 districts in the south and south-west of the country have been cut off from the capital as a result.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.165961+08:00",
+          "content_sha256": "dd0aee2d5b1bd05bbc925a396d9e02b01f4e944f78be63799d29251af182d4d0",
+          "excerpt": "More than 20 districts in the south and south-west of the country have been cut off from the capital as a result.",
+          "sentence_hash": "36c9409ae0464f6f469fb074b194beab46c888df6c218f6b15a0d0b3fb4fd4f3",
+          "anchors": [
+            "un"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "On Saturday, she sounded a defiant note, saying in a statement that \"a death warrant does not frighten me\".",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.165993+08:00",
+          "content_sha256": "dd0aee2d5b1bd05bbc925a396d9e02b01f4e944f78be63799d29251af182d4d0",
+          "excerpt": "On Saturday, she sounded a defiant note, saying in a statement that \"a death warrant does not frighten me\".",
+          "sentence_hash": "575d027b6c42fa7cf42f83327168d58b007fddd78048aaa5755e7e04be24fd72",
+          "anchors": [
+            "she",
+            "un"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Tensions have escalated in the Benapole area, which is on the border with India, following an announcement on Friday that she planned to return via the crossing point there.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.166017+08:00",
+          "content_sha256": "dd0aee2d5b1bd05bbc925a396d9e02b01f4e944f78be63799d29251af182d4d0",
+          "excerpt": "Tensions have escalated in the Benapole area, which is on the border with India, following an announcement on Friday that she planned to return via the crossing point there.",
+          "sentence_hash": "1dd0c96e101178a26f3d7b873a6374eac2fa10be337644846a05453e027292c7",
+          "anchors": [
+            "she",
+            "un"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Border Guard Bangladesh (BGB) has increased routine patrols, installed high power lights and erected wired fences along key points.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.166032+08:00",
+          "content_sha256": "dd0aee2d5b1bd05bbc925a396d9e02b01f4e944f78be63799d29251af182d4d0",
+          "excerpt": "Border Guard Bangladesh (BGB) has increased routine patrols, installed high power lights and erected wired fences along key points.",
+          "sentence_hash": "4b3ec309f7117b35984d46d512cfade3c71a4fccd6c05389f143fc6d2df2f92d",
+          "anchors": [
+            "all"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Benapole Port police say they have set up 43 checkpoints along the highway leading to the town, in expectation that Awami League activists may try to gather here.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.166049+08:00",
+          "content_sha256": "dd0aee2d5b1bd05bbc925a396d9e02b01f4e944f78be63799d29251af182d4d0",
+          "excerpt": "Benapole Port police say they have set up 43 checkpoints along the highway leading to the town, in expectation that Awami League activists may try to gather here.",
+          "sentence_hash": "8a5171d84b8822a7f1c1494531506e62e6d42bf87476be09394edc0dfdcaf842",
+          "anchors": [
+            "activists",
+            "police"
+          ]
+        }
+      ],
+      "entities": [
+        "benapole port",
+        "all",
+        "bangladesh nationalist party",
+        "bhanga",
+        "hasina",
+        "reuters",
+        "according",
+        "awami league",
+        "sheikh hasina",
+        "bangladeshi prime minister sheikh hasina",
+        "additional",
+        "benapole",
+        "benapole\nrelated",
+        "unrest",
+        "published\nthousands",
+        "india",
+        "bangladesh",
+        "on saturday",
+        "bnp",
+        "while",
+        "several",
+        "border guard bangladesh",
+        "bgb",
+        "monday",
+        "she",
+        "more",
+        "november",
+        "tensions",
+        "police",
+        "friday",
+        "nagib bahar",
+        "published",
+        "faridpur",
+        "un",
+        "activists"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 35
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_d7d224b9f753b018a4f6da50",
+      "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "summary": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+      "category": "国际",
+      "published_at": "2026-12-26T20:22:46+00:00",
+      "why_relevant": "真主党旅威胁美使馆，伊拉克戒备",
+      "relevance_score": 6.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Published On 26 Dec 2026",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.166320+08:00",
+          "content_sha256": "672b0a2b440ca22f7162c7d63c6bcffbe7bad513702dbbad2473c30272f5ae0f",
+          "excerpt": "Published On 26 Dec 2026",
+          "sentence_hash": "7566fe78edd4c53732ec033a10d6468d572148112b4a94874b628190e29be6de",
+          "anchors": [
+            "Dec 20"
+          ]
+        }
+      ],
+      "entities": [
+        "iran",
+        "iraq",
+        "baghdad",
+        "published on",
+        "kataib hezbollah",
+        "iraqi",
+        "us",
+        "interior ministry",
+        "dec",
+        "feed\niraq"
+      ],
+      "numbers": [],
+      "dates": [
+        "Dec 20"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 1,
+        "anchor_count": 11
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_2c456cc5d026e58ab2d1a315",
+      "title": "SpaceX Is Worth $2 Trillion but Isn't in the S&P 500. Here's What It Needs to Get In.",
+      "url": "https://www.fool.com/investing/2026/12/26/spacex-worth-usd2-trillion-isn-t-in-sp-500-what-it-needs-to-get-in/?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "summary": "SpaceX is already in the Nasdaq-100, but the S&P 500 is making it wait. Here's when it could finally qualify.",
+      "category": "财经",
+      "published_at": "2026-12-26T20:05:02+00:00",
+      "why_relevant": "SpaceX入标普500的条件与路径",
+      "relevance_score": 6.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "SpaceX Is Worth $2 Trillion but Isn't in the S&P 500.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.167680+08:00",
+          "content_sha256": "8174dfe46b8b7a363eaeb68e5c56b4c4d3dff4a7e7efcf181f00ebe21636dfa6",
+          "excerpt": "SpaceX Is Worth $2 Trillion but Isn't in the S&P 500.",
+          "sentence_hash": "9be388d238eda0b91cd0126b6fc8c82902d3e1449ad1e0313ef7da8c02c5d5bd",
+          "anchors": [
+            "2 Trillion",
+            "but",
+            "$2 Trillion"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "SpaceX is already in the Nasdaq-100, but the S&P 500 is making it wait.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.167700+08:00",
+          "content_sha256": "8174dfe46b8b7a363eaeb68e5c56b4c4d3dff4a7e7efcf181f00ebe21636dfa6",
+          "excerpt": "SpaceX is already in the Nasdaq-100, but the S&P 500 is making it wait.",
+          "sentence_hash": "7feeabe1e4ae5c9a7b732507098876dea21cf9c1c044b6272fbf7dfa7efc3cb2",
+          "anchors": [
+            "but"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "By Ryan Vanzo – Key Points - S&P said no to fast-track entry for megacap IPOs, so SpaceX still has to meet the S&P 500's standard eligibility rules.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.167727+08:00",
+          "content_sha256": "8174dfe46b8b7a363eaeb68e5c56b4c4d3dff4a7e7efcf181f00ebe21636dfa6",
+          "excerpt": "By Ryan Vanzo – Key Points - S&P said no to fast-track entry for megacap IPOs, so SpaceX still has to meet the S&P 500's standard eligibility rules.",
+          "sentence_hash": "a878e98c183a50a5f8f4da479dfe2e550b049bf63fa85362eee5e3531fd74efa",
+          "anchors": [
+            "and"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "- SpaceX passes on size and probably on float as well.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.167740+08:00",
+          "content_sha256": "8174dfe46b8b7a363eaeb68e5c56b4c4d3dff4a7e7efcf181f00ebe21636dfa6",
+          "excerpt": "- SpaceX passes on size and probably on float as well.",
+          "sentence_hash": "1a0f50e51e71c6531844220adc01da010f0290c7527ad6df6b5834bc76f8a62e",
+          "anchors": [
+            "and"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "It still fails the four-quarter profitability test and the 12-month trading requirement.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.167753+08:00",
+          "content_sha256": "8174dfe46b8b7a363eaeb68e5c56b4c4d3dff4a7e7efcf181f00ebe21636dfa6",
+          "excerpt": "It still fails the four-quarter profitability test and the 12-month trading requirement.",
+          "sentence_hash": "087e3e99363fba72672260cfdc4965c5dbfe3a36be8801948444faa4eb24f9e1",
+          "anchors": [
+            "and"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "- The earliest SpaceX could be eligible is June 12, 2027.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.167766+08:00",
+          "content_sha256": "8174dfe46b8b7a363eaeb68e5c56b4c4d3dff4a7e7efcf181f00ebe21636dfa6",
+          "excerpt": "- The earliest SpaceX could be eligible is June 12, 2027.",
+          "sentence_hash": "b965988ca596f39e0d9f5cf31ace7039ebb93d8ca3d34b87a8859c82724cbd48",
+          "anchors": [
+            "June 12"
+          ]
+        }
+      ],
+      "entities": [
+        "iwf",
+        "spcx",
+        "what it needs",
+        "some",
+        "elon musk",
+        "isn",
+        "bloomberg",
+        "nasdaq",
+        "here",
+        "by ryan vanzo",
+        "space",
+        "about",
+        "but",
+        "image",
+        "and",
+        "is worth",
+        "getty images",
+        "key points",
+        "drop",
+        "under nasdaq",
+        "ipo",
+        "june",
+        "investable weight factor",
+        "before",
+        "get in",
+        "gspc",
+        "on june",
+        "cut",
+        "global",
+        "trillion"
+      ],
+      "numbers": [
+        "7.5 trillion",
+        "2 Trillion",
+        "1.78 trillion",
+        "14 billion",
+        "$1.78 trillion",
+        "$14 billion",
+        "$2 Trillion",
+        "0.15%",
+        "$7.5 trillion",
+        "0.71%"
+      ],
+      "dates": [
+        "June 4",
+        "June 12"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 42
+      },
+      "evidence_complete": true
+    }
+  ]
+}
