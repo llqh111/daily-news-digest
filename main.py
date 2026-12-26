@@ -20,6 +20,7 @@ test_core.py / diagnose.py 仍可写 `from main import score_importance`
 from __future__ import annotations
 
 import argparse
+import html
 import os
 import json
 import logging
@@ -27,7 +28,7 @@ import re
 import sys
 import time  # 让 `main.time` 存在，支持 monkeypatch.setattr("main.time.sleep", ...)
 import traceback
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 
 import requests  # 让 `main.requests` 存在，支持 monkeypatch.setattr("main.requests.*", ...)
@@ -176,8 +177,31 @@ def _prepend_selection_table(summary: str, articles: list[dict]) -> str:
     return table + "\n" + summary
 
 
+_STANDALONE_SINGLE_SOURCE_RE = re.compile(
+    r"^[ \t]*(?:>[ \t]*|[-*][ \t]*)?(?:\*\*)?[（(]?[ \t]*⚠\ufe0f?[ \t]*单一信源[ \t]*[）)]?(?:\*\*)?[。.！!]*[ \t]*$"
+)
+
+
+def _has_article_body(article: dict) -> bool:
+    """判定条目是否已取得正文全文；无正文或 coverage.has_fulltext 为 False 一律视为无正文。"""
+    card = article.get("evidence_card")
+    if isinstance(card, dict) and "coverage" in card:
+        if card["coverage"].get("has_fulltext") is False:
+            return False
+    return bool((article.get("fulltext") or "").strip())
+
+
+def _filter_articles_with_body(articles: list[dict]) -> list[dict]:
+    """成稿前丢弃无正文条目，避免输出『未取得正文』或仅标题快讯。"""
+    kept = [a for a in articles if _has_article_body(a)]
+    dropped = len(articles) - len(kept)
+    if dropped:
+        log.info("丢弃 %d 条无正文条目，剩余 %d 条进入成稿", dropped, len(kept))
+    return kept
+
+
 def _prepend_one_minute(summary: str, articles: list[dict]) -> str:
-    """用已成稿的三条核心事实补齐缺失的手机首屏总览（优先覆盖国际/科技/财经）。"""
+    """用已成稿的三条标题补齐缺失的手机首屏总览（优先覆盖国际/科技/财经）。"""
     if OVERVIEW_HEADING in summary.splitlines():
         return summary
 
@@ -204,21 +228,12 @@ def _prepend_one_minute(summary: str, articles: list[dict]) -> str:
         item = by_id.get(article.get("article_id"), "")
         title_match = re.search(r"(?m)^\*\*(.+?)\*\*[ \t]*$", item)
         title = title_match.group(1).strip() if title_match else (article.get("zh") or article.get("title", ""))
-        fact = re.search(r"(?m)^- \*\*【核心事实】\*\*[：:]\s*(.+)$", item)
-        impact = re.search(r"(?m)^- \*\*【后市/影响】\*\*[：:]\s*(.+)$", item)
-        brief = item[title_match.end():].strip().split("\n", 1)[0] if title_match else ""
-        text = fact.group(1) if fact else brief
-        if text and not text.startswith(">"):
-            sentence = re.split(r"(?<=[。！？])", text, maxsplit=1)[0].rstrip("。！？.!?")
-            line = f"- **{title}**：{sentence}。"
-            if impact:
-                imp_sentence = re.split(r"(?<=[。！？])", impact.group(1), maxsplit=1)[0].rstrip("。！？.!?")
-                if imp_sentence:
-                    line += f"{imp_sentence}。"
-            lines.append(line)
+        title = html.unescape(title).strip()
+        if title:
+            lines.append(f"- **{title}**")
     if not lines:
         return summary
-    return f"{OVERVIEW_HEADING}\n\n" + "\n".join(lines) + f"\n\n🟡 谨慎观望\n\n{summary.lstrip()}"
+    return f"{OVERVIEW_HEADING}\n\n" + "\n".join(lines) + f"\n\n{summary.lstrip()}"
 
 
 def _insert_evidence_notices(summary: str, articles: list[dict]) -> str:
@@ -230,13 +245,21 @@ def _insert_evidence_notices(summary: str, articles: list[dict]) -> str:
             continue
         marker = f"<!-- article_id:{item['article_id']} -->"
         body = item["content"]
-        source = SOURCE_LINE_RE.search(body)
+        cleaned = body
+        if "单一" in notice and "信源" in notice:
+            kept_lines = [line for line in cleaned.splitlines() if not _STANDALONE_SINGLE_SOURCE_RE.fullmatch(line)]
+            cleaned = re.sub(r"\n{3,}", "\n\n", "\n".join(kept_lines)).strip()
+        source = SOURCE_LINE_RE.search(cleaned)
         warning = f"> ⚠️ 证据提示：{notice}"
         if source:
-            updated = body[:source.start()] + warning + "  \n" + body[source.start():]
+            updated = cleaned[:source.start()] + warning + "  \n" + cleaned[source.start():]
             summary = summary.replace(f"{marker}\n{body}", f"{marker}\n{updated}", 1)
         else:
-            summary = summary.replace(marker, f"{marker}\n{warning}\n", 1)
+            updated = f"{warning}\n{cleaned}" if cleaned else warning
+            if f"{marker}\n{body}" in summary:
+                summary = summary.replace(f"{marker}\n{body}", f"{marker}\n{updated}", 1)
+            else:
+                summary = summary.replace(marker, f"{marker}\n{warning}\n", 1)
     return summary
 
 
@@ -272,7 +295,30 @@ def _insert_before_editorial(summary: str, section: str) -> str:
 
 
 def _card_line(text: str | None) -> str:
-    return " ".join((text or "").split())
+    return " ".join(html.unescape(text or "").split())
+
+
+def _format_publish_date(value: object) -> str:
+    """把原始发布时间转为上海时区 YYYY-MM-DD；缺失或无法解析则返回空串。"""
+    if value is None or value == "":
+        return ""
+    dt: datetime | None = None
+    if isinstance(value, datetime):
+        dt = value
+    elif isinstance(value, str):
+        raw = value.strip()
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", raw):
+            return raw
+        iso = raw[:-1] + "+00:00" if raw.endswith(("Z", "z")) else raw
+        try:
+            dt = datetime.fromisoformat(iso)
+        except ValueError:
+            dt = None
+    if dt is None:
+        return ""
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    return dt.astimezone(TZ).strftime("%Y-%m-%d")
 
 
 def _insert_gap_section(summary: str, gaps: list[dict]) -> str:
@@ -296,8 +342,10 @@ def _insert_bio_section(summary: str, bio: dict | None) -> str:
     title = _card_line(bio.get("title"))
     detail = _card_line(bio.get("summary_zh"))
     publisher = _card_line(bio.get("source")) or "未知来源"
+    pub_date = _format_publish_date(bio.get("published"))
+    publisher_label = f"{publisher} · {pub_date}" if pub_date else publisher
     url = bio.get("url")
-    source = f"{publisher}（{url}）" if url else publisher
+    source = f"{publisher_label}（{url}）" if url else publisher_label
     hook = f" — {detail}" if detail else ""
     return _insert_before_editorial(summary, f"## 🧬 生物前沿\n\n**{title}**{hook}\n> 📰 来源：{source}")
 
@@ -327,8 +375,10 @@ def _insert_signals_section(summary: str, signals: list[dict] | None) -> str:
         title = _card_line(signal.get("title"))
         detail = _card_line(signal.get("summary_zh"))
         publisher = _card_line(signal.get("source"))
+        pub_date = _format_publish_date(signal.get("published"))
+        meta_parts = [part for part in (publisher, pub_date) if part]
         hook = f" — {detail}" if detail else ""
-        source = f"（{publisher}）" if publisher else ""
+        source = f"（{' · '.join(meta_parts)}）" if meta_parts else ""
         url = f"\n🔗 {signal['url']}" if signal.get("url") else ""
         cards.append(f"**{index}. {title}**{hook}{source}{url}")
     return _insert_before_editorial(summary, "\n\n".join(["## 📡 信号监测", *cards]))
@@ -397,7 +447,10 @@ def main() -> None:
         else:
             log.info("=" * 50)
             log.info("📡 开始抓取 RSS 新闻...")
-            articles = fetch_all_feeds(skip_links=sent_links)
+            articles = [
+                a for a in fetch_all_feeds(skip_links=sent_links)
+                if a.get("source") != "GitHub Trending"
+            ]
             log.info(f"共抓到 {len(articles)} 条有效新闻（已跳过 {len(sent_links)} 条历史已推送）")
 
             if not articles:
@@ -439,6 +492,10 @@ def main() -> None:
             # ── P2-A 证据提取：在生成提示词前，提取每条文章的结构化证据 ──
             log.info("📑 构建事实证据卡片 (evidence)...")
             build_evidence_cards(articles)
+            articles = _filter_articles_with_body(articles)
+            if not articles:
+                raise RuntimeError("所有精选新闻均未取得正文，取消成稿与推送")
+            assign_article_tiers(articles)
             for article in articles:
                 article["evidence_notice"] = evidence_notice(article)
             # 成稿先使用本期事件上下文；只有送达成功才将它写入磁盘。
@@ -465,9 +522,11 @@ def main() -> None:
             fallback_ids = {item["article_id"] for item in rewrite_status.get("items", [])
                             if item["status"] == "source_fallback"}
             for article in articles:
-                if article["article_id"] in fallback_ids:
+                if article["article_id"] in fallback_ids and not _has_article_body(article):
                     article["summary_mode"] = "source_only"
-            source_only = source_only or bool(fallback_ids)
+            source_only = source_only or any(
+                article.get("summary_mode") == "source_only" for article in articles
+            )
             summary = apply_evidence_briefs(summary, articles)
             # 重写后先清理内部审计，避免附加板块插入到审计或错误位置。
             summary = strip_audit_block(summary)

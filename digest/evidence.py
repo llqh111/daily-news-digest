@@ -23,13 +23,23 @@ from .numeric_evidence import numerical_claims
 log = logging.getLogger(__name__)
 
 
+def resolve_publisher_label(publisher: str, url: str = "") -> str:
+    """Normalize syndicated publisher labels deterministically by URL host."""
+    label = " ".join((publisher or "").split())
+    if url:
+        host = (urlparse(url).hostname or "").lower()
+        if host in ("247wallst.com", "www.247wallst.com"):
+            return "24/7 Wall St"
+    return label or "未知来源"
+
+
 def article_primary_source(article: dict) -> tuple[str, str]:
     """Resolve the original source, including articles without an evidence card."""
     sources = (article.get("evidence_card") or {}).get("sources") or []
     primary = next((source for source in sources if source.get("role") == "primary"), {})
     publisher = primary.get("publisher") or article.get("source") or "未知来源"
-    url = primary.get("url") or article.get("link") or ""
-    return " ".join(publisher.split()), url.strip()
+    url = (primary.get("url") or article.get("link") or "").strip()
+    return resolve_publisher_label(publisher, url), url
 
 
 def _sha256(text: str) -> str:
@@ -155,13 +165,15 @@ def build_evidence_card(article: dict, session_logical_date: str = "") -> dict:
 
     try:
         # --- 1. Sources ---
+        raw_source = article.get("source", "")
+        raw_link = article.get("link", "")
         primary_source = {
             "id": "source:primary",
             "role": "primary",
-            "publisher": article.get("source", ""),
-            "url": article.get("link", ""),
+            "publisher": resolve_publisher_label(raw_source, raw_link) if (raw_source or raw_link) else "",
+            "url": raw_link,
             "canonical_url": article.get("canonical_url"),
-            "hostname": urlparse(article.get("link", "")).hostname if article.get("link") else "",
+            "hostname": urlparse(raw_link).hostname if raw_link else "",
             "content_level": "headline",
             "trust_tier": "unknown",  # 默认兜底，第一版可根据配置填充
             "captured_at": _get_captured_at(),
@@ -170,7 +182,7 @@ def build_evidence_card(article: dict, session_logical_date: str = "") -> dict:
 
         # 判断 trust_tier
         from .config import SOURCE_TRUST
-        trust_score = SOURCE_TRUST.get(primary_source["publisher"], 0)
+        trust_score = SOURCE_TRUST.get(raw_source, SOURCE_TRUST.get(primary_source["publisher"], 0))
         if trust_score >= 2:
             primary_source["trust_tier"] = "major_media"
         elif trust_score == 1:

@@ -8,6 +8,7 @@ def articles():
     return [
         {"article_id": f"a{i}", "category": category, "title": f"Source headline {i}",
          "source": "Publisher", "link": f"https://example.com/{i}",
+         "fulltext": "Source excerpt.",
          "evidence_card": {"coverage": {"has_fulltext": True},
                            "confirmed_facts": [{"text": "Source excerpt."}]}}
         for i, category in enumerate(("国际", "科技", "财经"))

@@ -114,9 +114,9 @@ def test_evidence_repair_runs_at_six_and_preserves_every_unaffected_block():
 
 
 @pytest.mark.parametrize("damage", ["source", "number", "id", "exception", "section"])
-def test_failed_local_repair_degrades_only_that_item_to_sources(damage):
+def test_failed_local_repair_keeps_fulltext_analysis_and_degrades_only_no_fulltext(damage):
     original = scaffold(block("a1", "收入为 9000 万美元。"), block("a2"))
-    cards = [card("a1"), card("a2")]
+    fulltext_cards = [card("a1"), card("a2")]
 
     def repair(*_):
         if damage == "exception":
@@ -127,14 +127,23 @@ def test_failed_local_repair_degrades_only_that_item_to_sources(damage):
 
     telemetry = {}
     result = critique.refine_digest(original, enabled=True,
-        quality_report=validate_main_digest_evidence(original, cards), evidence_cards=cards,
+        quality_report=validate_main_digest_evidence(original, fulltext_cards), evidence_cards=fulltext_cards,
         evaluate=lambda _: {"overall": 10, "issues": []}, revise_item=repair, telemetry=telemetry)
-    assert block("a2") in result and "9000" not in result
-    assert "原始来源快讯" in result and telemetry["items"][0]["status"] == "source_fallback"
+    assert block("a1", "收入为 9000 万美元。") in result and block("a2") in result
+    assert "原始来源快讯" not in result and telemetry["items"][0]["status"] == "kept_original"
     validate_digest_layout(result, ["a1", "a2"])
 
+    thin_cards = [card("a1", fulltext=""), card("a2")]
+    thin_telemetry = {}
+    thin_result = critique.refine_digest(original, enabled=True,
+        quality_report=validate_main_digest_evidence(original, thin_cards), evidence_cards=thin_cards,
+        evaluate=lambda _: {"overall": 10, "issues": []}, revise_item=repair, telemetry=thin_telemetry)
+    assert block("a2") in thin_result and "9000" not in thin_result
+    assert "原始来源快讯" in thin_result and thin_telemetry["items"][0]["status"] == "source_fallback"
+    validate_digest_layout(thin_result, ["a1", "a2"])
 
-def test_judge_outage_does_not_skip_numeric_repairs_and_budget_is_bounded(monkeypatch):
+
+def test_judge_outage_does_not_skip_numeric_repairs_and_budget_keeps_fulltext(monkeypatch):
     monkeypatch.setattr(critique, "EVIDENCE_REWRITE_MAX_ITEMS", 1)
     cards = [card("a1"), card("a2")]
     original = scaffold(block("a1", "9000 万美元。"), block("a2", "8000 万美元。"))
@@ -152,8 +161,9 @@ def test_judge_outage_does_not_skip_numeric_repairs_and_budget_is_bounded(monkey
         evaluate=fail, revise_item=repair, telemetry=telemetry)
     assert len(calls) == 1
     assert telemetry["judge_score"] is None and telemetry["judge_status"] == "call_failed"
-    assert [item["status"] for item in telemetry["items"]] == ["accepted", "source_fallback"]
-    assert validate_main_digest_evidence(result, cards)["items_with_unsupported_numbers"] == 0
+    assert [item["status"] for item in telemetry["items"]] == ["accepted", "budget_exhausted"]
+    assert block("a2", "8000 万美元。") in result
+    assert "原始来源快讯" not in result
 
 
 def test_locatable_judge_issue_at_threshold_triggers_local_repair():

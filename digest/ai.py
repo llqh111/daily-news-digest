@@ -18,15 +18,17 @@ from datetime import datetime
 import requests
 
 from .config import TZ, BATCH_SIZE, DEEPSEEK_MODEL, _PERSONAL_RE
-from .evidence import article_primary_source
+from .evidence import article_primary_source, resolve_publisher_label
 from .factcheck import build_factcheck_notes, sanity_check_output
 from .storage import load_recent_digests
 from .quality import (
+    ANY_SOURCE_LINE_RE,
     DigestLayoutError,
     PLACEHOLDER_URL_RE,
     is_http_url,
     parse_main_items,
     replace_main_items,
+    strip_source_lines,
     validate_digest_layout,
 )
 
@@ -58,16 +60,20 @@ def _truncate_editorial(note: str, limit: int = 150) -> str:
 
 
 def _normalize_item_heading(content: str, article: dict) -> str:
-    """清理标题堆砌的 emoji 噪点，按档位统一为最多 2 枚标识。"""
-    if not article.get("tier"):
-        return content
+    """清理标题堆砌的 emoji 噪点，按档位统一为最多 2 枚标识，并解码标题中的 HTML 实体。"""
     lines = content.splitlines()
     for idx, line in enumerate(lines):
         match = _TITLE_RE.fullmatch(line.strip())
         if match:
-            raw_title = match.group(1)
+            raw_title = html.unescape(match.group(1))
+            if not article.get("tier"):
+                if raw_title != match.group(1):
+                    lines[idx] = f"**{raw_title}**"
+                break
             if raw_title.startswith("📡 "):
-                return content  # 保留原始来源快讯标题格式，供 compact_source_briefs 识别
+                if raw_title != match.group(1):
+                    lines[idx] = f"**{raw_title}**"
+                return "\n".join(lines)  # 保留原始来源快讯标题格式，供 compact_source_briefs 识别
             clean_title = _TITLE_PREFIX_RE.sub("", raw_title).strip() or raw_title.strip()
             marker = "🔥" if article.get("tier") == "headline" else "•"
             if _PERSONAL_RE.search(f"{article.get('title', '')} {article.get('summary', '')}"):
@@ -449,8 +455,14 @@ def _render_source_digest(articles: list[dict], *, reason: str = "部分素材�
 
 
 def _plain_source_text(value: str) -> str:
-    value = html.escape(" ".join(value.split()))
+    value = " ".join(html.unescape(value).split())
     return re.sub(r"([\\`*_{}\[\]])", r"\\\1", value)
+
+
+def _article_has_fulltext(article: dict) -> bool:
+    if (article.get("fulltext") or "").strip():
+        return True
+    return bool((article.get("evidence_card") or {}).get("coverage", {}).get("has_fulltext"))
 
 
 def _render_source_item(article: dict) -> str:
@@ -458,13 +470,14 @@ def _render_source_item(article: dict) -> str:
     if not all(article.get(field) for field in ("title", "source", "link")):
         raise DigestLayoutError(f"条目 {article['article_id']} 缺少原始来源元数据，无法安全回退")
     title = _plain_source_text(article["title"])
+    publisher = resolve_publisher_label(article["source"], article["link"])
     return (
         f"<!-- article_id:{article['article_id']} -->\n"
         f"**📡 原始来源快讯：{title}**\n"
         f"- **【核心事实】**：来源原文标题：{title}。\n"
         "- **【深层逻辑】**：本条未生成 AI 分析，请阅读原文了解报道背景。\n"
         "- **【后市/影响】**：本条不作影响判断。\n"
-        f"> 📰 来源：{_plain_source_text(article['source'])}（{article['link']}）"
+        f"> 📰 来源：{_plain_source_text(publisher)}（{article['link']}）"
     )
 
 
@@ -511,7 +524,7 @@ def _repair_batch_output(text: str, articles: list[dict]) -> str:
         source_line = _resolve_article_source_line(article)
         if article.get("source") or article.get("link") or (article.get("evidence_card") or {}).get("sources"):
             # Citation provenance belongs to the selected article, never the model.
-            content = re.sub(r"(?m)^>\s*📰\s*来源[^\n]*(?:\n|$)", "", content).rstrip()
+            content = strip_source_lines(content)
             content += f"\n{source_line}"
         block = f"<!-- article_id:{aid} -->\n{content}"
         if is_pyramid:
@@ -526,14 +539,69 @@ def _repair_batch_output(text: str, articles: list[dict]) -> str:
             raise DigestLayoutError(f"条目 {aid} 来源链接被替换")
         return block
 
+    def _preserve_fulltext_block(
+        article: dict,
+        original_candidates: list[str],
+        repaired_items: list[dict],
+        repair_raw: str,
+    ) -> str | None:
+        if not _article_has_fulltext(article):
+            return None
+        aid = article["article_id"]
+        pool: list[str] = []
+        for item in repaired_items:
+            if item.get("article_id") == aid and (item.get("content") or "").strip():
+                pool.append(item["content"])
+        pool.extend(c for c in original_candidates if (c or "").strip())
+        if repair_raw and len(repair_raw.strip()) >= 20 and "没有新闻正文" not in repair_raw:
+            pool.append(re.sub(r"<!--\s*article_id:[^>]+-->", "", repair_raw).strip())
+        source_line = _resolve_article_source_line(article)
+        is_brief = is_pyramid and article.get("tier") != "headline"
+        for raw_candidate in pool:
+            content = re.split(
+                r"(?m)^(?:『(?:今日导语|编辑手记)[^\n]*』|##\s+编辑手记[^\n]*)",
+                strip_audit_block(raw_candidate),
+                maxsplit=1,
+            )[0].strip()
+            content = PLACEHOLDER_URL_RE.sub("", content)
+            content = content.replace("{{NEWS}}", "")
+            content = re.sub(r"(?m)^[ \t]*```[^\n]*\n?", "", content)
+            content = re.sub(r"(?m)^[ \t]*##[ \t]+", "", content)
+            content = strip_source_lines(content).strip()
+            if not content:
+                continue
+            if not any(_TITLE_RE.fullmatch(line.strip()) for line in content.splitlines()):
+                fallback_title = _plain_source_text(article.get("zh") or article.get("title") or "")
+                if fallback_title:
+                    content = f"**{fallback_title}**\n{content}"
+            content = _normalize_item_heading(content, article)
+            if not is_brief:
+                for label in ("【核心事实】", "【深层逻辑】", "【后市/影响】"):
+                    if label not in content:
+                        content += f"\n- **{label}**：详见上文分析。"
+            content = f"{content.rstrip()}\n{source_line}"
+            block = f"<!-- article_id:{aid} -->\n{content}"
+            try:
+                if is_pyramid:
+                    sec_heading = HEADLINE_HEADING if article.get("tier") == "headline" else BRIEF_HEADINGS.get(article["category"], "## 🌍 国际速览")
+                    validate_digest_layout(f"{sec_heading}\n{block}", [aid])
+                else:
+                    scaffold = "\n\n".join(f"## {section}" for section in sections.values())
+                    validate_digest_layout(scaffold + "\n" + block, [aid])
+                return block
+            except DigestLayoutError:
+                continue
+        return None
+
     ranked = (
         sorted(articles, key=lambda a: a.get("ai_score", a.get("score", 0)), reverse=True)
         if is_pyramid else articles
     )
     for article in ranked:
         aid = article["article_id"]
+        original_candidates = grouped.get(aid, [])
         try:
-            block = checked_block(article, grouped.get(aid, []))
+            block = checked_block(article, original_candidates)
         except DigestLayoutError as exc:
             log.warning("补写不完整条目 %s：%s", aid, exc)
             tier_hint = "两句话快讯（事实+影响）" if article.get("tier") == "brief" else "三段正文"
@@ -541,19 +609,31 @@ def _repair_batch_output(text: str, articles: list[dict]) -> str:
                 f"只写以下这一条已入选新闻，保留内部 ID、{tier_hint}及原始来源链接。"
                 "不要筛选，不写导语或手记。\n" + _articles_to_text([article])
             )
-            reply = _call_deepseek_once(
-                _build_system_prompt(is_batch=True), prompt,
-                max_tokens=4000, thinking_enabled=False,
-            )
-            repaired = parse_main_items(strip_audit_block(reply["choices"][0]["message"]["content"]))
+            repaired: list[dict] = []
+            repair_raw = ""
             try:
+                reply = _call_deepseek_once(
+                    _build_system_prompt(is_batch=True), prompt,
+                    max_tokens=4000, thinking_enabled=False,
+                )
+                repair_raw = strip_audit_block(reply["choices"][0]["message"]["content"]).strip()
+                repaired = parse_main_items(repair_raw)
                 if len(repaired) != 1 or repaired[0]["article_id"] != aid:
                     raise DigestLayoutError(f"补写后条目 {aid} 的 ID 仍不完整")
                 block = checked_block(article, [repaired[0]["content"]])
-            except DigestLayoutError as repair_exc:
-                log.warning("条目 %s 补写仍不完整，改用原始来源快讯：%s", aid, repair_exc)
-                block = _render_source_item(article)
-                article["summary_mode"] = "source_only"
+            except DeepSeekContentRejected:
+                raise
+            except (DigestLayoutError, requests.exceptions.RequestException, RuntimeError) as repair_exc:
+                preserved = _preserve_fulltext_block(article, original_candidates, repaired, repair_raw)
+                if preserved is not None:
+                    log.warning("条目 %s 补写失败但已有全文，保留原分析：%s", aid, repair_exc)
+                    block = preserved
+                else:
+                    if not isinstance(repair_exc, DigestLayoutError):
+                        raise
+                    log.warning("条目 %s 补写仍不完整，改用原始来源快讯：%s", aid, repair_exc)
+                    block = _render_source_item(article)
+                    article["summary_mode"] = "source_only"
         if is_pyramid:
             heading = HEADLINE_HEADING if article.get("tier") == "headline" else BRIEF_HEADINGS.get(article["category"])
             if heading:
@@ -610,10 +690,17 @@ def _summarize_with_deepseek(articles: list[dict]) -> str:
         try:
             validate_digest_layout(content, [article["article_id"] for article in articles])
             items = {item["article_id"]: item["content"] for item in parse_main_items(content)}
-            if any(not any(article.get("link") in line for line in re.findall(
-                       r"(?m)^>\s*📰\s*来源[^\n]*", items[article["article_id"]]))
-                   for article in articles):
-                raise DigestLayoutError("单批成稿来源链接与选稿不一致")
+            for article in articles:
+                aid = article["article_id"]
+                item_content = items[aid]
+                if len(ANY_SOURCE_LINE_RE.findall(item_content)) != 1:
+                    raise DigestLayoutError("单批成稿包含重复或裸来源行")
+                expected_source_line = _resolve_article_source_line(article)
+                quoted_sources = re.findall(r"(?m)^>\s*📰\s*来源[^\n]*", item_content)
+                if quoted_sources != [expected_source_line]:
+                    raise DigestLayoutError("单批成稿来源链接与选稿不一致")
+                if re.search(r"(?m)^\*\*[^\n]*&(?:#x?[0-9a-fA-F]+|[a-zA-Z]+);[^\n]*\*\*$", item_content):
+                    raise DigestLayoutError("单批成稿标题含未解码 HTML 实体")
         except DigestLayoutError:
             content = _repair_batch_output(content, articles)
         return content

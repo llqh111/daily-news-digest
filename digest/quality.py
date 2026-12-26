@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import html
 import logging
 import re
 from collections import Counter
@@ -19,7 +20,14 @@ log = logging.getLogger(__name__)
 ARTICLE_ID_RE = re.compile(r"(?m)^[ \t]*<!--\s*article_id:([^>\s]+)\s*-->[ \t]*\r?$")
 SECTION_RE = re.compile(r"(?m)^[ \t]*##[ \t]+([^\r\n]+)")
 SOURCE_LINE_RE = re.compile(r"(?m)^[ \t]*>[ \t]*📰[ \t]*来源[：:][^\r\n]*")
+ANY_SOURCE_LINE_RE = re.compile(r"(?m)^[ \t]*(?:>[ \t]*|[-*][ \t]*)?📰[ \t]*来源[：:][^\r\n]*")
 PLACEHOLDER_URL_RE = re.compile(r"[（(]\s*原文链接\s*[）)]")
+
+
+def strip_source_lines(content: str) -> str:
+    """Remove quoted or bare source lines before attaching a single canonical source."""
+    lines = [line for line in content.splitlines() if not ANY_SOURCE_LINE_RE.fullmatch(line)]
+    return "\n".join(lines).rstrip()
 
 
 def is_empty_section_placeholder(line: str) -> bool:
@@ -208,9 +216,11 @@ def compact_source_briefs(markdown_content: str, articles: list[dict]) -> str:
             continue  # Keep the validated block if its citation cannot be preserved.
         has_fulltext = (article.get("evidence_card") or {}).get("coverage", {}).get("has_fulltext")
         note = "未取得正文" if has_fulltext is False or article["summary_mode"] == "evidence_brief" else "仅据标题"
+        clean_title = html.unescape(title[1])
+        clean_source = html.unescape(source[1])
         replacements[aid] = (
             f"<!-- article_id:{aid} -->\n"
-            f"- 📡 {title[1]}（{note}） · 来源：{source[1]} {source[2]}"
+            f"- 📡 {clean_title}（{note}） · 来源：{clean_source} {source[2]}"
         )
     return replace_main_items(markdown_content, replacements)
 
@@ -250,7 +260,7 @@ def validate_main_digest_evidence(markdown_content: str, evidence_cards: list[di
         content = item["content"]
 
         # 提取成稿数字
-        claim_text = re.sub(r"(?m)^>\s*📰\s*来源[^\n]*", "", content)
+        claim_text = ANY_SOURCE_LINE_RE.sub("", content)
         draft_claims = numerical_claims(claim_text)
 
         # 找对应的 card

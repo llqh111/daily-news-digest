@@ -18,6 +18,8 @@ import json
 import logging
 import re
 import time
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 
 from .ai import _call_deepseek_once
 from .config import (
@@ -29,29 +31,89 @@ from .config import (
     SCOUT_MODEL,
     SCOUT_SALVAGE,
 )
+from .evidence import normalize_url
 from .fetch import fetch_one_fulltext
 from .search_provider import web_search
 
 log = logging.getLogger(__name__)
 
 SCOUT_TIMEOUT_S = 180  # 侦察兵单次运行总超时（秒）
+SCOUT_MAX_AGE_HOURS = 48  # 只保留 48 小时内且发布时间明确的发现
 _TOOL_FAIL_LIMIT = 3   # 工具连续失败超过此数 → 提前退出
 
 
 # ──────────────────────────── 工具层 ────────────────────────────
 
-def _tool_search(query: str) -> str:
-    """调 web_search，把结果格式化成 LLM 可读的文本。"""
+def _parse_scout_published(raw: object) -> datetime | None:
+    """把搜索结果中的 published 字段解析为 UTC datetime；未知或无效返回 None。"""
+    if isinstance(raw, datetime):
+        return raw.astimezone(timezone.utc) if raw.tzinfo else raw.replace(tzinfo=timezone.utc)
+    if not isinstance(raw, str):
+        return None
+    text = raw.strip()
+    if not text:
+        return None
+    iso = text[:-1] + "+00:00" if text.endswith(("Z", "z")) else text
+    try:
+        dt = datetime.fromisoformat(iso)
+        return dt.astimezone(timezone.utc) if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
+    except ValueError:
+        pass
+    try:
+        dt = parsedate_to_datetime(text)
+        if dt is not None:
+            return dt.astimezone(timezone.utc) if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
+    except (TypeError, ValueError):
+        pass
+    return None
+
+
+def _filter_recent_findings(
+    findings: list[dict],
+    url_published: dict[str, object],
+    *,
+    now_utc: datetime | None = None,
+    max_age_hours: float = SCOUT_MAX_AGE_HOURS,
+) -> list[dict]:
+    """仅保留搜索结果中发布时间明确且在最近 48 小时内的发现；无日期或过期一律丢弃。"""
+    now = now_utc or datetime.now(timezone.utc)
+    kept: list[dict] = []
+    for finding in findings:
+        url = (finding.get("url") or "").strip()
+        raw_pub = url_published.get(url)
+        if not raw_pub and url:
+            raw_pub = url_published.get(normalize_url(url))
+        pub_dt = _parse_scout_published(raw_pub)
+        if pub_dt is None:
+            log.info("侦察兵丢弃无发布时间发现：%s", url)
+            continue
+        age_hours = (now - pub_dt).total_seconds() / 3600
+        if age_hours > max_age_hours or age_hours < -24:
+            log.info("侦察兵丢弃过期发现（%.1fh）：%s", age_hours, url)
+            continue
+        kept.append(finding)
+    return kept
+
+
+def _tool_search(query: str, seen_published: dict[str, object] | None = None) -> str:
+    """调 web_search，把结果格式化成 LLM 可读的文本，并记录每条 URL 的发布时间。"""
     results = web_search(query, num=6)
     if not results:
         return "【搜索结果为空，请尝试其他查询词或直接 finish】"
     lines = []
     for i, r in enumerate(results, 1):
+        raw_url = (r.get("url") or "").strip()
+        published = r.get("published", "")
+        if seen_published is not None and raw_url and published:
+            seen_published[raw_url] = published
+            norm = normalize_url(raw_url)
+            if norm:
+                seen_published[norm] = published
         lines.append(
             f"{i}. 标题：{r['title']}\n"
             f"   URL：{r['url']}\n"
             f"   摘要：{r['snippet'][:200]}\n"
-            f"   发布：{r['published']}"
+            f"   发布：{published}"
         )
     return "\n\n".join(lines)
 
@@ -183,6 +245,7 @@ def _run_scout() -> list[dict]:
     consecutive_tool_fails = 0
     parse_fail_count = 0
     findings: list[dict] = []
+    url_published: dict[str, object] = {}
 
     for round_i in range(1, SCOUT_MAX_ROUNDS + 1):
         # 超时检查
@@ -252,12 +315,9 @@ def _run_scout() -> list[dict]:
                         "why_underreported": str(f.get("why_underreported", "")),
                         "url":              str(f.get("url", "")),
                     })
-            if findings:
-                log.info(f"侦察兵完成，共发现 {len(findings)} 条")
-                return findings[:SCOUT_FINDINGS]
-            # finish 但 0 条 → 不直接收尾，跳出循环走「保底挑选」放宽标准补 1 条
-            log.info("侦察兵 finish 交空列表，进入保底挑选")
-            break
+            findings = _filter_recent_findings(findings, url_published)
+            log.info(f"侦察兵完成，时效过滤后保留 {len(findings)} 条")
+            return findings[:SCOUT_FINDINGS]
 
         # ── search ──────────────────────────────────
         elif act_type == "search":
@@ -266,7 +326,7 @@ def _run_scout() -> list[dict]:
                 break
             query = args.get("query", "")
             tool_call_count += 1
-            observation = _tool_search(query)
+            observation = _tool_search(query, seen_published=url_published)
             if observation.startswith("【搜索结果为空"):
                 consecutive_tool_fails += 1
             else:
@@ -296,10 +356,6 @@ def _run_scout() -> list[dict]:
             log.warning(f"侦察兵连续工具失败 {consecutive_tool_fails} 次，提前退出")
             break
 
-    # ── 保底挑选 ──────────────────────────────────
-    # 走到这里 findings 仍空（搜了但没挑出 / 超时 / 工具失败收尾）。
-    # 至少搜过一次才有候选可挑，否则无米下锅，跳过保底。
-    if not findings and SCOUT_SALVAGE and tool_call_count > 0:
-        findings = _salvage_pick(system_prompt, history_lines, start_ts)
-
+    # 不再调用保底挑选 LLM（SCOUT_SALVAGE 已停用），直接按 48h 时效过滤返回。
+    findings = _filter_recent_findings(findings, url_published)
     return findings[:SCOUT_FINDINGS]

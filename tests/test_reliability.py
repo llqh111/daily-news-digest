@@ -8,7 +8,8 @@ from digest.quality import validate_digest_layout
 def candidates():
     return [
         dict(article_id=f"a{i}", category=category, title=f"Headline {i}",
-             source="Publisher", link=f"https://example.com/{i}", score=100-i)
+             source="Publisher", link=f"https://example.com/{i}",
+             fulltext="Detailed report body text.", score=100-i)
         for i, category in enumerate(["科技"] * 20 + ["国际"] * 6 + ["财经"] * 5)
     ]
 

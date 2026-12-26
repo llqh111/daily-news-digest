@@ -14,6 +14,7 @@
 
 from __future__ import annotations
 
+import html
 import logging
 import re
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -87,7 +88,7 @@ def _collect_bio_candidates() -> list[dict]:
         for entry in feed.entries:
             if count >= BIO_MAX_PER_FEED:
                 break
-            title = entry.get("title", "").strip()
+            title = html.unescape(entry.get("title", "")).strip()
             if not title:
                 continue
             title_lower = title.lower()
@@ -160,6 +161,7 @@ def pick_bio_breakthrough() -> dict | None:
             "summary_zh": _summarize_bio_zh(best),
             "url":        best.get("link", ""),
             "source":     best["source"],
+            "published":  best.get("published"),
         }
     except Exception as e:
         log.warning(f"⚠️ 生物板块整体失败（{type(e).__name__}: {e}），已跳过")

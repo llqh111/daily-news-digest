@@ -10,6 +10,7 @@
 
 from __future__ import annotations
 
+import html
 import logging
 from pathlib import Path
 import re
@@ -34,6 +35,7 @@ from .config import (
     FEED_FETCH_WORKERS,
     SEMANTIC_DEDUP_ENABLED,
 )
+from .evidence import resolve_publisher_label
 from .scoring import (
     score_importance,
     morning_score,
@@ -63,8 +65,7 @@ def parse_published(entry) -> datetime | None:
 def clean_html(text: str) -> str:
     """去掉 HTML 标签，只留纯文本"""
     text = re.sub(r"<[^>]+>", "", text)
-    text = text.replace("&amp;", "&").replace("&lt;", "<").replace("&gt;", ">").replace("&quot;", '"')
-    return text.strip()
+    return html.unescape(text).strip()
 
 
 def _fetch_feed_content(feed_info: dict) -> bytes | None:
@@ -102,17 +103,21 @@ def fetch_all_feeds(skip_links: set[str] | None = None, *, retain_candidates=Fal
     seen_links: set[str] = set()
 
     # ── 并发下载所有源的原始内容（带超时），再串行解析 ──
-    # 用源在 RSS_FEEDS 中的下标做 key（name 理论上可能重名，下标绝不重复）。
+    # 用源在 feeds 中的下标做 key（name 理论上可能重名，下标绝不重复）。
+    # GitHub Trending 有独立「🔥 GitHub 热榜」板块，不进入主新闻候选池。
+    feeds = RSS_FEEDS if retain_candidates else [
+        fi for fi in RSS_FEEDS if fi.get("name") != "GitHub Trending"
+    ]
     contents: dict[int, bytes | None] = {}
     with ThreadPoolExecutor(max_workers=FEED_FETCH_WORKERS) as pool:
         future_map = {
             pool.submit(_fetch_feed_content, fi): idx
-            for idx, fi in enumerate(RSS_FEEDS)
+            for idx, fi in enumerate(feeds)
         }
         for fut in as_completed(future_map):
             contents[future_map[fut]] = fut.result()
 
-    for idx, feed_info in enumerate(RSS_FEEDS):
+    for idx, feed_info in enumerate(feeds):
         raw = contents.get(idx)
         if raw is None:
             continue  # 下载失败/超时，已在 _fetch_feed_content 里记日志
@@ -124,7 +129,7 @@ def fetch_all_feeds(skip_links: set[str] | None = None, *, retain_candidates=Fal
             if count >= limit:
                 break
 
-            title = entry.get("title", "").strip()
+            title = html.unescape(entry.get("title", "")).strip()
             link = entry.get("link", "").strip()
             summary = clean_html(entry.get("summary", entry.get("description", "")))
 
@@ -168,7 +173,7 @@ def fetch_all_feeds(skip_links: set[str] | None = None, *, retain_candidates=Fal
                 "title": title,
                 "summary": summary[:500],  # 留更多细节给 AI（原来只留 300）
                 "link": link,
-                "source": feed_info["name"],
+                "source": resolve_publisher_label(feed_info["name"], link),
                 "category": feed_info["category"],
                 "reference": feed_info.get("reference", False),
                 "published": published,

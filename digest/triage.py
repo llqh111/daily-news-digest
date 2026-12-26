@@ -238,6 +238,7 @@ def triage_with_deepseek(articles: list[dict]) -> list[dict]:
     成功时：写回 ai_score/ai_reason，过滤 keep=false，按 ai_score 降序，截断到 FINAL_PICK。
     失败时：回退『按粗筛 score 降序取前 FINAL_PICK』，绝不中断流水线。
     """
+    articles = [a for a in articles if a.get("source") != "GitHub Trending"]
     if not articles:
         return []
 

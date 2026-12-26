@@ -30,7 +30,7 @@ def test_semantic_cluster_requires_all_pairs_not_transitive_chain():
     assert len(result) == 2
 
 
-def test_quick_read_covers_categories_and_uses_substantive_impact():
+def test_quick_read_covers_categories_with_titles_only():
     items = [article("tech1", 10), article("tech2", 9), article("tech3", 8),
              article("world", 7, "国际"), article("finance", 6, "财经")]
     for item in items:
@@ -43,10 +43,11 @@ def test_quick_read_covers_categories_and_uses_substantive_impact():
         for item in items
     )
     lead = _prepend_one_minute(body, items).split("<!-- article_id:")[0]
-    assert "world" in lead and "finance" in lead
+    assert "- **world**" in lead and "- **finance**" in lead and "- **tech1**" in lead
     assert "tech2" not in lead and "选稿标签" not in lead
     assert "缺少明确时间" not in lead
-    assert "这会改变采购成本" in lead
+    assert "已确认事实" not in lead and "这会改变采购成本" not in lead
+    assert "🟡 谨慎观望" not in lead
 
 
 def test_chinese_numbers_match_english_evidence_and_find_new_claims():

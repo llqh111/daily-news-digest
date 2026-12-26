@@ -9,6 +9,7 @@
 
 from __future__ import annotations
 
+import html
 import logging
 import os
 import re
@@ -157,7 +158,7 @@ def _collect_signal_candidates(skip_links: set[str] | None = None) -> list[dict]
         for entry in feed.entries:
             if count >= SIGNALS_MAX_PER_FEED:
                 break
-            title = entry.get("title", "").strip()
+            title = html.unescape(entry.get("title", "")).strip()
             if not title:
                 continue
             title_lower = title.lower()

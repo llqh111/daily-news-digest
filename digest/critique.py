@@ -181,6 +181,10 @@ def _repair_evidence_items(summary: str, quality_report: dict, cards: list[dict]
             replacements[aid] = rewritten
             outcome["status"] = "accepted"
         except Exception as exc:
+            if (card.get("coverage") or {}).get("has_fulltext"):
+                log.warning("条目 %s 修订未完成（已有全文，保留原分析）：%s", aid, type(exc).__name__)
+                outcome["status"] = "budget_exhausted" if index >= EVIDENCE_REWRITE_MAX_ITEMS else "kept_original"
+                continue
             log.warning("条目 %s 修订失败，尝试来源快讯：%s", aid, type(exc).__name__)
             # Deterministic fallback removes unsupported analysis instead of
             # silently republishing the rejected draft. Metadata must be real.
