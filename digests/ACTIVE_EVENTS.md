@@ -1,6 +1,59 @@
 # 活跃事件总览
 
-> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-27 07:33。
+> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-28 07:33。
+
+## Endings and Beginnings
+- 状态：更新中；首见 2026-12-28；最近更新 2026-12-28
+- 最新事实：27th December 2026 - Link Blog Endings and Beginnings.
+- 事件 ID：`evt_20261228_eac146d53b64`
+
+## Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’
+- 状态：更新中；首见 2026-12-28；最近更新 2026-12-28
+- 最新事实：Following Trump’s statement, China said it would respond with “resolute countermeasures.” Trump’s message to Republicans reportedly complained that the two countries have gone “from Peace, Harmony, Friendship, and Success, like we have never had with China before, to a Warlike se
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261228_6d50e949b4fb`
+
+## Serbia’s student-backed Saicic projected to win presidential election
+- 状态：更新中；首见 2026-12-28；最近更新 2026-12-28
+- 最新事实：Saicic, 65, faced outgoing Interior Minister Ivica Dacic, whose Socialist Party was a longtime coalition partner of former President Aleksandar Vucic, and businessman Bogoljub Karic, another former ally of Vucic.
+- 事件 ID：`evt_20261228_df0a38b7c08f`
+
+## Iran war exposes the fragility of America’s encirclement of China
+- 状态：更新中；首见 2026-12-28；最近更新 2026-12-28
+- 最新事实：In its September report, the Pentagon’s own watchdog found that Iranian strikes damaged or destroyed hundreds of structures at US installations in eight countries in the first four months of the war that began on February 28.
+- 事件 ID：`evt_20261228_4d987edd44ce`
+
+## ‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers
+- 状态：更新中；首见 2026-12-28；最近更新 2026-12-28
+- 最新事实：Donald Trump reportedly cast Cuba’s drones and missiles as a direct threat to the United States during a phone call with a Fox News correspondent on Sunday, during which the president also said: “We have a chance to free Cuba.” Reporting from Tel Aviv, Trey Yingst, the Fox corres
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261228_396d731e5a0c`
+
+## Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023
+- 状态：更新中；首见 2026-12-28；最近更新 2026-12-28
+- 最新事实：Epoch's work is free to use, distribute, and reproduce provided the source and authors are credited under the Creative Commons BY license.
+- 事件 ID：`evt_20261228_e5dd2f255dc7`
+
+## Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election
+- 状态：更新中；首见 2026-12-28；最近更新 2026-12-28
+- 最新事实：“Look at the price of fuel and look at my salary,” he said.
+- 事件 ID：`evt_20261228_1b306a48a918`
+
+## More than 20 killed in crush at Cameroon stadium before Tiakola concert
+- 状态：更新中；首见 2026-12-28；最近更新 2026-12-28
+- 最新事实：More than 20 killed in crush at Cameroon stadium before Tiakola concert - Published At least 21 people have died in a crowd crush before a concert at a stadium in Cameroon, officials say.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261228_571ecc9539da`
+
+## Sudan declares Ethiopia an aggressor state over alleged attacks
+- 状态：更新中；首见 2026-12-28；最近更新 2026-12-28
+- 最新事实：Sudan declares Ethiopia an aggressor state over alleged attacks NewsFeed Sudan declares Ethiopia an aggressor state over alleged attacks Sudan’s Security and Defence Council has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 
+- 事件 ID：`evt_20261228_5fb081d985fd`
+
+## Linux 7.5 Boosts AMD Strix Halo In Gaming, Networking, And CPU Workloads, Early Benchmarks Reveal
+- 状态：更新中；首见 2026-12-28；最近更新 2026-12-28
+- 最新事实：The initial testing of the upcoming Linux kernel on AMD's flagship Ryzen AI Max 300 CPU reveals noticeable gains in various workloads.
+- 事件 ID：`evt_20261228_f1aa17e1a976`
 
 ## NVIDIA’s RTX 3090 Runs Alibaba’s Qwen4 35B AI at Over 300 Tokens per Second Without Windows, Linux, or CUDA, 2.6x Faster Than llama.cpp
 - 状态：更新中；首见 2026-12-27；最近更新 2026-12-27
@@ -2060,72 +2113,4 @@
 - 状态：更新中；首见 2026-11-28；最近更新 2026-11-28
 - 最新事实：Computer Science > Artificial Intelligence [Submitted on 31 Aug 2026] Title:Constraint-Aware Test-Time Scoring for LLM and VLM Candidate Selection View PDF HTML (experimental) Abstract:When an LLM or VLM produces several candidate answers, picking the best one usually relies on t
 - 事件 ID：`evt_20261128_304af9913589`
-
-## Zelenskiy says Russia preparing new mass strike in coming days
-- 状态：更新中；首见 2026-11-27；最近更新 2026-11-27
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261127_04cafe2d5253`
-
-## Nvidia hits pause on chip shipments to Southeast Asia
-- 状态：更新中；首见 2026-11-27；最近更新 2026-11-27
-- 最新事实：According to the Journal, Nvidia has told manufacturing partners, including Dell and Super Micro, to hit pause on server shipments to Malaysia, Singapore, Thailand, and Indonesia for an unspecified period as it assesses whether its regional partners are meeting U.S.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261127_9f5ff84d82c0`
-
-## Two Italians killed in strike in Kuwait, as Iran denies responsibility
-- 状态：更新中；首见 2026-11-27；最近更新 2026-11-27
-- 最新事实：Iran has denied responsibility for the attack, with Foreign Minister Abbas Araghchi saying the incident looked "suspicious" and that Tehran would work with Kuwait and Italy to "determine the cause".
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261127_39c5bedcfeb9`
-
-## Spain’s Pablo Hernandez de Cos to succeed Lagarde as European Central Bank chief
-- 状态：更新中；首见 2026-11-27；最近更新 2026-11-27
-- 最新事实：The ECB is the central bank...
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261127_8a921e3fe60f`
-
-## Attack on Saudi’s Jazan refinery kills one person, disrupts operations
-- 状态：更新中；首见 2026-11-27；最近更新 2026-11-27
-- 最新事实：Attack on Saudi’s Jazan refinery kills one person, disrupts operations The attack killed a Nepali national, injured several people and sparked a fire, Saudi Energy Ministry says.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261127_ccfd730a1228`
-
-## Laila Khawaja on how the Jensen Huang saga resets the US-China tech rivalry
-- 状态：更新中；首见 2026-11-27；最近更新 2026-11-27
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261127_b61abf0af521`
-
-## Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon
-- 状态：更新中；首见 2026-11-27；最近更新 2026-11-27
-- 最新事实：Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon The llama.cpp × AMD Benchmark dashboard is available on Hugging Face.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261127_57686fdfda4a`
-
-## Analyst Jeff Pu Says DRAM Prices Could Halve in 2028 as the AI Memory Boom Cools, but Cheaper RAM Isn’t Coming Next Year
-- 状态：更新中；首见 2026-11-27；最近更新 2026-11-27
-- 最新事实：Jeff Pu has cut every quarter of his 2027 DRAM price forecast, and the note's first-ever 2028 scenario has prices halving in the base case, though he isn't calling the supercycle off.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261127_c507525ad02c`
-
-## NVIDIA’s Top-End B300 Servers Are Allegedly So Easy To Buy In China, It’s Only A “Matter Of Asking The Right Person” And Having $3 Million Available
-- 状态：更新中；首见 2026-11-27；最近更新 2026-11-27
-- 最新事实：That’s right, for the extremely affluent, the Blackwell Ultra hardware is within their grasp, with the latest report stating that these AI GPUs are reaching between $3 million and $3.4 million per eight-GPU system, resulting in a 5x to 6x markup over U.S.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261127_b88a45de1e12`
-
-## Trump demands probe into ‘record setting error’ after third-quarter GDP data gets massive revision higher
-- 状态：更新中；首见 2026-11-27；最近更新 2026-11-27
-- 最新事实：economy exhibited much stronger growth for the third quarter than initially estimated, showing that real GDP grew at a 4.3% annualized rate.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261127_efe479a4d26c`
-
-## Italy’s PM rebukes Ukraine for attacks on Russian ships in Mediterranean
-- 状态：更新中；首见 2026-11-27；最近更新 2026-11-27
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261127_c28fe9b860ea`
-
-## Bitcoin ETFs are bleeding cash and the Fed is unlikely to help
-- 状态：更新中；首见 2026-11-27；最近更新 2026-11-27
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261127_1ca0ade20f67`
 

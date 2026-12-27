@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T23:33:00.638455+00:00",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T23:33:38.213370+00:00",
   "sources": {
     "daily_news_digest": {
       "status": "present",
-      "path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-26-AM.json",
-      "count": "13"
+      "path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-27-AM.json",
+      "count": "11"
     },
     "youtube_digest": {
       "status": "missing",
-      "path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-26.json",
+      "path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-27.json",
       "previous_night_status": "missing",
-      "previous_night_path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-25.json"
+      "previous_night_path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-26.json"
     },
     "llm_wiki": {
       "status": "missing",
@@ -23,268 +23,123 @@
   },
   "items": [
     {
-      "article_id": "a1_ffc91d24d919a51fcf056ea9",
-      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC World",
-      "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
-      "category": "国际",
-      "published_at": "2026-12-25T23:21:36+00:00",
-      "why_relevant": "停火到期，俄导弹袭击基辅",
-      "relevance_score": 8.0,
+      "article_id": "a1_52aa990d017b62b6b6793348",
+      "title": "NVIDIA’s RTX 3090 Runs Alibaba’s Qwen4 35B AI at Over 300 Tokens per Second Without Windows, Linux, or CUDA, 2.6x Faster Than llama.cpp",
+      "url": "https://wccftech.com/nvidias-rtx-3090-runs-alibabas-qwen4-35b-ai-at-over-300-tokens-per-second-without-windows-linux-or-cuda-2-6x-faster-than-llama-cpp/",
+      "publisher": "Wccftech",
+      "summary": "Six years after its debut, NVIDIA's GeForce RTX 3090 continues to prove remarkably capable of running sophisticated local AI models. Developer Alexey Fateev has now managed to push Alibaba's Qwen4-35B-A3B to over 300 tokens per second on a single RTX 3090 using his assembly-based inference engine, without relying on a conventional operating system or NVIDIA's CUDA software platform. Open-Source llm.asm Inference Engine Reportedly Doubles Its Previous Performance on NVIDIA's Aging RTX 3090 Last w",
+      "category": "科技",
+      "published_at": "2026-12-26T21:45:40+00:00",
+      "why_relevant": "RTX3090不靠CUDA跑35B模型新纪录",
+      "relevance_score": 9.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "Russia launches missile attack on Kyiv after Christmas ceasefire expires - Published Ukraine's capital Kyiv has come under a ballistic missile attack, a little over an hour after a two-day Christmas ceasefire between Ukraine and Russia expired.",
+          "text": "Six years after its debut, NVIDIA's GeForce RTX 3090 continues to prove remarkably capable of running sophisticated local AI models.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-26T07:31:47.201473+08:00",
-          "content_sha256": "a1f18c0c7590aac17a942c19f11f485073376780975f367d05b5b706b53512b0",
-          "excerpt": "Russia launches missile attack on Kyiv after Christmas ceasefire expires - Published Ukraine's capital Kyiv has come under a ballistic missile attack, a little over an hour after a two-day Christmas ceasefire between Ukraine and Russia expired.",
-          "sentence_hash": "697f6684ec8dceb786e64cfb85b225847cd61915669ee3e50f1e9dbc1ff708b7",
+          "captured_at": "2026-12-27T07:31:45.155210+08:00",
+          "content_sha256": "63ced6ef3dbe1f644ceea663608f3516e826a1c2242afc909a644daba4c505a0",
+          "excerpt": "Six years after its debut, NVIDIA's GeForce RTX 3090 continues to prove remarkably capable of running sophisticated local AI models.",
+          "sentence_hash": "991a46c59f7c2e6f8a0f41da1f186aced6b822100d8c91bf3be9a992ffcefde5",
           "anchors": [
-            "us"
+            "its"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "The two warring sides reported no major strikes during the ceasefire that ended at 21:01 GMT (23:01 Kyiv time) on Friday - although both accused each other of repeated violations.",
+          "text": "At the time, his open-source llm.asm project could also run the considerably larger Qwen4-35B-A3B model at approximately 150 tokens per second.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-26T07:31:47.201516+08:00",
-          "content_sha256": "a1f18c0c7590aac17a942c19f11f485073376780975f367d05b5b706b53512b0",
-          "excerpt": "The two warring sides reported no major strikes during the ceasefire that ended at 21:01 GMT (23:01 Kyiv time) on Friday - although both accused each other of repeated violations.",
-          "sentence_hash": "9ebddda3003a8b92d808473cd71d030ae3d9acd32eca135ddc5ea5e066dedc2c",
+          "captured_at": "2026-12-27T07:31:45.155256+08:00",
+          "content_sha256": "63ced6ef3dbe1f644ceea663608f3516e826a1c2242afc909a644daba4c505a0",
+          "excerpt": "At the time, his open-source llm.asm project could also run the considerably larger Qwen4-35B-A3B model at approximately 150 tokens per second.",
+          "sentence_hash": "bfe57def3721e3253f51e4cf223988ddd4fe5f8ba6fa88a2867ee352750a6803",
           "anchors": [
-            "us"
+            "source",
+            "open"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "Kyiv and its allies had called for a \"full and continuous\" truce - but Moscow refused an extension.",
+          "text": "In a new demonstration shared on X, Fateev claims to have effectively doubled that peak performance: - llama.cpp: 115 tokens/s - llm.asm (previous): ~150 tokens/s - llm.asm (latest): 300+ tokens/s That represents an impressive 2.6x increase in peak text generation throughput comp",
           "source_id": "source:primary",
-          "captured_at": "2026-12-26T07:31:47.201541+08:00",
-          "content_sha256": "a1f18c0c7590aac17a942c19f11f485073376780975f367d05b5b706b53512b0",
-          "excerpt": "Kyiv and its allies had called for a \"full and continuous\" truce - but Moscow refused an extension.",
-          "sentence_hash": "3fc9e0550d77eebf0e5601ad8ce2d7ff71ccbbc0276c51cf83ab5e4232f53490",
+          "captured_at": "2026-12-27T07:31:45.155298+08:00",
+          "content_sha256": "63ced6ef3dbe1f644ceea663608f3516e826a1c2242afc909a644daba4c505a0",
+          "excerpt": "In a new demonstration shared on X, Fateev claims to have effectively doubled that peak performance: - llama.cpp: 115 tokens/s - llm.asm (previous): ~150 tokens/s - llm.asm (latest): 300+ tokens/s That represents an impressive 2.6x increase in peak text generation throughput comp",
+          "sentence_hash": "96697005a1d353b69371652ae43a10effcf1cc32cf186affbfa5131040da93b1",
           "anchors": [
-            "us"
+            "ai"
           ]
         },
         {
           "fact_id": "f4",
-          "text": "Russia launched a full-scale invasion of Ukraine in February 2022 and currently controls about 20% of Ukrainian territory.",
+          "text": "Interestingly, when asked how much of the performance improvement could be attributed to eliminating Linux, Fateev suggested that the operating system itself was unlikely to account for much of the difference.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-26T07:31:47.201561+08:00",
-          "content_sha256": "a1f18c0c7590aac17a942c19f11f485073376780975f367d05b5b706b53512b0",
-          "excerpt": "Russia launched a full-scale invasion of Ukraine in February 2022 and currently controls about 20% of Ukrainian territory.",
-          "sentence_hash": "7456544ed4947d4a91684d4d164958da912947d468ff30c335e2bcb65112d628",
+          "captured_at": "2026-12-27T07:31:45.155323+08:00",
+          "content_sha256": "63ced6ef3dbe1f644ceea663608f3516e826a1c2242afc909a644daba4c505a0",
+          "excerpt": "Interestingly, when asked how much of the performance improvement could be attributed to eliminating Linux, Fateev suggested that the operating system itself was unlikely to account for much of the difference.",
+          "sentence_hash": "3c0ce1fdbdbd52fb7270b4ae4d7bb9cd0a22209b8016d10739db1739a6406c9f",
           "anchors": [
-            "20%",
-            "February 20",
-            "us"
+            "its"
           ]
         },
         {
           "fact_id": "f5",
-          "text": "Sirens sounded in Kyiv just after midnight on Saturday.",
+          "text": "It features custom computational kernels that leverage the graphics card's Tensor Cores and other hardware resources.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-26T07:31:47.201574+08:00",
-          "content_sha256": "a1f18c0c7590aac17a942c19f11f485073376780975f367d05b5b706b53512b0",
-          "excerpt": "Sirens sounded in Kyiv just after midnight on Saturday.",
-          "sentence_hash": "827939b58e5047460168eba076b79dd28d73cff172e84fb9a4321d900d62223f",
+          "captured_at": "2026-12-27T07:31:45.155344+08:00",
+          "content_sha256": "63ced6ef3dbe1f644ceea663608f3516e826a1c2242afc909a644daba4c505a0",
+          "excerpt": "It features custom computational kernels that leverage the graphics card's Tensor Cores and other hardware resources.",
+          "sentence_hash": "a45a0b63a77543cf20ccf0eb795c7798b604f7d96205ad7303251daf3b22ef52",
           "anchors": [
-            "us"
+            "source"
           ]
         },
         {
           "fact_id": "f6",
-          "text": "Moments later came the first of a series of explosions.",
+          "text": "However, detailed benchmark results for the newly reported 300+ tokens/s milestone have yet to appear in the project's main documentation.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-26T07:31:47.201588+08:00",
-          "content_sha256": "a1f18c0c7590aac17a942c19f11f485073376780975f367d05b5b706b53512b0",
-          "excerpt": "Moments later came the first of a series of explosions.",
-          "sentence_hash": "8ba434b122423bcadb93efe9ce16eaf66c79d527ab5f4e13a409cf3040753969",
+          "captured_at": "2026-12-27T07:31:45.155366+08:00",
+          "content_sha256": "63ced6ef3dbe1f644ceea663608f3516e826a1c2242afc909a644daba4c505a0",
+          "excerpt": "However, detailed benchmark results for the newly reported 300+ tokens/s milestone have yet to appear in the project's main documentation.",
+          "sentence_hash": "110ea61fc9812c464581e208b41c992e31ea7f96ab8f66dcef198d463a565dd4",
           "anchors": [
-            "explosions"
+            "ai"
           ]
         }
       ],
       "entities": [
-        "orthodox christmas",
-        "dmitry peskov",
-        "porvoo",
-        "finland",
-        "kyiv",
-        "sloviansk",
-        "zaporizhzhia",
-        "vadym filashkin",
-        "russia",
-        "us",
-        "new year",
-        "ukraine",
-        "in ukraine",
-        "moscow",
-        "december",
-        "earlier",
-        "moments",
-        "ukrainian",
-        "saturday",
-        "february",
-        "friday",
-        "finnish",
-        "christmas",
-        "sirens",
-        "mayor vitaly klitschko",
-        "kremlin",
-        "donetsk",
-        "finnish president alexander stubb",
-        "january",
-        "russian",
-        "gulf",
-        "international",
-        "shortly",
-        "bbc",
-        "afp",
-        "gmt",
-        "explosions",
-        "orikhiv",
-        "published\nukraine"
-      ],
-      "numbers": [
-        "20%",
-        "16 people"
-      ],
-      "dates": [
-        "February 20"
-      ],
-      "unknowns": [],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": true,
-        "fact_count": 6,
-        "anchor_count": 42
-      },
-      "evidence_complete": true,
-      "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-26-AM.json",
-      "source_artifact_date": "2026-12-26",
-      "freshness_label": "today"
-    },
-    {
-      "article_id": "a1_70cca356868909e5d218b67f",
-      "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
-      "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
-      "publisher": "The Guardian",
-      "summary": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursionNato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was likely ​to ‌have been ‌a Russian cruise missile.“While ‌Finland’s air force safely and successfully intercepted the threat, this is yet another dangerous incident resulting from Russia’s ‌war on Ukraine,” Mark Rutte, the military alliance’s secretary ge",
-      "category": "国际",
-      "published_at": "2026-12-25T22:54:57+00:00",
-      "why_relevant": "北约因疑俄导弹加强东翼防务",
-      "relevance_score": 8.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "“Nato stands in full solidarity with our ally, Finland.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-26T07:31:47.203096+08:00",
-          "content_sha256": "8766ff8d4747fed201ff6e033ec0e64622059ccf20aa67fa47759a669feb9abb",
-          "excerpt": "“Nato stands in full solidarity with our ally, Finland.",
-          "sentence_hash": "9ef2fcf1885acb7f2c04527daa072f65eff02cfcc99fb088f52a3032c5cdea75",
-          "anchors": [
-            "our"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "We will continue to strengthen our defences along the eastern flank and ‌will continue our support to Ukraine as we press for peace,” he added in a post on social media.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-26T07:31:47.203127+08:00",
-          "content_sha256": "8766ff8d4747fed201ff6e033ec0e64622059ccf20aa67fa47759a669feb9abb",
-          "excerpt": "We will continue to strengthen our defences along the eastern flank and ‌will continue our support to Ukraine as we press for peace,” he added in a post on social media.",
-          "sentence_hash": "4e6bcae08ca55af9c992833cefe108a6f67185c344fe94c736f3c81cf8069efd",
-          "anchors": [
-            "our"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "If confirmed, it would be the first downing of a Russian cruise missile in the Nordic-Baltic region during the war in Ukraine, though there have been drone incursions before.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-26T07:31:47.203157+08:00",
-          "content_sha256": "8766ff8d4747fed201ff6e033ec0e64622059ccf20aa67fa47759a669feb9abb",
-          "excerpt": "If confirmed, it would be the first downing of a Russian cruise missile in the Nordic-Baltic region during the war in Ukraine, though there have been drone incursions before.",
-          "sentence_hash": "47dabc2b5195ea38138a567023aa7209251a03a2b0625e9072409f6a84669f62",
-          "anchors": [
-            "there"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "Stubb said there were no grounds to assume the incident was a “deliberate act against Finland”.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-26T07:31:47.203175+08:00",
-          "content_sha256": "8766ff8d4747fed201ff6e033ec0e64622059ccf20aa67fa47759a669feb9abb",
-          "excerpt": "Stubb said there were no grounds to assume the incident was a “deliberate act against Finland”.",
-          "sentence_hash": "fc23e0a92880656ddf875818915bdcc709efdb6dfc6fb5a0ee118e64a65caa19",
-          "anchors": [
-            "there"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "“Russia’s war of aggression in Ukraine has reached our neighbourhood and is leading to reckless and dangerous situations like this,” Stubb said.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-26T07:31:47.203207+08:00",
-          "content_sha256": "8766ff8d4747fed201ff6e033ec0e64622059ccf20aa67fa47759a669feb9abb",
-          "excerpt": "“Russia’s war of aggression in Ukraine has reached our neighbourhood and is leading to reckless and dangerous situations like this,” Stubb said.",
-          "sentence_hash": "b7449b533879b4854dbcf965e557151f55f414d9938f6099f096872f098647bb",
-          "anchors": [
-            "our"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "She said she had summoned Russia’s ambassador to demand an explanation.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-26T07:31:47.203234+08:00",
-          "content_sha256": "8766ff8d4747fed201ff6e033ec0e64622059ccf20aa67fa47759a669feb9abb",
-          "excerpt": "She said she had summoned Russia’s ambassador to demand an explanation.",
-          "sentence_hash": "d9e6b150f6de8ad20e708b448770fc1e2ffa284e44a0e03efc80507ca8bbf59b",
-          "anchors": [
-            "she"
-          ]
-        }
-      ],
-      "entities": [
-        "mark rutte",
-        "alexander stubb",
-        "european",
-        "nordic",
-        "eu",
-        "friday",
-        "these",
-        "times",
-        "while",
-        "stubb",
-        "leyen",
-        "finland",
-        "elina valtonen",
-        "russia",
-        "ukraine",
-        "moscow",
-        "baltic",
-        "russian",
-        "the european commission",
-        "ed miliband",
-        "there",
-        "nato",
-        "uk",
-        "our",
-        "ursula",
-        "europe",
-        "kaja kallas",
-        "she",
-        "wednesday",
-        "nevertheless",
-        "russian kh"
+        "usb",
+        "qwen",
+        "can also create playable games",
+        "open",
+        "linux",
+        "ampere",
+        "six",
+        "rtx",
+        "its",
+        "metal",
+        "tensor cores",
+        "inference engine reportedly doubles its previous performance",
+        "last",
+        "gb",
+        "vram",
+        "pc",
+        "modify its own user interface",
+        "fateev",
+        "interestingly",
+        "ai",
+        "force",
+        "gpu",
+        "however",
+        "sass",
+        "aging",
+        "nvidia",
+        "cuda",
+        "the bare",
+        "source",
+        "real time\nperhaps",
+        "developer alexey fateev",
+        "alibaba"
       ],
       "numbers": [],
       "dates": [],
@@ -293,170 +148,315 @@
       ],
       "coverage": {
         "has_fulltext": true,
-        "has_multiple_sources": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 32
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-27-AM.json",
+      "source_artifact_date": "2026-12-27",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_ae9ef48bff87735a87a3bb89",
+      "title": "Price Hikes Cause Steam Deck Sales To Plummet By 75%, With Estimated Shipments Falling To Just 270,000 Units In 2026",
+      "url": "https://wccftech.com/price-hikes-cause-steam-deck-sales-to-plummet-by-75/",
+      "publisher": "Wccftech",
+      "summary": "Significant price hikes had a huge impact on the popular budget gaming handheld sales, with new data estimating less than 300K sales this year. Boiling Steam's Data Suggest Steam Deck Handheld Sold Between 200,000 and 340,000 Units in 2026, Compared to 900,000-1.4 Million Units Sold Last Year It has been a difficult year for the consumer segment, as soaring component prices have pushed PC prices beyond affordability. Gaming handhelds aren't spared either, as RAM and SSDs kept pushing prices up f",
+      "category": "科技",
+      "published_at": "2026-12-26T13:44:06+00:00",
+      "why_relevant": "Steam Deck涨价销量暴跌75%",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Significant price hikes had a huge impact on the popular budget gaming handheld sales, with new data estimating less than 300K sales this year.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.157137+08:00",
+          "content_sha256": "e3711f6bbabb50f13f874fda4e2c8e847de4007795595a7b5e03e1597957d47d",
+          "excerpt": "Significant price hikes had a huge impact on the popular budget gaming handheld sales, with new data estimating less than 300K sales this year.",
+          "sentence_hash": "caeb508990ced3dc56dce1d647561ed443b69b431269c1df921a2743e0346ea1",
+          "anchors": [
+            "gaming"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Boiling Steam's Data Suggest Steam Deck Handheld Sold Between 200,000 and 340,000 Units in 2026, Compared to 900,000-1.4 Million Units Sold Last Year It has been a difficult year for the consumer segment, as soaring component prices have pushed PC prices beyond affordability.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.157169+08:00",
+          "content_sha256": "e3711f6bbabb50f13f874fda4e2c8e847de4007795595a7b5e03e1597957d47d",
+          "excerpt": "Boiling Steam's Data Suggest Steam Deck Handheld Sold Between 200,000 and 340,000 Units in 2026, Compared to 900,000-1.4 Million Units Sold Last Year It has been a difficult year for the consumer segment, as soaring component prices have pushed PC prices beyond affordability.",
+          "sentence_hash": "9bfe49d77e9e3232ee5c7df6fb7c49f629a2fea45a0ec9461d46bce40b8dfd4a",
+          "anchors": [
+            "1.4 Million"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Gaming handhelds aren't spared either, as RAM and SSDs kept pushing prices up for popular gaming handhelds.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.157185+08:00",
+          "content_sha256": "e3711f6bbabb50f13f874fda4e2c8e847de4007795595a7b5e03e1597957d47d",
+          "excerpt": "Gaming handhelds aren't spared either, as RAM and SSDs kept pushing prices up for popular gaming handhelds.",
+          "sentence_hash": "d8a5cdf65f1828bdd2d392917c7ac1a2e92bf02f4a14dd2929e43b7f5ad23c4d",
+          "anchors": [
+            "gaming"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Valve's Steam Deck, which launched a few years ago, is currently facing difficulties selling enough units, and according to the latest data, sales have dropped significantly.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.157205+08:00",
+          "content_sha256": "e3711f6bbabb50f13f874fda4e2c8e847de4007795595a7b5e03e1597957d47d",
+          "excerpt": "Valve's Steam Deck, which launched a few years ago, is currently facing difficulties selling enough units, and according to the latest data, sales have dropped significantly.",
+          "sentence_hash": "6d45455d88917ff1eaab7ba22b7362a9bff7e44d8c0ab25e3bdfd046e7ebf1be",
+          "anchors": [
+            "significant",
+            "according",
+            "units"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "According to the updated analysis published by Boiling Steam, the Steam Deck struggled to maintain its previous sales momentum this year due to significant price hikes.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.157223+08:00",
+          "content_sha256": "e3711f6bbabb50f13f874fda4e2c8e847de4007795595a7b5e03e1597957d47d",
+          "excerpt": "According to the updated analysis published by Boiling Steam, the Steam Deck struggled to maintain its previous sales momentum this year due to significant price hikes.",
+          "sentence_hash": "0aa37dd252a530feb1061852dfecdd06a6ba2e6cbf2ef307094ac9de42530647",
+          "anchors": [
+            "significant"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The publication estimates that Valve sold approximately 900,000 to 1.4 million units (1.13M as the midpoint) of the handheld in 2025, but in 2026, the number has dropped to just 200,000–340,000 units, with approximately 270,000 units as the midpoint.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-27T07:31:45.157253+08:00",
+          "content_sha256": "e3711f6bbabb50f13f874fda4e2c8e847de4007795595a7b5e03e1597957d47d",
+          "excerpt": "The publication estimates that Valve sold approximately 900,000 to 1.4 million units (1.13M as the midpoint) of the handheld in 2025, but in 2026, the number has dropped to just 200,000–340,000 units, with approximately 270,000 units as the midpoint.",
+          "sentence_hash": "decb7c6278b1fd0b1645fbc7d64a34ee498152ac2200f9bec93b5d1b5a5e606d",
+          "anchors": [
+            "units"
+          ]
+        }
+      ],
+      "entities": [
+        "september",
+        "july",
+        "after",
+        "units",
+        "ssd",
+        "data suggest steam deck handheld sold between",
+        "wccftech",
+        "boiling steam\nsee",
+        "tb",
+        "google add",
+        "even",
+        "boiling steam",
+        "valve",
+        "compared",
+        "steam deck",
+        "according",
+        "gaming",
+        "significant",
+        "million units sold last year\nit",
+        "oled",
+        "gb",
+        "news source",
+        "pc",
+        "ram"
+      ],
+      "numbers": [
+        "$800",
+        "$1,000 ",
+        "$300 ",
+        "$250 ",
+        "1.4 Million",
+        "79.39%",
+        "82%"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
         "fact_count": 6,
         "anchor_count": 31
       },
       "evidence_complete": true,
       "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-26-AM.json",
-      "source_artifact_date": "2026-12-26",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-27-AM.json",
+      "source_artifact_date": "2026-12-27",
       "freshness_label": "today"
     },
     {
-      "article_id": "a1_9b9903ae9c126ca25333693e",
-      "title": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "publisher": "GitHub Trending",
-      "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.https://reverseapi.dev \n  \n \n  \n  \n  \n  \n  \n  \n \nReverse API Engineer \n \n Turn websites into APIs. Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. \n \n   Agent mode  \n \nHow it works \n \n You give it a website and a goal (\"fetch all Apple jobs\"). \n A browser visits the site, either driven by you or by an AI agent. \n Network traffic is capt",
-      "category": "科技",
-      "published_at": "",
-      "why_relevant": "将网站逆向为API客户端，适合AI编程",
+      "article_id": "a1_2fd9e8392dde5c1923e8ca35",
+      "title": "41% of S&P 500 Stocks Couldn’t Beat Treasury Bills This Year",
+      "url": "https://247wallst.com/investing/2026/12/26/41-of-sp-500-stocks-couldnt-beat-treasury-bills-this-year/?.tsrc=rss",
+      "publisher": "24/7 Wall St",
+      "summary": "A fund holding nothing but three-month government bills quietly embarrassed a huge slice of the market this year, including some of the most celebrated AI and software names. Which famous stocks lost to cash, and can the index still win by Dec. 31?",
+      "category": "财经",
+      "published_at": "2026-12-26T15:08:29+00:00",
+      "why_relevant": "逾四成标普500成分股跑输短债",
       "relevance_score": 8.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "Turn websites into APIs.",
+          "text": "41% of S&P 500 Stocks Couldn’t Beat Treasury Bills This Year A fund that owns only U.S.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-26T07:31:47.204699+08:00",
-          "content_sha256": "e0dfc52340ccf8180a4e509c89551c0eb17e432fb9da1f8ffaeb9c2bf5b34250",
-          "excerpt": "Turn websites into APIs.",
-          "sentence_hash": "2bfd50213045d26339a48a47e015160957705fe3b617e158b14b92f8ffe645e9",
+          "captured_at": "2026-12-27T07:31:45.159139+08:00",
+          "content_sha256": "1a285910f208a83a5b7d36fb59c54a83c89c275be6ed8c2456b87b2625807278",
+          "excerpt": "41% of S&P 500 Stocks Couldn’t Beat Treasury Bills This Year A fund that owns only U.S.",
+          "sentence_hash": "f37b211e5fdeaf2619d906088c842ccd260ab798b21f3fc1f62aec996e23b9af",
           "anchors": [
-            "sites"
+            "41%"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses.",
+          "text": "Treasury bills maturing in about three months has outperformed 204 of the S&P 500’s 500 current members so far in 2026.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-26T07:31:47.204724+08:00",
-          "content_sha256": "e0dfc52340ccf8180a4e509c89551c0eb17e432fb9da1f8ffaeb9c2bf5b34250",
-          "excerpt": "Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses.",
-          "sentence_hash": "a05e0fd87b060620eae0d9b80ffa04684a4636825b3c2c86539ce2e3defd785b",
+          "captured_at": "2026-12-27T07:31:45.159168+08:00",
+          "content_sha256": "1a285910f208a83a5b7d36fb59c54a83c89c275be6ed8c2456b87b2625807278",
+          "excerpt": "Treasury bills maturing in about three months has outperformed 204 of the S&P 500’s 500 current members so far in 2026.",
+          "sentence_hash": "69a2b632dac6e6b9dc33bf193d7acb67cd21a048371d627a75ac547e7fca0f2b",
           "anchors": [
-            "agent",
-            "type",
-            "browse",
-            "cli"
+            "bills"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "- A browser visits the site, either driven by you or by an AI agent.",
+          "text": "That is 41% of the index on a price basis, and 172 of those laggards are down outright through Dec.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-26T07:31:47.204746+08:00",
-          "content_sha256": "e0dfc52340ccf8180a4e509c89551c0eb17e432fb9da1f8ffaeb9c2bf5b34250",
-          "excerpt": "- A browser visits the site, either driven by you or by an AI agent.",
-          "sentence_hash": "b1c2ebd43432f0cd6cac2770dc338ecca159af42dc135ea1364733f1c9c960b6",
+          "captured_at": "2026-12-27T07:31:45.159188+08:00",
+          "content_sha256": "1a285910f208a83a5b7d36fb59c54a83c89c275be6ed8c2456b87b2625807278",
+          "excerpt": "That is 41% of the index on a price basis, and 172 of those laggards are down outright through Dec.",
+          "sentence_hash": "253e84e64ac1210dce5f4ff3ed48cf04a69ba66f2cfb420217fd3dafde3dd74c",
           "anchors": [
-            "agent",
-            "browse",
-            "you",
-            "browser"
+            "41%"
           ]
         },
         {
           "fact_id": "f4",
-          "text": "- Your configured model reads the traffic and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell.",
+          "text": "It returned 3.65% through Dec.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-26T07:31:47.204772+08:00",
-          "content_sha256": "e0dfc52340ccf8180a4e509c89551c0eb17e432fb9da1f8ffaeb9c2bf5b34250",
-          "excerpt": "- Your configured model reads the traffic and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell.",
-          "sentence_hash": "285aab58b45b4050a425d8a94d47ae4e4560b166c2674faa33b95a66f7aec398",
+          "captured_at": "2026-12-27T07:31:45.159208+08:00",
+          "content_sha256": "1a285910f208a83a5b7d36fb59c54a83c89c275be6ed8c2456b87b2625807278",
+          "excerpt": "It returned 3.65% through Dec.",
+          "sentence_hash": "265fb02c71ef6590c73430e491f1d4326b5a70225a0e27b62c8e4c128aff4ad9",
           "anchors": [
-            "cli"
+            "3.65%"
           ]
         },
         {
           "fact_id": "f5",
-          "text": "No more manually opening DevTools, copying cURL commands, and gluing together a client.",
+          "text": "23, including its monthly payouts.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-26T07:31:47.204788+08:00",
-          "content_sha256": "e0dfc52340ccf8180a4e509c89551c0eb17e432fb9da1f8ffaeb9c2bf5b34250",
-          "excerpt": "No more manually opening DevTools, copying cURL commands, and gluing together a client.",
-          "sentence_hash": "48d56a56ea63b3d110cc1c4523f0530c6b2a1cebad6304990de17cd65d6f7b0f",
+          "captured_at": "2026-12-27T07:31:45.159220+08:00",
+          "content_sha256": "1a285910f208a83a5b7d36fb59c54a83c89c275be6ed8c2456b87b2625807278",
+          "excerpt": "23, including its monthly payouts.",
+          "sentence_hash": "3416edfdbfcd307e21b9952ebe452a7569daf01ad24234bef1866c3726cfed09",
           "anchors": [
-            "open",
-            "manual",
-            "cli"
+            "its"
           ]
         },
         {
           "fact_id": "f6",
-          "text": "Watch RAE Desktop turn an Airbnb search into a Python client that returns 18 New York City stays with prices and ratings.",
+          "text": "That still leaves about 189, or 38%, behind.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-26T07:31:47.204809+08:00",
-          "content_sha256": "e0dfc52340ccf8180a4e509c89551c0eb17e432fb9da1f8ffaeb9c2bf5b34250",
-          "excerpt": "Watch RAE Desktop turn an Airbnb search into a Python client that returns 18 New York City stays with prices and ratings.",
-          "sentence_hash": "d44489f63b5f86b7545ef78ceffc17618c24d54eeec5513264f9ccb91f237f95",
+          "captured_at": "2026-12-27T07:31:45.159255+08:00",
+          "content_sha256": "1a285910f208a83a5b7d36fb59c54a83c89c275be6ed8c2456b87b2625807278",
+          "excerpt": "That still leaves about 189, or 38%, behind.",
+          "sentence_hash": "ec68694abcb3babb3f2e073424dc24e9b5eae048a25f79ce2099edf6ec066319",
           "anchors": [
-            "turn",
-            "cli"
+            "38%"
           ]
         }
       ],
       "entities": [
-        "airbnb",
-        "apple",
-        "ai",
-        "playwright",
-        "your",
-        "chrome",
-        "windows",
-        "tools",
-        "rae",
-        "you",
+        "tesla",
+        "sec",
+        "microsoft",
+        "exxon mobil",
+        "cola",
+        "nasdaq",
+        "clark",
+        "intuit",
+        "nvda",
+        "december rally put stocks back ahead",
+        "msft",
+        "fico",
+        "spdr",
+        "gold shares",
+        "kraft heinz",
+        "micron",
+        "stocks couldn",
+        "month treasury bond",
+        "only fund delivers",
+        "megacap",
+        "its",
+        "dec",
+        "once",
         "then",
-        "api",
-        "python",
-        "navigate",
-        "claude code",
-        "desktop",
-        "sites",
-        "dev",
-        "manual",
-        "cli",
-        "shell",
-        "mcp",
-        "type",
-        "allow",
-        "node",
-        "cursor",
-        "watch",
-        "installing",
-        "intel",
-        "vercel",
-        "new york city",
-        "browser",
-        "network",
-        "install",
-        "cycle",
-        "ruby",
-        "power",
-        "har",
-        "mb",
-        "turn",
-        "google chrome",
-        "agent",
-        "php",
-        "java",
-        "readme",
-        "rust",
-        "codex",
-        "use linux",
-        "open",
-        "shift",
-        "chro",
-        "script",
-        "browse",
-        "code",
-        "tab",
-        "apple silicon",
-        "chrome dev",
-        "see"
+        "federal reserve",
+        "adobe",
+        "sgov",
+        "spy",
+        "plain winners beat bills easily\ndell",
+        "fits against stocks over time",
+        "gold",
+        "on dec",
+        "etf",
+        "kimberly",
+        "sgo",
+        "caterpillar",
+        "coca",
+        "progressive",
+        "software",
+        "ai",
+        "december",
+        "fed",
+        "nvidia",
+        "treasury",
+        "alphabet class",
+        "most",
+        "gld",
+        "bills",
+        "salesforce",
+        "price prediction",
+        "ordinary",
+        "bills\nthe",
+        "beat treasury bills this year",
+        "software names trailed cash",
+        "apple",
+        "cvs",
+        "steadier",
+        "with",
+        "shares"
       ],
-      "numbers": [],
+      "numbers": [
+        "3.5%",
+        "4.03%",
+        "127.1 billion",
+        "$10,000 ",
+        "$466.63",
+        "$127.1 billion",
+        "$10,365",
+        "41%",
+        "3.65%",
+        "$141.83",
+        "38%",
+        "0.09%",
+        "6.4%",
+        "24.0%",
+        "12.5%"
+      ],
       "dates": [],
       "unknowns": [
         "缺少明确时间"
@@ -465,144 +465,56 @@
         "has_fulltext": true,
         "has_multiple_sources": false,
         "fact_count": 6,
-        "anchor_count": 58
+        "anchor_count": 74
       },
       "evidence_complete": true,
       "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-26-AM.json",
-      "source_artifact_date": "2026-12-26",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-27-AM.json",
+      "source_artifact_date": "2026-12-27",
       "freshness_label": "today"
     },
     {
-      "article_id": "a1_deb6f263b172482034c5bdb9",
-      "title": "Trump to sign sweeping AI chip and tool export bill despite economic warnings",
-      "url": "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures",
-      "publisher": "Tom's Hardware",
-      "summary": "President Trump said that the bill would hurt the U.S. economy.",
-      "category": "科技",
-      "published_at": "2026-12-25T12:37:27+00:00",
-      "why_relevant": "美AI芯片出口法案即将签署",
-      "relevance_score": 8.0,
+      "article_id": "a1_2d4ece86e7a2b69f4ebb69bd",
+      "title": "Israel says it killed Hezbollah chief of staff in Lebanon",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon",
+      "publisher": "SCMP",
+      "summary": "The Israeli army said on Saturday it had killed Hezbollah’s chief of staff, Bilal Abu Issa, in an air strike in Lebanon.\nLebanese security sources reported that at least one person was killed in the strike, with the possibility of further casualties. Hezbollah has not yet issued a statement.\nThe army identified the target as Abu Issa, saying he “assumed the position of Hezbollah’s Chief of Staff approximately one year ago”.\nThe statement noted that he was the third military leader of the Shia...",
+      "category": "国际",
+      "published_at": "2026-12-26T22:40:34+00:00",
+      "why_relevant": "以军击杀真主党总参谋长",
+      "relevance_score": 7.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "Trump to sign sweeping AI chip and tool export bill despite economic warnings — calls it unnecessary as China threatens ‘resolute countermeasures’ ‘We can live with it.’ Congress just passed a sweeping bill that would impose tighter export controls on AI chips, chipmaking tools, ",
+          "text": "Advertisement Israel says it killed Hezbollah chief of staff in Lebanon Israel is on alert for Hezbollah or Iran retaliation after targeting Bilal Abu Issa in its first strike near Beirut under PM Gadi Eisenkot 2-MIN READ2-MIN Listen The Israeli army said on Saturday it had kille",
           "source_id": "source:primary",
-          "captured_at": "2026-12-26T07:31:47.206164+08:00",
-          "content_sha256": "5f5121ecd995a38537b6cd7b891c2da5392534298d05c2c8302a3cba91d74811",
-          "excerpt": "Trump to sign sweeping AI chip and tool export bill despite economic warnings — calls it unnecessary as China threatens ‘resolute countermeasures’ ‘We can live with it.’ Congress just passed a sweeping bill that would impose tighter export controls on AI chips, chipmaking tools, ",
-          "sentence_hash": "318fdcf2c48ffc353f09756ea0f538c116833b1b1c08189c44b180752d46ffc5",
+          "captured_at": "2026-12-27T07:31:45.159817+08:00",
+          "content_sha256": "10af47d58aa88737e2d5445c2e799d186a233464149d71bb913cb63b203912d6",
+          "excerpt": "Advertisement Israel says it killed Hezbollah chief of staff in Lebanon Israel is on alert for Hezbollah or Iran retaliation after targeting Bilal Abu Issa in its first strike near Beirut under PM Gadi Eisenkot 2-MIN READ2-MIN Listen The Israeli army said on Saturday it had kille",
+          "sentence_hash": "f47731dc64670e516c73d18723431bafb0c3c6c42edee87f3264625826044228",
           "anchors": [
-            "chipmaking",
-            "and",
-            "despite"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "Nevertheless, the president said that he would still sign the bill into law, despite China’s warning.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-26T07:31:47.206198+08:00",
-          "content_sha256": "5f5121ecd995a38537b6cd7b891c2da5392534298d05c2c8302a3cba91d74811",
-          "excerpt": "Nevertheless, the president said that he would still sign the bill into law, despite China’s warning.",
-          "sentence_hash": "d3a5d7ed1f4e1535256fbe24196a6a08a3c22bfb519ca0bfaf582247e47debb6",
-          "anchors": [
-            "still",
-            "despite",
-            "ai"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "“We want to sell all over the world, the chips,” Trump said in a Christmas Eve interview.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-26T07:31:47.206217+08:00",
-          "content_sha256": "5f5121ecd995a38537b6cd7b891c2da5392534298d05c2c8302a3cba91d74811",
-          "excerpt": "“We want to sell all over the world, the chips,” Trump said in a Christmas Eve interview.",
-          "sentence_hash": "2ab80b71f2af903ae159cfa2a2bcdc2467f2e3a9435156375d45514fb72e1238",
-          "anchors": [
-            "ai"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "“But these are chips that are more standard, also very good, very high quality, but more standard.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-26T07:31:47.206237+08:00",
-          "content_sha256": "5f5121ecd995a38537b6cd7b891c2da5392534298d05c2c8302a3cba91d74811",
-          "excerpt": "“But these are chips that are more standard, also very good, very high quality, but more standard.",
-          "sentence_hash": "12799e97dc36efda35486ad327c25028f8f3c2ed1172e27a9ce077c1a18b68e0",
-          "anchors": [
-            "also",
-            "but",
-            "and"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "And those we sell, and that’s what the bill says.” He added, “I’ll be reading it shortly before Christmas,” and that “a lot of the details are up to the president.” Chipmaking tool manufacturer ASML and the Dutch government raised concerns about the bill a couple of weeks before ",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-26T07:31:47.206274+08:00",
-          "content_sha256": "5f5121ecd995a38537b6cd7b891c2da5392534298d05c2c8302a3cba91d74811",
-          "excerpt": "And those we sell, and that’s what the bill says.” He added, “I’ll be reading it shortly before Christmas,” and that “a lot of the details are up to the president.” Chipmaking tool manufacturer ASML and the Dutch government raised concerns about the bill a couple of weeks before ",
-          "sentence_hash": "e71a83976c0fac1811a6b1c51c33ef10c1b21ae96b3bd68867329af8242dff6c",
-          "anchors": [
-            "and",
-            "ai"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "The EU also condemned the bill shortly after it passed, saying that it’s concerned about the extraterritorial application of U.S.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-26T07:31:47.206295+08:00",
-          "content_sha256": "5f5121ecd995a38537b6cd7b891c2da5392534298d05c2c8302a3cba91d74811",
-          "excerpt": "The EU also condemned the bill shortly after it passed, saying that it’s concerned about the extraterritorial application of U.S.",
-          "sentence_hash": "cf5aa267122b6708090a31cd2ebd6186d105fb1d43ddd3663e5bc942503f3238",
-          "anchors": [
-            "also"
+            "staff",
+            "chief"
           ]
         }
       ],
       "entities": [
-        "despite",
-        "ai",
-        "president xi",
-        "however",
-        "and",
-        "beijing",
-        "google",
-        "android",
-        "china",
-        "nbc",
-        "christmas eve",
-        "presidents",
-        "ursula",
-        "according",
-        "nevertheless",
-        "but",
-        "hardware",
-        "download",
-        "favorite",
-        "still",
-        "eu",
-        "christmas",
-        "leyen",
-        "chinese",
-        "discover",
-        "get tom",
-        "tom",
-        "president donald trump",
-        "european commission",
-        "dutch",
-        "chipmaking",
-        "our",
-        "washington",
-        "trump",
-        "brussels",
-        "asml",
-        "also",
-        "congress"
+        "beirut",
+        "advertisement\nisrael",
+        "hezbollah",
+        "staff",
+        "lebanese",
+        "lebanon\nisrael",
+        "pm",
+        "min",
+        "iran",
+        "bilal abu issa",
+        "saturday",
+        "lebanon",
+        "abu issa",
+        "chief",
+        "gadi eisenkot",
+        "listen\nthe israeli"
       ],
       "numbers": [],
       "dates": [],
@@ -612,150 +524,125 @@
       "coverage": {
         "has_fulltext": true,
         "has_multiple_sources": true,
-        "fact_count": 6,
-        "anchor_count": 38
+        "fact_count": 1,
+        "anchor_count": 16
       },
       "evidence_complete": true,
       "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-26-AM.json",
-      "source_artifact_date": "2026-12-26",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-27-AM.json",
+      "source_artifact_date": "2026-12-27",
       "freshness_label": "today"
     },
     {
-      "article_id": "a1_db8a8ecdf5804855558b7e71",
-      "title": "Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow",
-      "publisher": "Tom's Hardware",
-      "summary": "xQc rips off an upcoming Steam game using Claude and has the original game's indie developer \"disappointed and stressed out\"",
-      "category": "科技",
-      "published_at": "2026-12-25T13:29:07+00:00",
-      "why_relevant": "主播用Claude克隆未发行游戏引争议",
-      "relevance_score": 8.0,
+      "article_id": "a1_46297b2cefef0497eeea3cff",
+      "title": "Poland and Finland report new Russian military airspace violations",
+      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "summary": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
+      "category": "国际",
+      "published_at": "2026-12-26T21:25:48+00:00",
+      "why_relevant": "波兰芬兰同报俄军机侵犯领空",
+      "relevance_score": 7.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash — ‘What if I stole this guy’s game?’, dev fears more AI copycats will follow xQc doesn't plan to release the game, but his actions might make others think it's a viable way to make a quick buck.",
+          "text": "A team was dispatched to search for the drone south of Hrubieszow, a town in southeastern Poland, where the military believes it came down.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-26T07:31:47.207724+08:00",
-          "content_sha256": "247135ec8b3dd1c4a71f15e3a5cee568a6ef282c87db7c58f4817e876f71d351",
-          "excerpt": "Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash — ‘What if I stole this guy’s game?’, dev fears more AI copycats will follow xQc doesn't plan to release the game, but his actions might make others think it's a viable way to make a quick buck.",
-          "sentence_hash": "bc49fd01ef931f6a560af0997a3d1de338ef023c5b571b712deba48f57fbe884",
+          "captured_at": "2026-12-27T07:31:45.160778+08:00",
+          "content_sha256": "21ff25db91c4f95fe3a7c3176e38bec39c2090afd40881d3166ee3408531689d",
+          "excerpt": "A team was dispatched to search for the drone south of Hrubieszow, a town in southeastern Poland, where the military believes it came down.",
+          "sentence_hash": "0e40c0b0a80ec0132038338e5bd4b3dda276de5164d4eb10aa179add4ad6c3d9",
           "anchors": [
-            "do",
-            "indie",
-            "it"
+            "eve"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "Kick streamer Félix \"xQc\" Lengyel used generative AI to recreate an unreleased Steam game from an itch.io demo.",
+          "text": "Poland’s Prime Minister Donald Tusk said on X on Saturday that he was in contact with his defence and interior ministers.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-26T07:31:47.207748+08:00",
-          "content_sha256": "247135ec8b3dd1c4a71f15e3a5cee568a6ef282c87db7c58f4817e876f71d351",
-          "excerpt": "Kick streamer Félix \"xQc\" Lengyel used generative AI to recreate an unreleased Steam game from an itch.io demo.",
-          "sentence_hash": "68c1f6314733bb3a4b9cd3e78b8270f49dfec5f82c4323f604845a7fa8cfc6ee",
+          "captured_at": "2026-12-27T07:31:45.160800+08:00",
+          "content_sha256": "21ff25db91c4f95fe3a7c3176e38bec39c2090afd40881d3166ee3408531689d",
+          "excerpt": "Poland’s Prime Minister Donald Tusk said on X on Saturday that he was in contact with his defence and interior ministers.",
+          "sentence_hash": "cf6527b8c1da0427ced044f25cf2a8679524b52bd6bebbaeb215056408636a62",
           "anchors": [
-            "streamer",
-            "it"
+            "defence"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "xQc acknowledged the act of stealing the game, but as his viewers egged him on to “do it,” he went on to quickly recreate the basic gameplay of Basement to the Sky in a matter of minutes using Anthropic’s Claude.",
+          "text": "On Friday, Finland announced that an object its air force shot down two days earlier was likely an armed Russian cruise missile.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-26T07:31:47.207776+08:00",
-          "content_sha256": "247135ec8b3dd1c4a71f15e3a5cee568a6ef282c87db7c58f4817e876f71d351",
-          "excerpt": "xQc acknowledged the act of stealing the game, but as his viewers egged him on to “do it,” he went on to quickly recreate the basic gameplay of Basement to the Sky in a matter of minutes using Anthropic’s Claude.",
-          "sentence_hash": "ff9fb3eddd3b032d1cc43a97b640c62eb50e8e659c6b4091b94c84f8330b2049",
+          "captured_at": "2026-12-27T07:31:45.160849+08:00",
+          "content_sha256": "21ff25db91c4f95fe3a7c3176e38bec39c2090afd40881d3166ee3408531689d",
+          "excerpt": "On Friday, Finland announced that an object its air force shot down two days earlier was likely an armed Russian cruise missile.",
+          "sentence_hash": "554eeb6a8333a4c490ff119b9c9fa2fd4996ff0e6ef43da5d1669be73fec0765",
           "anchors": [
-            "do",
-            "it"
+            "two"
           ]
         },
         {
           "fact_id": "f4",
-          "text": "Despite xQc not planning to release the game, the original developer and the publisher's CEO have expressed disappointment that his game was cloned for entertainment purposes.",
+          "text": "Ukrainian President Volodymyr Zelenskyy warned in his evening address on Saturday that Russia could launch large-scale attacks before New Year.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-26T07:31:47.207797+08:00",
-          "content_sha256": "247135ec8b3dd1c4a71f15e3a5cee568a6ef282c87db7c58f4817e876f71d351",
-          "excerpt": "Despite xQc not planning to release the game, the original developer and the publisher's CEO have expressed disappointment that his game was cloned for entertainment purposes.",
-          "sentence_hash": "e6fb40cdd57e203910c6b0518973865dae13d2d2fae4311f0fe1b5ab38b2c14b",
+          "captured_at": "2026-12-27T07:31:45.160885+08:00",
+          "content_sha256": "21ff25db91c4f95fe3a7c3176e38bec39c2090afd40881d3166ee3408531689d",
+          "excerpt": "Ukrainian President Volodymyr Zelenskyy warned in his evening address on Saturday that Russia could launch large-scale attacks before New Year.",
+          "sentence_hash": "a23b4f770ce12e901d91cb63cbfe72aedc9c03f99db90f7f595008330555c99b",
           "anchors": [
-            "ai",
-            "it"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "xQc held a Kick livestream on December 21, exploring various things with Claude, asking it to make a skateboarding game, a physics-based 3D mouse platformer, and even an anime episode.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-26T07:31:47.207819+08:00",
-          "content_sha256": "247135ec8b3dd1c4a71f15e3a5cee568a6ef282c87db7c58f4817e876f71d351",
-          "excerpt": "xQc held a Kick livestream on December 21, exploring various things with Claude, asking it to make a skateboarding game, a physics-based 3D mouse platformer, and even an anime episode.",
-          "sentence_hash": "52752b134f851f4eaf5218b129b0a7e8930d0ee53535352733e0eab7f986b168",
-          "anchors": [
-            "December 21",
-            "it"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "While xQc took inspiration from various sources throughout the livestream, “Basement to the Sky” appears to be the first game he planned on ripping off, asking his viewers, “What if I stole this guy’s game?” and adding, “I would feel terrible about it.” He acknowledged that the g",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-26T07:31:47.207872+08:00",
-          "content_sha256": "247135ec8b3dd1c4a71f15e3a5cee568a6ef282c87db7c58f4817e876f71d351",
-          "excerpt": "While xQc took inspiration from various sources throughout the livestream, “Basement to the Sky” appears to be the first game he planned on ripping off, asking his viewers, “What if I stole this guy’s game?” and adding, “I would feel terrible about it.” He acknowledged that the g",
-          "sentence_hash": "da1528f4bfcbe29c3faa50d0fb2959955fb44a5ac0f5ea07647536b860c16f75",
-          "anchors": [
-            "after",
-            "it"
+            "eve"
           ]
         }
       ],
       "entities": [
-        "reddit",
-        "despite",
-        "ai",
-        "however",
-        "while",
-        "anthropic",
-        "after",
-        "orange",
-        "claude",
-        "ceo",
-        "kerbal space program",
-        "gaming",
-        "radkowski",
-        "december",
-        "pretty soon",
-        "jakub radkowski",
-        "sky",
-        "streamer",
-        "do",
-        "basement",
-        "indie",
-        "steam",
-        "pov",
-        "kick",
-        "lengyel",
-        "bgm",
-        "it"
+        "nato",
+        "eve",
+        "christmas",
+        "these",
+        "poland",
+        "the polish",
+        "russia",
+        "prime minister donald tusk",
+        "porvoo",
+        "on friday",
+        "helsinki",
+        "warsaw",
+        "ukrainian",
+        "finnish president alexander stubb",
+        "the ministry",
+        "new year",
+        "january",
+        "finland",
+        "russian",
+        "meanwhile",
+        "speaking",
+        "orthodox christmas",
+        "united states",
+        "ukrainian president volodymyr zelenskyy",
+        "november",
+        "defence minister antti hakkanen",
+        "two",
+        "saturday",
+        "defence",
+        "friday",
+        "hrubieszow",
+        "gulf",
+        "ukraine"
       ],
       "numbers": [],
-      "dates": [
-        "December 21"
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
       ],
-      "unknowns": [],
       "coverage": {
         "has_fulltext": true,
         "has_multiple_sources": false,
-        "fact_count": 6,
-        "anchor_count": 28
+        "fact_count": 4,
+        "anchor_count": 33
       },
       "evidence_complete": true,
       "source_system": "daily-news-digest",
-      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-26-AM.json",
-      "source_artifact_date": "2026-12-26",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2026-12-27-AM.json",
+      "source_artifact_date": "2026-12-27",
       "freshness_label": "today"
     }
   ]

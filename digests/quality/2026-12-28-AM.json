@@ -1,0 +1,269 @@
+{
+  "schema_version": 2,
+  "total_items": 10,
+  "items_without_fulltext": 0,
+  "limited_evidence_ratio": 0.0,
+  "items_with_headline_only_numbers": 1,
+  "number_check_counts": {
+    "extraction_miss": 1,
+    "unsupported": 2,
+    "supported": 5,
+    "headline_only": 3
+  },
+  "items_with_unsupported_numbers": 2,
+  "items_with_missing_evidence": 0,
+  "unmatched_evidence_ids": [],
+  "validation_complete": true,
+  "unsupported_ratio": 0.2,
+  "items": [
+    {
+      "article_id": "a1_bbe885edc994341e2fdf9c10",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_4f7364729dcdd7630deb4966",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_4e54fb5b652d568758cd216b",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [
+        {
+          "text": "25%",
+          "value": 25.0,
+          "unit": "percent",
+          "status": "extraction_miss",
+          "evidence": [
+            {
+              "text": "25 percent",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        }
+      ],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_4df1a0f12cb8f5a8912cad6f",
+      "has_unsupported_numbers": true,
+      "unsupported_list": [
+        5.0
+      ],
+      "claim_checks": [
+        {
+          "text": "5 架",
+          "value": 5.0,
+          "unit": "aircraft",
+          "status": "unsupported",
+          "evidence": []
+        }
+      ],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_9a0723bd94868deb2900f185",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_5d2e48eb64546cbc4c32ce81",
+      "has_unsupported_numbers": true,
+      "unsupported_list": [
+        80.0
+      ],
+      "claim_checks": [
+        {
+          "text": "30%",
+          "value": 30.0,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "30%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "80%",
+          "value": 80.0,
+          "unit": "percent",
+          "status": "unsupported",
+          "evidence": []
+        }
+      ],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_b3dbfe11d12c66509163c894",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [
+        {
+          "text": "21 人",
+          "value": 21.0,
+          "unit": "people",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "21 people",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "21 人",
+          "value": 21.0,
+          "unit": "people",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "21 people",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "31 人",
+          "value": 31.0,
+          "unit": "people",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "31 people",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "1.5 万人",
+          "value": 15000.0,
+          "unit": "people",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "15,000 people",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        }
+      ],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_a15aafa14a29198e1ce6a5d9",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_38fa56fb1f00d15632fa810b",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [
+        {
+          "text": "6",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "headline_only",
+          "evidence": [
+            {
+              "text": "6",
+              "source_id": "source:primary",
+              "content_level": "headline"
+            }
+          ]
+        },
+        {
+          "text": "9%",
+          "value": 9.0,
+          "unit": "percent",
+          "status": "headline_only",
+          "evidence": [
+            {
+              "text": "9%",
+              "source_id": "source:primary",
+              "content_level": "headline"
+            }
+          ]
+        },
+        {
+          "text": "1%",
+          "value": 1.0,
+          "unit": "percent",
+          "status": "headline_only",
+          "evidence": [
+            {
+              "text": "1%",
+              "source_id": "source:primary",
+              "content_level": "headline"
+            }
+          ]
+        }
+      ],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_8a3a670c3808acc1c918ba5f",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    }
+  ],
+  "rewrite": {
+    "triggered": true,
+    "status": "partial",
+    "mode": "evidence_items",
+    "judge_status": "complete",
+    "judge_score": 6.0,
+    "judge_model": "deepseek-flash",
+    "items": [
+      {
+        "article_id": "a1_4df1a0f12cb8f5a8912cad6f",
+        "status": "kept_original"
+      },
+      {
+        "article_id": "a1_5d2e48eb64546cbc4c32ce81",
+        "status": "kept_original"
+      }
+    ],
+    "unmapped_judge_issues": [
+      "全局：今日头牌 4 条正文均约 350–370 字，超出 200–260 字要求（a1_bbe885、a1_4f736472、a1_4e54fb、a1_4df1a0f12c）；速览中 a1_9a0723bd、a1_5d2e48eb、a1_38fa56fb 也超出 80–110 字，需统一压缩。",
+      "a1_bbe885：头牌内容为对博客评论的二手转述，缺具体事实、数据与因果，“信号很清楚”“失了智”等多为观点复述，信息密度低，作今日头牌分量不足。",
+      "a1_4f736472：核心事实称特朗普“仍将签”，深层逻辑又称“不签字、任其自动生效”，两处口径自相矛盾；且核心事实自认“来源未给出明确时间点”，时间线未厘清即作头牌。",
+      "a1_38fa56fb：把未核实的 Epoch 模型估算（自认“6-9%、2023年1%未在正文核实”）与 Nikkei 关于 DeepSeek、Moonshot 转向华为的报道拼接成因果，将估算升格为“先进制程产能被单一 AI 客户挤占”的结论，并越界推论对消费级显卡供给的隐忧，无依据。",
+      "a1_4e54fb：标题“总统府易主”把正文“预计赢得”“若……入主总统府”的预测写成既定结果，标题结论越界，需与正文口径统一。"
+    ]
+  },
+  "layout_contract": {
+    "no_placeholder_url": true,
+    "all_sources_have_http_url": true,
+    "invalid_source_article_ids": [],
+    "no_empty_section_filler": true,
+    "no_duplicate_section_headers": true,
+    "chars": 6132,
+    "chinese_chars": 2803,
+    "utf8_bytes": 12657,
+    "within_chinese_char_goal": false,
+    "within_serverchan_single_chunk": true,
+    "within_target_budget": true,
+    "within_mobile_goal": true
+  }
+}
