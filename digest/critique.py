@@ -92,7 +92,9 @@ def evaluate_digest(summary: str, call=None, *, model: str | None = None) -> dic
         "分领域速览只写事实和影响两句话，约 80–110 字，不能因快讯简短而扣分；\n"
         "3. 本土化与个人雷达：对中国/读者的影响是否具体（非泛泛「利好行业」）；\n"
         "4. 重复：是否有两条在讲同一件事；\n"
-        "5. 来源：每条是否带「📰 来源」。\n"
+        "5. 来源：每条是否带「📰 来源」；\n"
+        "6. 事实口径与边界：是否把第三方估算写成官方数据、把二手转述时间冒充数据时间、把解释因素夸大成主因、"
+        "擅自改写规则/指标口径、将单一指数或产品限制越界扩大到全部同类、混淆「具备资格」与「必然入选」、或给出无依据的购物/投资时机建议。\n"
         "每条问题必须注明对应的 article_id，无法定位的全局问题说明为全局。\n"
         "\n"
         "【输出要求】只输出纯 JSON，不要任何其他文字或代码块：\n"
@@ -122,11 +124,14 @@ def revise_evidence_item(block: str, card: dict, issues: list[str], call=None) -
     """Only the flagged article and its evidence enter a bounded repair call."""
     call = call or _call_deepseek_once
     evidence = {key: card.get(key) for key in ("headline", "confirmed_facts", "summary",
-                                              "number_evidence", "numbers", "unknowns", "sources")}
+                                              "number_evidence", "numbers", "unknowns", "sources", "published_at")}
     system = (
-        "你是中文新闻编辑，只修订这一条新闻。保留内部 article_id 注释、标题、"
-        "【核心事实】【深层逻辑】【后市/影响】和来源行；来源行一字不改。"
-        "只使用给定证据，删除没有依据的数字和结论；推断必须用可能、尚待确认等措辞。"
+        "你是中文新闻编辑，只修订这一条新闻。保留内部 article_id 注释、标题、原有体裁结构"
+        "（头牌保留【核心事实】【深层逻辑】【后市/影响】，速览保留两句话结构）和来源行；来源行一字不改。"
+        "只使用给定证据，删除没有依据或仅见来源标题而正文未核实的数字，删除无依据的购物或投资时机建议；"
+        "第三方估算须保留估算主体、区间和原文时间口径，不写成官方实测或强行取精确中值；"
+        "不把解释因素夸大为经证实的主因，不擅自改写规则/指标口径，不把单一指数或产品的限制越界扩大到同类全部，"
+        "区分具备资格与必然入选；推断必须用可能、尚待确认等措辞。"
         "不得添加数字、人名、引语、新闻或板块，不要写导语和手记。直接输出单条完整正文。"
     )
     prompt = f"问题：{json.dumps(issues, ensure_ascii=False)}\n证据：{json.dumps(evidence, ensure_ascii=False)}\n原稿：\n{block}"
@@ -166,6 +171,12 @@ def _repair_evidence_items(summary: str, quality_report: dict, cards: list[dict]
             repair_issues = list(item.get("judge_issues", []))
             if item.get("unsupported_list"):
                 repair_issues.append(f"移除或按证据修正无依据数字：{item['unsupported_list']}")
+            headline_only = list(dict.fromkeys(
+                claim["text"] for claim in item.get("claim_checks", [])
+                if claim.get("status") == "headline_only"
+            ))
+            if headline_only:
+                repair_issues.append(f"移除或改写仅见来源标题、正文未核实的数字：{headline_only}")
             rewritten = strip_audit_block(revise_item(original, card, repair_issues)).strip()
             item_scaffold = scaffold if "【核心事实】" in original else "## 🌍 国际速览\n"
             validate_digest_layout(item_scaffold + rewritten, [aid])

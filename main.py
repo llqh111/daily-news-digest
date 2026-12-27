@@ -236,6 +236,34 @@ def _prepend_one_minute(summary: str, articles: list[dict]) -> str:
     return f"{OVERVIEW_HEADING}\n\n" + "\n".join(lines) + f"\n\n{summary.lstrip()}"
 
 
+def _attach_unverified_number_notices(
+    summary: str, articles: list[dict], evidence_cards: list[dict]
+) -> set[str]:
+    """当重写未消除无依据或仅标题数字时，保留正文并附加保守的原文核对提示。"""
+    report = validate_main_digest_evidence(summary, evidence_cards)
+    article_map = {a["article_id"]: a for a in articles if "article_id" in a}
+    unresolved_ids: set[str] = set()
+    for item in report.get("items", []):
+        aid = item.get("article_id")
+        article = article_map.get(aid)
+        if not article or article.get("summary_mode") in ("source_only", "evidence_brief"):
+            continue
+        extra = ""
+        if item.get("has_unsupported_numbers"):
+            unresolved_ids.add(aid)
+            extra = "部分数据未通过原文自动核对，请以原始来源为准。"
+        elif any(c.get("status") == "headline_only" for c in item.get("claim_checks", [])):
+            extra = "部分数字仅见于来源标题，未在正文核对，请以原始来源为准。"
+        if not extra:
+            continue
+        existing = (article.get("evidence_notice") or "").strip()
+        if not existing:
+            article["evidence_notice"] = extra
+        elif extra not in existing:
+            article["evidence_notice"] = f"{existing.rstrip('。')}；{extra}"
+    return unresolved_ids
+
+
 def _insert_evidence_notices(summary: str, articles: list[dict]) -> str:
     """把证据提示放在对应来源旁，避免新闻标题落入 Markdown 引用块。"""
     notices = {article.get("article_id"): article.get("evidence_notice") for article in articles}
@@ -541,6 +569,9 @@ def main() -> None:
             news_titles = [a["title"] for a in articles]
             gaps, bio = dedup_secondary(news_titles, gaps, bio)
 
+            # ── 重写后仍残留未核对数字时，保留全文分析并叠加保守的来源核对提示 ──
+            unresolved_number_ids = _attach_unverified_number_notices(summary, articles, evidence_cards)
+
             # ── 插入首屏总览与副板块卡片 ──
             summary = _prepend_one_minute(summary, articles)
             summary = _prepend_selection_table(summary, articles)
@@ -549,7 +580,13 @@ def main() -> None:
             summary = _insert_github_section(summary, repos)
             summary = _insert_signals_section(summary, signals)
             # ── 追加自媒体选题 ──
-            topic_articles = [a for a in articles if a.get("summary_mode") not in ("source_only", "evidence_brief")]
+            topic_articles = [
+                a for a in articles
+                if a.get("summary_mode") not in ("source_only", "evidence_brief")
+                and a.get("article_id") not in unresolved_number_ids
+            ]
+            if not topic_articles:
+                topic_articles = [a for a in articles if a.get("summary_mode") not in ("source_only", "evidence_brief")]
             if not source_only and topic_articles:
                 summary = _insert_before_editorial(summary, generate_topics(topic_articles, gaps))
             summary = _insert_evidence_notices(summary, articles)

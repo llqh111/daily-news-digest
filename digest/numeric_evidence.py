@@ -17,11 +17,16 @@ _UNIT = (
     r"percentage points?\b|percent\b|百分点|%|people\b|persons?\b|civilians?\b|dead\b|killed\b|"
     r"injured\b|wounded\b|casualties\b|victims?\b|troops\b|soldiers\b|jobs\b|人|"
     r"passengers?\b|customers?\b|名?(?:乘客|客户|旅客)|"
-    r"drones?\b|aircraft\b|架|barrels?\b|桶|tons?\b|tonnes?\b|吨|hectares?\b|公顷"
+    r"drones?\b|aircraft\b|架|units?\b|copies\b|devices?\b|台|部|"
+    r"barrels?\b|桶|tons?\b|tonnes?\b|吨|hectares?\b|公顷"
 )
 _CLAIM = re.compile(
     rf"(?<![\w.])(?P<prefix>US\$|USD\s*|CNY\s*|RMB\s*|\$|¥|￥)?"
     rf"(?P<number>[+-]?{_NUMBER})\s*(?P<scale>{_SCALE})?\s*(?P<unit>{_UNIT})?",
+    re.IGNORECASE,
+)
+_RANGE_LEFT = re.compile(
+    r"(?<![\w.\-$¥￥])(?P<left>\d+(?:,\d{3})*(?:\.\d+)?)\s*(?P<conn>-|–|—|~|至|到|\bto\b|\band\b)\s*$",
     re.IGNORECASE,
 )
 # Chinese text does not have word boundaries before Arabic numbers.
@@ -40,6 +45,7 @@ def numerical_claims(text: str, *, include_spans: bool = False) -> list[dict]:
     text = re.sub(r"https?://\S+", "", text or "")
     text = _CHINESE_BOUNDARY.sub(" ", text)
     claims = []
+    covered_end = 0
     for match in _CLAIM.finditer(text):
         prefix, raw, scale, unit = (match.group(k) or "" for k in ("prefix", "number", "scale", "unit"))
         if not (prefix or scale or unit):
@@ -66,15 +72,34 @@ def numerical_claims(text: str, *, include_spans: bool = False) -> list[dict]:
             dimension = "people"
         elif re.fullmatch(r"drones?|aircraft|架", unit):
             dimension = "aircraft"
+        elif re.fullmatch(r"units?|copies|devices?|台|部", unit):
+            dimension = "units"
         elif unit:
             dimension = {"桶": "barrels", "barrel": "barrels", "吨": "tons", "ton": "tons",
                          "tonne": "tons", "tonnes": "tons", "公顷": "hectares", "hectare": "hectares"}.get(unit, unit)
         else:
             dimension = "number"  # Legacy cards may retain only '3 million'.
+        left_match = _RANGE_LEFT.search(text[:match.start()])
+        if left_match and left_match.start("left") >= covered_end:
+            left_raw = left_match.group("left")
+            conn = left_match.group("conn").lower()
+            is_bare_year = "," not in left_raw and "." not in left_raw and 1900 <= int(left_raw) <= 2099
+            and_ok = conn != "and" or bool(re.search(r"\bbetween\s+$", text[:left_match.start("left")], re.IGNORECASE))
+            if not is_bare_year and and_ok:
+                left_val = float(left_raw.replace(",", ""))
+                if "," not in left_raw and scale and left_val < 1000:
+                    left_val *= _MULTIPLIERS.get(scale, 1)
+                order_ok = (conn != "to") or ("," in left_raw) or bool(scale) or (value <= left_val * 100)
+                if order_ok and math.isfinite(left_val) and 0 < left_val <= value:
+                    left_claim = {"text": left_raw, "value": left_val, "unit": dimension}
+                    if include_spans:
+                        left_claim["span"] = left_match.span("left")
+                    claims.append(left_claim)
         claim = {"text": match.group().strip(), "value": value, "unit": dimension}
         if include_spans:
             claim["span"] = match.span()
         claims.append(claim)
+        covered_end = match.end()
     # A quoted exchange rate has an implicit denominator of one dollar.
     if re.search(r"\bper (?:US )?dollar\b", text, re.IGNORECASE):
         claims.append({"text": "per dollar", "value": 1.0, "unit": "USD"})
