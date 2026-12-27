@@ -20,7 +20,7 @@ import requests
 from .config import TZ, BATCH_SIZE, DEEPSEEK_MODEL, _PERSONAL_RE
 from .evidence import article_primary_source, resolve_publisher_label
 from .factcheck import build_factcheck_notes, sanity_check_output
-from .numeric_evidence import same_number
+from .numeric_evidence import legacy_am_guardrails_enabled, same_number
 from .storage import load_recent_digests
 from .quality import (
     ANY_SOURCE_LINE_RE,
@@ -119,8 +119,17 @@ def _is_empty_section_placeholder(line: str) -> bool:
     return "本批暂无符合该板块的候选新闻" in normalized
 
 
-def _build_system_prompt(is_batch: bool = False) -> str:
+def _build_system_prompt(is_batch: bool = False, *, am_guardrails: bool | None = None) -> str:
     """构建系统提示词。is_batch=True 时省略「导语」和「编辑手记」——仅写新闻条目。"""
+    use_am = legacy_am_guardrails_enabled(am_guardrails)
+    am_rules = (
+        "· 区分估算与官方实测：第三方估算、模型推算或区间预测必须在标题与正文注明估算主体并保留区间与限定词，不得写成官方实测/实际出货，不要把宽区间强行浓缩为看似精确的单点中值。\n"
+        "· 区分原始数据与二手转述及时间口径：二手转述引用早期研究或估算时，须注明原始来源与原文数据时间/截至口径，不得把转述文章发布时间冒充数据统计时间或全年定论。\n"
+        "· 禁止因果夸大与仅标题数字入正文：不得把标题耸动归因或单一解释因素写成经证实的「主因/导致」，因果解释须标明为来源观点或可能因素；仅出现在标题而正文未核实的数字不得作为确认事实写入正文。\n"
+        "· 严守指标口径、适用范围与资格边界：不得擅自改写、收紧或自行展开原文未逐条说明的规则与指标定义（例如原文仅提多季度盈利门槛/合规测试而未展开细则时，须保留原口径，不得自行曲解为「连续每季均须达标」或补充原文未给出的计算规则）；描述影响时严格限定于来源涉及的具体指数、产品或群体，不得越界扩大到全部同类基金或全市场，且不得与同条已陈述事实矛盾；必须区分「具备资格/最早可能时点」与「必然入选/落地」。\n"
+        "· 禁止无依据的投资、交易或购物时机建议：【后市/影响】与快讯只分析传导机制、约束条件与观察变量，不得给出买入/卖出/观望/等降价再买/按消息面交易等无证据操作建议。\n"
+        if use_am else ""
+    )
     base = (
         "你是一位资深的中文财经科技新闻主编，每天为一位高知读者撰写深度『晨报』。\n"
         "你的风格像《财新》《FT中文网》：冷静专业，敢下判断、点出影响与看点，绝不做无观点的复述。\n"
@@ -142,11 +151,7 @@ def _build_system_prompt(is_batch: bool = False) -> str:
         "· `材料未说明` (unknowns) 中的内容不得自行补齐。\n"
         "· 同题补充来源只能作为背景，不得冒充原始来源。\n"
         "· 无全文条目必须收缩表述，不得输出精确引语或材料中不存在的细节。\n"
-        "· 区分估算与官方实测：第三方估算、模型推算或区间预测必须在标题与正文注明估算主体并保留区间与限定词，不得写成官方实测/实际出货，不要把宽区间强行浓缩为看似精确的单点中值。\n"
-        "· 区分原始数据与二手转述及时间口径：二手转述引用早期研究或估算时，须注明原始来源与原文数据时间/截至口径，不得把转述文章发布时间冒充数据统计时间或全年定论。\n"
-        "· 禁止因果夸大与仅标题数字入正文：不得把标题耸动归因或单一解释因素写成经证实的「主因/导致」，因果解释须标明为来源观点或可能因素；仅出现在标题而正文未核实的数字不得作为确认事实写入正文。\n"
-        "· 严守指标口径、适用范围与资格边界：不得擅自改写或收紧原文未展开的规则/指标定义（如把「四季度盈利测试/门槛」改写成「连续四季均盈利」）；描述影响时严格限定于来源涉及的具体指数、产品或群体，不得越界扩大到全部同类基金或全市场，且不得与同条已陈述事实矛盾；必须区分「具备资格/最早可能时点」与「必然入选/落地」。\n"
-        "· 禁止无依据的投资、交易或购物时机建议：【后市/影响】与快讯只分析传导机制、约束条件与观察变量，不得给出买入/卖出/观望/等降价再买/按消息面交易等无证据操作建议。\n"
+        f"{am_rules}"
         "· 看到「各家标题」列出多家媒体对同一事件的不同标题时：若措辞/归因/立场明显不同，在【深层逻辑】里点出\"谁在怎么说\"。\n"
         "· 看到「近期已报道」清单中出现过的事件：以「📈 进展」开头，一句话交代\"此前→现在→变化意味着什么\"，不要当新事件从头讲。仅当确为同一事件时才这样做，不确定就当新事件。\n"
         "· 看到「🎯 个人雷达命中」标记的条目：【后市/影响】必须落到对上述读者画像的具体影响（显卡价格、工具链变化、可上手的新东西、出海/合规影响），不许写泛泛的\"利好行业\"。\n"
@@ -197,8 +202,9 @@ def _build_system_prompt(is_batch: bool = False) -> str:
         )
 
 
-def _articles_to_text(articles: list[dict]) -> str:
+def _articles_to_text(articles: list[dict], *, am_guardrails: bool | None = None) -> str:
     """把文章列表转成发给 AI 的文本块。优先渲染 evidence_card。"""
+    use_am = legacy_am_guardrails_enabled(am_guardrails)
     parts = []
     for i, art in enumerate(articles, 1):
         tier_prefix = ""
@@ -258,23 +264,24 @@ def _articles_to_text(articles: list[dict]) -> str:
             fulltext_status = "有全文" if card["coverage"]["has_fulltext"] else "仅摘要/标题"
             p.append(f"   证据等级：{fulltext_status}")
 
-            pub_date = _format_card_publish_date(card.get("published_at") or art.get("published"))
-            if pub_date:
-                p.append(
-                    f"   来源发布日期：{pub_date}（仅代表该来源发文时间，若文中转述更早研究/估算须保留原文数据时间口径）"
-                )
+            if use_am:
+                pub_date = _format_card_publish_date(card.get("published_at") or art.get("published"))
+                if pub_date:
+                    p.append(
+                        f"   来源发布日期：{pub_date}（仅代表该来源发文时间，若文中转述更早研究/估算须保留原文数据时间口径）"
+                    )
 
-            num_ev = card.get("number_evidence") or []
-            body_ev = [e for e in num_ev if e.get("content_level") != "headline"]
-            headline_only_nums = []
-            for entry in num_ev:
-                if entry.get("content_level") == "headline" and not any(same_number(entry, b) for b in body_ev):
-                    if entry["text"] not in headline_only_nums:
-                        headline_only_nums.append(entry["text"])
-            if headline_only_nums:
-                p.append(
-                    f"   仅见来源标题、正文未核实的数字（勿当作正文确认事实）：{' / '.join(headline_only_nums)}"
-                )
+                num_ev = card.get("number_evidence") or []
+                body_ev = [e for e in num_ev if e.get("content_level") != "headline"]
+                headline_only_nums = []
+                for entry in num_ev:
+                    if entry.get("content_level") == "headline" and not any(same_number(entry, b) for b in body_ev):
+                        if entry["text"] not in headline_only_nums:
+                            headline_only_nums.append(entry["text"])
+                if headline_only_nums:
+                    p.append(
+                        f"   仅见来源标题、正文未核实的数字（勿当作正文确认事实）：{' / '.join(headline_only_nums)}"
+                    )
 
             # 渲染已确认事实
             confirmed_facts = card.get("confirmed_facts", [])

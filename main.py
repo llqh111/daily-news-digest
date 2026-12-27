@@ -114,6 +114,7 @@ from digest.github import pick_github_trending  # noqa: E402
 from digest.signals import SIGNALS_TOP_N, pick_signals  # noqa: E402
 from digest.topics import generate_topics  # noqa: E402
 from digest.evidence import build_evidence_cards, evidence_notice  # noqa: E402
+from digest.numeric_evidence import legacy_am_guardrails_scope  # noqa: E402
 from digest.events import save_active_events_overview, save_event_archive, update_event_archive  # noqa: E402
 from digest.weekly import build_weekly_review, save_weekly_review  # noqa: E402
 from digest.quality import (SOURCE_LINE_RE, compact_source_briefs, parse_main_items,  # noqa: E402
@@ -443,16 +444,18 @@ def main() -> None:
 
     now_am = datetime.now(TZ)
     day = now_am.date().isoformat()
-    if not 4 <= now_am.hour < 16:
+    is_am_session = 4 <= now_am.hour < 16
+    if not is_am_session:
         if mode == "shadow" or args.morning_only:
             return
         mode = "legacy"
+    is_legacy_am = mode == "legacy" and is_am_session
     receipt = Path("digests/meta") / (day + "-AM-receipt.json")
     if mode == "shadow":
         from digest.morning import generate
         generate(load_sent_links(), day, shadow=True)
         return
-    if 4 <= now_am.hour < 16 and receipt.exists():
+    if is_am_session and receipt.exists():
         log.info("已收到晨报送达回执，跳过发送")
         return
     morning = None
@@ -473,145 +476,149 @@ def main() -> None:
             summary, final_quality_report = morning["summary"], morning["report"]
             event_payload = update_event_archive(articles, persist=False)
         else:
-            log.info("=" * 50)
-            log.info("📡 开始抓取 RSS 新闻...")
-            articles = [
-                a for a in fetch_all_feeds(skip_links=sent_links)
-                if a.get("source") != "GitHub Trending"
-            ]
-            log.info(f"共抓到 {len(articles)} 条有效新闻（已跳过 {len(sent_links)} 条历史已推送）")
+            with legacy_am_guardrails_scope(is_legacy_am):
+                log.info("=" * 50)
+                log.info("📡 开始抓取 RSS 新闻...")
+                articles = [
+                    a for a in fetch_all_feeds(skip_links=sent_links)
+                    if a.get("source") != "GitHub Trending"
+                ]
+                log.info(f"共抓到 {len(articles)} 条有效新闻（已跳过 {len(sent_links)} 条历史已推送）")
 
-            if not articles:
-                raise RuntimeError("没有抓到任何新闻——所有 RSS 源均无新内容或全部被过滤/去重跳过")
+                if not articles:
+                    raise RuntimeError("没有抓到任何新闻——所有 RSS 源均无新内容或全部被过滤/去重跳过")
 
-            log.info("🧠 R1 决策精选（triage）...")
-            articles = triage_with_deepseek(articles)
-            log.info(f"triage 后保留 {len(articles)} 条")
-            ensure_main_news_coverage(articles)
-            assign_article_tiers(articles)
+                log.info("🧠 R1 决策精选（triage）...")
+                articles = triage_with_deepseek(articles)
+                log.info(f"triage 后保留 {len(articles)} 条")
+                ensure_main_news_coverage(articles)
+                assign_article_tiers(articles)
 
-            log.info("🔍 信息差侦察兵启动（scout）...")
-            gaps = scout_for_gaps()
-            log.info(f"侦察兵发现 {len(gaps)} 条低曝光内容")
+                log.info("🔍 信息差侦察兵启动（scout）...")
+                gaps = scout_for_gaps()
+                log.info(f"侦察兵发现 {len(gaps)} 条低曝光内容")
 
-            log.info("🧬 生物前沿单槽挑选（bio）...")
-            bio = pick_bio_breakthrough()
-            log.info("生物板块：" + ("已选中 1 条" if bio else "本期无"))
+                log.info("🧬 生物前沿单槽挑选（bio）...")
+                bio = pick_bio_breakthrough()
+                log.info("生物板块：" + ("已选中 1 条" if bio else "本期无"))
 
-            log.info("🔥 GitHub 热榜挑选（github）...")
-            repos = pick_github_trending()
-            log.info("GitHub 板块：" + (f"已选 {len(repos)} 条" if repos else "本期无"))
+                log.info("🔥 GitHub 热榜挑选（github）...")
+                repos = pick_github_trending()
+                log.info("GitHub 板块：" + (f"已选 {len(repos)} 条" if repos else "本期无"))
 
-            log.info("📡 信号监测（signals）...")
-            signals = pick_signals()
-            log.info("信号板块：" + (f"已选 {len(signals)} 条" if signals else "本期无"))
+                log.info("📡 信号监测（signals）...")
+                signals = pick_signals()
+                log.info("信号板块：" + (f"已选 {len(signals)} 条" if signals else "本期无"))
 
-            log.info("📰 抓取精选新闻的正文全文（仅 triage 选中条目）...")
-            attach_fulltexts(articles)
+                log.info("📰 抓取精选新闻的正文全文（仅 triage 选中条目）...")
+                attach_fulltexts(articles)
 
-            # ── #3 所有来源的重要条目无全文时，搜同题全文源回填 ──
-            log.info("📚 无全文条目回填（backfill）...")
-            backfill_reference_depth(articles)
+                # ── #3 所有来源的重要条目无全文时，搜同题全文源回填 ──
+                log.info("📚 无全文条目回填（backfill）...")
+                backfill_reference_depth(articles)
 
-            # ── #1 跨期事件串联：给确定是「旧事进展」的条目打 progress_of 标记 ──
-            log.info("📈 跨期事件串联（linkage）...")
-            tag_progress(articles)
+                # ── #1 跨期事件串联：给确定是「旧事进展」的条目打 progress_of 标记 ──
+                log.info("📈 跨期事件串联（linkage）...")
+                tag_progress(articles)
 
-            # ── P2-A 证据提取：在生成提示词前，提取每条文章的结构化证据 ──
-            log.info("📑 构建事实证据卡片 (evidence)...")
-            build_evidence_cards(articles)
-            articles = _filter_articles_with_body(articles)
-            if not articles:
-                raise RuntimeError("所有精选新闻均未取得正文，取消成稿与推送")
-            assign_article_tiers(articles)
-            for article in articles:
-                article["evidence_notice"] = evidence_notice(article)
-            # 成稿先使用本期事件上下文；只有送达成功才将它写入磁盘。
-            event_payload = update_event_archive(articles, persist=False)
+                # ── P2-A 证据提取：在生成提示词前，提取每条文章的结构化证据 ──
+                log.info("📑 构建事实证据卡片 (evidence)...")
+                build_evidence_cards(articles)
+                articles = _filter_articles_with_body(articles)
+                if not articles:
+                    raise RuntimeError("所有精选新闻均未取得正文，取消成稿与推送")
+                assign_article_tiers(articles)
+                for article in articles:
+                    article["evidence_notice"] = evidence_notice(article)
+                # 成稿先使用本期事件上下文；只有送达成功才将它写入磁盘。
+                event_payload = update_event_archive(articles, persist=False)
 
-            log.info("🤖 调用 DeepSeek 生成中文简报...")
-            summary = strip_audit_block(summarize_with_deepseek(articles))
-            expected_article_ids = [article["article_id"] for article in articles]
-            validate_digest_layout(summary, expected_article_ids)
+                log.info("🤖 调用 DeepSeek 生成中文简报...")
+                summary = strip_audit_block(summarize_with_deepseek(articles))
+                expected_article_ids = [article["article_id"] for article in articles]
+                validate_digest_layout(summary, expected_article_ids)
 
-            # ── 自评重写环：DeepSeek 给成稿打分，低于阈值带问题清单重写一次 ──
-            # ── P2-E 质量校验：根据 evidence cards 发现无支撑数字并要求重写 ──
-            log.info("📝 自评重写与事实幻觉校验 (critique & quality)...")
-            evidence_cards = [a["evidence_card"] for a in articles if "evidence_card" in a]
-            quality_report = validate_main_digest_evidence(summary, evidence_cards)
-            source_only = any(article.get("summary_mode") == "source_only" for article in articles)
-            rewrite_status = {}
-            protected_ids = [a["article_id"] for a in articles if a.get("summary_mode") in ("source_only", "evidence_brief")]
-            if not source_only and len(protected_ids) < len(articles):
-                summary = refine_digest(summary, quality_report=quality_report, evidence_cards=evidence_cards,
-                                        telemetry=rewrite_status, protected_ids=protected_ids)
-            else:
-                rewrite_status.update(status="skipped", reason="source_only_or_all_briefs", triggered=False)
-            fallback_ids = {item["article_id"] for item in rewrite_status.get("items", [])
-                            if item["status"] == "source_fallback"}
-            for article in articles:
-                if article["article_id"] in fallback_ids and not _has_article_body(article):
-                    article["summary_mode"] = "source_only"
-            source_only = source_only or any(
-                article.get("summary_mode") == "source_only" for article in articles
-            )
-            summary = apply_evidence_briefs(summary, articles)
-            # 重写后先清理内部审计，避免附加板块插入到审计或错误位置。
-            summary = strip_audit_block(summary)
-            validate_digest_layout(summary, expected_article_ids)
+                # ── 自评重写环：DeepSeek 给成稿打分，低于阈值带问题清单重写一次 ──
+                # ── P2-E 质量校验：根据 evidence cards 发现无支撑数字并要求重写 ──
+                log.info("📝 自评重写与事实幻觉校验 (critique & quality)...")
+                evidence_cards = [a["evidence_card"] for a in articles if "evidence_card" in a]
+                quality_report = validate_main_digest_evidence(summary, evidence_cards)
+                source_only = any(article.get("summary_mode") == "source_only" for article in articles)
+                rewrite_status = {}
+                protected_ids = [a["article_id"] for a in articles if a.get("summary_mode") in ("source_only", "evidence_brief")]
+                if not source_only and len(protected_ids) < len(articles):
+                    summary = refine_digest(summary, quality_report=quality_report, evidence_cards=evidence_cards,
+                                            telemetry=rewrite_status, protected_ids=protected_ids)
+                else:
+                    rewrite_status.update(status="skipped", reason="source_only_or_all_briefs", triggered=False)
+                fallback_ids = {item["article_id"] for item in rewrite_status.get("items", [])
+                                if item["status"] == "source_fallback"}
+                for article in articles:
+                    if article["article_id"] in fallback_ids and not _has_article_body(article):
+                        article["summary_mode"] = "source_only"
+                source_only = source_only or any(
+                    article.get("summary_mode") == "source_only" for article in articles
+                )
+                summary = apply_evidence_briefs(summary, articles)
+                # 重写后先清理内部审计，避免附加板块插入到审计或错误位置。
+                summary = strip_audit_block(summary)
+                validate_digest_layout(summary, expected_article_ids)
 
-            # ── #4-A 信息密度地板（观察期：只记日志摸阈值，暂不改稿）──
-            thin = density_floor([item for item in split_items(summary) if item["title"].startswith("🔥")])
-            if thin:
-                log.info(f"密度地板：{len(thin)} 条点评偏薄 → {thin}")
+                # ── #4-A 信息密度地板（观察期：只记日志摸阈值，暂不改稿）──
+                thin = density_floor([item for item in split_items(summary) if item["title"].startswith("🔥")])
+                if thin:
+                    log.info(f"密度地板：{len(thin)} 条点评偏薄 → {thin}")
 
-            # ── #2 成稿近重复终检：以主新闻标题为基准，剔除 scout/bio 撞题条目 ──
-            news_titles = [a["title"] for a in articles]
-            gaps, bio = dedup_secondary(news_titles, gaps, bio)
+                # ── #2 成稿近重复终检：以主新闻标题为基准，剔除 scout/bio 撞题条目 ──
+                news_titles = [a["title"] for a in articles]
+                gaps, bio = dedup_secondary(news_titles, gaps, bio)
 
-            # ── 重写后仍残留未核对数字时，保留全文分析并叠加保守的来源核对提示 ──
-            unresolved_number_ids = _attach_unverified_number_notices(summary, articles, evidence_cards)
+                # ── 仅 legacy AM：重写后仍残留未核对数字时，保留全文分析并叠加保守的来源核对提示 ──
+                unresolved_number_ids = (
+                    _attach_unverified_number_notices(summary, articles, evidence_cards)
+                    if is_legacy_am else set()
+                )
 
-            # ── 插入首屏总览与副板块卡片 ──
-            summary = _prepend_one_minute(summary, articles)
-            summary = _prepend_selection_table(summary, articles)
-            summary = _insert_gap_section(summary, gaps)
-            summary = _insert_bio_section(summary, bio)
-            summary = _insert_github_section(summary, repos)
-            summary = _insert_signals_section(summary, signals)
-            # ── 追加自媒体选题 ──
-            topic_articles = [
-                a for a in articles
-                if a.get("summary_mode") not in ("source_only", "evidence_brief")
-                and a.get("article_id") not in unresolved_number_ids
-            ]
-            if not topic_articles:
-                topic_articles = [a for a in articles if a.get("summary_mode") not in ("source_only", "evidence_brief")]
-            if not source_only and topic_articles:
-                summary = _insert_before_editorial(summary, generate_topics(topic_articles, gaps))
-            summary = _insert_evidence_notices(summary, articles)
+                # ── 插入首屏总览与副板块卡片 ──
+                summary = _prepend_one_minute(summary, articles)
+                summary = _prepend_selection_table(summary, articles)
+                summary = _insert_gap_section(summary, gaps)
+                summary = _insert_bio_section(summary, bio)
+                summary = _insert_github_section(summary, repos)
+                summary = _insert_signals_section(summary, signals)
+                # ── 追加自媒体选题 ──
+                topic_articles = [
+                    a for a in articles
+                    if a.get("summary_mode") not in ("source_only", "evidence_brief")
+                    and a.get("article_id") not in unresolved_number_ids
+                ]
+                if not topic_articles:
+                    topic_articles = [a for a in articles if a.get("summary_mode") not in ("source_only", "evidence_brief")]
+                if not source_only and topic_articles:
+                    summary = _insert_before_editorial(summary, generate_topics(topic_articles, gaps))
+                summary = _insert_evidence_notices(summary, articles)
 
-            # ── 去除 AI 自我审计块（内部自检用，读者无需看到）──
-            summary = strip_audit_block(summary)
-            validate_digest_layout(summary, expected_article_ids)
+                # ── 去除 AI 自我审计块（内部自检用，读者无需看到）──
+                summary = strip_audit_block(summary)
+                validate_digest_layout(summary, expected_article_ids)
 
-            # ── 在最终成稿上重新生成质量报告用于持久化 ──
-            final_quality_report = validate_main_digest_evidence(summary, evidence_cards)
-            final_quality_report["rewrite"] = rewrite_status
-            layout = validate_digest_layout_contract(summary, articles)
-            final_quality_report["layout_contract"] = layout
-            checks = (
-                "no_placeholder_url", "all_sources_have_http_url", "no_empty_section_filler",
-                "no_duplicate_section_headers", "within_serverchan_single_chunk", "within_target_budget",
-                "within_mobile_goal", "within_chinese_char_goal",
-            )
-            warnings = [check for check in checks if not layout[check]]
-            log.info("成稿版式：%d 字（汉字 %d） / %d UTF-8 字节，契约告警：%s",
-                     layout["chars"], layout["chinese_chars"], layout["utf8_bytes"],
-                     "、".join(warnings) or "无")
+                # ── 在最终成稿上重新生成质量报告用于持久化 ──
+                final_quality_report = validate_main_digest_evidence(summary, evidence_cards)
+                final_quality_report["rewrite"] = rewrite_status
+                layout = validate_digest_layout_contract(summary, articles)
+                final_quality_report["layout_contract"] = layout
+                checks = (
+                    "no_placeholder_url", "all_sources_have_http_url", "no_empty_section_filler",
+                    "no_duplicate_section_headers", "within_serverchan_single_chunk", "within_target_budget",
+                    "within_mobile_goal", "within_chinese_char_goal",
+                )
+                warnings = [check for check in checks if not layout[check]]
+                log.info("成稿版式：%d 字（汉字 %d） / %d UTF-8 字节，契约告警：%s",
+                         layout["chars"], layout["chinese_chars"], layout["utf8_bytes"],
+                         "、".join(warnings) or "无")
 
-            # article_id is an internal validation marker and must never reach readers.
-            summary = strip_internal_article_ids(compact_source_briefs(summary, articles))
+                # article_id is an internal validation marker and must never reach readers.
+                summary = strip_internal_article_ids(compact_source_briefs(summary, articles))
         log_push_volume(summary)
 
         # ── 多渠道推送 ──────────────────────────────────
