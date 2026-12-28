@@ -1,6 +1,60 @@
 # 活跃事件总览
 
-> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-28 07:33。
+> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-29 07:33。
+
+## Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island
+- 状态：更新中；首见 2026-12-29；最近更新 2026-12-29
+- 最新事实："This was not some remote or theoretical danger thousands of miles away.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261229_438c6b4d712a`
+
+## Ghost of Yōtei’s Unofficial PC Port Is Out Now, Featuring NVIDIA DLSS, Hardware Ray Tracing and Frame Generation via Modder alielmorsy’s KytyPS5-Based Build
+- 状态：更新中；首见 2026-12-29；最近更新 2026-12-29
+- 最新事实：Sucker Punch's Ghost of Yōtei was possibly the very first PlayStation exclusive to have its already planned PC port cut due to Sony's multiplatform policy change, but now a modder has released an unofficial port.
+- 事件 ID：`evt_20261229_05d812868efe`
+
+## Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test
+- 状态：更新中；首见 2026-12-29；最近更新 2026-12-29
+- 最新事实：- An offline Windows test produced a report containing 136 fields, although a live session requested just 26 checks.
+- 事件 ID：`evt_20261229_7f1c69e6e3dc`
+
+## 75,000 Palestinians killed in Israel’s genocidal war on Gaza
+- 状态：更新中；首见 2026-12-29；最近更新 2026-12-29
+- 最新事实：75,000 Palestinians killed in Israel’s genocidal war on Gaza NewsFeed 75,000 Palestinians killed in Israel’s genocidal war on Gaza The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians, with more than 176,800 wounded since October 20
+- 事件 ID：`evt_20261229_5836aeeb2bef`
+
+## US removes CXMT from Pentagon’s list of Chinese military companies, notice shows
+- 状态：更新中；首见 2026-12-29；最近更新 2026-12-29
+- 最新事实：US removes CXMT from Pentagon’s list of Chinese military companies, notice shows The defence department’s move hands a top Beijing chipmaker a legal win just as Washington considers tighter curbs on China’s tech access The US is removing Chinese memory chipmaker CXMT from a Penta
+- 事件 ID：`evt_20261229_18f1e944670a`
+
+## U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain
+- 状态：更新中；首见 2026-12-29；最近更新 2026-12-29
+- 最新事实：U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain — report cites $100,000 cash payment, perks, and fixer photo A senior Nvidia employee has reportedly been bribed in exchange for shipments of AI chips.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261229_20d80a63d799`
+
+## The Mind of a DeepSeek Engineer
+- 状态：更新中；首见 2026-12-29；最近更新 2026-12-29
+- 最新事实：Inside the Mind of a DeepSeek Engineer In a newly published year-end essay, DeepSeek engineer Liu Shengyu reflects on the China- US AI race, the future of humanity, and a summer that already feels like a lost golden age Today, I came across a year-end reflection by Liu Shengyu (刘
+- 事件 ID：`evt_20261229_9bcf91a32b54`
+
+## Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash
+- 状态：更新中；首见 2026-12-29；最近更新 2026-12-29
+- 最新事实：Gox-linked wallets moved about 34,358 BTC, worth roughly $1.66 billion, to new addresses late Sunday, their first transfers since June.
+- 事件 ID：`evt_20261229_f69cd438f216`
+
+## Wu Qing’s 2027 challenge: keeping China stocks afloat after state rescue
+- 状态：更新中；首见 2026-12-29；最近更新 2026-12-29
+- 最新事实：Advertisement Wu Qing’s 2027 challenge: keeping China stocks afloat after state rescue Following unprecedented state intervention, China’s stock market chief must convince investors the rebound can last 3-MIN READ3-MIN Listen Zhang Shidongin Shanghai China’s stock market chief co
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261229_3869c0ea2335`
+
+## Serbia's student-led movement declares victory in presidential election
+- 状态：更新中；首见 2026-12-29；最近更新 2026-12-29
+- 最新事实：Serbia's student-led movement declares victory in presidential election - Published Serbia's student led-movement declared victory in the country's presidential election on Sunday evening, with preliminary results showing their candidate, Radomir SaiÄiÄ, winning more than 80% of 
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261229_c0d3665c3a09`
 
 ## Endings and Beginnings
 - 状态：更新中；首见 2026-12-28；最近更新 2026-12-28
@@ -2049,68 +2103,4 @@
 - 最新事实：Iran rial hits record low near 3 million per dollar as inflation, sanctions bite&nbsp;&nbsp;Reuters
 - 仍待观察：正文未抓到；缺少明确时间
 - 事件 ID：`evt_20261129_6744a51700a2`
-
-## US military says it disabled merchant ship trying to breach Iran blockade
-- 状态：更新中；首见 2026-11-28；最近更新 2026-11-28
-- 最新事实：US military says it disabled merchant ship trying to breach Iran blockade The US military says it disabled the Palau-flagged ship’s propulsion but its crew was unharmed.
-- 事件 ID：`evt_20261128_43308a7ce7d5`
-
-## EXODUS Runs on an RTX 2060 at 1080p 30FPS Minimum, but Its 4K 60FPS Tier Jumps to an RTX 5080 + 9800X3D and 32GB of RAM
-- 状态：更新中；首见 2026-11-28；最近更新 2026-11-28
-- 最新事实：Over four months ahead of the game's launch, EXODUS developer Archetype Entertainment has quietly released the PC system requirements for the upcoming sci-fi action RPG.
-- 事件 ID：`evt_20261128_df78469ef3f3`
-
-## Anthropic Shares Jump After Volatile First Week Since IPO
-- 状态：更新中；首见 2026-11-28；最近更新 2026-11-28
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261128_06564d2e93dd`
-
-## Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support
-- 状态：更新中；首见 2026-11-28；最近更新 2026-11-28
-- 最新事实：Chinese stocks rebounded sharply on Friday after a rare intraday state media readout cheered investors as top policymakers pledged to expand the role of state-backed funds in supporting the market.
-- 事件 ID：`evt_20261128_eb0c121b1f2e`
-
-## Putin unveils new Russian nuclear-powered submarine with hypersonic weapons
-- 状态：更新中；首见 2026-11-28；最近更新 2026-11-28
-- 最新事实：Putin unveils new Russian nuclear-powered submarine with hypersonic weapons The Kremlin plans to expand its naval fleet with five new nuclear submarines by 2030.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261128_6f900e628dfa`
-
-## Divisions deepen between EU member states after tense budget summit
-- 状态：更新中；首见 2026-11-28；最近更新 2026-11-28
-- 最新事实：Divisions deepen between EU member states after tense budget summit November 27, 2026 EU leaders arrived in Brussels braced for a difficult showdown over the bloc's multitrillion-euro seven-year budget.
-- 事件 ID：`evt_20261128_5b762737182d`
-
-## Zelensky criticises 'strange' Trump-Putin friendship in BBC interview
-- 状态：更新中；首见 2026-11-28；最近更新 2026-11-28
-- 最新事实：Zelensky criticises 'strange' Trump-Putin friendship in BBC interview - Published Volodymyr Zelensky has voiced deep frustration with the US, criticising Donald Trump for calling Vladimir Putin "my friend" and saying delays in delivering vital anti-ballistic missiles were costing
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261128_08c0ab573b18`
-
-## Will Taiwan vote to revive nuclear power – and why does that matter for AI?
-- 状态：更新中；首见 2026-11-28；最近更新 2026-11-28
-- 最新事实：Will Taiwan vote to revive nuclear power – and why does that matter for AI?
-- 事件 ID：`evt_20261128_316f8945b638`
-
-## Get the cheapest RTX 5070 around this Black Friday with Gigabyte's $839 Gaming OC card
-- 状态：更新中；首见 2026-11-28；最近更新 2026-11-28
-- 最新事实：Get the cheapest RTX 5070 around this Black Friday with Gigabyte's $839 Gaming OC card — midrange Blackwell continues to shine with DLSS 4.5 and DLSS 5 This is the best deal we've seen on an RTX 5070 this Black Friday.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261128_e9f375a23348`
-
-## The S&P 500 is in a correction. Bear markets and recessions don't always follow
-- 状态：更新中；首见 2026-11-28；最近更新 2026-11-28
-- 最新事实：20 for the first time since April 2025 as stocks pulled back sharply from October's record highs.
-- 事件 ID：`evt_20261128_2343f5584516`
-
-## zhouxiaoka/autoclip
-- 状态：更新中；首见 2026-11-28；最近更新 2026-11-28
-- 最新事实：The open-source OpusClip alternative — local-first AI clipping for podcasts, interviews, and gaming streams with smart reframing, captions, covers, titles, and built-in MCP for AI agents.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261128_28707f84ddbd`
-
-## Constraint-Aware Test-Time Scoring for LLM and VLM Candidate Selection
-- 状态：更新中；首见 2026-11-28；最近更新 2026-11-28
-- 最新事实：Computer Science > Artificial Intelligence [Submitted on 31 Aug 2026] Title:Constraint-Aware Test-Time Scoring for LLM and VLM Candidate Selection View PDF HTML (experimental) Abstract:When an LLM or VLM produces several candidate answers, picking the best one usually relies on t
-- 事件 ID：`evt_20261128_304af9913589`
 

@@ -1,0 +1,302 @@
+{
+  "schema_version": 2,
+  "total_items": 10,
+  "items_without_fulltext": 0,
+  "limited_evidence_ratio": 0.0,
+  "items_with_headline_only_numbers": 0,
+  "number_check_counts": {
+    "extraction_miss": 3,
+    "unsupported": 3,
+    "supported": 6
+  },
+  "items_with_unsupported_numbers": 2,
+  "items_with_missing_evidence": 0,
+  "unmatched_evidence_ids": [],
+  "validation_complete": true,
+  "unsupported_ratio": 0.2,
+  "items": [
+    {
+      "article_id": "a1_c0e25e132e537cc789a78ae6",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_48aa08fdd0283f65dfc024df",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [
+        {
+          "text": "250 万",
+          "value": 2500000.0,
+          "unit": "number",
+          "status": "extraction_miss",
+          "evidence": [
+            {
+              "text": "2.5",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "300 万",
+          "value": 3000000.0,
+          "unit": "number",
+          "status": "extraction_miss",
+          "evidence": [
+            {
+              "text": "3 million units",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        }
+      ],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_707657ddec73fc2c54c05187",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_61621af83ee540159054daa7",
+      "has_unsupported_numbers": true,
+      "unsupported_list": [
+        75000.0,
+        75000.0
+      ],
+      "claim_checks": [
+        {
+          "text": "7.5 万",
+          "value": 75000.0,
+          "unit": "number",
+          "status": "unsupported",
+          "evidence": []
+        },
+        {
+          "text": "75,000 人",
+          "value": 75000.0,
+          "unit": "people",
+          "status": "unsupported",
+          "evidence": []
+        },
+        {
+          "text": "176,800 人",
+          "value": 176800.0,
+          "unit": "people",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "176,800 wounded",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        }
+      ],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_f3205c1a4bf85d41193ac8c1",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_20eac88caf603f87af068183",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_4fcf8ea1bd0a1ef0f262d422",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [
+        {
+          "text": "86.6%",
+          "value": 86.6,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "86.6%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "83.7%",
+          "value": 83.7,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "83.7%",
+              "source_id": "source:primary",
+              "content_level": "summary"
+            },
+            {
+              "text": "83.7%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "33.2%",
+          "value": 33.2,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "33.2%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        }
+      ],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_1495d154eb64dbd53379ab3a",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [
+        {
+          "text": "10 万美元",
+          "value": 100000.0,
+          "unit": "USD",
+          "status": "extraction_miss",
+          "evidence": [
+            {
+              "text": "$100,000",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            },
+            {
+              "text": "$100,000",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        }
+      ],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_374ea72bafff49990031b9d3",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_cac355120f132af8d2e520f6",
+      "has_unsupported_numbers": true,
+      "unsupported_list": [
+        34000.0
+      ],
+      "claim_checks": [
+        {
+          "text": "3.4 万",
+          "value": 34000.0,
+          "unit": "number",
+          "status": "unsupported",
+          "evidence": []
+        },
+        {
+          "text": "16.6 亿美元",
+          "value": 1660000000.0000002,
+          "unit": "USD",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "$1.66 billion",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            },
+            {
+              "text": "$1.66 billion",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "16.6 亿美元",
+          "value": 1660000000.0000002,
+          "unit": "USD",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "$1.66 billion",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            },
+            {
+              "text": "$1.66 billion",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        }
+      ],
+      "has_fulltext": true
+    }
+  ],
+  "rewrite": {
+    "triggered": true,
+    "status": "partial",
+    "mode": "evidence_items",
+    "judge_status": "complete",
+    "judge_score": 6.0,
+    "judge_model": "deepseek-flash",
+    "items": [
+      {
+        "article_id": "a1_c0e25e132e537cc789a78ae6",
+        "status": "accepted"
+      },
+      {
+        "article_id": "a1_48aa08fdd0283f65dfc024df",
+        "status": "accepted"
+      },
+      {
+        "article_id": "a1_707657ddec73fc2c54c05187",
+        "status": "accepted"
+      },
+      {
+        "article_id": "a1_61621af83ee540159054daa7",
+        "status": "budget_exhausted"
+      },
+      {
+        "article_id": "a1_cac355120f132af8d2e520f6",
+        "status": "budget_exhausted"
+      }
+    ],
+    "unmapped_judge_issues": []
+  },
+  "layout_contract": {
+    "no_placeholder_url": true,
+    "all_sources_have_http_url": true,
+    "invalid_source_article_ids": [],
+    "no_empty_section_filler": true,
+    "no_duplicate_section_headers": true,
+    "chars": 6035,
+    "chinese_chars": 2540,
+    "utf8_bytes": 12030,
+    "within_chinese_char_goal": false,
+    "within_serverchan_single_chunk": true,
+    "within_target_budget": true,
+    "within_mobile_goal": true
+  }
+}
