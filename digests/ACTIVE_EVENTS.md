@@ -1,6 +1,68 @@
 # 活跃事件总览
 
-> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-29 07:33。
+> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-30 07:33。
+
+## US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting
+- 状态：更新中；首见 2026-12-30；最近更新 2026-12-30
+- 最新事实：US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting - Published The US has insisted that Cuba poses a "growing offensive military threat" after facing fierce criticism at the United Nations from world powers, which urged it to hold off f
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261230_b08138066394`
+
+## Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI
+- 状态：更新中；首见 2026-12-30；最近更新 2026-12-30
+- 最新事实：Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI Moore Threads throws down with the most VRAM of any consumer GPU.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261230_a3517a383d7b`
+
+## Gears of War: Judgment Finally Runs Natively on PC Thanks to Modder OverkillLabs, Who Added Path Tracing, Frame Generation, HDR, Ultrawide Support and Much More
+- 状态：更新中；首见 2026-12-30；最近更新 2026-12-30
+- 最新事实：2013's Xbox 360 exclusive Gears of War: Judgment now runs natively on PC (Windows), with experimental versions available for Linux and macOS as well.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261230_6bc12d404bc2`
+
+## ConfusedTCP: Linux remote kernel memory corruption on default configuration
+- 状态：更新中；首见 2026-12-30；最近更新 2026-12-30
+- 最新事实：Message-ID: <20261229190159.61446-1-juanagusnicco@gmail.com> Date: Tue, 29 Dec 2026 14:01:59 -0500 From: Juan Agustin Niccolini <juanagusnicco@...il.com> To: oss-security@...ts.openwall.com Subject: CVE-2026-157840 "ConfusedTCP": Linux remote kernel memory corruption on default c
+- 事件 ID：`evt_20261230_9a0126043fae`
+
+## Google says attacker stole code of Gemini AI models in cyber breach
+- 状态：更新中；首见 2026-12-30；最近更新 2026-12-30
+- 最新事实：Alphabet said Tuesday that an attacker last week stole code from versions of two of Google's Gemini models by breaking into a cloud testing environment.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261230_7eac37b413ee`
+
+## ‘Muddled middle’: the US AI chip dilemma – restrict China’s rise or keep selling to it?
+- 状态：更新中；首见 2026-12-30；最近更新 2026-12-30
+- 最新事实：Advertisement In Focus‘Muddled middle’: the US AI chip dilemma – restrict China’s rise or keep selling to it?
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261230_e3f0064b58a8`
+
+## Steam slop is a problem, but stricter Valve curation is a fraught solution
+- 状态：更新中；首见 2026-12-30；最近更新 2026-12-30
+- 最新事实：Valve has struggled to keep up with the submissions, cancelling a planned Next Fest demo event while it hires more staff to help inexperienced developers get their games through the approval process.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261230_31038f689262`
+
+## After sweeping victories, Serbia's Student List must now get to work
+- 状态：更新中；首见 2026-12-30；最近更新 2026-12-30
+- 最新事实：After sweeping victories, Serbia's Student List must now get to work December 29, 2026 For many in Serbia, the outcome of Sunday's presidential election was a foregone conclusion.
+- 事件 ID：`evt_20261230_5fe066e584a6`
+
+## Musk, Zuckerberg, Altman and others to face US Congress AI hearing
+- 状态：更新中；首见 2026-12-30；最近更新 2026-12-30
+- 最新事实：Advertisement Musk, Zuckerberg, Altman and others to face US Congress AI hearing World’s most prominent technology executives will testify before US lawmakers in February, as Democrats push for tougher AI regulation 3-MIN READ3-MIN Listen Lucy Quagginin New York America’s leading
+- 事件 ID：`evt_20261230_b3415505d03e`
+
+## One of the World's Top Bitcoin Mining Nations Is Now Mining for the State
+- 状态：更新中；首见 2026-12-30；最近更新 2026-12-30
+- 最新事实：- Under the mechanism, investors building unsubsidized data centers transfer 10% of mined assets to the state; a first 90 MW project is live, with 300 MW planned.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261230_4fd87e63519b`
+
+## Can Iraq's crackdown on Kataib Hezbollah help Lebanon?
+- 状态：更新中；首见 2026-12-30；最近更新 2026-12-30
+- 最新事实：December 29, 2026 To the casual observer, recent protests and violence in Lebanon and Iraq look similar.
+- 事件 ID：`evt_20261230_a32d4ad7f03c`
 
 ## Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island
 - 状态：更新中；首见 2026-12-29；最近更新 2026-12-29
@@ -2030,77 +2092,4 @@
 - 最新事实：Jensen Huang is heading to Washington, and what the Nvidia CEO says to Congress in the week ahead could influence its policy response toward artificial intelligence, with long-running ramifications for the market.
 - 仍待观察：缺少明确时间
 - 事件 ID：`evt_20261130_a0c93641ffc2`
-
-## OpenAI countersues Apple over trade secrets as AI race heats up
-- 状态：更新中；首见 2026-11-28；最近更新 2026-11-29
-- 最新事实：In a federal lawsuit filed in July, Apple sued the artificial intelligence (AI) company and two of its employees who previously worked for Apple, claiming it had engaged in a "pattern of theft" of proprietary information.
-- 事件 ID：`evt_20261128_bf57a8b0abb4`
-
-## ‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade
-- 状态：更新中；首见 2026-11-29；最近更新 2026-11-29
-- 最新事实：The local elections were fought mainly on bread-and-butter issues such as housing costs and wealth distribution rather than cross-Strait relations.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261129_9510736be07a`
-
-## Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang
-- 状态：更新中；首见 2026-11-29；最近更新 2026-11-29
-- 最新事实：Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang Alice Huang famously also had an affair with Nvidia CEO Jensen Huang and previously worked at a customer of the company, Megaspeed.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261129_28a5923164d9`
-
-## Ukraine reports at least 9 killed, Russia shoots down over 1200 drones
-- 状态：更新中；首见 2026-11-29；最近更新 2026-11-29
-- 最新事实：Seven people were killed and seven others wounded in a Russian attack on an enterprise in Nizhyn, in Ukraine’s northern Chernihiv region, the State Emergency Service reported on Saturday.
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261129_b78d82f9ceb2`
-
-## Myanmar air strike on wedding venue kills 20, including children: witnesses
-- 状态：更新中；首见 2026-11-29；最近更新 2026-11-29
-- 最新事实：Around 20 people were killed when a Myanmar military air strike hit a wedding venue in a conflict area on Saturday, witnesses said, the second mass casualty incident in the country in three days.
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261129_504f6c62d8ae`
-
-## Anthropic denies that Claude is ‘trained to sabotage work’
-- 状态：更新中；首见 2026-11-29；最近更新 2026-11-29
-- 最新事实：Over the long weekend, Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261129_3e469fd95f8e`
-
-## Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%
-- 状态：更新中；首见 2026-11-29；最近更新 2026-11-29
-- 最新事实：World Liberty's so-called governance token, WLFI, last traded at about $0.016, down more than 50% from $0.037 a day earlier, according to data from CoinMarketCap.
-- 事件 ID：`evt_20261129_b9c15e0204bc`
-
-## Netanyahu offers to rotate Israel PM role with Eisenkot, let rival go first
-- 状态：更新中；首见 2026-11-29；最近更新 2026-11-29
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261129_baa72f141263`
-
-## Two staff killed in Israeli strike on Gaza medical clinic, MSF says
-- 状态：更新中；首见 2026-11-29；最近更新 2026-11-29
-- 最新事实：In a statement, the Israel Defense Forces (IDF) said the two people were Hamas operatives "acting as security guards at a clinic operated by MSF".
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261129_6c853160b277`
-
-## GIGABYTE’s Control Center Development Team Was Fired After AI Analysis Revealed The Software Was Causing Frame-Pacing Issues On NVIDIA GPUs
-- 状态：更新中；首见 2026-11-29；最近更新 2026-11-29
-- 最新事实：- 0-20%: Unlikely - Lacks credible sources - 21-40%: Questionable - Some concerns remain - 41-60%: Plausible - Reasonable evidence - 61-80%: Probable - Strong evidence - 81-100%: Highly Likely - Multiple reliable sources 45% Plausible The role of AI has branched out towards diagn
-- 事件 ID：`evt_20261129_2ec5cd3d520e`
-
-## Silent Hill 3 Gets Free Fan-Made Definitive Edition With Ray Tracing, NVIDIA DLSS, AMD FSR, Frame Generation, And More
-- 状态：更新中；首见 2026-11-29；最近更新 2026-11-29
-- 最新事实：Just days after we covered a new native PC port of the original Silent Hill featuring ray tracing and other modern rendering technologies, another entry in Konami's legendary survival horror franchise is receiving an ambitious community-driven overhaul.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261129_11643430594c`
-
-## Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value
-- 状态：更新中；首见 2026-11-29；最近更新 2026-11-29
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261129_da916943e969`
-
-## Iran rial hits record low near 3 million per dollar as inflation, sanctions bite
-- 状态：更新中；首见 2026-11-29；最近更新 2026-11-29
-- 最新事实：Iran rial hits record low near 3 million per dollar as inflation, sanctions bite&nbsp;&nbsp;Reuters
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261129_6744a51700a2`
 

@@ -1,0 +1,255 @@
+{
+  "schema_version": 2,
+  "total_items": 11,
+  "items_without_fulltext": 0,
+  "limited_evidence_ratio": 0.0,
+  "items_with_headline_only_numbers": 0,
+  "number_check_counts": {
+    "supported": 4,
+    "unsupported": 2
+  },
+  "items_with_unsupported_numbers": 1,
+  "items_with_missing_evidence": 0,
+  "unmatched_evidence_ids": [],
+  "validation_complete": true,
+  "unsupported_ratio": 0.09090909090909091,
+  "items": [
+    {
+      "article_id": "a1_5b7fd0fcaa95ae6d693d89ef",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_82220270be78e9e9d0aa049b",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_4b58b6b731108cb316e80de7",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_76f11f21963efafc394c0274",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_6ae334e1f15143550ecc402c",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_dae9433c3afce7a53d997b51",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [
+        {
+          "text": "85%",
+          "value": 85.0,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "85%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        }
+      ],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_d60aa9b07682e76dd83422e3",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_93b64a03f3ff01628c4fd479",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_069febd8ad8d923686104961",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_cc7e0693f6c52874fe67acae",
+      "has_unsupported_numbers": true,
+      "unsupported_list": [
+        35000.0,
+        35000.0
+      ],
+      "claim_checks": [
+        {
+          "text": "3.5 万",
+          "value": 35000.0,
+          "unit": "number",
+          "status": "unsupported",
+          "evidence": []
+        },
+        {
+          "text": "3.5 万",
+          "value": 35000.0,
+          "unit": "number",
+          "status": "unsupported",
+          "evidence": []
+        }
+      ],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_66ec333bc21256840dce8350",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [
+        {
+          "text": "10%",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "10%",
+              "source_id": "source:primary",
+              "content_level": "summary"
+            },
+            {
+              "text": "10%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            },
+            {
+              "text": "10%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "10%",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "10%",
+              "source_id": "source:primary",
+              "content_level": "summary"
+            },
+            {
+              "text": "10%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            },
+            {
+              "text": "10%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "7 亿美元",
+          "value": 700000000.0,
+          "unit": "USD",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "$700 million",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            },
+            {
+              "text": "$700 million",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        }
+      ],
+      "has_fulltext": true
+    }
+  ],
+  "rewrite": {
+    "triggered": true,
+    "status": "partial",
+    "mode": "evidence_items",
+    "judge_status": "complete",
+    "judge_score": 6.0,
+    "judge_model": "deepseek-flash",
+    "items": [
+      {
+        "article_id": "a1_5b7fd0fcaa95ae6d693d89ef",
+        "status": "accepted"
+      },
+      {
+        "article_id": "a1_82220270be78e9e9d0aa049b",
+        "status": "kept_original"
+      },
+      {
+        "article_id": "a1_76f11f21963efafc394c0274",
+        "status": "accepted"
+      },
+      {
+        "article_id": "a1_6ae334e1f15143550ecc402c",
+        "status": "budget_exhausted"
+      },
+      {
+        "article_id": "a1_d60aa9b07682e76dd83422e3",
+        "status": "budget_exhausted"
+      },
+      {
+        "article_id": "a1_93b64a03f3ff01628c4fd479",
+        "status": "budget_exhausted"
+      },
+      {
+        "article_id": "a1_069febd8ad8d923686104961",
+        "status": "budget_exhausted"
+      },
+      {
+        "article_id": "a1_cc7e0693f6c52874fe67acae",
+        "status": "budget_exhausted"
+      },
+      {
+        "article_id": "a1_66ec333bc21256840dce8350",
+        "status": "budget_exhausted"
+      }
+    ],
+    "unmapped_judge_issues": [
+      "全局（“1 分钟看懂”）：“市场情绪温度计：谨慎偏冷，约 38/100”是自造指数，未给出任何来源、计算方法或口径，读者无法核验，属无依据数据；应删去，或替换为可溯源指标（如 VIX、主要股指或汇率变动）。开头的“三条主线彼此咬合……谁能交付、谁能管住”也偏空泛，建议压缩。"
+    ]
+  },
+  "layout_contract": {
+    "no_placeholder_url": true,
+    "all_sources_have_http_url": true,
+    "invalid_source_article_ids": [],
+    "no_empty_section_filler": true,
+    "no_duplicate_section_headers": true,
+    "chars": 6301,
+    "chinese_chars": 2474,
+    "utf8_bytes": 12154,
+    "within_chinese_char_goal": false,
+    "within_serverchan_single_chunk": true,
+    "within_target_budget": true,
+    "within_mobile_goal": true
+  }
+}

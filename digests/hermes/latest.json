@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "source": "daily-news-digest",
-  "run_key": "2026-12-29-AM",
-  "date": "2026-12-29",
+  "run_key": "2026-12-30-AM",
+  "date": "2026-12-30",
   "session": "AM",
-  "delivered_at": "2026-12-29T07:33:50.135762+08:00",
+  "delivered_at": "2026-12-30T07:33:04.261136+08:00",
   "delivery_successful": true,
-  "exported_at": "2026-12-28T23:33:50.137582+00:00",
+  "exported_at": "2026-12-29T23:33:04.262818+00:00",
   "quality": {
     "schema_version": 2,
-    "total_items": 10,
-    "items_with_unsupported_numbers": 2,
-    "unsupported_ratio": 0.2,
+    "total_items": 11,
+    "items_with_unsupported_numbers": 1,
+    "unsupported_ratio": 0.09090909090909091,
     "items_without_fulltext": 0,
     "items_with_headline_only_numbers": 0,
     "rewrite": {
@@ -23,140 +23,168 @@
       "judge_model": "deepseek-flash",
       "items": [
         {
-          "article_id": "a1_c0e25e132e537cc789a78ae6",
+          "article_id": "a1_5b7fd0fcaa95ae6d693d89ef",
           "status": "accepted"
         },
         {
-          "article_id": "a1_48aa08fdd0283f65dfc024df",
+          "article_id": "a1_82220270be78e9e9d0aa049b",
+          "status": "kept_original"
+        },
+        {
+          "article_id": "a1_76f11f21963efafc394c0274",
           "status": "accepted"
         },
         {
-          "article_id": "a1_707657ddec73fc2c54c05187",
-          "status": "accepted"
-        },
-        {
-          "article_id": "a1_61621af83ee540159054daa7",
+          "article_id": "a1_6ae334e1f15143550ecc402c",
           "status": "budget_exhausted"
         },
         {
-          "article_id": "a1_cac355120f132af8d2e520f6",
+          "article_id": "a1_d60aa9b07682e76dd83422e3",
+          "status": "budget_exhausted"
+        },
+        {
+          "article_id": "a1_93b64a03f3ff01628c4fd479",
+          "status": "budget_exhausted"
+        },
+        {
+          "article_id": "a1_069febd8ad8d923686104961",
+          "status": "budget_exhausted"
+        },
+        {
+          "article_id": "a1_cc7e0693f6c52874fe67acae",
+          "status": "budget_exhausted"
+        },
+        {
+          "article_id": "a1_66ec333bc21256840dce8350",
           "status": "budget_exhausted"
         }
       ],
-      "unmapped_judge_issues": []
+      "unmapped_judge_issues": [
+        "全局（“1 分钟看懂”）：“市场情绪温度计：谨慎偏冷，约 38/100”是自造指数，未给出任何来源、计算方法或口径，读者无法核验，属无依据数据；应删去，或替换为可溯源指标（如 VIX、主要股指或汇率变动）。开头的“三条主线彼此咬合……谁能交付、谁能管住”也偏空泛，建议压缩。"
+      ]
     }
   },
   "items": [
     {
-      "article_id": "a1_c0e25e132e537cc789a78ae6",
-      "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-      "publisher": "CNBC",
-      "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
-      "category": "财经",
-      "published_at": "2026-12-28T22:49:48+00:00",
-      "why_relevant": "美袭古巴，特朗普称直接威胁",
-      "relevance_score": 9.0,
+      "article_id": "a1_5b7fd0fcaa95ae6d693d89ef",
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC World",
+      "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+      "category": "国际",
+      "published_at": "2026-12-29T20:40:58+00:00",
+      "why_relevant": "美袭古巴后在联合国遭中俄批，古特雷斯指违法",
+      "relevance_score": 8.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "\"This was not some remote or theoretical danger thousands of miles away.",
+          "text": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting - Published The US has insisted that Cuba poses a \"growing offensive military threat\" after facing fierce criticism at the United Nations from world powers, which urged it to hold off f",
           "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.805195+08:00",
-          "content_sha256": "8c9319fafbbb5f4a658140a84d332fe5b770995945648c5c9dfa2b0541ffa58e",
-          "excerpt": "\"This was not some remote or theoretical danger thousands of miles away.",
-          "sentence_hash": "422124fac1e7fe848bc8475d644aec548f050b7caa3522117666005664bb2387",
+          "captured_at": "2026-12-30T07:31:41.070666+08:00",
+          "content_sha256": "be2b060655a06f97816bbdffde6da92dab5c943a3ee12530eec346cbccc5107a",
+          "excerpt": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting - Published The US has insisted that Cuba poses a \"growing offensive military threat\" after facing fierce criticism at the United Nations from world powers, which urged it to hold off f",
+          "sentence_hash": "d5bda6dad5b06e43e4a4229913b5da39a5fdd5bc2ee9dd92556efcfc5fc95bfc",
           "anchors": [
-            "et"
+            "us"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "It was a direct threat to our homeland,\" Trump said at a news conference at his Florida residence Mar-a-Lago less than eight hours after announcing what he called a \"precision strike\" on Cuba.",
+          "text": "Russia told an emergency UN Security Council meeting there \"can be no justification\" for what it called an \"entirely unprovoked and unlawful\" strike on a Havana shipyard on Monday.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.805220+08:00",
-          "content_sha256": "8c9319fafbbb5f4a658140a84d332fe5b770995945648c5c9dfa2b0541ffa58e",
-          "excerpt": "It was a direct threat to our homeland,\" Trump said at a news conference at his Florida residence Mar-a-Lago less than eight hours after announcing what he called a \"precision strike\" on Cuba.",
-          "sentence_hash": "659ab15c3039aeae54e2b4cba6c973ccd2fd46f3f64b820dbddda468f4fd53ca",
+          "captured_at": "2026-12-30T07:31:41.070693+08:00",
+          "content_sha256": "be2b060655a06f97816bbdffde6da92dab5c943a3ee12530eec346cbccc5107a",
+          "excerpt": "Russia told an emergency UN Security Council meeting there \"can be no justification\" for what it called an \"entirely unprovoked and unlawful\" strike on a Havana shipyard on Monday.",
+          "sentence_hash": "16cf1fb312c830f907457d1da7fae2c3faa0dd2329e3c8856bd8d65cf6df380f",
           "anchors": [
-            "all"
+            "un",
+            "us",
+            "there"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "did not have evidence that Havana was planning an imminent attack.",
+          "text": "China also condemned the attack, saying Cuba had just cause to safeguard its independence.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.805234+08:00",
-          "content_sha256": "8c9319fafbbb5f4a658140a84d332fe5b770995945648c5c9dfa2b0541ffa58e",
-          "excerpt": "did not have evidence that Havana was planning an imminent attack.",
-          "sentence_hash": "a1878772c440657aa1810cacc5da0549faaa5a50ba932f6f0061c24cce87c14d",
+          "captured_at": "2026-12-30T07:31:41.070707+08:00",
+          "content_sha256": "be2b060655a06f97816bbdffde6da92dab5c943a3ee12530eec346cbccc5107a",
+          "excerpt": "China also condemned the attack, saying Cuba had just cause to safeguard its independence.",
+          "sentence_hash": "4710094280d4642b8ecdcdcd414ebe64a42079675c9211fe7d60a8d7dd12b96a",
           "anchors": [
-            "did"
+            "us"
           ]
         },
         {
           "fact_id": "f4",
-          "text": "He insisted, however, that Cuba's \"accumulation\" of sophisticated weaponry showed that the island would have taken action eventually.",
+          "text": "- Published20 hours ago - Trump chose a limited strike on Cuba - but what comes next is unclear - Published20 hours ago On Monday, President Donald Trump announced that US forces had launched \"a precision strike\" on a shipyard in Havana, accusing Cuba of \"covertly building, devel",
           "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.805250+08:00",
-          "content_sha256": "8c9319fafbbb5f4a658140a84d332fe5b770995945648c5c9dfa2b0541ffa58e",
-          "excerpt": "He insisted, however, that Cuba's \"accumulation\" of sophisticated weaponry showed that the island would have taken action eventually.",
-          "sentence_hash": "73e5c891908c0a85eb9a709d48e9f5e50348961f78834e7e76583d17c6a692fa",
+          "captured_at": "2026-12-30T07:31:41.070739+08:00",
+          "content_sha256": "be2b060655a06f97816bbdffde6da92dab5c943a3ee12530eec346cbccc5107a",
+          "excerpt": "- Published20 hours ago - Trump chose a limited strike on Cuba - but what comes next is unclear - Published20 hours ago On Monday, President Donald Trump announced that US forces had launched \"a precision strike\" on a shipyard in Havana, accusing Cuba of \"covertly building, devel",
+          "sentence_hash": "3b8c70878aa91a1e1f13ef8f9c9aa292f9616f2f54fd9b972414fea1efc01629",
           "anchors": [
-            "all"
+            "un",
+            "us",
+            "but"
           ]
         },
         {
           "fact_id": "f5",
-          "text": "\"We had a very strong indication that, based upon fact, that something would have happened at some point,\" he said.",
+          "text": "Waltz echoed these claims in his statement to the Security Council - without offering any new evidence - saying Cuba was developing \"critical infrastructure\" to produce drones capable of attacking Florida and commercial shipping lanes.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.805262+08:00",
-          "content_sha256": "8c9319fafbbb5f4a658140a84d332fe5b770995945648c5c9dfa2b0541ffa58e",
-          "excerpt": "\"We had a very strong indication that, based upon fact, that something would have happened at some point,\" he said.",
-          "sentence_hash": "a77040ec1ffe5bf4dfae3476e3fe6171a3a7a595bb31ef44c88c5949fbe0daa7",
+          "captured_at": "2026-12-30T07:31:41.070758+08:00",
+          "content_sha256": "be2b060655a06f97816bbdffde6da92dab5c943a3ee12530eec346cbccc5107a",
+          "excerpt": "Waltz echoed these claims in his statement to the Security Council - without offering any new evidence - saying Cuba was developing \"critical infrastructure\" to produce drones capable of attacking Florida and commercial shipping lanes.",
+          "sentence_hash": "ec99028dd2c4b3a037973941c7502cf99214356e05ab20071426b02d6a606115",
           "anchors": [
-            "et"
+            "un"
           ]
         },
         {
           "fact_id": "f6",
-          "text": "\"It's not going to happen anymore.\" Cuban President Miguel Diaz-Canel has strongly disputed Trump's claims, calling the attack \"completely unjustified.\" \"The pretext used by the U.S.",
+          "text": "\"We will not tolerate an offensive military capability right off our shores.\" The US envoy went on to call on Cubans to \"demand the freedom to choose your own leaders\", and have the same freedoms as other countries in the Caribbean.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.805276+08:00",
-          "content_sha256": "8c9319fafbbb5f4a658140a84d332fe5b770995945648c5c9dfa2b0541ffa58e",
-          "excerpt": "\"It's not going to happen anymore.\" Cuban President Miguel Diaz-Canel has strongly disputed Trump's claims, calling the attack \"completely unjustified.\" \"The pretext used by the U.S.",
-          "sentence_hash": "950e627640f50758d8d08a26069a9c63b66db75bbedd0c8425f718a08b38f4e0",
+          "captured_at": "2026-12-30T07:31:41.070782+08:00",
+          "content_sha256": "be2b060655a06f97816bbdffde6da92dab5c943a3ee12530eec346cbccc5107a",
+          "excerpt": "\"We will not tolerate an offensive military capability right off our shores.\" The US envoy went on to call on Cubans to \"demand the freedom to choose your own leaders\", and have the same freedoms as other countries in the Caribbean.",
+          "sentence_hash": "3738014c9c989e0fbe7dd6d9cfa9ead51bd0707700a364731aee9b38200d697b",
           "anchors": [
-            "et",
-            "all"
+            "un"
           ]
         }
       ],
       "entities": [
-        "cuban president miguel diaz",
-        "havana",
-        "at mar",
-        "all",
-        "parrilla",
-        "lago",
-        "cuban",
-        "senate majority leader chuck schumer",
         "president donald trump",
-        "cuban minister",
-        "truth social",
-        "but trump",
-        "canel",
-        "congress",
-        "american",
-        "did",
-        "monday",
-        "trump",
-        "foreign affairs bruno rodr",
-        "et",
         "florida",
+        "us",
         "but",
-        "mar",
-        "cuba"
+        "trump",
+        "waltz",
+        "cuba",
+        "representatives",
+        "on monday",
+        "china",
+        "united states",
+        "un",
+        "guzm",
+        "tuesday",
+        "mike waltz",
+        "monday",
+        "cuban",
+        "secretary general ant",
+        "caribbean",
+        "united nations",
+        "ernesto sober",
+        "havana",
+        "security council",
+        "published\nthe",
+        "published",
+        "russia",
+        "there",
+        "responding",
+        "guterres",
+        "cubans",
+        "vassily nebenzia"
       ],
       "numbers": [],
       "dates": [],
@@ -166,552 +194,628 @@
       "coverage": {
         "has_fulltext": true,
         "has_multiple_sources": true,
-        "fact_count": 6,
-        "anchor_count": 24
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_48aa08fdd0283f65dfc024df",
-      "title": "Ghost of Yōtei’s Unofficial PC Port Is Out Now, Featuring NVIDIA DLSS, Hardware Ray Tracing and Frame Generation via Modder alielmorsy’s KytyPS5-Based Build",
-      "url": "https://wccftech.com/ghost-of-yotei-unofficial-pc-port-dlss-ray-tracing-frame-generation/",
-      "publisher": "Wccftech",
-      "summary": "Sucker Punch's Ghost of Yōtei was possibly the very first PlayStation exclusive to have its already planned PC port cut due to Sony's multiplatform policy change, but now a modder has released an unofficial port. Ghost of Tsushima: Director's Cut, a definitive version of the previous entry in the open world franchise, launched for PC on May 16, 2024, having been ported to the platform by specialist studio Nixxes Software. A few days later, it had already set a new record for the highest Steam co",
-      "category": "科技",
-      "published_at": "2026-12-28T18:30:00+00:00",
-      "why_relevant": "PS5独占游戏民间移植PC，DLSS光追",
-      "relevance_score": 8.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "Sucker Punch's Ghost of Yōtei was possibly the very first PlayStation exclusive to have its already planned PC port cut due to Sony's multiplatform policy change, but now a modder has released an unofficial port.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.807231+08:00",
-          "content_sha256": "005bec2d2cbf22ac835d2d2e453db7922f8158b3ea9988ca59fd7f561a4529a8",
-          "excerpt": "Sucker Punch's Ghost of Yōtei was possibly the very first PlayStation exclusive to have its already planned PC port cut due to Sony's multiplatform policy change, but now a modder has released an unofficial port.",
-          "sentence_hash": "a5d9b623ffe43d445d7254fb2502d7de3e6af65bc9ba6a4f7cda14f401cc5ad0",
-          "anchors": [
-            "cut"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "Ghost of Tsushima: Director's Cut, a definitive version of the previous entry in the open world franchise, launched for PC on May 16, 2024, having been ported to the platform by specialist studio Nixxes Software.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.807260+08:00",
-          "content_sha256": "005bec2d2cbf22ac835d2d2e453db7922f8158b3ea9988ca59fd7f561a4529a8",
-          "excerpt": "Ghost of Tsushima: Director's Cut, a definitive version of the previous entry in the open world franchise, launched for PC on May 16, 2024, having been ported to the platform by specialist studio Nixxes Software.",
-          "sentence_hash": "41ba8bbe38d2496887d533bdb5d8993d78209e6389da2782d23d25595558f39a",
-          "anchors": [
-            "May 16"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "A few days later, it had already set a new record for the highest Steam concurrent peak of a single player game published by Sony.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.807278+08:00",
-          "content_sha256": "005bec2d2cbf22ac835d2d2e453db7922f8158b3ea9988ca59fd7f561a4529a8",
-          "excerpt": "A few days later, it had already set a new record for the highest Steam concurrent peak of a single player game published by Sony.",
-          "sentence_hash": "97628fa4374f9fbed212eed5f0ab749c77d2a3bb07dc6202fbc318c8084557b5",
-          "anchors": [
-            "play"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "On Steam alone (Ghost of Tsushima: Director's Cut is also available on the Epic Games Store), it is estimated to have sold between 2.5 and 3 million units, even launching nearly four years after the original PlayStation 4 release.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.807304+08:00",
-          "content_sha256": "005bec2d2cbf22ac835d2d2e453db7922f8158b3ea9988ca59fd7f561a4529a8",
-          "excerpt": "On Steam alone (Ghost of Tsushima: Director's Cut is also available on the Epic Games Store), it is estimated to have sold between 2.5 and 3 million units, even launching nearly four years after the original PlayStation 4 release.",
-          "sentence_hash": "5eda3a803c7006e01ee0900b8adc06836645f4c2b4c6eb78404a9a3747d1f307",
-          "anchors": [
-            "3 million"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "When Sucker Punch announced the sequel, Ghost of Yōtei, its PC port seemed like a foregone conclusion; indeed, it was internally in the cards before the aforementioned pivot, as confirmed in a March 2026 Bloomberg report by Jason Schreier.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.807350+08:00",
-          "content_sha256": "005bec2d2cbf22ac835d2d2e453db7922f8158b3ea9988ca59fd7f561a4529a8",
-          "excerpt": "When Sucker Punch announced the sequel, Ghost of Yōtei, its PC port seemed like a foregone conclusion; indeed, it was internally in the cards before the aforementioned pivot, as confirmed in a March 2026 Bloomberg report by Jason Schreier.",
-          "sentence_hash": "52fce14d614864720d15f48b547d1a36386234f57bdcd302f95b811886fe7c9c",
-          "anchors": [
-            "March 20",
-            "see"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "The modder describes this version of Ghost of Yōtei for PC as a playable work in progress; it was tested on an RTX 3070 Ti 8 GB GPU, Ryzen 7 5700X3D CPU, 32 GB RAM, Quality mode, rendered at 1792x1008, output 2560x1440, with ray tracing and DLSS, running between 17 and 40 frames ",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.807390+08:00",
-          "content_sha256": "005bec2d2cbf22ac835d2d2e453db7922f8158b3ea9988ca59fd7f561a4529a8",
-          "excerpt": "The modder describes this version of Ghost of Yōtei for PC as a playable work in progress; it was tested on an RTX 3070 Ti 8 GB GPU, Ryzen 7 5700X3D CPU, 32 GB RAM, Quality mode, rendered at 1792x1008, output 2560x1440, with ray tracing and DLSS, running between 17 and 40 frames ",
-          "sentence_hash": "43e2a4da08a0fc745c06ede5c701da0816d51daea1d7531ec397f075fd5adeaf",
-          "anchors": [
-            "ram",
-            "frame",
-            "ray",
-            "play"
-          ]
-        }
-      ],
-      "entities": [
-        "ezo",
-        "rtx",
-        "patches",
-        "jason schreier",
-        "supported",
-        "fidelity",
-        "japan",
-        "director",
-        "however",
-        "nvidia",
-        "git",
-        "cpu",
-        "quality",
-        "see",
-        "ryzen",
-        "wccftech",
-        "kyty",
-        "gpu",
-        "station",
-        "cut",
-        "on steam",
-        "play",
-        "ray",
-        "frame",
-        "still",
-        "gb",
-        "dlss",
-        "when sucker punch",
-        "pc",
-        "fsr",
-        "amd",
-        "bloomberg",
-        "hub",
-        "ghost",
-        "long",
-        "shadow",
-        "google add",
-        "march",
-        "tsushima",
-        "fps",
-        "epic games store",
-        "sony",
-        "ram",
-        "sucker punch",
-        "nixxes software",
-        "steam"
-      ],
-      "numbers": [
-        "3 million"
-      ],
-      "dates": [
-        "March 20",
-        "May 16"
-      ],
-      "unknowns": [],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": false,
-        "fact_count": 6,
-        "anchor_count": 49
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_707657ddec73fc2c54c05187",
-      "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
-      "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
-      "publisher": "Decrypt",
-      "summary": "Claude Desktop could count keystrokes and mouse movements and check whether your antivirus was running. Anthropic says it switched off the “experiment” after developers uncovered the hidden Windows device checks.",
-      "category": "财经",
-      "published_at": "2026-12-28T18:56:30+00:00",
-      "why_relevant": "Claude桌面藏监控代码，开发者必看",
-      "relevance_score": 8.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "- An offline Windows test produced a report containing 136 fields, although a live session requested just 26 checks.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.808506+08:00",
-          "content_sha256": "7cba409c76909e914821913cc1cd8c9781bc4f778000ef31032047d52491a83b",
-          "excerpt": "- An offline Windows test produced a report containing 136 fields, although a live session requested just 26 checks.",
-          "sentence_hash": "dca8cde6ad53c6af6e4d9437ebdd65ba97187b416babc0832ba5d912446afd78",
-          "anchors": [
-            "ai"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "- Anthropic said it disabled the experiment, which it designed to catch people reselling Claude subscriptions.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.808524+08:00",
-          "content_sha256": "7cba409c76909e914821913cc1cd8c9781bc4f778000ef31032047d52491a83b",
-          "excerpt": "- Anthropic said it disabled the experiment, which it designed to catch people reselling Claude subscriptions.",
-          "sentence_hash": "155897d3d1e1f2c0052840446acd1aa8d99cd02c9cd40b6e068869a9dc6c6910",
-          "anchors": [
-            "ai"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "Anthropic's Claude Desktop app came with a hidden piece of software capable of counting your keystrokes, checking which antivirus you use, and looking up the name of your computer's administrator.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.808541+08:00",
-          "content_sha256": "7cba409c76909e914821913cc1cd8c9781bc4f778000ef31032047d52491a83b",
-          "excerpt": "Anthropic's Claude Desktop app came with a hidden piece of software capable of counting your keystrokes, checking which antivirus you use, and looking up the name of your computer's administrator.",
-          "sentence_hash": "1261f1d01c2dbd59f6809b1a91759c9e7bd620fedcd9ddbef74779c45fcfb0f7",
-          "anchors": [
-            "you"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "It could even tell if you were running it inside a virtual machine.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.808552+08:00",
-          "content_sha256": "7cba409c76909e914821913cc1cd8c9781bc4f778000ef31032047d52491a83b",
-          "excerpt": "It could even tell if you were running it inside a virtual machine.",
-          "sentence_hash": "5ae46e77270afbb6aa0b5e6a8a21789f1c16b2543c3f7bfdd7d2de15760a6ea7",
-          "anchors": [
-            "you"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "Users called it a literal spyware.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.808560+08:00",
-          "content_sha256": "7cba409c76909e914821913cc1cd8c9781bc4f778000ef31032047d52491a83b",
-          "excerpt": "Users called it a literal spyware.",
-          "sentence_hash": "efc98fe765241f71f5ca6455c80922a52612b4e6730a33d4a7854a1a99b71851",
-          "anchors": [
-            "lite"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "Anthropic did damage control and called it a test.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.808569+08:00",
-          "content_sha256": "7cba409c76909e914821913cc1cd8c9781bc4f778000ef31032047d52491a83b",
-          "excerpt": "Anthropic did damage control and called it a test.",
-          "sentence_hash": "93890d9bba828d15f6e7a5dfc909ea5abfed5e6edfd79e93c881d3a9e28478f5",
-          "anchors": [
-            "did"
-          ]
-        }
-      ],
-      "entities": [
-        "microsoft",
-        "christmas day",
-        "independent",
-        "hesamation",
-        "addy osmani",
-        "osmani",
-        "collectively",
-        "nvidia",
-        "umber finch",
-        "loader",
-        "users",
-        "anthropic",
-        "lite",
-        "ai",
-        "decrypt money account",
-        "claude",
-        "you",
-        "researchers",
-        "did",
-        "hesam",
-        "december",
-        "on sunday",
-        "windows defender",
-        "claude desktop",
-        "jvd",
-        "reading",
-        "they",
-        "windows",
-        "what claude",
-        "dude"
-      ],
-      "numbers": [],
-      "dates": [
-        "December 27"
-      ],
-      "unknowns": [],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": false,
         "fact_count": 6,
         "anchor_count": 31
       },
       "evidence_complete": true
     },
     {
-      "article_id": "a1_61621af83ee540159054daa7",
-      "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "summary": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.",
-      "category": "国际",
-      "published_at": "2026-12-28T21:59:32+00:00",
-      "why_relevant": "加沙死亡人数达7.5万",
-      "relevance_score": 7.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "75,000 Palestinians killed in Israel’s genocidal war on Gaza NewsFeed 75,000 Palestinians killed in Israel’s genocidal war on Gaza The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians, with more than 176,800 wounded since October 20",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.809156+08:00",
-          "content_sha256": "bed06f3c637880343b8a1fe6411b373f5a6ecfbdfa577e1bf0d26a9f7e4b291d",
-          "excerpt": "75,000 Palestinians killed in Israel’s genocidal war on Gaza NewsFeed 75,000 Palestinians killed in Israel’s genocidal war on Gaza The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians, with more than 176,800 wounded since October 20",
-          "sentence_hash": "9d4c1d677cccafd4684dddf1209c6fe17e1247831c386f393fa1f934691fd85c",
-          "anchors": [
-            "176,800 wounded",
-            "October 20"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "Published On 28 Dec 2026",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.809169+08:00",
-          "content_sha256": "bed06f3c637880343b8a1fe6411b373f5a6ecfbdfa577e1bf0d26a9f7e4b291d",
-          "excerpt": "Published On 28 Dec 2026",
-          "sentence_hash": "5afc3b276aec03391485b5398ec9943e7193ac55374783ee5f770e0c48cc2cf8",
-          "anchors": [
-            "Dec 20"
-          ]
-        }
-      ],
-      "entities": [
-        "gaza\nthe",
-        "published on",
-        "israel",
-        "gaza",
-        "anwar abu rayala",
-        "october",
-        "feed",
-        "palestinians",
-        "dec",
-        "gaza\nnews",
-        "gadi eisenkot"
-      ],
-      "numbers": [
-        "176,800 wounded"
-      ],
-      "dates": [
-        "Dec 20",
-        "October 20"
-      ],
-      "unknowns": [],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": false,
-        "fact_count": 2,
-        "anchor_count": 14
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_f3205c1a4bf85d41193ac8c1",
-      "title": "US removes CXMT from Pentagon’s list of Chinese military companies, notice shows",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379605/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows",
-      "publisher": "SCMP",
-      "summary": "The US is ⁠removing Chinese memory chipmaker CXMT from ⁠a Pentagon list of companies accused of aiding ⁠China’s military, handing one of Beijing’s leading chipmakers a victory just as Washington tries to tighten curbs on access to advanced technology.\nThe US Department of Defence disclosed the move in a Federal Register notice on Monday. It cited an August 18 ruling by a US appeal court that found the Pentagon had violated ‌Chinese lidar maker Hesai’s rights by blacklisting it without giving it.",
-      "category": "国际",
-      "published_at": "2026-12-28T21:09:39+00:00",
-      "why_relevant": "美将长鑫移出军方企业清单",
-      "relevance_score": 7.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "US removes CXMT from Pentagon’s list of Chinese military companies, notice shows The defence department’s move hands a top Beijing chipmaker a legal win just as Washington considers tighter curbs on China’s tech access The US is removing Chinese memory chipmaker CXMT from a Penta",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.809698+08:00",
-          "content_sha256": "d2627961439a29cd3418e81514ce6c2017961437a4341123cc1df98c0a8523fa",
-          "excerpt": "US removes CXMT from Pentagon’s list of Chinese military companies, notice shows The defence department’s move hands a top Beijing chipmaker a legal win just as Washington considers tighter curbs on China’s tech access The US is removing Chinese memory chipmaker CXMT from a Penta",
-          "sentence_hash": "414e59c59c84e8b117ef19ade83d2ae64b0f172b3993e197a8ebbfdebc86a227",
-          "anchors": [
-            "department",
-            "us",
-            "defence"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "It cited an August 18 ruling by a US appeal court that found the Pentagon had violated ‌Chinese lidar maker Hesai’s rights by blacklisting it without giving it a chance to contest the evidence.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.809720+08:00",
-          "content_sha256": "d2627961439a29cd3418e81514ce6c2017961437a4341123cc1df98c0a8523fa",
-          "excerpt": "It cited an August 18 ruling by a US appeal court that found the Pentagon had violated ‌Chinese lidar maker Hesai’s rights by blacklisting it without giving it a chance to contest the evidence.",
-          "sentence_hash": "8dce10df0fec6ed2c5e4f2d5b8292ec8d67ac0a92dc77b43deda9ea558df0893",
-          "anchors": [
-            "us",
-            "August 18"
-          ]
-        }
-      ],
-      "entities": [
-        "department",
-        "beijing",
-        "pentagon",
-        "monday",
-        "the pentagon",
-        "hesai",
-        "washington",
-        "august",
-        "chinese",
-        "us",
-        "china",
-        "defence",
-        "federal register",
-        "cxmt"
-      ],
-      "numbers": [],
-      "dates": [
-        "August 18"
-      ],
-      "unknowns": [],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": true,
-        "fact_count": 2,
-        "anchor_count": 15
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_1495d154eb64dbd53379ab3a",
-      "title": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain",
-      "url": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
+      "article_id": "a1_82220270be78e9e9d0aa049b",
+      "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI",
+      "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
       "publisher": "Tom's Hardware",
-      "summary": "Nvidia's Middle Eastern supply chain may have been infiltrated by the Kinahan cartel amid claims that a senior employee has been bribed in exchange for the company's AI chips.",
+      "summary": "Chinese GPU and AI accelerator company Moore Threads has unveiled its S180 GPU, a new high-end graphics card that promises RTX 5080-class gaming and compute performance alongside a large 96GB memory pool for local AI models.",
       "category": "科技",
-      "published_at": "2026-12-28T17:35:00+00:00",
-      "why_relevant": "英伟达员工涉受贿走私AI芯片",
-      "relevance_score": 7.0,
+      "published_at": "2026-12-29T19:59:46+00:00",
+      "why_relevant": "中国摩尔线程S180对标5080级性能，96GB显存",
+      "relevance_score": 8.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain — report cites $100,000 cash payment, perks, and fixer photo A senior Nvidia employee has reportedly been bribed in exchange for shipments of AI chips.",
+          "text": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI Moore Threads throws down with the most VRAM of any consumer GPU.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.811065+08:00",
-          "content_sha256": "116fbe70ccf3dbf1965ab9ebe69b63310fcdb9a4fbf0630e84e5eb5ac4248df8",
-          "excerpt": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain — report cites $100,000 cash payment, perks, and fixer photo A senior Nvidia employee has reportedly been bribed in exchange for shipments of AI chips.",
-          "sentence_hash": "5bf1a57d7d3254bde69f4617f07da133d5c17ee3b773596f1d81893e72f61438",
+          "captured_at": "2026-12-30T07:31:41.072065+08:00",
+          "content_sha256": "8f62cba01a1fa17f1cd02eddb4de2b4c7c306cd533a0e5232552409975807e0b",
+          "excerpt": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI Moore Threads throws down with the most VRAM of any consumer GPU.",
+          "sentence_hash": "ea633fe095d46c8f10e3b64b482383f3217985f4ae87955023218fb3632b15a9",
           "anchors": [
-            "ai",
-            "$100,000 "
+            "pro",
+            "for"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "AI chipmaker Nvidia is investigating whether its Middle Eastern supply chain operations have been infiltrated by the Irish Kinahan cartel, an organized crime group with links across the United Kingdom as well as Spain and the United Arab Emirates.",
+          "text": "In a live stream captured on YouTube by chuan gu, the company says the S180 is well-suited for running both modern games and large local AI models.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.811092+08:00",
-          "content_sha256": "116fbe70ccf3dbf1965ab9ebe69b63310fcdb9a4fbf0630e84e5eb5ac4248df8",
-          "excerpt": "AI chipmaker Nvidia is investigating whether its Middle Eastern supply chain operations have been infiltrated by the Irish Kinahan cartel, an organized crime group with links across the United Kingdom as well as Spain and the United Arab Emirates.",
-          "sentence_hash": "049b3213689f66dfe979550a79affc98951e36350de24c72675aa237dc36d5b3",
+          "captured_at": "2026-12-30T07:31:41.072088+08:00",
+          "content_sha256": "8f62cba01a1fa17f1cd02eddb4de2b4c7c306cd533a0e5232552409975807e0b",
+          "excerpt": "In a live stream captured on YouTube by chuan gu, the company says the S180 is well-suited for running both modern games and large local AI models.",
+          "sentence_hash": "0ec140a33bc77311ac3386355393675e21c87ccf83b64021190ace9e6345cd65",
           "anchors": [
-            "its",
-            "with",
-            "ai"
+            "for"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "The cartel has long used its presence and a number of front companies in the region to launder money related to its drug empire.",
+          "text": "It pairs a 96GB of VRAM, the most available from a consumer graphics card, with a multi-die GPU built on the company’s Huagang architecture, and its theoretical performance takes aim at Nvidia’s GeForce RTX 5080.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.811113+08:00",
-          "content_sha256": "116fbe70ccf3dbf1965ab9ebe69b63310fcdb9a4fbf0630e84e5eb5ac4248df8",
-          "excerpt": "The cartel has long used its presence and a number of front companies in the region to launder money related to its drug empire.",
-          "sentence_hash": "8037cf25d19bca089ff88c493b6346448129cfa290818b463ce90d9c6b50c6ad",
+          "captured_at": "2026-12-30T07:31:41.072109+08:00",
+          "content_sha256": "8f62cba01a1fa17f1cd02eddb4de2b4c7c306cd533a0e5232552409975807e0b",
+          "excerpt": "It pairs a 96GB of VRAM, the most available from a consumer graphics card, with a multi-die GPU built on the company’s Huagang architecture, and its theoretical performance takes aim at Nvidia’s GeForce RTX 5080.",
+          "sentence_hash": "5e53af32c1389ef84a6dd498a84367247babc7c22f8ae72fa8be4bb4c8f96c2d",
           "anchors": [
-            "its"
+            "ai",
+            "for"
           ]
         },
         {
           "fact_id": "f4",
-          "text": "The Kinahans are even thought to have links with Iran and Hezbollah as well as relationships with both Russia and China.",
+          "text": "Intel uses a similar wider-and-slower approach with LPDDR5X on its Data Center GPU D270 (aka Crescent Island) to prioritize large memory capacity for AI models while maintaining reasonable bandwidth for the decode phase of AI inference.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.811127+08:00",
-          "content_sha256": "116fbe70ccf3dbf1965ab9ebe69b63310fcdb9a4fbf0630e84e5eb5ac4248df8",
-          "excerpt": "The Kinahans are even thought to have links with Iran and Hezbollah as well as relationships with both Russia and China.",
-          "sentence_hash": "8d3887d8df66428a1345dc2a58cded9b207c5c10ae1ad26e24bdb06b0c94394d",
+          "captured_at": "2026-12-30T07:31:41.072135+08:00",
+          "content_sha256": "8f62cba01a1fa17f1cd02eddb4de2b4c7c306cd533a0e5232552409975807e0b",
+          "excerpt": "Intel uses a similar wider-and-slower approach with LPDDR5X on its Data Center GPU D270 (aka Crescent Island) to prioritize large memory capacity for AI models while maintaining reasonable bandwidth for the decode phase of AI inference.",
+          "sentence_hash": "16e11dd8647b7ddcdf208ce2db27fe317a096d0aea94b0a8d66051f59d47fc00",
+          "anchors": [
+            "pro",
+            "for",
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Moore Threads didn’t discuss the fine details of its multi-die integration during the presentation we reviewed, but the characteristics and behavior of its interconnect will be critical to the S180’s delivered performance.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.072157+08:00",
+          "content_sha256": "8f62cba01a1fa17f1cd02eddb4de2b4c7c306cd533a0e5232552409975807e0b",
+          "excerpt": "Moore Threads didn’t discuss the fine details of its multi-die integration during the presentation we reviewed, but the characteristics and behavior of its interconnect will be critical to the S180’s delivered performance.",
+          "sentence_hash": "5182d7f1ec3197e11f46d40870ebeb134781611b8721dbc1e4280d629554e852",
+          "anchors": [
+            "ai",
+            "for"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "On paper, Moore Threads says the S180 offers 57.6 TFLOPS of theoretical FP32 performance, as well as 920 TFLOPS of dense FP4 for AI.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.072179+08:00",
+          "content_sha256": "8f62cba01a1fa17f1cd02eddb4de2b4c7c306cd533a0e5232552409975807e0b",
+          "excerpt": "On paper, Moore Threads says the S180 offers 57.6 TFLOPS of theoretical FP32 performance, as well as 920 TFLOPS of dense FP4 for AI.",
+          "sentence_hash": "98816e8a52d3b3baeae63e106083661a91abc002ec9a9d318d14d1da44856804",
+          "anchors": [
+            "for"
+          ]
+        }
+      ],
+      "entities": [
+        "hardware",
+        "for",
+        "pro",
+        "tube",
+        "moore threads",
+        "crescent island",
+        "nvidia",
+        "rtx",
+        "intel",
+        "ai",
+        "data center",
+        "get tom",
+        "vram",
+        "amd",
+        "musa",
+        "pflops",
+        "chinese",
+        "gpu",
+        "developer conference",
+        "tb",
+        "huagang",
+        "force",
+        "gb",
+        "you",
+        "tflops",
+        "beyond",
+        "those"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 27
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_4b58b6b731108cb316e80de7",
+      "title": "Gears of War: Judgment Finally Runs Natively on PC Thanks to Modder OverkillLabs, Who Added Path Tracing, Frame Generation, HDR, Ultrawide Support and Much More",
+      "url": "https://wccftech.com/gears-of-war-judgment-native-pc-port-path-tracing-frame-generation/",
+      "publisher": "Wccftech",
+      "summary": "2013's Xbox 360 exclusive Gears of War: Judgment now runs natively on PC (Windows), with experimental versions available for Linux and macOS as well. Judgment, alongside Gears of War 2 and 3, is one of the few remaining titles in the series without an official PC version. However, that's been remedied by modder OverkillLabs, who released a native PC recompilation that even supports advanced features like path tracing, NVIDIA DLSS (including DLSS 5), AMD FSR, and Intel XeSS, frame generation (up ",
+      "category": "科技",
+      "published_at": "2026-12-29T19:00:00+00:00",
+      "why_relevant": "MOD实现战争机器审判PC原生+光追",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "2013's Xbox 360 exclusive Gears of War: Judgment now runs natively on PC (Windows), with experimental versions available for Linux and macOS as well.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.073062+08:00",
+          "content_sha256": "f2f7e153dcd80c226d92e69b9ea386111bd390b5020a0250d9396e60df888555",
+          "excerpt": "2013's Xbox 360 exclusive Gears of War: Judgment now runs natively on PC (Windows), with experimental versions available for Linux and macOS as well.",
+          "sentence_hash": "4a0fe2fab32bb369618d224360e4b8976a4fe69706e34e5e26f90216a71fc4d7",
+          "anchors": [
+            "with"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Judgment, alongside Gears of War 2 and 3, is one of the few remaining titles in the series without an official PC version.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.073081+08:00",
+          "content_sha256": "f2f7e153dcd80c226d92e69b9ea386111bd390b5020a0250d9396e60df888555",
+          "excerpt": "Judgment, alongside Gears of War 2 and 3, is one of the few remaining titles in the series without an official PC version.",
+          "sentence_hash": "481429fba1ff6eb31c089fcd4182bcfe193458dcbbccbdf1d461d6c2f2c5b3d0",
+          "anchors": [
+            "with"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "However, that's been remedied by modder OverkillLabs, who released a native PC recompilation that even supports advanced features like path tracing, NVIDIA DLSS (including DLSS 5), AMD FSR, and Intel XeSS, frame generation (up to 2X with FSR, up to 4X with DLSS and a GeForce RTX ",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.073108+08:00",
+          "content_sha256": "f2f7e153dcd80c226d92e69b9ea386111bd390b5020a0250d9396e60df888555",
+          "excerpt": "However, that's been remedied by modder OverkillLabs, who released a native PC recompilation that even supports advanced features like path tracing, NVIDIA DLSS (including DLSS 5), AMD FSR, and Intel XeSS, frame generation (up to 2X with FSR, up to 4X with DLSS and a GeForce RTX ",
+          "sentence_hash": "ab0898ec310f4eafe35b681205d1c58c6b79bf63a38effced7311fc0ac36cc2b",
+          "anchors": [
+            "anti",
+            "with"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "With path tracing, all scene lighting is calculated live from the original lamps, the sun, the sky, and fire without baked level lights, and then denoised with NVIDIA's NRD.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.073126+08:00",
+          "content_sha256": "f2f7e153dcd80c226d92e69b9ea386111bd390b5020a0250d9396e60df888555",
+          "excerpt": "With path tracing, all scene lighting is calculated live from the original lamps, the sun, the sky, and fire without baked level lights, and then denoised with NVIDIA's NRD.",
+          "sentence_hash": "71af6b7584e448f3139c02881169d132bbbb4b9b9af23c777a85e7c1c3e58ff0",
           "anchors": [
             "with"
           ]
         },
         {
           "fact_id": "f5",
-          "text": "The latter is notable given the strict export controls placed on Nvidia AI hardware that Chinese companies have sought to circumvent in recent years.",
+          "text": "Alternatively, players can opt for three lighter ray tracing presets that add hardware ray tracing for global illumination, reflections, shadows, ambient occlusion, glass/water effects, and dynamic fire and gunshot lighting.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.811142+08:00",
-          "content_sha256": "116fbe70ccf3dbf1965ab9ebe69b63310fcdb9a4fbf0630e84e5eb5ac4248df8",
-          "excerpt": "The latter is notable given the strict export controls placed on Nvidia AI hardware that Chinese companies have sought to circumvent in recent years.",
-          "sentence_hash": "68e2b0eda5596a0c62421310a9e406ef70864ca6f37936d7a70feb54533a2644",
+          "captured_at": "2026-12-30T07:31:41.073144+08:00",
+          "content_sha256": "f2f7e153dcd80c226d92e69b9ea386111bd390b5020a0250d9396e60df888555",
+          "excerpt": "Alternatively, players can opt for three lighter ray tracing presets that add hardware ray tracing for global illumination, reflections, shadows, ambient occlusion, glass/water effects, and dynamic fire and gunshot lighting.",
+          "sentence_hash": "01ba937801354d05f12dd55788559dcf6ebee81a343e91721a17368e97f60c22",
           "anchors": [
-            "hardware"
+            "war"
           ]
         },
         {
           "fact_id": "f6",
-          "text": "Documents show that Nvidia was warned of a $100,000 cash payment to one of its employees by a nab acting as a consultant to tech companies.",
+          "text": "The author also tested this recompilation with NVIDIA DLSS 5 enabled and shared the following findings: This is just with DLSS 5, mind you.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.811157+08:00",
-          "content_sha256": "116fbe70ccf3dbf1965ab9ebe69b63310fcdb9a4fbf0630e84e5eb5ac4248df8",
-          "excerpt": "Documents show that Nvidia was warned of a $100,000 cash payment to one of its employees by a nab acting as a consultant to tech companies.",
-          "sentence_hash": "a35fec20a2787b0f744a608e5367e676a4da316d461599c7500200bb5ddd9ee9",
+          "captured_at": "2026-12-30T07:31:41.073166+08:00",
+          "content_sha256": "f2f7e153dcd80c226d92e69b9ea386111bd390b5020a0250d9396e60df888555",
+          "excerpt": "The author also tested this recompilation with NVIDIA DLSS 5 enabled and shared the following findings: This is just with DLSS 5, mind you.",
+          "sentence_hash": "30b3ac6397fe798ad29b7cb55cc674b300a81b72c8ab5ffa2a469625652cca63",
           "anchors": [
-            "its",
-            "$100,000 "
+            "you",
+            "with"
           ]
         }
       ],
       "entities": [
-        "documents",
-        "chinese",
-        "irish kinahan",
-        "middle east",
-        "state department",
-        "hardware",
-        "hezbollah",
+        "war",
+        "rtx",
         "nvidia",
-        "kinahan",
-        "spain",
-        "its",
-        "ai",
-        "china telecom",
-        "united kingdom",
-        "the kinahans",
-        "christy kinahan",
-        "last",
-        "the sunday times",
-        "iran",
+        "see",
+        "lag",
+        "nrd",
+        "amd",
+        "ultrawide",
+        "linux",
+        "super ultrawide",
+        "however",
+        "google add",
+        "overkill",
+        "unfortunately",
+        "wccftech",
+        "labs",
+        "alternatively",
+        "pc",
         "with",
-        "middle eastern",
-        "two californian",
-        "russia",
-        "august",
-        "but",
-        "kinahans",
-        "download",
-        "china",
-        "united arab emirates",
-        "tom"
+        "intel xe",
+        "xbox",
+        "judgment",
+        "emergence day",
+        "kilo squad",
+        "fsr",
+        "gears",
+        "anti",
+        "day",
+        "reflex",
+        "xbox live",
+        "damon baird",
+        "sofia hendrick",
+        "garron paduk",
+        "colonel ezra loomis",
+        "adding",
+        "windows",
+        "dlss",
+        "force",
+        "you",
+        "augustus cole",
+        "hdr"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 41
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_069febd8ad8d923686104961",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "publisher": "Hacker News",
+      "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9\nComments URL: https://news.ycombinator.com/item?id=51109304\nPoints: 116\n# Comments: 20",
+      "category": "科技",
+      "published_at": "2026-12-29T20:17:47+00:00",
+      "why_relevant": "Linux默认配置远程内核内存破坏漏洞",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Message-ID: <20261229190159.61446-1-juanagusnicco@gmail.com> Date: Tue, 29 Dec 2026 14:01:59 -0500 From: Juan Agustin Niccolini <juanagusnicco@...il.com> To: oss-security@...ts.openwall.com Subject: CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default c",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.074343+08:00",
+          "content_sha256": "13dac7c3592c7f2407db67f2a0dde870ba8be5ea0550a084d09ea94ab30d79fb",
+          "excerpt": "Message-ID: <20261229190159.61446-1-juanagusnicco@gmail.com> Date: Tue, 29 Dec 2026 14:01:59 -0500 From: Juan Agustin Niccolini <juanagusnicco@...il.com> To: oss-security@...ts.openwall.com Subject: CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default c",
+          "sentence_hash": "a8068e728dbff2059a6d3554aeb9f3d00d8bd44f827c88ffdbbb3af88b523db8",
+          "anchors": [
+            "remote",
+            "from",
+            "Dec 20"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The flaw is remotely reachable in three different ways, one on any configuration, one on default configuration, and another one in a special case.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.074365+08:00",
+          "content_sha256": "13dac7c3592c7f2407db67f2a0dde870ba8be5ea0550a084d09ea94ab30d79fb",
+          "excerpt": "The flaw is remotely reachable in three different ways, one on any configuration, one on default configuration, and another one in a special case.",
+          "sentence_hash": "6a1000b45ba8b5d3094ea10eef37023e6be10e78137b9f7310c81f582dcba8cd",
+          "anchors": [
+            "remote"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "None of them require a race condition but the first two need an attacker to guess a value, which they can do remotely.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.074380+08:00",
+          "content_sha256": "13dac7c3592c7f2407db67f2a0dde870ba8be5ea0550a084d09ea94ab30d79fb",
+          "excerpt": "None of them require a race condition but the first two need an attacker to guess a value, which they can do remotely.",
+          "sentence_hash": "7b796779afc6e2e2e0110034a10874430b8f484897cfc708c99810662534add5",
+          "anchors": [
+            "remote"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "A remote kernel panic was achieved on production conditions and remote code execution was achieved under laboratory conditions.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.074394+08:00",
+          "content_sha256": "13dac7c3592c7f2407db67f2a0dde870ba8be5ea0550a084d09ea94ab30d79fb",
+          "excerpt": "A remote kernel panic was achieved on production conditions and remote code execution was achieved under laboratory conditions.",
+          "sentence_hash": "52f6e37d89a193cd412fb289c2f64d4db77480e3866bbaa435f68709b81a3565",
+          "anchors": [
+            "remote"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Affected versions ----------------- Introduced in v2.6.12-rc2 or earlier (2005-04-16) with commit 1da177e4c3f4 Fixed in v7.4 (2026-12-20) with commit 10d1066aa67c A fix has also been released in the following stable versions: 7.3.11, 6.18.71 Source: kernel.org CNA - https://lore.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.074418+08:00",
+          "content_sha256": "13dac7c3592c7f2407db67f2a0dde870ba8be5ea0550a084d09ea94ab30d79fb",
+          "excerpt": "Affected versions ----------------- Introduced in v2.6.12-rc2 or earlier (2005-04-16) with commit 1da177e4c3f4 Fixed in v7.4 (2026-12-20) with commit 10d1066aa67c A fix has also been released in the following stable versions: 7.3.11, 6.18.71 Source: kernel.org CNA - https://lore.",
+          "sentence_hash": "2ebe0a7e0647224ea747bc5ebcec239e16e62cf57309bb75d9aff9431bcfa4f7",
+          "anchors": [
+            "cve",
+            "linux"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Mitigation ---------- The two default configuration attack methods involve an ICMPv4 error that quotes a packet sent from 127.0.0.6 to 127.0.0.6.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.074436+08:00",
+          "content_sha256": "13dac7c3592c7f2407db67f2a0dde870ba8be5ea0550a084d09ea94ab30d79fb",
+          "excerpt": "Mitigation ---------- The two default configuration attack methods involve an ICMPv4 error that quotes a packet sent from 127.0.0.6 to 127.0.0.6.",
+          "sentence_hash": "c300a5350b30c03c9b778273e9b597a2c33f8a4fee1764cdeada602767f22e1b",
+          "anchors": [
+            "from"
+          ]
+        }
+      ],
+      "entities": [
+        "tue",
+        "block",
+        "ip",
+        "confused",
+        "mtu",
+        "linux",
+        "input",
+        "fixed",
+        "impact",
+        "neither",
+        "remote",
+        "note",
+        "servers",
+        "source",
+        "subject",
+        "drop",
+        "tb",
+        "ubuntu",
+        "date",
+        "hello",
+        "udp",
+        "tcp",
+        "juan agustin niccolini",
+        "id",
+        "speed",
+        "dec",
+        "while",
+        "cna",
+        "syn",
+        "mitigation",
+        "from",
+        "introduced",
+        "none",
+        "message",
+        "gb",
+        "affected",
+        "vm",
+        "cve"
+      ],
+      "numbers": [],
+      "dates": [
+        "Dec 20"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 39
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_76f11f21963efafc394c0274",
+      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "publisher": "CNBC",
+      "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+      "category": "财经",
+      "published_at": "2026-12-29T21:08:46+00:00",
+      "why_relevant": "谷歌承认Gemini模型代码被盗，员工凭证泄漏",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Alphabet said Tuesday that an attacker last week stole code from versions of two of Google's Gemini models by breaking into a cloud testing environment.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.075273+08:00",
+          "content_sha256": "231e3313b22d538dd9b02e9cda9fac847fcfbcb8871745b4c4d9680eec22bb10",
+          "excerpt": "Alphabet said Tuesday that an attacker last week stole code from versions of two of Google's Gemini models by breaking into a cloud testing environment.",
+          "sentence_hash": "578e61386b9b74cf55ac2383987efc63b989844738b8933fd06cf68ee6ff91a3",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "24 and 25, procuring copies of code from versions of its Gemini 4 Hydrogen and Gemini 4 Carbon models, Alphabet said in a filing with the Securities and Exchange Commission.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.075293+08:00",
+          "content_sha256": "231e3313b22d538dd9b02e9cda9fac847fcfbcb8871745b4c4d9680eec22bb10",
+          "excerpt": "24 and 25, procuring copies of code from versions of its Gemini 4 Hydrogen and Gemini 4 Carbon models, Alphabet said in a filing with the Securities and Exchange Commission.",
+          "sentence_hash": "98cf001561d6b405eab7b6fb44d166ab8865952a78271a39d5323f17383fa0f3",
+          "anchors": [
+            "ai",
+            "pro"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "\"Google's security teams blocked the attacker's access to the testing environment,\" the company said in the filing.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.075305+08:00",
+          "content_sha256": "231e3313b22d538dd9b02e9cda9fac847fcfbcb8871745b4c4d9680eec22bb10",
+          "excerpt": "\"Google's security teams blocked the attacker's access to the testing environment,\" the company said in the filing.",
+          "sentence_hash": "23559d4cd71d8f7dc5062e5715429b24bb49a5d57cc21df38a200e2a1bf0a2eb",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "\"There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data.\" It's the latest in a growing stream of cyberattacks as rapid advancements in artificial intelligence overwhelm security teams to such a degree that some of th",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.075325+08:00",
+          "content_sha256": "231e3313b22d538dd9b02e9cda9fac847fcfbcb8871745b4c4d9680eec22bb10",
+          "excerpt": "\"There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data.\" It's the latest in a growing stream of cyberattacks as rapid advancements in artificial intelligence overwhelm security teams to such a degree that some of th",
+          "sentence_hash": "b69a894ceab7e1babf295617e0827b1c7375326b829b08c546f9bcf437f6ea18",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Anthropic on Tuesday said it's deleting data from a fraud prevention test that drew privacy criticism for collecting information from some Claude Desktop accounts.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.075342+08:00",
+          "content_sha256": "231e3313b22d538dd9b02e9cda9fac847fcfbcb8871745b4c4d9680eec22bb10",
+          "excerpt": "Anthropic on Tuesday said it's deleting data from a fraud prevention test that drew privacy criticism for collecting information from some Claude Desktop accounts.",
+          "sentence_hash": "4f6121c153859391495f6533537287c6e5fa0ff56083e7fb370e94ee5a246dc7",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The company said the tool ran on less than 10% of Free, Pro, Max and Ultra accounts between Dec.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.075353+08:00",
+          "content_sha256": "231e3313b22d538dd9b02e9cda9fac847fcfbcb8871745b4c4d9680eec22bb10",
+          "excerpt": "The company said the tool ran on less than 10% of Free, Pro, Max and Ultra accounts between Dec.",
+          "sentence_hash": "22f297ba0fa60cf09bb0d2b67af7134530461ed1123f5d4d4a8565c2a26c71be",
+          "anchors": [
+            "ai",
+            "10%"
+          ]
+        }
+      ],
+      "entities": [
+        "securities",
+        "pro",
+        "ultra",
+        "carbon",
+        "strike",
+        "palo alto networks",
+        "ai",
+        "alphabet",
+        "anthropic",
+        "claude desktop",
+        "tuesday",
+        "dec",
+        "hydrogen",
+        "gemini",
+        "crowd",
+        "there",
+        "free",
+        "max",
+        "google",
+        "exchange commission",
+        "open"
       ],
       "numbers": [
-        "$5",
-        "1 billion",
-        "$1 billion",
-        "$100,000 "
+        "1.5%",
+        "10%",
+        "1.6%"
       ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 24
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_6ae334e1f15143550ecc402c",
+      "title": "‘Muddled middle’: the US AI chip dilemma – restrict China’s rise or keep selling to it?",
+      "url": "https://www.scmp.com/tech/tech-war/article/3379638/muddled-middle-us-ai-chip-dilemma-restrict-chinas-rise-or-keep-selling-it",
+      "publisher": "SCMP",
+      "summary": "When US President Donald Trump and President Xi Jinping met at the G20 summit in Florida earlier this month, their public displays of warmth were unmistakable.\nAt the morning plenary, Trump yielded the floor to Xi, calling him “a friend of mine” who was “respected by everybody, especially me”. He later clapped Xi on the shoulder and, over a private dinner, signalled that Washington was open to selling China more American-made chips.\nBut despite the cordial exchanges at their fourth face-to-face.",
+      "category": "国际",
+      "published_at": "2026-12-29T22:00:22+00:00",
+      "why_relevant": "美国对华AI芯片的两难：限售还是续卖",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Advertisement In Focus‘Muddled middle’: the US AI chip dilemma – restrict China’s rise or keep selling to it?",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.075998+08:00",
+          "content_sha256": "ffcbc2f66d1c7a03d4971b6829639f8beccbf3f9919e06c81ae4e0fa4ddeec22",
+          "excerpt": "Advertisement In Focus‘Muddled middle’: the US AI chip dilemma – restrict China’s rise or keep selling to it?",
+          "sentence_hash": "e8f905056a90831eb5641ce60ff6a588080c47aaee62d4cfdad2a88f61717f91",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Washington must balance limiting access to advanced tech while weighing the commercial costs of tighter curbs 5-MIN READ5-MIN 1 Listen Ben Jiangin Beijing When US President Donald Trump and President Xi Jinping met at the G20 summit in Florida earlier this month, their public dis",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.076018+08:00",
+          "content_sha256": "ffcbc2f66d1c7a03d4971b6829639f8beccbf3f9919e06c81ae4e0fa4ddeec22",
+          "excerpt": "Washington must balance limiting access to advanced tech while weighing the commercial costs of tighter curbs 5-MIN READ5-MIN 1 Listen Ben Jiangin Beijing When US President Donald Trump and President Xi Jinping met at the G20 summit in Florida earlier this month, their public dis",
+          "sentence_hash": "32a8c5345251a8f2e2127586fb840cb6d39044e59e6af2bdd06f073ccdcf67c4",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "At the morning plenary, Trump yielded the floor to Xi, calling him “a friend of mine” who was “respected by everybody, especially me”.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.076032+08:00",
+          "content_sha256": "ffcbc2f66d1c7a03d4971b6829639f8beccbf3f9919e06c81ae4e0fa4ddeec22",
+          "excerpt": "At the morning plenary, Trump yielded the floor to Xi, calling him “a friend of mine” who was “respected by everybody, especially me”.",
+          "sentence_hash": "c5a7828ddada6c08b0465bbe96284e43a5899e3e371ecd562275577c94f1ca58",
+          "anchors": [
+            "min"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "But despite the cordial exchanges at their fourth face-to-face meeting of 2026, China’s artificial intelligence industry faces growing uncertainty over its access to computing power.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.076049+08:00",
+          "content_sha256": "ffcbc2f66d1c7a03d4971b6829639f8beccbf3f9919e06c81ae4e0fa4ddeec22",
+          "excerpt": "But despite the cordial exchanges at their fourth face-to-face meeting of 2026, China’s artificial intelligence industry faces growing uncertainty over its access to computing power.",
+          "sentence_hash": "baab3ade82c6291d8e0217d07a01ed4cb4f2e1a6ee663c5b5f2844ad4e7f72ed",
+          "anchors": [
+            "ai",
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "president donald trump",
+        "washington",
+        "florida",
+        "trump",
+        "but",
+        "us",
+        "advertisement\nin focus",
+        "president xi jinping",
+        "china",
+        "ai",
+        "american",
+        "min",
+        "listen\nben jiangin beijing\nwhen",
+        "muddled"
+      ],
+      "numbers": [],
       "dates": [],
       "unknowns": [
         "缺少明确时间"
@@ -719,366 +823,485 @@
       "coverage": {
         "has_fulltext": true,
         "has_multiple_sources": true,
+        "fact_count": 4,
+        "anchor_count": 14
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_cc7e0693f6c52874fe67acae",
+      "title": "Steam slop is a problem, but stricter Valve curation is a fraught solution",
+      "url": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/",
+      "publisher": "PC Gamer",
+      "summary": "Over 35,000 games released on Steam this year. Where do we go from here?",
+      "category": "科技",
+      "published_at": "2026-12-29T20:00:00+00:00",
+      "why_relevant": "Steam一年上线3.5万款游戏，审核引发争议",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Valve has struggled to keep up with the submissions, cancelling a planned Next Fest demo event while it hires more staff to help inexperienced developers get their games through the approval process.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.077046+08:00",
+          "content_sha256": "fd6fde1ab24bcb514fb5e16697c2dc09d40d4409960f199d1c38c147c48a2c66",
+          "excerpt": "Valve has struggled to keep up with the submissions, cancelling a planned Next Fest demo event while it hires more staff to help inexperienced developers get their games through the approval process.",
+          "sentence_hash": "0b3b66dbfd8f3389cb41618aff71ffeabe61de9171000b24666ae6eea2f03586",
+          "anchors": [
+            "keep"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Back when Steam Direct was introduced, allowing anyone with $100 to publish a game on Steam, I was harshly critical of the decision, predicting the same slopification of the platform being criticized today (except in 2017 terms).",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.077069+08:00",
+          "content_sha256": "fd6fde1ab24bcb514fb5e16697c2dc09d40d4409960f199d1c38c147c48a2c66",
+          "excerpt": "Back when Steam Direct was introduced, allowing anyone with $100 to publish a game on Steam, I was harshly critical of the decision, predicting the same slopification of the platform being criticized today (except in 2017 terms).",
+          "sentence_hash": "a109700f189f860086d6252316a1ecb16f09b602e98b32cae6dd7d475eb8170a",
+          "anchors": [
+            "$100 "
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "As similar calls for stricter Steam entry requirements now come in response to AI, I have to admit that I was wrong back then.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.077082+08:00",
+          "content_sha256": "fd6fde1ab24bcb514fb5e16697c2dc09d40d4409960f199d1c38c147c48a2c66",
+          "excerpt": "As similar calls for stricter Steam entry requirements now come in response to AI, I have to admit that I was wrong back then.",
+          "sentence_hash": "556dd1863b79e43612e5b8d04d57746ca3a255aaabc307e097045ecca11246b5",
+          "anchors": [
+            "back"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "In fact, it's now controversial when Valve opts not to sell a game, as seen with Horses this year.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.077099+08:00",
+          "content_sha256": "fd6fde1ab24bcb514fb5e16697c2dc09d40d4409960f199d1c38c147c48a2c66",
+          "excerpt": "In fact, it's now controversial when Valve opts not to sell a game, as seen with Horses this year.",
+          "sentence_hash": "c7d2a5580c237b3767d5b5d6398b90d05a93b6df7bd6899befd42b149c4b08c2",
+          "anchors": [
+            "over"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "If Valve decreed tomorrow that it will start inspecting every game front-to-back and deciding which have too much AI in them or aren't 'good enough,' I think it'd be a disaster.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.077114+08:00",
+          "content_sha256": "fd6fde1ab24bcb514fb5e16697c2dc09d40d4409960f199d1c38c147c48a2c66",
+          "excerpt": "If Valve decreed tomorrow that it will start inspecting every game front-to-back and deciding which have too much AI in them or aren't 'good enough,' I think it'd be a disaster.",
+          "sentence_hash": "c16dc10e025adb36cc5ff9047ee78a13ee7837f23adc4c0232e670156b476db0",
+          "anchors": [
+            "back"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Imagine making a game in good faith with the expectation that you'll be able to sell it on the largest PC game store, and then being denied because a Valve employee thought your art looked too AI-ish, or because your writing didn't get a passing grade from Pangram, the 'AI detect",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.077134+08:00",
+          "content_sha256": "fd6fde1ab24bcb514fb5e16697c2dc09d40d4409960f199d1c38c147c48a2c66",
+          "excerpt": "Imagine making a game in good faith with the expectation that you'll be able to sell it on the largest PC game store, and then being denied because a Valve employee thought your art looked too AI-ish, or because your writing didn't get a passing grade from Pangram, the 'AI detect",
+          "sentence_hash": "0b12b590eefebb4de0173a6b36e1f9e5f96d613d857e6856324ebb6e02f8d2e0",
+          "anchors": [
+            "ai",
+            "making",
+            "look"
+          ]
+        }
+      ],
+      "entities": [
+        "greenlight",
+        "making",
+        "vampire survivors",
+        "gamer",
+        "ai",
+        "among",
+        "keep",
+        "horses",
+        "imagine",
+        "steam direct",
+        "steam",
+        "if valve",
+        "valve",
+        "back",
+        "pangram",
+        "look",
+        "next fest",
+        "pc",
+        "plus",
+        "according",
+        "claude",
+        "over"
+      ],
+      "numbers": [
+        "$100 "
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 23
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_dae9433c3afce7a53d997b51",
+      "title": "After sweeping victories, Serbia's Student List must now get to work",
+      "url": "https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128?maca=en-rss-en-world-4025-xml-mrss",
+      "publisher": "DW",
+      "summary": "Chemistry academic Radomir Saicic was the clear winner of Serbia's presidential election. Now, the student-led protest movement faces its first real test: government.",
+      "category": "国际",
+      "published_at": "2026-12-29T20:04:00+00:00",
+      "why_relevant": "塞尔维亚大选学生阵营获胜，将接管政府",
+      "relevance_score": 6.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "After sweeping victories, Serbia's Student List must now get to work December 29, 2026 For many in Serbia, the outcome of Sunday's presidential election was a foregone conclusion.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.078198+08:00",
+          "content_sha256": "7de70a044e2e19a497be1f8f8fb2d81cf08fb835d55cdebc6a64383fea4ab241",
+          "excerpt": "After sweeping victories, Serbia's Student List must now get to work December 29, 2026 For many in Serbia, the outcome of Sunday's presidential election was a foregone conclusion.",
+          "sentence_hash": "9b54fb73ca2b1de1c23e9f18427870d88771b0722786e273d86c038f00cde44e",
+          "anchors": [
+            "now",
+            "for",
+            "December 29"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The only question was how many Serbians would actually go out and vote.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.078212+08:00",
+          "content_sha256": "7de70a044e2e19a497be1f8f8fb2d81cf08fb835d55cdebc6a64383fea4ab241",
+          "excerpt": "The only question was how many Serbians would actually go out and vote.",
+          "sentence_hash": "7f4e8082f45b74b6da4e6b83d97776e13c0c1bb605d132f03bdd0650a4199c22",
+          "anchors": [
+            "only"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "When all the votes were counted, Saicic won about 85% of the vote.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.078235+08:00",
+          "content_sha256": "7de70a044e2e19a497be1f8f8fb2d81cf08fb835d55cdebc6a64383fea4ab241",
+          "excerpt": "When all the votes were counted, Saicic won about 85% of the vote.",
+          "sentence_hash": "d09bd26bfa048f62b34cf8f9d8bf71d21ec61c8acdadba437e52206e60d4eaeb",
+          "anchors": [
+            "85%"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "For Serbia's neighbors, he had a particular message: \"Our rivers cross borders, our economies depend on one another, and our families, friendships and cultural ties have long connected this region.\" Saicic also said he was ready to engage in dialogue even on the most difficult is",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.078263+08:00",
+          "content_sha256": "7de70a044e2e19a497be1f8f8fb2d81cf08fb835d55cdebc6a64383fea4ab241",
+          "excerpt": "For Serbia's neighbors, he had a particular message: \"Our rivers cross borders, our economies depend on one another, and our families, friendships and cultural ties have long connected this region.\" Saicic also said he was ready to engage in dialogue even on the most difficult is",
+          "sentence_hash": "440ee2955ca1fb27fc43c7522fee306d20c7d737cad02f03642453593a93a1a9",
+          "anchors": [
+            "most",
+            "our"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Now that the Student List has won both the presidency as well as October's parliamentary election, Mrdalj said the world will now see what it is capable of.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.078282+08:00",
+          "content_sha256": "7de70a044e2e19a497be1f8f8fb2d81cf08fb835d55cdebc6a64383fea4ab241",
+          "excerpt": "Now that the Student List has won both the presidency as well as October's parliamentary election, Mrdalj said the world will now see what it is capable of.",
+          "sentence_hash": "43db7d640bb6910a35d7abe3fe8e8784b215b849b16fe964b9d063e9451c20dc",
+          "anchors": [
+            "now"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "After two years of student-led mass anti-corruption protests, the Student List swept aside not only the previously unassailable Serbian Progressive Party (SNS) together with its strongman leader, Aleksandar Vucic, but also the established political opposition.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.078302+08:00",
+          "content_sha256": "7de70a044e2e19a497be1f8f8fb2d81cf08fb835d55cdebc6a64383fea4ab241",
+          "excerpt": "After two years of student-led mass anti-corruption protests, the Student List swept aside not only the previously unassailable Serbian Progressive Party (SNS) together with its strongman leader, Aleksandar Vucic, but also the established political opposition.",
+          "sentence_hash": "144b0983da398e5945269b8860853033ebc814f12dae1e6164f272655455f23f",
+          "anchors": [
+            "only"
+          ]
+        }
+      ],
+      "entities": [
+        "for",
+        "sns",
+        "mladen mrdalj",
+        "december",
+        "last",
+        "our",
+        "vucevic",
+        "serbia",
+        "now",
+        "belgrade",
+        "sciences",
+        "vucic",
+        "radomir saicic",
+        "arts",
+        "after",
+        "aleksandar sapic",
+        "mrdalj",
+        "only",
+        "the october",
+        "prime minister milos vucevic",
+        "october",
+        "saicic",
+        "serbian academy",
+        "aleksandar vucic",
+        "serbians",
+        "sunday",
+        "sapic",
+        "for serbia",
+        "student list",
+        "most",
+        "serbian progressive party",
+        "since"
+      ],
+      "numbers": [
+        "85%"
+      ],
+      "dates": [
+        "December 29"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
         "fact_count": 6,
         "anchor_count": 34
       },
       "evidence_complete": true
     },
     {
-      "article_id": "a1_374ea72bafff49990031b9d3",
-      "title": "The Mind of a DeepSeek Engineer",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "publisher": "Hacker News",
-      "summary": "Article URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer\nComments URL: https://news.ycombinator.com/item?id=51093131\nPoints: 179\n# Comments: 78",
-      "category": "科技",
-      "published_at": "2026-12-28T19:51:59+00:00",
-      "why_relevant": "DeepSeek工程师思维实录",
-      "relevance_score": 7.0,
+      "article_id": "a1_d60aa9b07682e76dd83422e3",
+      "title": "Musk, Zuckerberg, Altman and others to face US Congress AI hearing",
+      "url": "https://www.scmp.com/news/us/economy-trade-business/article/3379733/musk-zuckerberg-altman-and-others-face-us-congress-ai-hearing",
+      "publisher": "SCMP",
+      "summary": "America’s leading artificial intelligence executives, including Elon Musk, Mark Zuckerberg and Sam Altman, will testify before lawmakers in February amid global calls for the US and China to establish AI guard rails, House Democrats announced on Tuesday.\n“The American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guard rails,” said Frank Pallone, the incoming Energy and Commerce Committee chairman, in a statement.\nFive frontier AI...",
+      "category": "国际",
+      "published_at": "2026-12-29T22:00:04+00:00",
+      "why_relevant": "马斯克等AI巨头2月将出席美国会听证",
+      "relevance_score": 6.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "Inside the Mind of a DeepSeek Engineer In a newly published year-end essay, DeepSeek engineer Liu Shengyu reflects on the China- US AI race, the future of humanity, and a summer that already feels like a lost golden age Today, I came across a year-end reflection by Liu Shengyu (刘",
+          "text": "Advertisement Musk, Zuckerberg, Altman and others to face US Congress AI hearing World’s most prominent technology executives will testify before US lawmakers in February, as Democrats push for tougher AI regulation 3-MIN READ3-MIN Listen Lucy Quagginin New York America’s leading",
           "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.812429+08:00",
-          "content_sha256": "16e292bc90327b0b6884abcf832ce73400a3a3e3cb2a4058a113d6f632384ed7",
-          "excerpt": "Inside the Mind of a DeepSeek Engineer In a newly published year-end essay, DeepSeek engineer Liu Shengyu reflects on the China- US AI race, the future of humanity, and a summer that already feels like a lost golden age Today, I came across a year-end reflection by Liu Shengyu (刘",
-          "sentence_hash": "c35380356e6f64d6ca10f119c5e73b5bac8e70db6e290bd5eeb38d61b0dcce76",
+          "captured_at": "2026-12-30T07:31:41.078844+08:00",
+          "content_sha256": "7876d4b1804f35a6b5de1ffc293e37c68736d44f6303c0bcd9a6e13a563dcce3",
+          "excerpt": "Advertisement Musk, Zuckerberg, Altman and others to face US Congress AI hearing World’s most prominent technology executives will testify before US lawmakers in February, as Democrats push for tougher AI regulation 3-MIN READ3-MIN Listen Lucy Quagginin New York America’s leading",
+          "sentence_hash": "a290fa435e6c34a799c5147482df661f394961bdbb284b6e80e0ab5c8690ed87",
           "anchors": [
-            "刘胜与"
+            "ai",
+            "us",
+            "min"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "I thought it would be worth sharing with readers as a window into how a Chinese AI engineer sees the debate over open- versus closed-source models, the China-US AI race, and his own place in it all.",
+          "text": "“The American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guard rails,” said Frank Pallone, the incoming Energy and Commerce Committee chairman, in a statement.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.812456+08:00",
-          "content_sha256": "16e292bc90327b0b6884abcf832ce73400a3a3e3cb2a4058a113d6f632384ed7",
-          "excerpt": "I thought it would be worth sharing with readers as a window into how a Chinese AI engineer sees the debate over open- versus closed-source models, the China-US AI race, and his own place in it all.",
-          "sentence_hash": "ca13a6ba1456fcbb9e6d4644ee0a44b494f469d72e1bb94780e531594eda0f4d",
+          "captured_at": "2026-12-30T07:31:41.078867+08:00",
+          "content_sha256": "7876d4b1804f35a6b5de1ffc293e37c68736d44f6303c0bcd9a6e13a563dcce3",
+          "excerpt": "“The American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guard rails,” said Frank Pallone, the incoming Energy and Commerce Committee chairman, in a statement.",
+          "sentence_hash": "7f8f2a6d41b638325738212c71c4093c2f4e7a590b7fe593e66cd74564d9e63e",
           "anchors": [
-            "us"
+            "ai",
+            "min"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "Liu is the former captain of Peking University’s Weiming Supercomputing Team.",
+          "text": "Five frontier AI CEOs will appear on February 9 before the committee in the first major AI hearing planned for the new Democratic-led Congress, which takes control of both chambers on January 3.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.812470+08:00",
-          "content_sha256": "16e292bc90327b0b6884abcf832ce73400a3a3e3cb2a4058a113d6f632384ed7",
-          "excerpt": "Liu is the former captain of Peking University’s Weiming Supercomputing Team.",
-          "sentence_hash": "f248e3942746b88f6d8a93d45565d81f3c44506d039050f52eb100bc868c96d7",
+          "captured_at": "2026-12-30T07:31:41.078884+08:00",
+          "content_sha256": "7876d4b1804f35a6b5de1ffc293e37c68736d44f6303c0bcd9a6e13a563dcce3",
+          "excerpt": "Five frontier AI CEOs will appear on February 9 before the committee in the first major AI hearing planned for the new Democratic-led Congress, which takes control of both chambers on January 3.",
+          "sentence_hash": "e9e0c8589a83f7f4cb21a065fdaaef7ef80f44bfe426c1ee17ec4ecf815724b8",
           "anchors": [
-            "rsi",
-            "ai"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "He joined DeepSeek in April 2025 and was responsible for delivering the primary attention kernel for DeepSeek V4.1.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.812484+08:00",
-          "content_sha256": "16e292bc90327b0b6884abcf832ce73400a3a3e3cb2a4058a113d6f632384ed7",
-          "excerpt": "He joined DeepSeek in April 2025 and was responsible for delivering the primary attention kernel for DeepSeek V4.1.",
-          "sentence_hash": "18d30d2be73899896696de46f793a369bc23b160779efbdaef59626b0061393b",
-          "anchors": [
-            "April 20"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "In September, Liu published a widely read essay titled I Had to Bury My Talent in Yesterday (《我不得不把才华埋葬在昨天》).",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.812499+08:00",
-          "content_sha256": "16e292bc90327b0b6884abcf832ce73400a3a3e3cb2a4058a113d6f632384ed7",
-          "excerpt": "In September, Liu published a widely read essay titled I Had to Bury My Talent in Yesterday (《我不得不把才华埋葬在昨天》).",
-          "sentence_hash": "7f9484e06c02c424a03b38bfa0fce6654f44a2729ac42ee94e1ef363936776d7",
-          "anchors": [
-            "华埋葬在昨天",
-            "我不得不把才"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "Alongside his anxieties about the pace of AI development, he warned that a technological monopoly held by closed-source AI companies could usher in a dystopian society reminiscent of Cyberpunk 2077.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.812516+08:00",
-          "content_sha256": "16e292bc90327b0b6884abcf832ce73400a3a3e3cb2a4058a113d6f632384ed7",
-          "excerpt": "Alongside his anxieties about the pace of AI development, he warned that a technological monopoly held by closed-source AI companies could usher in a dystopian society reminiscent of Cyberpunk 2077.",
-          "sentence_hash": "a43351bd5cc8efbb73b1fb4b57b593b2659256ea61bb34ea5c2559545fd298a2",
-          "anchors": [
-            "us"
+            "January 3",
+            "February 9"
           ]
         }
       ],
       "entities": [
-        "rsi",
-        "weiming supercomputing team",
-        "before",
-        "had",
-        "april",
-        "agi",
-        "刘胜与",
-        "seek engineer\nin",
-        "病树前头万木",
-        "anthropic",
-        "big sleep theory",
-        "大睡理论",
-        "liu shengyu",
-        "after",
-        "pacific",
-        "liu",
-        "yesterday",
-        "alongside",
-        "cyberpunk",
-        "in september",
-        "but",
         "us",
-        "deep",
-        "today",
-        "allies",
-        "hitler",
-        "seek",
+        "frank pallone",
+        "advertisement\nmusk",
+        "the american",
+        "democratic",
+        "listen\nlucy quagginin new york\namerica",
+        "congress",
+        "china",
+        "elon musk",
         "ai",
-        "bury my talent",
-        "mind",
-        "tang",
-        "华埋葬在昨天",
-        "liu yuxi",
-        "wherever",
-        "inside",
-        "我不得不把才",
-        "沉舟侧畔千帆",
-        "peking university",
-        "chinese",
-        "china"
+        "mark zuckerberg",
+        "tuesday",
+        "five",
+        "altman",
+        "zuckerberg",
+        "january",
+        "house democrats",
+        "commerce committee",
+        "min",
+        "february",
+        "sam altman",
+        "energy",
+        "democrats"
       ],
       "numbers": [],
       "dates": [
-        "April 20"
+        "January 3",
+        "February 9"
       ],
       "unknowns": [],
       "coverage": {
         "has_fulltext": true,
-        "has_multiple_sources": false,
-        "fact_count": 6,
-        "anchor_count": 41
+        "has_multiple_sources": true,
+        "fact_count": 3,
+        "anchor_count": 25
       },
       "evidence_complete": true
     },
     {
-      "article_id": "a1_cac355120f132af8d2e520f6",
-      "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
-      "url": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
+      "article_id": "a1_66ec333bc21256840dce8350",
+      "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
+      "url": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
       "publisher": "Decrypt",
-      "summary": "Mt. Gox-linked wallets sent about 34,358 BTC to new, unlabeled addresses late Sunday, according to Arkham, which would leave the estate with just 28.8 BTC if the coins have left its control.",
+      "summary": "Under Kazakhstan's new \"strategic mining\" program, investors who build unsubsidized data centers hand 10% of the Bitcoin they mine to the state—deepening the country's year-long push to build a national crypto reserve.",
       "category": "财经",
-      "published_at": "2026-12-28T16:58:01+00:00",
-      "why_relevant": "Mt.Gox转出16.6亿美元BTC",
-      "relevance_score": 7.0,
+      "published_at": "2026-12-29T19:16:03+00:00",
+      "why_relevant": "哈萨克斯坦矿工须向国家上缴10%比特币",
+      "relevance_score": 6.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "Gox-linked wallets moved about 34,358 BTC, worth roughly $1.66 billion, to new addresses late Sunday, their first transfers since June.",
+          "text": "- Under the mechanism, investors building unsubsidized data centers transfer 10% of mined assets to the state; a first 90 MW project is live, with 300 MW planned.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.814211+08:00",
-          "content_sha256": "0a35aba6c21ebe22d34065dd50486693e831c67472b97128fbe5e16126b3e9a6",
-          "excerpt": "Gox-linked wallets moved about 34,358 BTC, worth roughly $1.66 billion, to new addresses late Sunday, their first transfers since June.",
-          "sentence_hash": "52c423d8b6372bdb5be7dc7fd335425e8ddb22530b590f3bbbff2195dc5f4157",
+          "captured_at": "2026-12-30T07:31:41.080323+08:00",
+          "content_sha256": "62f94ab7acccb3e822c3d9980aab843e4ac66b98e2a25d58a68728886a67597c",
+          "excerpt": "- Under the mechanism, investors building unsubsidized data centers transfer 10% of mined assets to the state; a first 90 MW project is live, with 300 MW planned.",
+          "sentence_hash": "3a611b2b77ea5ce0caf09a4f29185b92fddaf07b6a5e46b1ad30c2cb5be26d5c",
           "anchors": [
-            "1.66 billion",
-            "$1.66 billion",
-            "about",
-            "wallets",
-            "et"
+            "10%"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "31, 2027 to be repaid, and Bitcoin traded near $48,400.",
+          "text": "- Kazakhstan, a top mining hub that mined ~3,600 BTC in 2025, is building toward a reserve officials pegged near $700 million.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.814236+08:00",
-          "content_sha256": "0a35aba6c21ebe22d34065dd50486693e831c67472b97128fbe5e16126b3e9a6",
-          "excerpt": "31, 2027 to be repaid, and Bitcoin traded near $48,400.",
-          "sentence_hash": "5190e10b0e137f5171cfff6832c461963699e505038837324a6efce629616780",
+          "captured_at": "2026-12-30T07:31:41.080340+08:00",
+          "content_sha256": "62f94ab7acccb3e822c3d9980aab843e4ac66b98e2a25d58a68728886a67597c",
+          "excerpt": "- Kazakhstan, a top mining hub that mined ~3,600 BTC in 2025, is building toward a reserve officials pegged near $700 million.",
+          "sentence_hash": "a8babe71b664e62f1580f80de4d89bf3191e87a24eee186dc5fbc322a6ae3faa",
           "anchors": [
-            "$48,400"
+            "$700 million",
+            "700 million"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "Wallets linked to defunct exchange Mt.",
+          "text": "The country has launched its first \"strategic mining\" project, and part of the Bitcoin produced is flowing into the reserve, Deputy Prime Minister Zhaslan Madiyev, who also serves as minister of artificial intelligence and digital development, said at a government session, accord",
           "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.814249+08:00",
-          "content_sha256": "0a35aba6c21ebe22d34065dd50486693e831c67472b97128fbe5e16126b3e9a6",
-          "excerpt": "Wallets linked to defunct exchange Mt.",
-          "sentence_hash": "547773f30ad97c911359a093ee32589ae0eb18e9fe6845aac6e28953859bf145",
+          "captured_at": "2026-12-30T07:31:41.080365+08:00",
+          "content_sha256": "62f94ab7acccb3e822c3d9980aab843e4ac66b98e2a25d58a68728886a67597c",
+          "excerpt": "The country has launched its first \"strategic mining\" project, and part of the Bitcoin produced is flowing into the reserve, Deputy Prime Minister Zhaslan Madiyev, who also serves as minister of artificial intelligence and digital development, said at a government session, accord",
+          "sentence_hash": "1a07bea6ed215735a6bfd86fedb071ab94a34644e5ef1e24d54d8ee740cc4fae",
           "anchors": [
-            "et"
+            "pm"
           ]
         },
         {
           "fact_id": "f4",
-          "text": "Gox sent about 34,358 BTC, worth roughly $1.66 billion, to new, unlabeled addresses late Sunday, according to blockchain analytics firm Arkham Intelligence.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.814266+08:00",
-          "content_sha256": "0a35aba6c21ebe22d34065dd50486693e831c67472b97128fbe5e16126b3e9a6",
-          "excerpt": "Gox sent about 34,358 BTC, worth roughly $1.66 billion, to new, unlabeled addresses late Sunday, according to blockchain analytics firm Arkham Intelligence.",
-          "sentence_hash": "02121509f3c2c3123ad12aa243690f84b04750e8402c6ea3c7533c6d84c8b7fc",
-          "anchors": [
-            "1.66 billion",
-            "$1.66 billion",
-            "about"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "The transfers came in two transactions about 10 minutes apart, starting at 11:27 p.m.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.814277+08:00",
-          "content_sha256": "0a35aba6c21ebe22d34065dd50486693e831c67472b97128fbe5e16126b3e9a6",
-          "excerpt": "The transfers came in two transactions about 10 minutes apart, starting at 11:27 p.m.",
-          "sentence_hash": "839d1a27450e808f4ef10798dbb73ad1117a10e4ee7abd3874e36fef3219090a",
-          "anchors": [
-            "about"
-          ]
-        },
-        {
-          "fact_id": "f6",
           "text": "Did you know?",
           "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.814289+08:00",
-          "content_sha256": "0a35aba6c21ebe22d34065dd50486693e831c67472b97128fbe5e16126b3e9a6",
+          "captured_at": "2026-12-30T07:31:41.080373+08:00",
+          "content_sha256": "62f94ab7acccb3e822c3d9980aab843e4ac66b98e2a25d58a68728886a67597c",
           "excerpt": "Did you know?",
           "sentence_hash": "3e9b3541c28b5613892911e0055f50c49000dbb334aa8bdf4bc5e8b37258a833",
           "anchors": [
             "you"
           ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "You can now act on the news you read: Go long or short Bitcoin with perpetual futures, all from your Decrypt Money Account.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.080385+08:00",
+          "content_sha256": "62f94ab7acccb3e822c3d9980aab843e4ac66b98e2a25d58a68728886a67597c",
+          "excerpt": "You can now act on the news you read: Go long or short Bitcoin with perpetual futures, all from your Decrypt Money Account.",
+          "sentence_hash": "1a3241652e99095a1d0c96c45d261060a3826d3e94fe02e883c4d6206dcbde96",
+          "anchors": [
+            "you"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Under the mechanism, approved in July, investors who build data centers and buy electricity at standard, unsubsidized rates transfer 10% of the assets they mine to the state crypto reserve, according to an earlier government briefing.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-30T07:31:41.080406+08:00",
+          "content_sha256": "62f94ab7acccb3e822c3d9980aab843e4ac66b98e2a25d58a68728886a67597c",
+          "excerpt": "Under the mechanism, approved in July, investors who build data centers and buy electricity at standard, unsubsidized rates transfer 10% of the assets they mine to the state crypto reserve, according to an earlier government briefing.",
+          "sentence_hash": "de0e251464e957ddd37f053f5fce27dbe8d0f5f346e11dd91734bfea8ff55d3e",
+          "anchors": [
+            "10%"
+          ]
         }
       ],
       "entities": [
-        "strategy",
-        "arkham",
-        "decrypt",
-        "about",
-        "btc",
-        "arkham intelligence",
-        "july",
-        "sunday",
-        "nobuaki kobayashi",
-        "oct",
-        "wallets",
-        "some",
-        "traders",
-        "june",
-        "those",
-        "creditors",
-        "repayments",
-        "kobayashi",
-        "decrypt money account",
-        "there",
-        "in october",
-        "you",
-        "others",
-        "did",
-        "gox",
+        "zhaslan madiyev",
         "bitcoin",
-        "et",
-        "monday",
-        "spending",
-        "they"
+        "president kassym",
+        "alatau city bank",
+        "deputy prime minister zhaslan madiyev",
+        "kazinform",
+        "china",
+        "united states",
+        "cambridge university",
+        "under",
+        "did",
+        "september",
+        "btc",
+        "jomart tokayev",
+        "decrypt money account",
+        "july",
+        "binance",
+        "digital assets",
+        "deputy",
+        "bnb",
+        "pm",
+        "you",
+        "even",
+        "mw",
+        "kazakhstan",
+        "state fund",
+        "madiyev"
       ],
       "numbers": [
-        "1.66 billion",
-        "$1.66 billion",
-        "$48,400 ",
-        "1.39 million",
-        "3%",
-        "498 million",
-        "$1.16 billion",
-        "$45,000 ",
-        "$498 million",
-        "$1.39 million",
-        "1.16 billion",
-        "$48,400"
+        "$350 million",
+        "10%",
+        "18%",
+        "350 million",
+        "$700 million",
+        "700 million"
       ],
-      "dates": [
-        "June 2",
-        "July 20"
-      ],
-      "unknowns": [],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": false,
-        "fact_count": 6,
-        "anchor_count": 44
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_20eac88caf603f87af068183",
-      "title": "Wu Qing’s 2027 challenge: keeping China stocks afloat after state rescue",
-      "url": "https://www.scmp.com/business/china-business/article/3378319/wu-qings-2027-challenge-keeping-china-stocks-afloat-after-state-rescue",
-      "publisher": "SCMP",
-      "summary": "China’s stock market chief confronts a tough year in 2027 as sustaining equities and restoring investor confidence emerge as key challenges against a backdrop of state-backed support and uneven economic growth.\nAll eyes will be on Wu Qing, who took over as chairman of the China Securities Regulatory Commission (CSRC) nearly three years ago, as the world’s second-largest stock market reaches a critical juncture after unprecedented support from China’s top leadership helped stem turbulent...",
-      "category": "国际",
-      "published_at": "2026-12-28T23:00:10+00:00",
-      "why_relevant": "吴清2027维稳中国股市挑战",
-      "relevance_score": 6.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "Advertisement Wu Qing’s 2027 challenge: keeping China stocks afloat after state rescue Following unprecedented state intervention, China’s stock market chief must convince investors the rebound can last 3-MIN READ3-MIN Listen Zhang Shidongin Shanghai China’s stock market chief co",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.814867+08:00",
-          "content_sha256": "a0a4992a5533be606c3aa5e15e8a9c91804ee3f12bb2e424c3a66be79172a70e",
-          "excerpt": "Advertisement Wu Qing’s 2027 challenge: keeping China stocks afloat after state rescue Following unprecedented state intervention, China’s stock market chief must convince investors the rebound can last 3-MIN READ3-MIN Listen Zhang Shidongin Shanghai China’s stock market chief co",
-          "sentence_hash": "e613a7fa4f6d78fe9ccbe6fc7d66a0cadc54849fa0635c7b66429492215b424b",
-          "anchors": [
-            "us",
-            "all"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "Yet Wu still faces an uphill task in sustaining the momentum and drawing investors back to a market known for repeated cycles of boom and bust.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.814886+08:00",
-          "content_sha256": "a0a4992a5533be606c3aa5e15e8a9c91804ee3f12bb2e424c3a66be79172a70e",
-          "excerpt": "Yet Wu still faces an uphill task in sustaining the momentum and drawing investors back to a market known for repeated cycles of boom and bust.",
-          "sentence_hash": "3d85d7baae4afba17b9b34c12d623d64f300fd09014bd7b83d2259faeaa7b433",
-          "anchors": [
-            "us"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "While the CSRC has collaborated with the central bank on liquidity-injection programmes, concerns ranging from earnings uncertainty and measured domestic stimulus to additional US curbs on artificial intelligence remain key hurdles for Chinese stocks heading into 2027.",
-          "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.814902+08:00",
-          "content_sha256": "a0a4992a5533be606c3aa5e15e8a9c91804ee3f12bb2e424c3a66be79172a70e",
-          "excerpt": "While the CSRC has collaborated with the central bank on liquidity-injection programmes, concerns ranging from earnings uncertainty and measured domestic stimulus to additional US curbs on artificial intelligence remain key hurdles for Chinese stocks heading into 2027.",
-          "sentence_hash": "4c34c170979375cd62a236fb4d6c3ba9c233880ced1575e4f0fc6acb2bce4dc2",
-          "anchors": [
-            "us"
-          ]
-        }
-      ],
-      "entities": [
-        "advertisement\nwu qing",
-        "while",
-        "following",
-        "all",
-        "min",
-        "china securities regulatory commission",
-        "listen\nzhang shidongin shanghai\nchina",
-        "yet wu",
-        "wu qing",
-        "chinese",
-        "us",
-        "china",
-        "csrc"
-      ],
-      "numbers": [],
       "dates": [],
       "unknowns": [
         "缺少明确时间"
@@ -1086,152 +1309,149 @@
       "coverage": {
         "has_fulltext": true,
         "has_multiple_sources": false,
-        "fact_count": 3,
-        "anchor_count": 13
+        "fact_count": 6,
+        "anchor_count": 33
       },
       "evidence_complete": true
     },
     {
-      "article_id": "a1_4fcf8ea1bd0a1ef0f262d422",
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC World",
-      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "article_id": "a1_93b64a03f3ff01628c4fd479",
+      "title": "Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
+      "url": "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-world-4025-xml-mrss",
+      "publisher": "DW",
+      "summary": "In both Iraq and Lebanon, a paramilitary group with the name Hezbollah, supported by Iran, is challenging the government. Can the two be compared and if so, could one country offer lessons for the actors in the other?",
       "category": "国际",
-      "published_at": "2026-12-28T03:10:33+00:00",
-      "why_relevant": "塞尔维亚学生运动胜选",
-      "relevance_score": 6.0,
+      "published_at": "2026-12-29T17:33:00+00:00",
+      "why_relevant": "伊拉克打击亲伊朗真主党旅，能否有助黎巴嫩",
+      "relevance_score": 5.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "Serbia's student-led movement declares victory in presidential election - Published Serbia's student led-movement declared victory in the country's presidential election on Sunday evening, with preliminary results showing their candidate, Radomir SaiÄiÄ, winning more than 80% of ",
+          "text": "December 29, 2026 To the casual observer, recent protests and violence in Lebanon and Iraq look similar.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.816116+08:00",
-          "content_sha256": "fda72476729a6326f5c5410605baa0176c319eab2370dfb618e3f9b82b329ce6",
-          "excerpt": "Serbia's student-led movement declares victory in presidential election - Published Serbia's student led-movement declared victory in the country's presidential election on Sunday evening, with preliminary results showing their candidate, Radomir SaiÄiÄ, winning more than 80% of ",
-          "sentence_hash": "6ea12329ee320ad05675d770c56e16fa50bc586deb019ab85c51755270d231f5",
+          "captured_at": "2026-12-30T07:31:41.081523+08:00",
+          "content_sha256": "2353d3113cd4421f97e369403699bba815ebca3b9b02ec55cefee00fbb710ef6",
+          "excerpt": "December 29, 2026 To the casual observer, recent protests and violence in Lebanon and Iraq look similar.",
+          "sentence_hash": "10270e92d7f14416daded548cd36879f299c0affc56cd0238633cb3c9bdcfcc3",
           "anchors": [
-            "80%"
+            "and",
+            "protests",
+            "December 29"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "The Student List said their data showed SaiÄiÄ won 86.6% of the vote, while pollster CRTA said his share was 83.7%.",
+          "text": "In both countries, a paramilitary group supported by Iran and going by the name Hezbollah is challenging the government.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.816137+08:00",
-          "content_sha256": "fda72476729a6326f5c5410605baa0176c319eab2370dfb618e3f9b82b329ce6",
-          "excerpt": "The Student List said their data showed SaiÄiÄ won 86.6% of the vote, while pollster CRTA said his share was 83.7%.",
-          "sentence_hash": "ba2fadb10f6fec1ac4b8f58070289c7351e06062777b9afeae56ecf28eb88be0",
+          "captured_at": "2026-12-30T07:31:41.081539+08:00",
+          "content_sha256": "2353d3113cd4421f97e369403699bba815ebca3b9b02ec55cefee00fbb710ef6",
+          "excerpt": "In both countries, a paramilitary group supported by Iran and going by the name Hezbollah is challenging the government.",
+          "sentence_hash": "f2faca390c12a06958ba1dd061883deed99f8b2e49616cefa71ee1e0b573adde",
           "anchors": [
-            "83.7%",
-            "sai",
-            "86.6%"
+            "and",
+            "all"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "Sunday's vote was held to decide who would replace long-time nationalist leader Aleksandar VuÄiÄ, who quit the post to stand in October's parliamentary vote in which he was ousted by Student List.",
+          "text": "Because of this, some have said the outcome in one country could offer lessons for the other.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.816157+08:00",
-          "content_sha256": "fda72476729a6326f5c5410605baa0176c319eab2370dfb618e3f9b82b329ce6",
-          "excerpt": "Sunday's vote was held to decide who would replace long-time nationalist leader Aleksandar VuÄiÄ, who quit the post to stand in October's parliamentary vote in which he was ousted by Student List.",
-          "sentence_hash": "871e8d302e3e05a8a79c9556c18a952b3169b5a95a99a8d5f78768f4ff85988d",
+          "captured_at": "2026-12-30T07:31:41.081555+08:00",
+          "content_sha256": "2353d3113cd4421f97e369403699bba815ebca3b9b02ec55cefee00fbb710ef6",
+          "excerpt": "Because of this, some have said the outcome in one country could offer lessons for the other.",
+          "sentence_hash": "8f1e807ee9c8e12a9cbd99e4e6807cde3f4e821d661ec99ee192f32a3f380b71",
           "anchors": [
             "us"
           ]
         },
         {
           "fact_id": "f4",
-          "text": "Turnout in the election was 33.2%, according to CRTA - considerably lower than in October's parliamentary elections.",
+          "text": "But others point out big differences in the details of what's going on in Iraq and Lebanon, which, they argue, makes comparisons moot.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.816171+08:00",
-          "content_sha256": "fda72476729a6326f5c5410605baa0176c319eab2370dfb618e3f9b82b329ce6",
-          "excerpt": "Turnout in the election was 33.2%, according to CRTA - considerably lower than in October's parliamentary elections.",
-          "sentence_hash": "f3dce5dacd9a6330aa0d50a9b53b8da856a4575ceebb5eb55da58e5d0b03c4ae",
+          "captured_at": "2026-12-30T07:31:41.081569+08:00",
+          "content_sha256": "2353d3113cd4421f97e369403699bba815ebca3b9b02ec55cefee00fbb710ef6",
+          "excerpt": "But others point out big differences in the details of what's going on in Iraq and Lebanon, which, they argue, makes comparisons moot.",
+          "sentence_hash": "349f9c44b9a202cc6c97abe9fa8bd2bc809f22ba46e45c3a4fb28e9c147908bf",
           "anchors": [
-            "33.2%"
+            "and",
+            "they"
           ]
         },
         {
           "fact_id": "f5",
-          "text": "\"I sincerely believe that everyone who voted today, whether for me or another candidate, wanted a better and more beautiful Serbia,\" SaiÄiÄ said after the announcement.",
+          "text": "Standoff in Baghdad In Iraq over the past few days, supporters of the group Kataib Hezbollah threatened the US embassy in Baghdad.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.816188+08:00",
-          "content_sha256": "fda72476729a6326f5c5410605baa0176c319eab2370dfb618e3f9b82b329ce6",
-          "excerpt": "\"I sincerely believe that everyone who voted today, whether for me or another candidate, wanted a better and more beautiful Serbia,\" SaiÄiÄ said after the announcement.",
-          "sentence_hash": "ecf0e74b0dfc92adc5184cc2890d514d27c78dcf1413de36c8738347dbbc4ef7",
+          "captured_at": "2026-12-30T07:31:41.081585+08:00",
+          "content_sha256": "2353d3113cd4421f97e369403699bba815ebca3b9b02ec55cefee00fbb710ef6",
+          "excerpt": "Standoff in Baghdad In Iraq over the past few days, supporters of the group Kataib Hezbollah threatened the US embassy in Baghdad.",
+          "sentence_hash": "af114c88918b5651c11c597fc0a9d8e471049bb7713fda0543578230869618e5",
           "anchors": [
-            "sai",
-            "for"
+            "and"
           ]
         },
         {
           "fact_id": "f6",
-          "text": "Campaigning had been overshadowed by the devastating blast earlier this month at Serbia's Prva Iskra explosives factory at BariÄ in which 20 people were killed and 1,800 were injured.",
+          "text": "They also called on depositors at a bank connected to Iraq's multimillionaire Prime Minister Ali al-Zaidi to close their accounts, and said employees of companies linked to al-Zaidi should quit.",
           "source_id": "source:primary",
-          "captured_at": "2026-12-29T07:31:55.816206+08:00",
-          "content_sha256": "fda72476729a6326f5c5410605baa0176c319eab2370dfb618e3f9b82b329ce6",
-          "excerpt": "Campaigning had been overshadowed by the devastating blast earlier this month at Serbia's Prva Iskra explosives factory at BariÄ in which 20 people were killed and 1,800 were injured.",
-          "sentence_hash": "40abf8037c78967ccfc8cb7c9d1f02b69b83774d91e282af33665d9d7e2c1a08",
+          "captured_at": "2026-12-30T07:31:41.081602+08:00",
+          "content_sha256": "2353d3113cd4421f97e369403699bba815ebca3b9b02ec55cefee00fbb710ef6",
+          "excerpt": "They also called on depositors at a bank connected to Iraq's multimillionaire Prime Minister Ali al-Zaidi to close their accounts, and said employees of companies linked to al-Zaidi should quit.",
+          "sentence_hash": "fc5fb44d123178e4bd3a3da2623bab952b8310053b7d451f0bcbd4bd63a65b01",
           "anchors": [
-            "20 people"
+            "and",
+            "all"
           ]
         }
       ],
       "entities": [
-        "turnout",
-        "the serbian",
-        "radomir sai",
-        "european union",
-        "leyen",
-        "sunday",
-        "sai",
-        "gru",
-        "ensuring",
-        "bari",
-        "aleksandar vu",
-        "prva iskra",
-        "december",
-        "europe",
-        "published\nserbia",
-        "russia",
         "us",
-        "ursula",
-        "eu",
-        "student list",
-        "the student list",
-        "boguljub kari",
-        "crta",
-        "tnt",
-        "socialist party",
-        "october",
-        "for",
-        "serbia",
-        "ivica da",
-        "serbian",
-        "outgoing",
-        "campaigning",
-        "friday",
-        "sns"
+        "but",
+        "given",
+        "kataib hezbollah",
+        "baghdad",
+        "protests",
+        "they",
+        "american",
+        "december",
+        "the lebanese",
+        "however hezbollah",
+        "iran",
+        "baghdad\nin iraq",
+        "standoff",
+        "june",
+        "zaidi",
+        "iraqi",
+        "lebanese",
+        "lebanon",
+        "hezbollah",
+        "can iraq",
+        "prime minister",
+        "beirut\nmeanwhile",
+        "because",
+        "and",
+        "iraq",
+        "israelis",
+        "shiite muslims",
+        "prime minister ali",
+        "the iran",
+        "israel",
+        "since march",
+        "israeli",
+        "all",
+        "in june"
       ],
-      "numbers": [
-        "33.2%",
-        "20 people",
-        "86.6%",
-        "9.2%",
-        "83.7%",
-        "80%",
-        "4.1%"
+      "numbers": [],
+      "dates": [
+        "December 29",
+        "June 20",
+        "March 20"
       ],
-      "dates": [],
-      "unknowns": [
-        "缺少明确时间"
-      ],
+      "unknowns": [],
       "coverage": {
         "has_fulltext": true,
         "has_multiple_sources": false,
         "fact_count": 6,
-        "anchor_count": 41
+        "anchor_count": 38
       },
       "evidence_complete": true
     }
