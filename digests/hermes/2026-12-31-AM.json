@@ -1,0 +1,1491 @@
+{
+  "schema_version": 1,
+  "source": "daily-news-digest",
+  "run_key": "2026-12-31-AM",
+  "date": "2026-12-31",
+  "session": "AM",
+  "delivered_at": "2026-12-31T07:33:19.172320+08:00",
+  "delivery_successful": true,
+  "exported_at": "2026-12-30T23:33:19.173707+00:00",
+  "quality": {
+    "schema_version": 2,
+    "total_items": 12,
+    "items_with_unsupported_numbers": 1,
+    "unsupported_ratio": 0.08333333333333333,
+    "items_without_fulltext": 0,
+    "items_with_headline_only_numbers": 0,
+    "rewrite": {
+      "triggered": true,
+      "status": "partial",
+      "mode": "evidence_items",
+      "judge_status": "complete",
+      "judge_score": 6.0,
+      "judge_model": "deepseek-flash",
+      "items": [
+        {
+          "article_id": "a1_aaba8299f9155506920afb7b",
+          "status": "kept_original"
+        }
+      ],
+      "unmapped_judge_issues": [
+        "【全局】编辑手记在末尾被截断，停在“规则先…”，句子不完整，正文缺段落，属于生产事故；发布前必须补全或删除残缺段。",
+        "重复与空话并存：古巴议题在同一天出现三条，a1_445e4ff（头牌）与 a1_f9444811（速览“特朗普曾看到以色列情报”）实际在讲同一条证据链，应合并；a1_6924b8c5（台海评论）中“对中国既是话语机会也是风险，需留意”属于正确废话，没有具体可落到事实或影响的内容。另 a1_698739cb 一条速览装入 SLI 超频与摩尔线程 S180 两件不相关事件，后半件没有影响说明且全条标注“据称”；a1_d939cd2c（朗兰兹纲领传闻）放在“财经速览”属于板块错置。",
+        "头牌四条全部超长：a1_aaba82、a1_445e4f、a1_a9defd、a1_ff4697 的三段正文目测各约 320–350 字，明显超出 200–260 字上限；超出的部分多为媒体框架元评论（a1_aaba82 的“BBC 强调停火生效、FT 把标题给了断电断水”、a1_a9defd 的“各家的严重性定调明显不一致”），可直接删去新闻媒体报道对比，只留事实、因果和影响。",
+        "来源标注不完整：正文交叉引用多家外媒，却只给一个 📰 来源链接，也没有为这些二手转述加单一信源提示。a1_aaba82 引 FT、a1_a9defd25 头牌引 FT 与路透、a1_ff46974f 引《纽约时报》与路透、a1_8351ce92 引 PitchBook 与 The Verge、a1_8c728a67 引 MarketWatch；读者无法核验这些二手转述，需补原始链接或标注为二手。",
+        "口径与归因越界：a1_763384a7 把特定生产数据集上的路由表现写成通用结论“让 Haiku 4.5 跑到 Opus 4.8 水平，成本仅一成”，标题也放大成通用降本结论；a1_8c728a67 标题把苏莱曼个人预测写成“将出现严重失控 AI 事件”，正文说“预算却已按它定价”，又把分析师估算（Palantir 收入）说成既有预算；a1_ff46974f 后市的“属叙事与情绪驱动，而非基本面重估”及“12月两次上攻160美元未果”没有给出依据；开篇“市场情绪温度计 4/10”没有说明口径或方法，属于自造指标，应给出依据或删除。"
+      ]
+    }
+  },
+  "items": [
+    {
+      "article_id": "a1_aaba8299f9155506920afb7b",
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC World",
+      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "category": "国际",
+      "published_at": "2026-12-30T21:03:27+00:00",
+      "why_relevant": "俄乌第二次48小时停火生效",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Second 48-hour ceasefire between Ukraine and Russia takes effect - Published A ceasefire between Moscow and Kyiv has taken effect and is due to last until the evening of 1 January.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.671274+08:00",
+          "content_sha256": "94f1922c62b72b1b444347e91bea859e4e5ef00d4ae71ecad70f94bb55c5cbd9",
+          "excerpt": "Second 48-hour ceasefire between Ukraine and Russia takes effect - Published A ceasefire between Moscow and Kyiv has taken effect and is due to last until the evening of 1 January.",
+          "sentence_hash": "37828f5ef3bfce6458335cf799fc95ed53f0fc0c090a317b913feb2d0889c7f2",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The truce - which took effect at 23:00 on Wednesday (21:00 GMT) - followed a series of deadly strikes from both sides as well as Russian attacks on Ukrainian energy infrastructure.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.671306+08:00",
+          "content_sha256": "94f1922c62b72b1b444347e91bea859e4e5ef00d4ae71ecad70f94bb55c5cbd9",
+          "excerpt": "The truce - which took effect at 23:00 on Wednesday (21:00 GMT) - followed a series of deadly strikes from both sides as well as Russian attacks on Ukrainian energy infrastructure.",
+          "sentence_hash": "4ae189082e28db3a624eee04449f3f1b196d385042fdc54a662786e6cba881eb",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Eighteen people were killed, including a four-year-old child, and 40 injured in a Ukrainian drone strike on the town of Lgov in Russia's border region of Kursk, the regional governor said.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.671324+08:00",
+          "content_sha256": "94f1922c62b72b1b444347e91bea859e4e5ef00d4ae71ecad70f94bb55c5cbd9",
+          "excerpt": "Eighteen people were killed, including a four-year-old child, and 40 injured in a Ukrainian drone strike on the town of Lgov in Russia's border region of Kursk, the regional governor said.",
+          "sentence_hash": "343370c245c486b89cc32617e92c60e0e6277f0030dcfb04bddaddf6347aac5a",
+          "anchors": [
+            "40 injured",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "A large-scale attack by Moscow overnight killed one person in Kyiv and injured several more, as well as knocking out power and water supply for thousands.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.671340+08:00",
+          "content_sha256": "94f1922c62b72b1b444347e91bea859e4e5ef00d4ae71ecad70f94bb55c5cbd9",
+          "excerpt": "A large-scale attack by Moscow overnight killed one person in Kyiv and injured several more, as well as knocking out power and water supply for thousands.",
+          "sentence_hash": "3ad1df0dcec72da642923ad2fa58f22d78b4221df39fd8a6d19fc68b131ef259",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Meanwhile, the first phase of a prisoner swap which will see 1,400 prisoners exchanged over two days took place in Belarus.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.671352+08:00",
+          "content_sha256": "94f1922c62b72b1b444347e91bea859e4e5ef00d4ae71ecad70f94bb55c5cbd9",
+          "excerpt": "Meanwhile, the first phase of a prisoner swap which will see 1,400 prisoners exchanged over two days took place in Belarus.",
+          "sentence_hash": "3ae22669d07eb799c65c798ca1fdd8625d37166b425b3c378aa4b9044cb78c53",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The temporary truce is the second of three planned ceasefires over Christmas and New Year's.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.671371+08:00",
+          "content_sha256": "94f1922c62b72b1b444347e91bea859e4e5ef00d4ae71ecad70f94bb55c5cbd9",
+          "excerpt": "The temporary truce is the second of three planned ceasefires over Christmas and New Year's.",
+          "sentence_hash": "d903a8560b03dc51bb7765ba6079cf7b1788496dadaa2f026a0f200ea3776b72",
+          "anchors": [
+            "second"
+          ]
+        }
+      ],
+      "entities": [
+        "january",
+        "kyiv",
+        "russian",
+        "moscow",
+        "putin",
+        "president donald trump",
+        "belarus",
+        "another",
+        "russians",
+        "us",
+        "ukrainian",
+        "in kyiv",
+        "new year",
+        "kremlin",
+        "ukrainians",
+        "fedir dovhopol",
+        "lgov",
+        "many",
+        "second",
+        "bbc",
+        "wednesday",
+        "there",
+        "gmt",
+        "abu dhabi",
+        "kursk",
+        "russian president vladimir putin",
+        "eighteen",
+        "published",
+        "ukraine",
+        "december",
+        "millions",
+        "meanwhile",
+        "myroslava terychna",
+        "russia",
+        "trump",
+        "yury ushakov",
+        "christmas",
+        "thursday",
+        "however"
+      ],
+      "numbers": [
+        "40 injured"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 40
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_445e4ff8caae1124b3c03f73",
+      "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
+      "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+      "publisher": "The Guardian",
+      "summary": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the USThe Castros who could be key to how Cuba crisis plays outCuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes as the US drew further criticism from global leaders.The country’s president said on Wednesday that Cuba would never surrender and the bombing of a naval shipyard was “totally ridiculous” because Havana posed no security t",
+      "category": "国际",
+      "published_at": "2026-12-30T19:22:49+00:00",
+      "why_relevant": "古巴总统强硬表态，多国谴责",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "The country’s president said on Wednesday that Cuba would never surrender and the bombing of a naval shipyard was “totally ridiculous” because Havana posed no security threat to the US.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.672231+08:00",
+          "content_sha256": "f7885d4b19a6f41772bce21dd449cf76032adc54320657c825f4615be2452707",
+          "excerpt": "The country’s president said on Wednesday that Cuba would never surrender and the bombing of a naval shipyard was “totally ridiculous” because Havana posed no security threat to the US.",
+          "sentence_hash": "dbb7fa3521a89bf80b9080e111e6baf2c3b8c77285997f0775ebe681e2628c24",
+          "anchors": [
+            "un",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Miguel Díaz-Canel claimed some of the bombed sites were not military facilities but assembly plants for kitchen appliances and other household goods – a statement that could not be verified.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.672252+08:00",
+          "content_sha256": "f7885d4b19a6f41772bce21dd449cf76032adc54320657c825f4615be2452707",
+          "excerpt": "Miguel Díaz-Canel claimed some of the bombed sites were not military facilities but assembly plants for kitchen appliances and other household goods – a statement that could not be verified.",
+          "sentence_hash": "daef7c808f36b6bc6d856e98e6aaa04fc479df3481661f0120f774882bec7c4d",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Echoing other officials, he accused Washington of using “lies, slander and manipulation” to portray Cuban drones as part of a sophisticated offensive weapons programme.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.672270+08:00",
+          "content_sha256": "f7885d4b19a6f41772bce21dd449cf76032adc54320657c825f4615be2452707",
+          "excerpt": "Echoing other officials, he accused Washington of using “lies, slander and manipulation” to portray Cuban drones as part of a sophisticated offensive weapons programme.",
+          "sentence_hash": "816e604e78b341b16820325f4cd9e5d822077c1ac765f46a208d92efff9aff58",
+          "anchors": [
+            "officials",
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Fresh street protests around the world – counterpointed in Florida by Cuban-American rallies in support of the military strikes – underlined the Trump administration’s diplomatic isolation amid rising scepticism over its stated rationale for the attack.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.672314+08:00",
+          "content_sha256": "f7885d4b19a6f41772bce21dd449cf76032adc54320657c825f4615be2452707",
+          "excerpt": "Fresh street protests around the world – counterpointed in Florida by Cuban-American rallies in support of the military strikes – underlined the Trump administration’s diplomatic isolation amid rising scepticism over its stated rationale for the attack.",
+          "sentence_hash": "84dd3b96a81f31fe37462d50f6438f4977d79760a83b8dbfc36e803f04af6460",
+          "anchors": [
+            "un"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "“A unilateral strike to destroy another state’s weapons, which pose no real threat, has no basis,” they said.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.672334+08:00",
+          "content_sha256": "f7885d4b19a6f41772bce21dd449cf76032adc54320657c825f4615be2452707",
+          "excerpt": "“A unilateral strike to destroy another state’s weapons, which pose no real threat, has no basis,” they said.",
+          "sentence_hash": "8cdb0893eaf3dcb4b672fa5c467708223c233e6ec198d329719f10e6d265327e",
+          "anchors": [
+            "they",
+            "un"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "They called on the US to cease all use of force against Cuba and to lift the fuel blockade and sanctions that have crippled the Caribbean island’s economy.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.672351+08:00",
+          "content_sha256": "f7885d4b19a6f41772bce21dd449cf76032adc54320657c825f4615be2452707",
+          "excerpt": "They called on the US to cease all use of force against Cuba and to lift the fuel blockade and sanctions that have crippled the Caribbean island’s economy.",
+          "sentence_hash": "42b9db87d77b1d00990594811247b2ef508a2f53348b5ac5f5fb44ffd1114dc5",
+          "anchors": [
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "mao ning",
+        "canel",
+        "united states",
+        "putin",
+        "cuban",
+        "fresh",
+        "us",
+        "pope leo",
+        "germany",
+        "radio rebelde",
+        "those",
+        "france",
+        "un",
+        "tuesday",
+        "washington",
+        "they",
+        "american",
+        "china",
+        "donald trump",
+        "wednesday",
+        "miguel",
+        "beijing",
+        "ten",
+        "havana",
+        "sebastian hille",
+        "florida",
+        "monday",
+        "pandora",
+        "trump",
+        "russia",
+        "cuba",
+        "german",
+        "vladimir putin",
+        "uk",
+        "echoing",
+        "caribbean",
+        "berlin",
+        "based",
+        "officials",
+        "chinese"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 40
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_a9defd2571c8f215404e9f25",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "publisher": "The Verge",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
+      "category": "科技",
+      "published_at": "2026-12-30T14:28:47+00:00",
+      "why_relevant": "FBI调查Gemini代码被窃事件",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.673133+08:00",
+          "content_sha256": "2d9b41c7de67b3a1b3632f5aa08e4794d5bc93ef5e1711c18d282e8f81781c75",
+          "excerpt": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
+          "sentence_hash": "c19adb6afc283664a631f4c4b88d9cdde226ed372cdf2fc638dcda39d97f6bea",
+          "anchors": [
+            "ai",
+            "hackers"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Citing “a person familiar with the matter,” the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.673153+08:00",
+          "content_sha256": "2d9b41c7de67b3a1b3632f5aa08e4794d5bc93ef5e1711c18d282e8f81781c75",
+          "excerpt": "Citing “a person familiar with the matter,” the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed.",
+          "sentence_hash": "ef1ad36a5cbb20880201a3018a532a8ddcbb392f428fc7fe458efadf729bb986",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Google’s Gemini AI code breach is being investigated by the FBI Hackers obtained copies of Gemini 4 Hydrogen and Carbon model codes, but the extent of what was stolen remains unclear.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.673169+08:00",
+          "content_sha256": "2d9b41c7de67b3a1b3632f5aa08e4794d5bc93ef5e1711c18d282e8f81781c75",
+          "excerpt": "Google’s Gemini AI code breach is being investigated by the FBI Hackers obtained copies of Gemini 4 Hydrogen and Carbon model codes, but the extent of what was stolen remains unclear.",
+          "sentence_hash": "97424bc3045f3fcfe68bf75c6339b619647c3b3749c6b7df02d9e727c1d343ea",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "In the absence of detailed information on what was stolen, speculation has spread on X and Reddit that the hack could be as serious as the theft of Gemini model weights.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.673183+08:00",
+          "content_sha256": "2d9b41c7de67b3a1b3632f5aa08e4794d5bc93ef5e1711c18d282e8f81781c75",
+          "excerpt": "In the absence of detailed information on what was stolen, speculation has spread on X and Reddit that the hack could be as serious as the theft of Gemini model weights.",
+          "sentence_hash": "18d9459cb911452e49398e7bb1fbcdf2611d2a7957b09d49a93a9e982ce6b01e",
+          "anchors": [
+            "ai",
+            "weights"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Weights, the numerical parameters that determine how AI models achieve their outputs, would be highly valuable and create a major security risk far beyond Google in the hands of an attacker.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.673197+08:00",
+          "content_sha256": "2d9b41c7de67b3a1b3632f5aa08e4794d5bc93ef5e1711c18d282e8f81781c75",
+          "excerpt": "Weights, the numerical parameters that determine how AI models achieve their outputs, would be highly valuable and create a major security risk far beyond Google in the hands of an attacker.",
+          "sentence_hash": "b35b76621fa7fb28f6707731ea04a83fbe0ddb46c5781bb84cfd1522ab433258",
+          "anchors": [
+            "sec"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The company described the attack as “material cybersecurity incidents” in its SEC filing.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.673210+08:00",
+          "content_sha256": "2d9b41c7de67b3a1b3632f5aa08e4794d5bc93ef5e1711c18d282e8f81781c75",
+          "excerpt": "The company described the attack as “material cybersecurity incidents” in its SEC filing.",
+          "sentence_hash": "a64679cd7b4786bc77bb2168df0dcb62a6bf61fe5f3c337dacae86e639df53d4",
+          "anchors": [
+            "sec"
+          ]
+        }
+      ],
+      "entities": [
+        "more",
+        "carbon",
+        "our",
+        "there",
+        "while gemini hydrogen",
+        "hackers",
+        "countering",
+        "gemini carbon",
+        "gemini",
+        "weights",
+        "december",
+        "sec",
+        "financial times",
+        "reddit",
+        "citing",
+        "search",
+        "google",
+        "november",
+        "ai",
+        "the verge",
+        "hydrogen",
+        "fbi"
+      ],
+      "numbers": [],
+      "dates": [
+        "December 24",
+        "November 20"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 24
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_ff46974f1caa7f11ef03dd53",
+      "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
+      "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+      "publisher": "Decrypt",
+      "summary": "SpaceX reportedly cut off employees’ access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well.",
+      "category": "财经",
+      "published_at": "2026-12-30T17:46:32+00:00",
+      "why_relevant": "SpaceX工程师偷用Claude训Grok",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "In brief - SpaceX engineers reportedly kept finding ways to use Claude for more than a year as Anthropic blocked access.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.674496+08:00",
+          "content_sha256": "b948f6265f464d9b677693d5484522401ac04800a602a39fe35844a4ccba98bf",
+          "excerpt": "In brief - SpaceX engineers reportedly kept finding ways to use Claude for more than a year as Anthropic blocked access.",
+          "sentence_hash": "fa6339d408cf4d7a72292e79dd2b28e415fae4062d6863746986cd08f4fdebc8",
+          "anchors": [
+            "engineers",
+            "for"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "- Tesla engineers got Claude back within days.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.674511+08:00",
+          "content_sha256": "b948f6265f464d9b677693d5484522401ac04800a602a39fe35844a4ccba98bf",
+          "excerpt": "- Tesla engineers got Claude back within days.",
+          "sentence_hash": "2f41881b5a2a912f227a16b21f77611480c88025a0deea28f97816657a467213",
+          "anchors": [
+            "engineers"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "SpaceX engineers involved in the projects reportedly lost access permanently.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.674522+08:00",
+          "content_sha256": "b948f6265f464d9b677693d5484522401ac04800a602a39fe35844a4ccba98bf",
+          "excerpt": "SpaceX engineers involved in the projects reportedly lost access permanently.",
+          "sentence_hash": "aae41e54a111a9449328fd4e5fcdbbccd3b9b69ab6fd8ee85ba880065ff8de78",
+          "anchors": [
+            "engineers"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "- SpaceX shares fell below $150 after two unsuccessful attempts to clear $160 in December.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.674533+08:00",
+          "content_sha256": "b948f6265f464d9b677693d5484522401ac04800a602a39fe35844a4ccba98bf",
+          "excerpt": "- SpaceX shares fell below $150 after two unsuccessful attempts to clear $160 in December.",
+          "sentence_hash": "4cacdeb5df539a97615d72587e3df2a0fd9476657a8e7a408489706d85073e49",
+          "anchors": [
+            "shares",
+            "$150 ",
+            "$160 "
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Shares of Elon Musk’s SpaceX fell more than 3% Wednesday after the New York Times reported that the company shut down projects that used Anthropic’s Claude to train Grok, Musk’s rival AI chatbot, after Anthropic complained.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.674555+08:00",
+          "content_sha256": "b948f6265f464d9b677693d5484522401ac04800a602a39fe35844a4ccba98bf",
+          "excerpt": "Shares of Elon Musk’s SpaceX fell more than 3% Wednesday after the New York Times reported that the company shut down projects that used Anthropic’s Claude to train Grok, Musk’s rival AI chatbot, after Anthropic complained.",
+          "sentence_hash": "b73d1031a84ef6690c55e74e82484a19c7d0cf3cfebfa16065c22f2fe2a26aeb",
+          "anchors": [
+            "ai",
+            "3%"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "SpaceX, which trades on the Nasdaq under the ticker SPCX, fell as low as $148.91 before recovering slightly to $149.78, down 3.06% on the day.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.674570+08:00",
+          "content_sha256": "b948f6265f464d9b677693d5484522401ac04800a602a39fe35844a4ccba98bf",
+          "excerpt": "SpaceX, which trades on the Nasdaq under the ticker SPCX, fell as low as $148.91 before recovering slightly to $149.78, down 3.06% on the day.",
+          "sentence_hash": "408b288bbc345346314a202131565252926888b60b3cd066d75b0d81aef2b393",
+          "anchors": [
+            "3.06%",
+            "for",
+            "$148.91 ",
+            "$149.78"
+          ]
+        }
+      ],
+      "entities": [
+        "space",
+        "nasdaq",
+        "one",
+        "grok",
+        "in february",
+        "in may",
+        "times",
+        "when anthropic",
+        "odds",
+        "shares",
+        "anthropic",
+        "did",
+        "moonshot",
+        "other",
+        "new york times",
+        "decrypt money account",
+        "you",
+        "for",
+        "deep",
+        "decrypt",
+        "engineers",
+        "wednesday",
+        "sometimes",
+        "nvidia",
+        "seek",
+        "jupiter",
+        "december",
+        "mini",
+        "elon musk",
+        "colossus",
+        "labs",
+        "february",
+        "claude",
+        "max",
+        "tesla",
+        "markets",
+        "musk",
+        "spcx",
+        "november",
+        "ai",
+        "chinese"
+      ],
+      "numbers": [
+        "3%",
+        "16 million",
+        "$160 ",
+        "3.06%",
+        "$149.78",
+        "$154.50",
+        "$150 ",
+        "$148.91 "
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 49
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_8c728a6707983f92fa99856a",
+      "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379868/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-2027",
+      "publisher": "SCMP",
+      "summary": "Microsoft’s AI chief Mustafa Suleyman predicted a serious loss-of-control incident ⁠involving AI next year, ⁠alongside a wave of medical ⁠breakthroughs, as he urged labs and governments to put safety above all else.\nHis warnings come as Washington gears up for tougher artificial intelligence oversight, with leading technology executives set to testify before Congress in February, following Democrats’ midterm election ‌victories on a platform calling for tighter regulation.\nIn a post on social...",
+      "category": "国际",
+      "published_at": "2026-12-30T21:38:10+00:00",
+      "why_relevant": "微软AI负责人预测2027失控事件",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027 Mustafa Suleyman warned of ‘alien intelligence’ seizing data centres by 2027, calling for stronger cooperation between the US and China Microsoft’s AI chief Mustafa Suleyman predicted a serious los",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.674942+08:00",
+          "content_sha256": "d42ed967179054993267d35c42232731244ec50d60c18d186df071bb40a8d89d",
+          "excerpt": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027 Mustafa Suleyman warned of ‘alien intelligence’ seizing data centres by 2027, calling for stronger cooperation between the US and China Microsoft’s AI chief Mustafa Suleyman predicted a serious los",
+          "sentence_hash": "64e0774a3a877e9aa7c295ffab8392f9d136d814f0bff6fdc34106a16e286b8d",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "In a post on social media on Wednesday, outlining 15 predictions for 2027, Suleyman said AI was on track to become an “alien intelligence” that is far smarter and more capable than humans.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.674960+08:00",
+          "content_sha256": "d42ed967179054993267d35c42232731244ec50d60c18d186df071bb40a8d89d",
+          "excerpt": "In a post on social media on Wednesday, outlining 15 predictions for 2027, Suleyman said AI was on track to become an “alien intelligence” that is far smarter and more capable than humans.",
+          "sentence_hash": "a5b18a6f10cee8429ac92857db0651eaad3bb703aeefd0e9d60282a030a4d526",
+          "anchors": [
+            "ai"
+          ]
+        }
+      ],
+      "entities": [
+        "suleyman",
+        "february",
+        "congress",
+        "wednesday",
+        "mustafa suleyman",
+        "microsoft",
+        "washington",
+        "his",
+        "ai",
+        "china\nmicrosoft",
+        "us",
+        "democrats"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 2,
+        "anchor_count": 12
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_99557bf5d07fa67123debc8f",
+      "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+      "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "summary": "The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.",
+      "category": "国际",
+      "published_at": "2026-12-30T20:40:36+00:00",
+      "why_relevant": "以色列空袭的黎波里，黎北首次",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "No injuries were reported in the attack on Wednesday, according to Lebanon’s National News Agency (NNA), as the three missiles launched by the Israeli drone did not hit the bus directly – allowing the driver and his assistant to leave the vehicle unharmed.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.675674+08:00",
+          "content_sha256": "9d4ac11fbf98eaadbd76ee5aff85844761f138896f9c15d8b76de1a93633d105",
+          "excerpt": "No injuries were reported in the attack on Wednesday, according to Lebanon’s National News Agency (NNA), as the three missiles launched by the Israeli drone did not hit the bus directly – allowing the driver and his assistant to leave the vehicle unharmed.",
+          "sentence_hash": "e42ce37fa5d9f869e4858ebab178800a86a9621114ed0c180151fa84cf3aba20",
+          "anchors": [
+            "three"
+          ]
+        }
+      ],
+      "entities": [
+        "syrians",
+        "bekaa",
+        "hezbollah",
+        "wednesday",
+        "three",
+        "the lebanese",
+        "national news agency",
+        "an israeli",
+        "the israeli",
+        "israel",
+        "lebanon",
+        "beddawi",
+        "june",
+        "june\nthe israeli",
+        "tripoli",
+        "mousawi",
+        "israeli",
+        "states",
+        "parliament ibrahim",
+        "beirut",
+        "sunday",
+        "lebanese",
+        "nna",
+        "syria",
+        "syrian",
+        "united",
+        "days",
+        "they"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 1,
+        "anchor_count": 28
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_f9444811ec051d0a18149a9b",
+      "title": "Trump saw Israeli intelligence suggesting Cuba threat, sources say",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379866/trump-saw-israeli-intelligence-suggesting-cuba-threat-sources-say",
+      "publisher": "SCMP",
+      "summary": "US President Donald Trump received information last year from Israeli intelligence that indicated Iran had delivered drones to Cuba, which could use them to attack the United States, according to three people with direct knowledge of the matter.\nTwo of the people said that the intelligence suggested that one of the targets could be Trump’s Mar-a-Lago home in Florida.\nMembers of Trump’s national security team informed him of the Israeli intelligence over the summer of 2025 during a series of Oval",
+      "category": "国际",
+      "published_at": "2026-12-30T20:31:34+00:00",
+      "why_relevant": "特朗普据以色列情报认定古巴威胁",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Trump saw Israeli intelligence suggesting Cuba threat, sources say Israel warned Trump that Iran-delivered drones in Cuba could threaten US targets including his Mar-a-Lago home, anonymous sources said US President Donald Trump received information last year from Israeli intellig",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.676103+08:00",
+          "content_sha256": "5aed2f33270b830676b21cf676570d53fe079cf4b1f010404966e8c55cabecf5",
+          "excerpt": "Trump saw Israeli intelligence suggesting Cuba threat, sources say Israel warned Trump that Iran-delivered drones in Cuba could threaten US targets including his Mar-a-Lago home, anonymous sources said US President Donald Trump received information last year from Israeli intellig",
+          "sentence_hash": "50e7ea039885f7921be2748b2520cb8f9a0600feebb1d5b443ac4ffe275d2de8",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Members of Trump’s national security team informed him of the Israeli intelligence over the summer of 2025 during a series of Oval Office ‌meetings that included cabinet members and other officials, they added.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.676121+08:00",
+          "content_sha256": "5aed2f33270b830676b21cf676570d53fe079cf4b1f010404966e8c55cabecf5",
+          "excerpt": "Members of Trump’s national security team informed him of the Israeli intelligence over the summer of 2025 during a series of Oval Office ‌meetings that included cabinet members and other officials, they added.",
+          "sentence_hash": "33323a368cd95739eb363788ccd6a24bf82f23c860f6926f0c360e2a1e0f6bf4",
+          "anchors": [
+            "members"
+          ]
+        }
+      ],
+      "entities": [
+        "trump",
+        "members",
+        "cuba",
+        "israel",
+        "oval office",
+        "mar",
+        "united states",
+        "president donald trump",
+        "two",
+        "lago",
+        "florida",
+        "all",
+        "us",
+        "israeli",
+        "iran"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 2,
+        "anchor_count": 15
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_6924b8c54af9c38f80ff9511",
+      "title": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "summary": "Trump seems to have thrown his weight behind Beijing on the issue.",
+      "category": "国际",
+      "published_at": "2026-12-30T21:00:10+00:00",
+      "why_relevant": "美袭古巴或助北京对台主张",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "He made that comment just before the US carried out a military strike against Cuba.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.676491+08:00",
+          "content_sha256": "1946dc9d50856857fa0dd7cfe5df84ca1ddd65e7eb6596b7a7c23a309778ed3c",
+          "excerpt": "He made that comment just before the US carried out a military strike against Cuba.",
+          "sentence_hash": "708ce4f868bf9f7c83facc19162a884a873301bdcdd2e0960842b21cbf24033e",
+          "anchors": [
+            "us",
+            "made"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "That’s prompted discussion about whether Washington could be planning to support Beijing’s claim to Taiwan.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.676504+08:00",
+          "content_sha256": "1946dc9d50856857fa0dd7cfe5df84ca1ddd65e7eb6596b7a7c23a309778ed3c",
+          "excerpt": "That’s prompted discussion about whether Washington could be planning to support Beijing’s claim to Taiwan.",
+          "sentence_hash": "1cf619f5ec1c9ae3584060c13b96ff16073a4b50275ab355ad5d700cafa6a3e8",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Presenter: James Bays Guests: Kitsch Liao – Associate director of the Atlantic Council’s Global China Hub Charles Shapiro – Professor at Georgia Tech, former US coordinator for Cuban affairs and former US ambassador to Venezuela Victor Gao – Vice president of the Center for China",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.676532+08:00",
+          "content_sha256": "1946dc9d50856857fa0dd7cfe5df84ca1ddd65e7eb6596b7a7c23a309778ed3c",
+          "excerpt": "Presenter: James Bays Guests: Kitsch Liao – Associate director of the Atlantic Council’s Global China Hub Charles Shapiro – Professor at Georgia Tech, former US coordinator for Cuban affairs and former US ambassador to Venezuela Victor Gao – Vice president of the Center for China",
+          "sentence_hash": "a9807ed34f44fc71220d3958bd24af9f241cde3c7a19dc26800f8a91794c3c7f",
+          "anchors": [
+            "and"
+          ]
+        }
+      ],
+      "entities": [
+        "and",
+        "atlantic council",
+        "china",
+        "made",
+        "inside story\nwill",
+        "associate",
+        "global china hub\ncharles shapiro",
+        "kitsch liao",
+        "beijing",
+        "cuban",
+        "president donald trump",
+        "havana",
+        "globalization",
+        "venezuela\nvictor gao",
+        "us",
+        "but",
+        "trump",
+        "cuba",
+        "georgia tech",
+        "presenter",
+        "vice",
+        "especially",
+        "professor",
+        "washington",
+        "james bays\nguests",
+        "center",
+        "taiwan"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 3,
+        "anchor_count": 27
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_763384a71eba3ba8bd82234e",
+      "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+      "url": "https://arxiv.org/abs/2612.45484",
+      "publisher": "arXiv cs.AI",
+      "summary": "arXiv:2612.45484v1 Announce Type: new \nAbstract: With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems. Listing all sub-agents in the native function-calling interface or prompts fails at scale due to limited context length, attention degradation, and prohibitive latency and cost. Several work investigated finetuning retrieval models with a large collection of curated tool-use datasets or enriching embed",
+      "category": "科技",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "why_relevant": "多智能体路由准确性、延迟与成本",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Computer Science > Artificial Intelligence [Submitted on 28 Dec 2026] Title:How Many Agents Can an LLM Route Over?",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.677377+08:00",
+          "content_sha256": "f7deb145e9746c5caffcd0e90f79bd419c58d61ab2ab9c8b8c6e865943a913d8",
+          "excerpt": "Computer Science > Artificial Intelligence [Submitted on 28 Dec 2026] Title:How Many Agents Can an LLM Route Over?",
+          "sentence_hash": "052efbbbfbff1dc2e9e42819713b0b354a9b4c77981dd01c31ddfe79def4c7c1",
+          "anchors": [
+            "Dec 20"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Listing all sub-agents in the native function-calling interface or prompts fails at scale due to limited context length, attention degradation, and prohibitive latency and cost.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.677406+08:00",
+          "content_sha256": "f7deb145e9746c5caffcd0e90f79bd419c58d61ab2ab9c8b8c6e865943a913d8",
+          "excerpt": "Listing all sub-agents in the native function-calling interface or prompts fails at scale due to limited context length, attention degradation, and prohibitive latency and cost.",
+          "sentence_hash": "f0fa99d92044d827a396f257044afeec959ee224e333c5789eac4c3ceb07e38d",
+          "anchors": [
+            "cost",
+            "latency"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Several work investigated finetuning retrieval models with a large collection of curated tool-use datasets or enriching embedded texts with agent pre-execution traces.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.677423+08:00",
+          "content_sha256": "f7deb145e9746c5caffcd0e90f79bd419c58d61ab2ab9c8b8c6e865943a913d8",
+          "excerpt": "Several work investigated finetuning retrieval models with a large collection of curated tool-use datasets or enriching embedded texts with agent pre-execution traces.",
+          "sentence_hash": "7fb2daeb948716407c0a0806bb538999b04bce3d2560d166b7095fdbdd9bc88c",
+          "anchors": [
+            "data",
+            "with"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "The current work employs a three-staged, training-free approach that combines semantic search, cross-encoder reranker and LLM selection, all using the off-the-shelf models.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.677444+08:00",
+          "content_sha256": "f7deb145e9746c5caffcd0e90f79bd419c58d61ab2ab9c8b8c6e865943a913d8",
+          "excerpt": "The current work employs a three-staged, training-free approach that combines semantic search, cross-encoder reranker and LLM selection, all using the off-the-shelf models.",
+          "sentence_hash": "c8df480c3da0cad33fca0679641216dc1ce7c69073a7daa839ba133b040c8a40",
+          "anchors": [
+            "code"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "The approach is validated on an internal, real-world enterprise routing dataset (1.2K+ sub-agents) curated from the production traffic at AWS Support.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.677471+08:00",
+          "content_sha256": "f7deb145e9746c5caffcd0e90f79bd419c58d61ab2ab9c8b8c6e865943a913d8",
+          "excerpt": "The approach is validated on an internal, real-world enterprise routing dataset (1.2K+ sub-agents) curated from the production traffic at AWS Support.",
+          "sentence_hash": "342a46e8ceb83509231e589ef76c3755f03eb113a72deebbeaf5390df14dee83",
+          "anchors": [
+            "data"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The results demonstrate that the three-stage approach strike balance between routing performance, latency and cost despite its simplicity, elevating the routing performance of the smaller Haiku 4.5 model to Opus 4.8 level with only 10% of the Opus model cost.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.677493+08:00",
+          "content_sha256": "f7deb145e9746c5caffcd0e90f79bd419c58d61ab2ab9c8b8c6e865943a913d8",
+          "excerpt": "The results demonstrate that the three-stage approach strike balance between routing performance, latency and cost despite its simplicity, elevating the routing performance of the smaller Haiku 4.5 model to Opus 4.8 level with only 10% of the Opus model cost.",
+          "sentence_hash": "56c3b4446a71e09cfdf5d64dd594f570410f77621d6c58d1e899725c19fabe03",
+          "anchors": [
+            "10%",
+            "with",
+            "cost",
+            "latency"
+          ]
+        }
+      ],
+      "entities": [
+        "pub",
+        "accuracy",
+        "html",
+        "route over",
+        "xiv",
+        "abstract",
+        "smart citations",
+        "code",
+        "article",
+        "title",
+        "additional features\nreferences",
+        "with",
+        "support",
+        "huggingface",
+        "production multi",
+        "influence flowers",
+        "latency",
+        "agent routing system\nview",
+        "pdf",
+        "science",
+        "hub",
+        "submitted",
+        "data",
+        "bibliographic",
+        "dags",
+        "papers",
+        "computer science",
+        "cost",
+        "catalyze",
+        "search tools\n              influence flower",
+        "citation tools\n            bibliographic explorer",
+        "litmaps",
+        "gotit",
+        "dec",
+        "opus",
+        "how many agents can",
+        "media associated",
+        "several",
+        "listing",
+        "connected papers",
+        "code finder",
+        "hugging face",
+        "core",
+        "labs",
+        "cast",
+        "explorer",
+        "recommender",
+        "demos\nrecommenders",
+        "aws",
+        "llm",
+        "citations\n    \n    loading",
+        "artificial intelligence",
+        "haiku",
+        "however"
+      ],
+      "numbers": [
+        "10%"
+      ],
+      "dates": [
+        "Dec 20"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 56
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_698739cbef594b54ab8e86ef",
+      "title": "NVIDIA SLI Reportedly Unlocked on GeForce RTX 50 Series GPUs, Dual RTX 5090s Secure Third Place in 3DMark Hall of Fame",
+      "url": "https://wccftech.com/nvidia-sli-reportedly-unlocked-on-geforce-rtx-50-series-gpus-dual-rtx-5090s-secure-third-place-in-3dmark-hall-of-fame/",
+      "publisher": "Wccftech",
+      "summary": "Just when we thought NVIDIA's SLI (Scalable Link Interface) technology was dead and buried, the PC overclocking community appears to have brought it back to life on NVIDIA's latest Blackwell gaming GPUs, despite their lack of a dedicated multi-GPU interconnect. NVIDIA SLI Makes an Unexpected Comeback as Enthusiast Scores 40,160 Points in 3DMark Time Spy Extreme Using Two RTX 5090s PC hardware enthusiast Madness! (@madness727) has revealed that members of the overclocking community have reportedl",
+      "category": "科技",
+      "published_at": "2026-12-30T13:46:23+00:00",
+      "why_relevant": "RTX 50系SLI破解，双5090刷榜",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Just when we thought NVIDIA's SLI (Scalable Link Interface) technology was dead and buried, the PC overclocking community appears to have brought it back to life on NVIDIA's latest Blackwell gaming GPUs, despite their lack of a dedicated multi-GPU interconnect.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.678286+08:00",
+          "content_sha256": "50d2da445c369857b9e31fdad67dc168affb8779d59152a8f4c550d62a587566",
+          "excerpt": "Just when we thought NVIDIA's SLI (Scalable Link Interface) technology was dead and buried, the PC overclocking community appears to have brought it back to life on NVIDIA's latest Blackwell gaming GPUs, despite their lack of a dedicated multi-GPU interconnect.",
+          "sentence_hash": "bf60d42b330af1f3715104975454a14555ee48b42537bdbf7012231215fe0fcf",
+          "anchors": [
+            "ul",
+            "inter"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "(@madness727) has revealed that members of the overclocking community have reportedly managed to unlock NVIDIA SLI functionality on GeForce RTX 50 Series graphics cards.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.678311+08:00",
+          "content_sha256": "50d2da445c369857b9e31fdad67dc168affb8779d59152a8f4c550d62a587566",
+          "excerpt": "(@madness727) has revealed that members of the overclocking community have reportedly managed to unlock NVIDIA SLI functionality on GeForce RTX 50 Series graphics cards.",
+          "sentence_hash": "718ce36508539edb2423d5f3dad301d8a122b170036c0259d3350684f4eed437",
+          "anchors": [
+            "unlock",
+            "madness"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Using two liquid-cooled ASUS GeForce RTX 5090 GPUs alongside an Intel Core i9-14900K processor, the enthusiast managed to achieve an impressive 40,160 points in 3DMark Time Spy Extreme, securing third place in the benchmark's Hall of Fame at the time of the announcement.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.678332+08:00",
+          "content_sha256": "50d2da445c369857b9e31fdad67dc168affb8779d59152a8f4c550d62a587566",
+          "excerpt": "Using two liquid-cooled ASUS GeForce RTX 5090 GPUs alongside an Intel Core i9-14900K processor, the enthusiast managed to achieve an impressive 40,160 points in 3DMark Time Spy Extreme, securing third place in the benchmark's Hall of Fame at the time of the announcement.",
+          "sentence_hash": "76dd44e35db8ee02c6856d12463c66677e7644b02f1b19d1cca2d433df1a9fee",
+          "anchors": [
+            "points"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "The benchmark results shared by the enthusiast reveal the following scores: - Overall Score: 40,160 - Graphics Score: 55,507 - CPU Score: 15,647 What's particularly interesting about this achievement is that NVIDIA's GeForce RTX 5090 does not feature an NVLink connector, nor does",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.678355+08:00",
+          "content_sha256": "50d2da445c369857b9e31fdad67dc168affb8779d59152a8f4c550d62a587566",
+          "excerpt": "The benchmark results shared by the enthusiast reveal the following scores: - Overall Score: 40,160 - Graphics Score: 55,507 - CPU Score: 15,647 What's particularly interesting about this achievement is that NVIDIA's GeForce RTX 5090 does not feature an NVLink connector, nor does",
+          "sentence_hash": "ca4b19f3f3822848f7746b8ae726696fdedc5118a87759a231a9ff27b85124c1",
+          "anchors": [
+            "ul",
+            "score",
+            "inter"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "In fact, NVIDIA began phasing out its traditional driver-based SLI implementation in 2021, shifting responsibility for multi-GPU support to game developers.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.678369+08:00",
+          "content_sha256": "50d2da445c369857b9e31fdad67dc168affb8779d59152a8f4c550d62a587566",
+          "excerpt": "In fact, NVIDIA began phasing out its traditional driver-based SLI implementation in 2021, shifting responsibility for multi-GPU support to game developers.",
+          "sentence_hash": "51152105a1ca95c93804885169761b12460d27ae97baa69864f7d6cd2e1d0cd2",
+          "anchors": [
+            "ul"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Could DirectX 12's Explicit Multi-GPU Functionality Be Behind the SLI Unlock?",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.678378+08:00",
+          "content_sha256": "50d2da445c369857b9e31fdad67dc168affb8779d59152a8f4c550d62a587566",
+          "excerpt": "Could DirectX 12's Explicit Multi-GPU Functionality Be Behind the SLI Unlock?",
+          "sentence_hash": "cc3e75d89d10306a9299a9b0d789b249af4c0aae6a5807f68322f4c0ada54709",
+          "anchors": [
+            "ul"
+          ]
+        }
+      ],
+      "entities": [
+        "unlock",
+        "adapter",
+        "fame",
+        "scalable link interface",
+        "comeback",
+        "nevertheless",
+        "sli",
+        "graphics score",
+        "force",
+        "intel core",
+        "ul",
+        "points",
+        "gpu",
+        "without",
+        "while",
+        "enthusiast scores",
+        "mark time spy extreme using two",
+        "could dual",
+        "microsoft",
+        "inter",
+        "rtx",
+        "pc",
+        "blackwell",
+        "afr",
+        "hall",
+        "alternate frame rendering",
+        "gaming make",
+        "explicit multi",
+        "functionality be behind",
+        "makes",
+        "mark time spy extreme",
+        "score",
+        "direct",
+        "just",
+        "link",
+        "nvidia",
+        "madness",
+        "time spy",
+        "asus",
+        "modern",
+        "using",
+        "series",
+        "overall score",
+        "benchmarks",
+        "could direct",
+        "unexpected comeback",
+        "interestingly",
+        "cpu"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 48
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_8351ce92c3e76ed6b4585c0f",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "publisher": "The Verge",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]",
+      "category": "科技",
+      "published_at": "2026-12-30T13:00:00+00:00",
+      "why_relevant": "英伟达扶持的AI云厂商面临风险",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.679187+08:00",
+          "content_sha256": "0ef4ae6433f21fc597740960a1b4b72d9dc70de4d6606a0b8089aa4f9646b06a",
+          "excerpt": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027.",
+          "sentence_hash": "31c0920e05257866d9311a30c1c56f07be8b0584b7797f56a4aefca9fe79285a",
+          "anchors": [
+            "for",
+            "and",
+            "cloud"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Nvidia funded an explosion of AI companies — now it might leave them hanging Neoclouds looming on the horizon.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.679203+08:00",
+          "content_sha256": "0ef4ae6433f21fc597740960a1b4b72d9dc70de4d6606a0b8089aa4f9646b06a",
+          "excerpt": "Nvidia funded an explosion of AI companies — now it might leave them hanging Neoclouds looming on the horizon.",
+          "sentence_hash": "7112230b6ac83f5e5e37ce7e8aca4881c512c853895a46d4e04073d232f2efef",
+          "anchors": [
+            "cloud"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Nvidia funded an explosion of AI companies — now it might leave them hanging Neoclouds looming on the horizon.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.679213+08:00",
+          "content_sha256": "0ef4ae6433f21fc597740960a1b4b72d9dc70de4d6606a0b8089aa4f9646b06a",
+          "excerpt": "Nvidia funded an explosion of AI companies — now it might leave them hanging Neoclouds looming on the horizon.",
+          "sentence_hash": "7112230b6ac83f5e5e37ce7e8aca4881c512c853895a46d4e04073d232f2efef",
+          "anchors": [
+            "cloud"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among others, according to Pitchbook data.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.679230+08:00",
+          "content_sha256": "0ef4ae6433f21fc597740960a1b4b72d9dc70de4d6606a0b8089aa4f9646b06a",
+          "excerpt": "The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among others, according to Pitchbook data.",
+          "sentence_hash": "b98d632616284972923ca27879e03b79fcc19905f2e5bdd9d049ff54badb6b50",
+          "anchors": [
+            "and",
+            "cloud",
+            "neoclouds"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "These companies buy Nvidia chips, and Nvidia props them up.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.679238+08:00",
+          "content_sha256": "0ef4ae6433f21fc597740960a1b4b72d9dc70de4d6606a0b8089aa4f9646b06a",
+          "excerpt": "These companies buy Nvidia chips, and Nvidia props them up.",
+          "sentence_hash": "8487eb77a57a7905eac114be150195251c35302e33a3e0c81505be0e1b40b86d",
+          "anchors": [
+            "and"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Take CoreWeave, the poster child of the industry: Nvidia, an investor, was also CoreWeave’s fourth-biggest customer at the time of its IPO, and even swooped in to rescue that IPO when it was in danger of failing.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.679258+08:00",
+          "content_sha256": "0ef4ae6433f21fc597740960a1b4b72d9dc70de4d6606a0b8089aa4f9646b06a",
+          "excerpt": "Take CoreWeave, the poster child of the industry: Nvidia, an investor, was also CoreWeave’s fourth-biggest customer at the time of its IPO, and even swooped in to rescue that IPO when it was in danger of failing.",
+          "sentence_hash": "5f1096caf96c7bf18a9499bd78cb9253ae7a3713b8aceb8e97b63207490b0799",
+          "anchors": [
+            "ai",
+            "and"
+          ]
+        }
+      ],
+      "entities": [
+        "and",
+        "cloud",
+        "neoclouds",
+        "jensen huang",
+        "ipo",
+        "amazon",
+        "lambda",
+        "but",
+        "alibaba",
+        "these",
+        "volta",
+        "microsoft",
+        "google",
+        "mattan griffel",
+        "ceo",
+        "nscale",
+        "pitchbook",
+        "for",
+        "alice",
+        "weave",
+        "take core",
+        "china",
+        "no relation",
+        "nvidia",
+        "had",
+        "gmi",
+        "crusoe",
+        "core",
+        "house",
+        "shaky",
+        "nebius",
+        "huang",
+        "iren",
+        "and core",
+        "megaspeed",
+        "ai",
+        "columbia university",
+        "meta",
+        "chinese"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 39
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_d939cd2c4c52deedb3a9732f",
+      "title": "An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude",
+      "url": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
+      "publisher": "Decrypt",
+      "summary": "An MIT mathematician has already run eight checks on the mysterious submission, with six passing and none failing. Some clues point to Anthropic’s Claude having a hand in the proof.",
+      "category": "财经",
+      "published_at": "2026-12-30T18:46:04+00:00",
+      "why_relevant": "匿名GitHub用Claude攻克数学难题",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "In brief - An anonymous GitHub user claims to have solved a major part of the Langlands program, often described as mathematics’ grand unified theory.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.680226+08:00",
+          "content_sha256": "6186290d7104cbf692b856db59f18f4db37ff286af70cb3a8caf77e5030b977a",
+          "excerpt": "In brief - An anonymous GitHub user claims to have solved a major part of the Langlands program, often described as mathematics’ grand unified theory.",
+          "sentence_hash": "2407ddbd2cd993b99f075c75d8de33a8b37a3a46ac1e8bdae480f7b6c8731899",
+          "anchors": [
+            "ai",
+            "and"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "- MIT mathematician Andrew Sutherland reported six successful verification checks, with two others unable to process the enormous submission.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.680240+08:00",
+          "content_sha256": "6186290d7104cbf692b856db59f18f4db37ff286af70cb3a8caf77e5030b977a",
+          "excerpt": "- MIT mathematician Andrew Sutherland reported six successful verification checks, with two others unable to process the enormous submission.",
+          "sentence_hash": "bf77e9dfb74ef740030f25b11532982eac0e415bfefb88bbc7177076c7732ab3",
+          "anchors": [
+            "and"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "- Thousands of files match an earlier release by an Anthropic mathematician, fueling speculation about Claude’s involvement.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.680254+08:00",
+          "content_sha256": "6186290d7104cbf692b856db59f18f4db37ff286af70cb3a8caf77e5030b977a",
+          "excerpt": "- Thousands of files match an earlier release by an Anthropic mathematician, fueling speculation about Claude’s involvement.",
+          "sentence_hash": "d4b54045126a88cb6664e0bc81d92df7bda9248badbcd7f1fdec2a19ef10572c",
+          "anchors": [
+            "and"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "Someone just uploaded 18 million lines of code to GitHub claiming to have solved a problem that has occupied some of the world's brightest mathematicians for nearly 60 years.",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.680270+08:00",
+          "content_sha256": "6186290d7104cbf692b856db59f18f4db37ff286af70cb3a8caf77e5030b977a",
+          "excerpt": "Someone just uploaded 18 million lines of code to GitHub claiming to have solved a problem that has occupied some of the world's brightest mathematicians for nearly 60 years.",
+          "sentence_hash": "47196a846b73b2a8803671d83c57edaaa7dbdf4801863781e425574763b36781",
+          "anchors": [
+            "ai",
+            "18 million"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Whoever did it signed their work “anonymous.” A GitHub user going by constantterm published a massive collection of mathematical proofs this week claiming to establish a central part of the Langlands program, along with a handful of other notoriously difficult mathematical conjec",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.680294+08:00",
+          "content_sha256": "6186290d7104cbf692b856db59f18f4db37ff286af70cb3a8caf77e5030b977a",
+          "excerpt": "Whoever did it signed their work “anonymous.” A GitHub user going by constantterm published a massive collection of mathematical proofs this week claiming to establish a central part of the Langlands program, along with a handful of other notoriously difficult mathematical conjec",
+          "sentence_hash": "adcfe61485702bb5ceddb08ac0167a58213a1511765e627692b3561f65788f96",
+          "anchors": [
+            "ai",
+            "and",
+            "did"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Did you know?",
+          "source_id": "source:primary",
+          "captured_at": "2026-12-31T07:31:45.680304+08:00",
+          "content_sha256": "6186290d7104cbf692b856db59f18f4db37ff286af70cb3a8caf77e5030b977a",
+          "excerpt": "Did you know?",
+          "sentence_hash": "3e9b3541c28b5613892911e0055f50c49000dbb334aa8bdf4bc5e8b37258a833",
+          "anchors": [
+            "you"
+          ]
+        }
+      ],
+      "entities": [
+        "and",
+        "did claude",
+        "someone",
+        "odds",
+        "anthropic",
+        "did",
+        "thousands",
+        "canadian",
+        "whoever",
+        "abel prize",
+        "hub",
+        "decrypt money account",
+        "microsoft",
+        "you",
+        "git",
+        "andrew sutherland",
+        "mit",
+        "langlands",
+        "carthy",
+        "wednesday",
+        "there",
+        "nvidia",
+        "levent alp",
+        "the langlands",
+        "weil",
+        "jupiter",
+        "alp",
+        "establishing",
+        "nothing",
+        "french",
+        "claude",
+        "markets",
+        "november",
+        "ai",
+        "andr",
+        "robert langlands",
+        "sutherland",
+        "riemann",
+        "jack mc"
+      ],
+      "numbers": [
+        "$1 million",
+        "18 million",
+        "1 million"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 42
+      },
+      "evidence_complete": true
+    }
+  ]
+}

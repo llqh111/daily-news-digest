@@ -1,0 +1,252 @@
+{
+  "schema_version": 2,
+  "total_items": 12,
+  "items_without_fulltext": 0,
+  "limited_evidence_ratio": 0.0,
+  "items_with_headline_only_numbers": 0,
+  "number_check_counts": {
+    "unsupported": 1,
+    "supported": 6,
+    "extraction_miss": 1
+  },
+  "items_with_unsupported_numbers": 1,
+  "items_with_missing_evidence": 0,
+  "unmatched_evidence_ids": [],
+  "validation_complete": true,
+  "unsupported_ratio": 0.08333333333333333,
+  "items": [
+    {
+      "article_id": "a1_aaba8299f9155506920afb7b",
+      "has_unsupported_numbers": true,
+      "unsupported_list": [
+        1400.0
+      ],
+      "claim_checks": [
+        {
+          "text": "1400人",
+          "value": 1400.0,
+          "unit": "people",
+          "status": "unsupported",
+          "evidence": []
+        }
+      ],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_445e4ff8caae1124b3c03f73",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_a9defd2571c8f215404e9f25",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_ff46974f1caa7f11ef03dd53",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [
+        {
+          "text": "3%",
+          "value": 3.0,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "3%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "3.06%",
+          "value": 3.06,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "3.06%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "149.78美元",
+          "value": 149.78,
+          "unit": "USD",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "$150",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            },
+            {
+              "text": "$148.91",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            },
+            {
+              "text": "$149.78",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "160美元",
+          "value": 160.0,
+          "unit": "USD",
+          "status": "extraction_miss",
+          "evidence": [
+            {
+              "text": "$160",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        }
+      ],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_8c728a6707983f92fa99856a",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_99557bf5d07fa67123debc8f",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_f9444811ec051d0a18149a9b",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_6924b8c54af9c38f80ff9511",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_763384a71eba3ba8bd82234e",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [
+        {
+          "text": "10%",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "10%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        }
+      ],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_698739cbef594b54ab8e86ef",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_8351ce92c3e76ed6b4585c0f",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_d939cd2c4c52deedb3a9732f",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [
+        {
+          "text": "1800 万",
+          "value": 18000000.0,
+          "unit": "number",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "18 million",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "1800 万",
+          "value": 18000000.0,
+          "unit": "number",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "18 million",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        }
+      ],
+      "has_fulltext": true
+    }
+  ],
+  "rewrite": {
+    "triggered": true,
+    "status": "partial",
+    "mode": "evidence_items",
+    "judge_status": "complete",
+    "judge_score": 6.0,
+    "judge_model": "deepseek-flash",
+    "items": [
+      {
+        "article_id": "a1_aaba8299f9155506920afb7b",
+        "status": "kept_original"
+      }
+    ],
+    "unmapped_judge_issues": [
+      "【全局】编辑手记在末尾被截断，停在“规则先…”，句子不完整，正文缺段落，属于生产事故；发布前必须补全或删除残缺段。",
+      "重复与空话并存：古巴议题在同一天出现三条，a1_445e4ff（头牌）与 a1_f9444811（速览“特朗普曾看到以色列情报”）实际在讲同一条证据链，应合并；a1_6924b8c5（台海评论）中“对中国既是话语机会也是风险，需留意”属于正确废话，没有具体可落到事实或影响的内容。另 a1_698739cb 一条速览装入 SLI 超频与摩尔线程 S180 两件不相关事件，后半件没有影响说明且全条标注“据称”；a1_d939cd2c（朗兰兹纲领传闻）放在“财经速览”属于板块错置。",
+      "头牌四条全部超长：a1_aaba82、a1_445e4f、a1_a9defd、a1_ff4697 的三段正文目测各约 320–350 字，明显超出 200–260 字上限；超出的部分多为媒体框架元评论（a1_aaba82 的“BBC 强调停火生效、FT 把标题给了断电断水”、a1_a9defd 的“各家的严重性定调明显不一致”），可直接删去新闻媒体报道对比，只留事实、因果和影响。",
+      "来源标注不完整：正文交叉引用多家外媒，却只给一个 📰 来源链接，也没有为这些二手转述加单一信源提示。a1_aaba82 引 FT、a1_a9defd25 头牌引 FT 与路透、a1_ff46974f 引《纽约时报》与路透、a1_8351ce92 引 PitchBook 与 The Verge、a1_8c728a67 引 MarketWatch；读者无法核验这些二手转述，需补原始链接或标注为二手。",
+      "口径与归因越界：a1_763384a7 把特定生产数据集上的路由表现写成通用结论“让 Haiku 4.5 跑到 Opus 4.8 水平，成本仅一成”，标题也放大成通用降本结论；a1_8c728a67 标题把苏莱曼个人预测写成“将出现严重失控 AI 事件”，正文说“预算却已按它定价”，又把分析师估算（Palantir 收入）说成既有预算；a1_ff46974f 后市的“属叙事与情绪驱动，而非基本面重估”及“12月两次上攻160美元未果”没有给出依据；开篇“市场情绪温度计 4/10”没有说明口径或方法，属于自造指标，应给出依据或删除。"
+    ]
+  },
+  "layout_contract": {
+    "no_placeholder_url": true,
+    "all_sources_have_http_url": true,
+    "invalid_source_article_ids": [],
+    "no_empty_section_filler": true,
+    "no_duplicate_section_headers": true,
+    "chars": 6773,
+    "chinese_chars": 2838,
+    "utf8_bytes": 13444,
+    "within_chinese_char_goal": false,
+    "within_serverchan_single_chunk": true,
+    "within_target_budget": true,
+    "within_mobile_goal": true
+  }
+}

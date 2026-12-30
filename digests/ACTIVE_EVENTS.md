@@ -1,6 +1,76 @@
 # 活跃事件总览
 
-> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-30 07:33。
+> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-31 07:33。
+
+## Second 48-hour ceasefire between Ukraine and Russia takes effect
+- 状态：更新中；首见 2026-12-31；最近更新 2026-12-31
+- 最新事实：Second 48-hour ceasefire between Ukraine and Russia takes effect - Published A ceasefire between Moscow and Kyiv has taken effect and is due to last until the evening of 1 January.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261231_0d2dd5de57cd`
+
+## Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes
+- 状态：更新中；首见 2026-12-31；最近更新 2026-12-31
+- 最新事实：The country’s president said on Wednesday that Cuba would never surrender and the bombing of a naval shipyard was “totally ridiculous” because Havana posed no security threat to the US.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261231_d9523c38ca7c`
+
+## Google’s Gemini AI code breach is being investigated by the FBI
+- 状态：更新中；首见 2026-12-31；最近更新 2026-12-31
+- 最新事实：The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.
+- 事件 ID：`evt_20261231_e62219e4d7b5`
+
+## SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok
+- 状态：更新中；首见 2026-12-31；最近更新 2026-12-31
+- 最新事实：In brief - SpaceX engineers reportedly kept finding ways to use Claude for more than a year as Anthropic blocked access.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261231_29f021e1756b`
+
+## Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027
+- 状态：更新中；首见 2026-12-31；最近更新 2026-12-31
+- 最新事实：Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027 Mustafa Suleyman warned of ‘alien intelligence’ seizing data centres by 2027, calling for stronger cooperation between the US and China Microsoft’s AI chief Mustafa Suleyman predicted a serious los
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261231_ebf580964eb5`
+
+## Israeli strike in Tripoli marks first attack in northern Lebanon since June
+- 状态：更新中；首见 2026-12-31；最近更新 2026-12-31
+- 最新事实：No injuries were reported in the attack on Wednesday, according to Lebanon’s National News Agency (NNA), as the three missiles launched by the Israeli drone did not hit the bus directly – allowing the driver and his assistant to leave the vehicle unharmed.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261231_0d67188231d8`
+
+## Trump saw Israeli intelligence suggesting Cuba threat, sources say
+- 状态：更新中；首见 2026-12-31；最近更新 2026-12-31
+- 最新事实：Trump saw Israeli intelligence suggesting Cuba threat, sources say Israel warned Trump that Iran-delivered drones in Cuba could threaten US targets including his Mar-a-Lago home, anonymous sources said US President Donald Trump received information last year from Israeli intellig
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261231_2613fd317c35`
+
+## Will the US strike on Cuba bolster China’s claim on Taiwan?
+- 状态：更新中；首见 2026-12-31；最近更新 2026-12-31
+- 最新事实：He made that comment just before the US carried out a military strike against Cuba.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261231_8161a9740d2e`
+
+## How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System
+- 状态：更新中；首见 2026-12-31；最近更新 2026-12-31
+- 最新事实：Computer Science > Artificial Intelligence [Submitted on 28 Dec 2026] Title:How Many Agents Can an LLM Route Over?
+- 事件 ID：`evt_20261231_5478c5c99383`
+
+## NVIDIA SLI Reportedly Unlocked on GeForce RTX 50 Series GPUs, Dual RTX 5090s Secure Third Place in 3DMark Hall of Fame
+- 状态：更新中；首见 2026-12-31；最近更新 2026-12-31
+- 最新事实：Just when we thought NVIDIA's SLI (Scalable Link Interface) technology was dead and buried, the PC overclocking community appears to have brought it back to life on NVIDIA's latest Blackwell gaming GPUs, despite their lack of a dedicated multi-GPU interconnect.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261231_331ea25b8c23`
+
+## Nvidia funded an explosion of AI companies — now it might leave them hanging
+- 状态：更新中；首见 2026-12-31；最近更新 2026-12-31
+- 最新事实：Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261231_92799038839f`
+
+## An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude
+- 状态：更新中；首见 2026-12-31；最近更新 2026-12-31
+- 最新事实：In brief - An anonymous GitHub user claims to have solved a major part of the Langlands program, often described as mathematics’ grand unified theory.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20261231_7a8d2d6655ea`
 
 ## US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting
 - 状态：更新中；首见 2026-12-30；最近更新 2026-12-30
@@ -2027,69 +2097,4 @@
 - 最新事实：Mujtaba Rahman, Managing Director for Europe at the political risk consultancy, Eurasia Group, said "the lurch to the right in Spain" was consistent with "a more general trend" that will be reflected in next year's polls.
 - 仍待观察：缺少明确时间
 - 事件 ID：`evt_20261201_391e2a51bc93`
-
-## Four federal cases trace $974M in Nvidia chips and servers to China
-- 状态：更新中；首见 2026-11-30；最近更新 2026-11-30
-- 最新事实：Prosecutors have charged eleven people under those counts since November 2025, naming roughly $974 million in diverted chips and servers.
-- 事件 ID：`evt_20261130_485edabb8f2a`
-
-## Democrats to question Jensen Huang on what information he gave Alice Huang
-- 状态：更新中；首见 2026-11-30；最近更新 2026-11-30
-- 最新事实：US lawmakers will demand that Nvidia CEO Jensen Huang tell them what he told Alice Huang during their alleged affair amid concerns China gained access to the best US chips.
-- 事件 ID：`evt_20261130_8c3b76461121`
-
-## Metro 2039 – Everything We Know About 4A’s Long-Awaited Fully Ray-Traced Shooter, From Its Release Date and Pricing to the Story Rewritten Due to the War
-- 状态：更新中；首见 2026-11-30；最近更新 2026-11-30
-- 最新事实：There actually was a new installment, the spin-off prequel Metro Awakening (made by Vertigo Games), but it was released only for Virtual Reality platforms (PlayStation VR2, Meta Quest 2 and 3, Steam VR and Viveport) in November 2024.
-- 事件 ID：`evt_20261130_b4c3b67da7ba`
-
-## Claude Code Takes Up To 62% More Steps When Told Its Code Will Train Another AI Model, Fueling Research “Sabotage” Controversy
-- 状态：更新中；首见 2026-11-30；最近更新 2026-11-30
-- 最新事实：Anthropic's Claude has recently found itself at the center of a heated controversy, with several developers accusing the AI of deliberately undermining machine learning research.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261130_c3a633ab1a8c`
-
-## Nvidia’s governance back in spotlight as Huang heads to Washington
-- 状态：更新中；首见 2026-11-30；最近更新 2026-11-30
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261130_1d0fe74d2c57`
-
-## ‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US
-- 状态：更新中；首见 2026-11-30；最近更新 2026-11-30
-- 最新事实：‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.
-- 事件 ID：`evt_20261130_c465f32efac7`
-
-## Houthis say they targeted Saudi gas facilities and port of Jeddah
-- 状态：更新中；首见 2026-11-30；最近更新 2026-11-30
-- 最新事实：There has been no Saudi confirmation of the attacks and it is unclear if there was any damage, but Saudi-led forces said they had attacked Houthi sites at the Yemeni port of Ras Isa and intercepted three cruise missiles.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261130_fe8c2fc104a3`
-
-## John Mearsheimer, Jeffrey Sachs and Zheng Yongnian on the Xi-Trump-Putin meeting
-- 状态：更新中；首见 2026-11-30；最近更新 2026-11-30
-- 最新事实：Welcome to Open Dialogue, a series from the South China Morning Post where we bring together leading voices to discuss the stories and subjects occupying international headlines.
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261130_aec56134b1e4`
-
-## UK’s biggest-spending government department confirms it was hit by a cyberattack
-- 状态：更新中；首见 2026-11-30；最近更新 2026-11-30
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261130_d1834ef9094a`
-
-## MIT cryptography workshop had a panel on "Understanding the Anthropic results"
-- 状态：更新中；首见 2026-11-30；最近更新 2026-11-30
-- 最新事实：1 parent 3c054e8 commit fc671dd Copy full SHA for fc671dd 1 file changed index.html @@ -282,7 +282,7 @@ <h4>Morning session <span>10:00–12:30</span></h4> 282 282 <li class="slot "><time>10:30–11:00</time><div class="what"><strong>Quantum Algorithms for Lattices</strong><span clas
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261130_7a80a8dce49a`
-
-## FirstFT: Far right poised to join Spanish government as Sánchez faces defeat
-- 状态：更新中；首见 2026-11-30；最近更新 2026-11-30
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261130_00ec64ea33de`
-
-## What Jensen Huang says next week is pivotal for the AI trade. Here's what's ahead
-- 状态：更新中；首见 2026-11-30；最近更新 2026-11-30
-- 最新事实：Jensen Huang is heading to Washington, and what the Nvidia CEO says to Congress in the week ahead could influence its policy response toward artificial intelligence, with long-running ramifications for the market.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261130_a0c93641ffc2`
 
