@@ -1,6 +1,55 @@
 # 活跃事件总览
 
-> 最近 30 天仍有新进展的新闻主线。更新于 2026-12-31 07:33。
+> 最近 30 天仍有新进展的新闻主线。更新于 2027-01-01 07:34。
+
+## Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes
+- 状态：更新中；首见 2027-01-01；最近更新 2027-01-01
+- 最新事实：According to the New York Times and Axios, Trump met top advisers on Wednesday to discuss whether to resume major combat operations against Iran, amid frustration over the lack of progress on talks to end the war and escalating Iranian attacks on shipping in and around the Strait
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20270101_0f549b97de38`
+
+## NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027
+- 状态：更新中；首见 2027-01-01；最近更新 2027-01-01
+- 最新事实：NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027 The U.S.
+- 事件 ID：`evt_20270101_99817cf93435`
+
+## Trump raises Canada auto tariffs to 35%, escalating trade tensions
+- 状态：更新中；首见 2027-01-01；最近更新 2027-01-01
+- 最新事实：Trump raises Canada auto tariffs to 35%, escalating trade tensions While less than the 50% that the US president had threatened, the increase would put more pressure on the North American car industry US President Donald Trump on Thursday raised tariffs on Canadian passenger vehi
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20270101_c9da9e70b5d6`
+
+## NVIDIA GeForce GTX 1650 Goes RTX: Hidden 2,304 CUDA Cores, RT & Tensor Cores Unlocked, Cyberpunk 2077 Runs Up To 3.54X Faster
+- 状态：更新中；首见 2027-01-01；最近更新 2027-01-01
+- 最新事实：NVIDIA GPU unlocking enthusiasts may have just pulled off their most impressive achievement yet, effectively transforming a humble GeForce GTX 1650 into an RTX-capable graphics card through software alone!
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20270101_6778ec848172`
+
+## Trump signs car ban, Nasa space bill targeting China, as Beijing condemns move
+- 状态：更新中；首见 2027-01-01；最近更新 2027-01-01
+- 最新事实：Advertisement Trump signs car ban, Nasa space bill targeting China, as Beijing condemns move New legislation bans Chinese carmakers from the US until at least 2042 and helps to support America in crucial space race with Beijing 3-MIN READ3-MIN 3 Listen Lucy Quagginin New York In 
+- 事件 ID：`evt_20270101_599cf1708ea6`
+
+## After US airstrikes, an uneasy calm in Havana
+- 状态：更新中；首见 2027-01-01；最近更新 2027-01-01
+- 最新事实：After US airstrikes, an uneasy calm in Havana December 31, 2026 Two days after the US airstrike on a military compound in the Port of Havana, life in Cuba's capital is largely back to normal.
+- 事件 ID：`evt_20270101_03364cb8764b`
+
+## Chinese engines are powering new wave of Russian drones, experts say
+- 状态：更新中；首见 2027-01-01；最近更新 2027-01-01
+- 最新事实：A new generation of jet-powered drones wreaking havoc on Ukraine are powered by engines that mostly come from China, according to experts.
+- 事件 ID：`evt_20270101_1eee1d7a0f88`
+
+## New Open-Source Blender Render Engine Tambora Uses Gaming-Optimized Ray Tracing, Slashes Animation Rendering Times From Hours To Minutes
+- 状态：更新中；首见 2027-01-01；最近更新 2027-01-01
+- 最新事实：The rendering engine typically uses no more than 32 samples per pixel for final-quality still images, while its Fast Animation mode starts with just eight samples, adaptively increasing sampling where necessary.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20270101_7afac106cdef`
+
+## Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27
+- 状态：更新中；首见 2027-01-01；最近更新 2027-01-01
+- 最新事实：Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27 The proposed class action comes as Anthropic faces mounting criticism over undisclosed 
+- 事件 ID：`evt_20270101_fb8fab6d6de4`
 
 ## Second 48-hour ceasefire between Ukraine and Russia takes effect
 - 状态：更新中；首见 2026-12-31；最近更新 2026-12-31
@@ -2030,71 +2079,4 @@
 - 最新事实：Amazon will release a new open-weight artificial intelligence model that software developers can run anywhere, as businesses face a possible U.S.
 - 仍待观察：缺少明确时间
 - 事件 ID：`evt_20261202_b372e26f9999`
-
-## google-labs-code/stitch-skills
-- 状态：更新中；首见 2026-11-19；最近更新 2026-12-01
-- 最新事实：A collection of agent skills and plugins for Google Stitch, following the Agent Skills open standard.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261119_ef7ade4a0548`
-
-## jingyaogong/minimind
-- 状态：更新中；首见 2026-11-21；最近更新 2026-12-01
-- 最新事实：中文 | English - 此开源项目旨在完全从 0 开始，仅用 3 块钱成本与 2 小时训练时间，即可训练出规模约为 64M 的超小语言模型 MiniMind。
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261121_b458ef72c195`
-
-## Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges
-- 状态：更新中；首见 2026-11-30；最近更新 2026-12-01
-- 最新事实：Rodrigo Duterte has become the first Asian leader to go on trial at the international criminal court, where the former president of the Philippines has pleaded not guilty to charges of crimes against humanity for his deadly “war on drugs”.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261130_bee3becbfee8`
-
-## Trump officials warn US companies of China risks amid Nvidia scandal
-- 状态：更新中；首见 2026-12-01；最近更新 2026-12-01
-- 最新事实：The United States on Monday issued a dire new warning to American companies operating in China, saying that recent moves by Beijing have led to a deteriorating business environment that makes it increasingly risky for firms to comply with US laws and may cause them to rethink the
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261201_73d58ef6ca55`
-
-## Xi Jinping invites Kim Jong-un to China for state visit
-- 状态：更新中；首见 2026-12-01；最近更新 2026-12-01
-- 最新事实：Previous visits have been either classified as unofficial or official visits – a rung lower.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261201_2a520e367078`
-
-## Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe
-- 状态：更新中；首见 2026-12-01；最近更新 2026-12-01
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261201_6439cf30b133`
-
-## Tesla-SpaceX merger talks: 3 key questions for investors
-- 状态：更新中；首见 2026-12-01；最近更新 2026-12-01
-- 最新事实：SpaceX may be inching closer to a merger with Tesla in a deal that would unite Elon Musk's enterprises into a $3.2 trillion colossus, based on current market values.
-- 事件 ID：`evt_20261201_5e1ddc0b8dce`
-
-## Russia proposes local ceasefire to repair power line to Zaporizhzhia nuclear plant
-- 状态：更新中；首见 2026-12-01；最近更新 2026-12-01
-- 最新事实：“Presumably, it [the ceasefire] will ‌be introduced starting on December 5 for repairs to the Ferrosplavna line,” Interfax news agency quoted Alexei Likhachev, Rosatom director general, as saying.
-- 事件 ID：`evt_20261201_b40b8733fbea`
-
-## Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes
-- 状态：更新中；首见 2026-12-01；最近更新 2026-12-01
-- 最新事实：Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes European states reiterate support for Kyiv but say they fear broader escalation of conflict following attacks on Russian ships off Libya and Finland.
-- 事件 ID：`evt_20261201_6ba8b01a2162`
-
-## OpenAI echoes Anthropic’s call to pace AI, minus the details
-- 状态：更新中；首见 2026-12-01；最近更新 2026-12-01
-- 最新事实：A few hours after Anthropic CEO Dario Amodei published a detailed essay outlining legislative proposals for pacing the frontier of AI, OpenAI CEO Sam Altman and President Greg Brockman wrote their own blog post in a similar spirit — albeit with far fewer details and no mention of
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261201_f6051fdd9e80`
-
-## Quantum-resistant signatures for bitcoin wallets proposed by Localhost
-- 状态：更新中；首见 2026-12-01；最近更新 2026-12-01
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261201_a7b044ad73bc`
-
-## What Spain's election means for Europe
-- 状态：更新中；首见 2026-12-01；最近更新 2026-12-01
-- 最新事实：Mujtaba Rahman, Managing Director for Europe at the political risk consultancy, Eurasia Group, said "the lurch to the right in Spain" was consistent with "a more general trend" that will be reflected in next year's polls.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261201_391e2a51bc93`
 

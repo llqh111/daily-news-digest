@@ -1,0 +1,271 @@
+{
+  "schema_version": 2,
+  "total_items": 9,
+  "items_without_fulltext": 0,
+  "limited_evidence_ratio": 0.0,
+  "items_with_headline_only_numbers": 0,
+  "number_check_counts": {
+    "supported": 6,
+    "extraction_miss": 3
+  },
+  "items_with_unsupported_numbers": 0,
+  "items_with_missing_evidence": 0,
+  "unmatched_evidence_ids": [],
+  "validation_complete": true,
+  "unsupported_ratio": 0.0,
+  "items": [
+    {
+      "article_id": "a1_1e2d31d15e86e8dd510b1459",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [
+        {
+          "text": "5%",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "5%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "89.46美元",
+          "value": 89.46,
+          "unit": "USD",
+          "status": "extraction_miss",
+          "evidence": [
+            {
+              "text": "$89.46",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "81.12美元",
+          "value": 81.12,
+          "unit": "USD",
+          "status": "extraction_miss",
+          "evidence": [
+            {
+              "text": "$81.12",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "120美元",
+          "value": 120.0,
+          "unit": "USD",
+          "status": "extraction_miss",
+          "evidence": [
+            {
+              "text": "$120",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        }
+      ],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_42e6ec853c2cf7751810db88",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_40c8781b096472c6e6e076ae",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [
+        {
+          "text": "35%",
+          "value": 35.0,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "35%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "35%",
+          "value": 35.0,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "35%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        },
+        {
+          "text": "50%",
+          "value": 50.0,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "50%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        }
+      ],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_ed076857e28a4a953f80f7a8",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [
+        {
+          "text": "71%",
+          "value": 71.0,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "71%",
+              "source_id": "source:primary",
+              "content_level": "summary"
+            },
+            {
+              "text": "71%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        }
+      ],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_3a21167aaee4fe12f9527856",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_8c64d55936359947fa858dc7",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_890e6ad326c5cbbac8159ecb",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_371e1a5d91a510fd46010878",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [],
+      "has_fulltext": true
+    },
+    {
+      "article_id": "a1_fd49630a44875dde0bc37edb",
+      "has_unsupported_numbers": false,
+      "unsupported_list": [],
+      "claim_checks": [
+        {
+          "text": "10%",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "supported",
+          "evidence": [
+            {
+              "text": "10%",
+              "source_id": "source:primary",
+              "content_level": "summary"
+            },
+            {
+              "text": "10%",
+              "source_id": "source:primary",
+              "content_level": "fulltext"
+            }
+          ]
+        }
+      ],
+      "has_fulltext": true
+    }
+  ],
+  "rewrite": {
+    "triggered": true,
+    "status": "partial",
+    "mode": "evidence_items",
+    "judge_status": "complete",
+    "judge_score": 6.0,
+    "judge_model": "deepseek-flash",
+    "items": [
+      {
+        "article_id": "a1_1e2d31d15e86e8dd510b1459",
+        "status": "accepted"
+      },
+      {
+        "article_id": "a1_42e6ec853c2cf7751810db88",
+        "status": "accepted"
+      },
+      {
+        "article_id": "a1_40c8781b096472c6e6e076ae",
+        "status": "kept_original"
+      },
+      {
+        "article_id": "a1_ed076857e28a4a953f80f7a8",
+        "status": "budget_exhausted"
+      },
+      {
+        "article_id": "a1_3a21167aaee4fe12f9527856",
+        "status": "budget_exhausted"
+      },
+      {
+        "article_id": "a1_890e6ad326c5cbbac8159ecb",
+        "status": "budget_exhausted"
+      },
+      {
+        "article_id": "a1_371e1a5d91a510fd46010878",
+        "status": "budget_exhausted"
+      },
+      {
+        "article_id": "a1_fd49630a44875dde0bc37edb",
+        "status": "budget_exhausted"
+      }
+    ],
+    "unmapped_judge_issues": [
+      "【空话与无依据倾向判断（全局）】「1分钟看懂」的「地缘、关税、合规、算力成本正在同一条链上重新定价」和编辑手记「把今天的条目并排看，脉络其实很清楚」属正确的废话，未落到具体事实与因果；「情绪温度计：偏紧 6/10，谨慎偏空，观望为主」是散文式情绪打分，且「谨慎偏空、观望为主」构成无依据的仓位/投资时机倾向，建议删除或改为可核验指标（布伦特涨逾5%至89.46美元/桶、WTI 81.12美元、加拿大汽车关税由威胁50%落到35%等）。"
+    ]
+  },
+  "layout_contract": {
+    "no_placeholder_url": true,
+    "all_sources_have_http_url": true,
+    "invalid_source_article_ids": [],
+    "no_empty_section_filler": true,
+    "no_duplicate_section_headers": true,
+    "chars": 5914,
+    "chinese_chars": 2319,
+    "utf8_bytes": 11303,
+    "within_chinese_char_goal": false,
+    "within_serverchan_single_chunk": true,
+    "within_target_budget": true,
+    "within_mobile_goal": true
+  }
+}
