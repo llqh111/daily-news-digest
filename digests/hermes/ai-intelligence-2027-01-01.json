@@ -1,0 +1,657 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T23:33:37.822676+00:00",
+  "sources": {
+    "daily_news_digest": {
+      "status": "present",
+      "path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2027-01-01-AM.json",
+      "count": "9"
+    },
+    "youtube_digest": {
+      "status": "missing",
+      "path": "D:\\Documents\\youtube-digest/digests/hermes/2027-01-01.json",
+      "previous_night_status": "missing",
+      "previous_night_path": "D:\\Documents\\youtube-digest/digests/hermes/2026-12-31.json"
+    },
+    "llm_wiki": {
+      "status": "missing",
+      "path": "D:\\Documents\\llm-wiki/03_review/candidates",
+      "candidate_count": "0",
+      "raw_context_count": "0"
+    }
+  },
+  "items": [
+    {
+      "article_id": "a1_1e2d31d15e86e8dd510b1459",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC World",
+      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "category": "国际",
+      "published_at": "2026-12-31T12:33:17+00:00",
+      "why_relevant": "伊朗警告待发，油价跳涨6%",
+      "relevance_score": 9.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "According to the New York Times and Axios, Trump met top advisers on Wednesday to discuss whether to resume major combat operations against Iran, amid frustration over the lack of progress on talks to end the war and escalating Iranian attacks on shipping in and around the Strait",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-01T07:32:05.429896+08:00",
+          "content_sha256": "85fd9ac9abe8c72d70204fe70f10c0f6cd60f27026c40cc108c724dacee79df2",
+          "excerpt": "According to the New York Times and Axios, Trump met top advisers on Wednesday to discuss whether to resume major combat operations against Iran, amid frustration over the lack of progress on talks to end the war and escalating Iranian attacks on shipping in and around the Strait",
+          "sentence_hash": "13c9c4dc08df5916c6ccbe3fc116b670a9df7c96d47cdb1ae3dabeda133daa84",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "\"Our powerful armed forces are locked and loaded to confront any new aggression.\" Oil prices also jumped more than 5% on the reports.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-01T07:32:05.429931+08:00",
+          "content_sha256": "85fd9ac9abe8c72d70204fe70f10c0f6cd60f27026c40cc108c724dacee79df2",
+          "excerpt": "\"Our powerful armed forces are locked and loaded to confront any new aggression.\" Oil prices also jumped more than 5% on the reports.",
+          "sentence_hash": "ca0823ab29f0cfa79e4c8d7310a8229582fe207bce9790168f238ae33e65a1be",
+          "anchors": [
+            "5%"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Global benchmark Brent crude rose to $89.46 a barrel on Thursday morning, while US-traded West Texas Intermediate hit $81.12 a barrel.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-01T07:32:05.429952+08:00",
+          "content_sha256": "85fd9ac9abe8c72d70204fe70f10c0f6cd60f27026c40cc108c724dacee79df2",
+          "excerpt": "Global benchmark Brent crude rose to $89.46 a barrel on Thursday morning, while US-traded West Texas Intermediate hit $81.12 a barrel.",
+          "sentence_hash": "cc7236ab475b7b8b22c5785560bc7ff9776645a2974757922a396a2b422385b8",
+          "anchors": [
+            "mar",
+            "$89.46 ",
+            "$81.12 "
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "The price of Brent crude reached as high as about $120 a barrel after the US and Israel launched a joint attack on Iran in February, killing Supreme Leader Ayatollah Ali Khamenei.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-01T07:32:05.429974+08:00",
+          "content_sha256": "85fd9ac9abe8c72d70204fe70f10c0f6cd60f27026c40cc108c724dacee79df2",
+          "excerpt": "The price of Brent crude reached as high as about $120 a barrel after the US and Israel launched a joint attack on Iran in February, killing Supreme Leader Ayatollah Ali Khamenei.",
+          "sentence_hash": "98c41a7bb57e7bc9c1cec4fef8b82fbad05987d795d83eb19773826fdaeb64b0",
+          "anchors": [
+            "$120 "
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "The ensuing war quickly spread across the Middle East, killing thousands of people, and disrupted oil and gas exports from the Gulf via the Strait of Hormuz.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-01T07:32:05.429995+08:00",
+          "content_sha256": "85fd9ac9abe8c72d70204fe70f10c0f6cd60f27026c40cc108c724dacee79df2",
+          "excerpt": "The ensuing war quickly spread across the Middle East, killing thousands of people, and disrupted oil and gas exports from the Gulf via the Strait of Hormuz.",
+          "sentence_hash": "61e2c6b18bb45c7e6c81dd1e7952f383cc9e0ec77272d81610b324f71280ce31",
+          "anchors": [
+            "us",
+            "oil"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The US and Iran reached a preliminary agreement to end the war and reopen the strait in June, but it collapsed within weeks after Iran resumed its missile and drone attacks on commercial vessels and the US reinstated its naval blockade of Iranian ports.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-01T07:32:05.430022+08:00",
+          "content_sha256": "85fd9ac9abe8c72d70204fe70f10c0f6cd60f27026c40cc108c724dacee79df2",
+          "excerpt": "The US and Iran reached a preliminary agreement to end the war and reopen the strait in June, but it collapsed within weeks after Iran resumed its missile and drone attacks on commercial vessels and the US reinstated its naval blockade of Iranian ports.",
+          "sentence_hash": "cbdf37a4fbf945f6a0480c56e3a4384af658d5decbb551319129dcc0abea0550",
+          "anchors": [
+            "strait"
+          ]
+        }
+      ],
+      "entities": [
+        "iranians",
+        "the new york times",
+        "thursday",
+        "gulf",
+        "hormuz",
+        "published\niran",
+        "our",
+        "president donald trump",
+        "foreign minister abbas araghchi",
+        "february",
+        "araghchi",
+        "iranian",
+        "middle east",
+        "june",
+        "lago",
+        "defence secretary pete hegseth",
+        "florida",
+        "israel",
+        "wednesday",
+        "axios",
+        "iran",
+        "according",
+        "trump",
+        "strait",
+        "supreme leader ayatollah ali khamenei",
+        "prime minister gadi eisenkot",
+        "brent",
+        "they",
+        "new york times",
+        "mar",
+        "global",
+        "oil",
+        "shajareh tayyebeh prim",
+        "on wednesday",
+        "west texas intermediate",
+        "gen dan caine",
+        "on thursday",
+        "israeli",
+        "us"
+      ],
+      "numbers": [
+        "$89.46 ",
+        "5%",
+        "$120 ",
+        "$81.12 "
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 43
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2027-01-01-AM.json",
+      "source_artifact_date": "2027-01-01",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_42e6ec853c2cf7751810db88",
+      "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
+      "publisher": "Tom's Hardware",
+      "summary": "In a follow-up to its December 2 joint statement, five U.S. federal agencies confirmed that discoveries by frontier AI labs put DSA, deprecated Diffie-Hellman groups, pairing-based cryptography, and prime-field elliptic curves other than P-384 and P-521 at risk, urging immediate mitigation of the most vulnerable algorithms and a rapid transition to post-quantum cryptography. P-256, which secures most web TLS certificates, SSH keys, and even digital car keys, has the broadest impact. Chrome, Fire",
+      "category": "科技",
+      "published_at": "2026-12-31T19:52:04+00:00",
+      "why_relevant": "AI攻破公钥密码，证书将弃P-256",
+      "relevance_score": 9.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027 The U.S.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-01T07:32:05.431416+08:00",
+          "content_sha256": "045325c07d724e555b280f59533b5503a8670cef050bc3d4f4701d57c60ae596",
+          "excerpt": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027 The U.S.",
+          "sentence_hash": "b4b096b6e5119ea5af8cf83c26c6fbbb7fd46f92119f6628a9a11af1d1db8055",
+          "anchors": [
+            "March 20"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "In a follow-up to a December 2 Joint Statement, five U.S.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-01T07:32:05.431443+08:00",
+          "content_sha256": "045325c07d724e555b280f59533b5503a8670cef050bc3d4f4701d57c60ae596",
+          "excerpt": "In a follow-up to a December 2 Joint Statement, five U.S.",
+          "sentence_hash": "79d0d3dbcf8abcae971f02253dd4db6e405b6a5ce5c42d2cf359b47e3d97761d",
+          "anchors": [
+            "December 2"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "federal agencies warned on December 30 that the private sector should accelerate its transition to post-quantum cryptography (PQC) due to undisclosed weaknesses in public-key cryptography uncovered by frontier AI.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-01T07:32:05.431468+08:00",
+          "content_sha256": "045325c07d724e555b280f59533b5503a8670cef050bc3d4f4701d57c60ae596",
+          "excerpt": "federal agencies warned on December 30 that the private sector should accelerate its transition to post-quantum cryptography (PQC) due to undisclosed weaknesses in public-key cryptography uncovered by frontier AI.",
+          "sentence_hash": "e357572a61a9f22b4108e2785283a6bda490ecee10bb66346c1c60565871d222",
+          "anchors": [
+            "December 30"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "The agencies' warning specifically called for mitigation of DSA, deprecated Diffie-Hellman groups, elliptic curve pairing-based cryptography, and cryptography based on prime field elliptic curves (other than P-384 or P-521).",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-01T07:32:05.431491+08:00",
+          "content_sha256": "045325c07d724e555b280f59533b5503a8670cef050bc3d4f4701d57c60ae596",
+          "excerpt": "The agencies' warning specifically called for mitigation of DSA, deprecated Diffie-Hellman groups, elliptic curve pairing-based cryptography, and cryptography based on prime field elliptic curves (other than P-384 or P-521).",
+          "sentence_hash": "04991280fd0e71079c67d0971fe0e932a24e8fd03f1ca415d826bb7a7760033f",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "government maintains that the threat that AI poses to traditional encryption methods is not \"immediate and widespread.\" The joint statement, issued by the Office of the Director of National Intelligence (ODNI), Office of the National Cyber Director (ONCD), National Security Agenc",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-01T07:32:05.431543+08:00",
+          "content_sha256": "045325c07d724e555b280f59533b5503a8670cef050bc3d4f4701d57c60ae596",
+          "excerpt": "government maintains that the threat that AI poses to traditional encryption methods is not \"immediate and widespread.\" The joint statement, issued by the Office of the Director of National Intelligence (ODNI), Office of the National Cyber Director (ONCD), National Security Agenc",
+          "sentence_hash": "e4884437c0337d812aba0db9a05eb8a7b40569ceae25a289dc8a09612ba43d2a",
+          "anchors": [
+            "ai",
+            "joint statement"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Older algorithms like DSA and those that use pairing-based elliptic curve cryptography were presumed to be covered in the U.S.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-01T07:32:05.431561+08:00",
+          "content_sha256": "045325c07d724e555b280f59533b5503a8670cef050bc3d4f4701d57c60ae596",
+          "excerpt": "Older algorithms like DSA and those that use pairing-based elliptic curve cryptography were presumed to be covered in the U.S.",
+          "sentence_hash": "e1396440876f6c7e16c0b65cd771f572f6b84b7417693c5663130576724278b1",
+          "anchors": [
+            "us",
+            "ai"
+          ]
+        }
+      ],
+      "entities": [
+        "chrome",
+        "joint statement",
+        "nsa",
+        "national institute",
+        "office",
+        "odni",
+        "mozilla",
+        "oncd",
+        "google",
+        "december",
+        "national cyber director",
+        "march",
+        "despite",
+        "edge",
+        "cloudflare privacy pass",
+        "diffie",
+        "cloud private relay",
+        "hellman",
+        "cisa",
+        "national intelligence",
+        "bluetooth",
+        "dsa",
+        "nist",
+        "several",
+        "these",
+        "technology",
+        "national security agency",
+        "older",
+        "firefox",
+        "pqc",
+        "leading",
+        "the december",
+        "rsa",
+        "ai",
+        "cloudflare",
+        "director",
+        "infrastructure security agency",
+        "standards",
+        "cybersecurity",
+        "us"
+      ],
+      "numbers": [],
+      "dates": [
+        "March 20",
+        "December 30",
+        "December 2",
+        "March 15"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 44
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2027-01-01-AM.json",
+      "source_artifact_date": "2027-01-01",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_40c8781b096472c6e6e076ae",
+      "title": "Trump raises Canada auto tariffs to 35%, escalating trade tensions",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3380005/trump-raises-canada-auto-tariffs-35-escalating-trade-tensions",
+      "publisher": "SCMP",
+      "summary": "US President Donald Trump on Thursday raised ⁠tariffs on Canadian passenger vehicles and automotive parts to 35 per cent from 25 per cent, the White House said, reigniting a simmering trade war with Canada, but stopping short of the doubling of tariffs he had previously threatened.\nCanadian core automobile parts will face a 35 per cent ad valorem tariff, and for Canadian passenger vehicles and core automobile parts that qualify for ‌preferential treatment under the US-Canada-Mexico Agreement on.",
+      "category": "国际",
+      "published_at": "2026-12-31T22:50:16+00:00",
+      "why_relevant": "加拿大汽车关税升35%，多来源报道",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Trump raises Canada auto tariffs to 35%, escalating trade tensions While less than the 50% that the US president had threatened, the increase would put more pressure on the North American car industry US President Donald Trump on Thursday raised tariffs on Canadian passenger vehi",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-01T07:32:05.432195+08:00",
+          "content_sha256": "9d5b025737085039369c8aa41c6bc20479e3e575890c40da31072cc478bfe602",
+          "excerpt": "Trump raises Canada auto tariffs to 35%, escalating trade tensions While less than the 50% that the US president had threatened, the increase would put more pressure on the North American car industry US President Donald Trump on Thursday raised tariffs on Canadian passenger vehi",
+          "sentence_hash": "06269d9ba03b4d0fbb13ec9ad98d42af0866deb59dd546c2d4bee71784102cc5",
+          "anchors": [
+            "us",
+            "35%",
+            "50%"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Canadian core automobile parts will face a 35 per cent ad valorem tariff, and for Canadian passenger vehicles and core automobile parts that qualify for ‌preferential treatment under the US-Canada-Mexico Agreement on trade, the tariff will apply only to the value of non-US conten",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-01T07:32:05.432223+08:00",
+          "content_sha256": "9d5b025737085039369c8aa41c6bc20479e3e575890c40da31072cc478bfe602",
+          "excerpt": "Canadian core automobile parts will face a 35 per cent ad valorem tariff, and for Canadian passenger vehicles and core automobile parts that qualify for ‌preferential treatment under the US-Canada-Mexico Agreement on trade, the tariff will apply only to the value of non-US conten",
+          "sentence_hash": "fb923b49f6edad2c7b097634ff0dc15800d89de3e98338be7532e52108ea48f5",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "In a fact sheet, the White House said the move came in reaction to “actions taken by Canada that undermine the national security of the American automotive industry”.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-01T07:32:05.432242+08:00",
+          "content_sha256": "9d5b025737085039369c8aa41c6bc20479e3e575890c40da31072cc478bfe602",
+          "excerpt": "In a fact sheet, the White House said the move came in reaction to “actions taken by Canada that undermine the national security of the American automotive industry”.",
+          "sentence_hash": "189058b42a96bdb3206f77dcc28faeaf7dc63db014726e7d435daac8b76ae02e",
+          "anchors": [
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "canadian",
+        "north american",
+        "thursday",
+        "trump",
+        "white house",
+        "mexico agreement",
+        "american",
+        "canada",
+        "while",
+        "us",
+        "president donald trump"
+      ],
+      "numbers": [
+        "35%",
+        "50%"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 3,
+        "anchor_count": 13
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2027-01-01-AM.json",
+      "source_artifact_date": "2027-01-01",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_ed076857e28a4a953f80f7a8",
+      "title": "NVIDIA GeForce GTX 1650 Goes RTX: Hidden 2,304 CUDA Cores, RT & Tensor Cores Unlocked, Cyberpunk 2077 Runs Up To 3.54X Faster",
+      "url": "https://wccftech.com/nvidia-geforce-gtx-1650-goes-rtx-hidden-2304-cuda-cores-rt-tensor-cores-unlocked-cyberpunk-2077-runs-up-to-3-54x-faster/",
+      "publisher": "Wccftech",
+      "summary": "NVIDIA GPU unlocking enthusiasts may have just pulled off their most impressive achievement yet, effectively transforming a humble GeForce GTX 1650 into an RTX-capable graphics card through software alone! Following yesterday's discovery of a GeForce GTX 1650 with 71% more CUDA Cores, another enthusiast has successfully unlocked the entire TU106 GPU powering their graphics card, restoring its previously inaccessible Ray Tracing Core and Tensor Core units in the process. NVIDIA GeForce GTX 1650 U",
+      "category": "科技",
+      "published_at": "2026-12-31T14:17:22+00:00",
+      "why_relevant": "GTX 1650破解解锁RT与Tensor核心",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "NVIDIA GPU unlocking enthusiasts may have just pulled off their most impressive achievement yet, effectively transforming a humble GeForce GTX 1650 into an RTX-capable graphics card through software alone!",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-01T07:32:05.433811+08:00",
+          "content_sha256": "2b2923d4b50c38e391cd61d8aa9475240decb06535b4d127a92a6e25daedb272",
+          "excerpt": "NVIDIA GPU unlocking enthusiasts may have just pulled off their most impressive achievement yet, effectively transforming a humble GeForce GTX 1650 into an RTX-capable graphics card through software alone!",
+          "sentence_hash": "f15da790114e95e483c076022b59bfacef217228d527eb6d40496d6b70538317",
+          "anchors": [
+            "one"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Following yesterday's discovery of a GeForce GTX 1650 with 71% more CUDA Cores, another enthusiast has successfully unlocked the entire TU106 GPU powering their graphics card, restoring its previously inaccessible Ray Tracing Core and Tensor Core units in the process.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-01T07:32:05.433848+08:00",
+          "content_sha256": "2b2923d4b50c38e391cd61d8aa9475240decb06535b4d127a92a6e25daedb272",
+          "excerpt": "Following yesterday's discovery of a GeForce GTX 1650 with 71% more CUDA Cores, another enthusiast has successfully unlocked the entire TU106 GPU powering their graphics card, restoring its previously inaccessible Ray Tracing Core and Tensor Core units in the process.",
+          "sentence_hash": "206c47d464903dea72db19b6ca8e6486d3f4a2b035db975361eda1d9374236d6",
+          "anchors": [
+            "full",
+            "unlocked",
+            "with",
+            "71%",
+            "more",
+            "not"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "NVIDIA GeForce GTX 1650 Unlocked To Match The RTX 2070's Full CUDA, RT & Tensor Core Configuration Using the experimental v2.3.0-rc7 release of the open-source NV UEFI Unlocker utility, GitHub user ZuzeTt successfully increased the number of active Streaming Multiprocessors (SMs)",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-01T07:32:05.433884+08:00",
+          "content_sha256": "2b2923d4b50c38e391cd61d8aa9475240decb06535b4d127a92a6e25daedb272",
+          "excerpt": "NVIDIA GeForce GTX 1650 Unlocked To Match The RTX 2070's Full CUDA, RT & Tensor Core Configuration Using the experimental v2.3.0-rc7 release of the open-source NV UEFI Unlocker utility, GitHub user ZuzeTt successfully increased the number of active Streaming Multiprocessors (SMs)",
+          "sentence_hash": "00daf265fcd49be440f78d09999af5f05a5d964ccd1f325e27ddc4c78c3114fa",
+          "anchors": [
+            "full",
+            "user"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "This effectively unlocks the full computational configuration of NVIDIA's GeForce RTX 2070: - CUDA Cores: 896 → 2,304 (+157%) - Ray Tracing Cores: Up to 36 - Tensor Cores: Up to 288 - Graphics Processing Clusters: 2 → 3 The restoration of the GPU's Tensor capabilities is particul",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-01T07:32:05.433923+08:00",
+          "content_sha256": "2b2923d4b50c38e391cd61d8aa9475240decb06535b4d127a92a6e25daedb272",
+          "excerpt": "This effectively unlocks the full computational configuration of NVIDIA's GeForce RTX 2070: - CUDA Cores: 896 → 2,304 (+157%) - Ray Tracing Cores: Up to 36 - Tensor Cores: Up to 288 - Graphics Processing Clusters: 2 → 3 The restoration of the GPU's Tensor capabilities is particul",
+          "sentence_hash": "f18d35d8c248d6b3d3ce215fcadb853c5c905eecbd37e7cabdaf94d00ab70804",
+          "anchors": [
+            "157%",
+            "full",
+            "rt"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Unlocked GTX 1650 Achieves Up To 85 FPS In Cyberpunk 2077 With NVIDIA DLSS Perhaps even more impressive are the Cyberpunk 2077 benchmarks, highlighted by X user @heydengai.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-01T07:32:05.433957+08:00",
+          "content_sha256": "2b2923d4b50c38e391cd61d8aa9475240decb06535b4d127a92a6e25daedb272",
+          "excerpt": "Unlocked GTX 1650 Achieves Up To 85 FPS In Cyberpunk 2077 With NVIDIA DLSS Perhaps even more impressive are the Cyberpunk 2077 benchmarks, highlighted by X user @heydengai.",
+          "sentence_hash": "f0e08b11755c2a15b0d1a78f6422d5daa0b1bdcd14b85d443ffebb74d0245821",
+          "anchors": [
+            "more",
+            "ai",
+            "user",
+            "even"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "Running the game at 1080p with predominantly Medium graphics settings under Linux via Proton, the enthusiast recorded the following average frame rates: That's right: a GTX 1650 running Cyberpunk 2077 with NVIDIA's second-generation Transformer-based DLSS Super Resolution model a",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-01T07:32:05.433991+08:00",
+          "content_sha256": "2b2923d4b50c38e391cd61d8aa9475240decb06535b4d127a92a6e25daedb272",
+          "excerpt": "Running the game at 1080p with predominantly Medium graphics settings under Linux via Proton, the enthusiast recorded the following average frame rates: That's right: a GTX 1650 running Cyberpunk 2077 with NVIDIA's second-generation Transformer-based DLSS Super Resolution model a",
+          "sentence_hash": "34dfb179c2912d8766e08e29ddccffc14e9a69b103ac8941346337b0828e1458",
+          "anchors": [
+            "following",
+            "with",
+            "running"
+          ]
+        }
+      ],
+      "entities": [
+        "cores",
+        "unlocked to match the",
+        "rtx",
+        "streaming multiprocessors",
+        "full",
+        "unlocked",
+        "dlss",
+        "blender cycles opti",
+        "not",
+        "nvidia",
+        "tflops",
+        "graphics processing clusters",
+        "fps",
+        "gb",
+        "gpu",
+        "medium",
+        "zuze",
+        "tensor",
+        "achieves up to",
+        "one",
+        "cyberpunk",
+        "geekbench",
+        "us on windows",
+        "following",
+        "hub",
+        "ray tracing cores",
+        "running",
+        "windows",
+        "gtx",
+        "with",
+        "super resolution",
+        "cuda",
+        "tensor cores",
+        "ray tracing core",
+        "furthermore",
+        "perhaps",
+        "nevertheless",
+        "even",
+        "in cyberpunk",
+        "saycon",
+        "uefi",
+        "tensor core",
+        "owners are unlocking their",
+        "tensor core configuration\nusing",
+        "interestingly",
+        "linux",
+        "there",
+        "ai",
+        "proton",
+        "user",
+        "force",
+        "transformer",
+        "nv",
+        "more",
+        "git",
+        "unlocker",
+        "rt"
+      ],
+      "numbers": [
+        "157%",
+        "14%",
+        "71%"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 60
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2027-01-01-AM.json",
+      "source_artifact_date": "2027-01-01",
+      "freshness_label": "today"
+    },
+    {
+      "article_id": "a1_3a21167aaee4fe12f9527856",
+      "title": "Trump signs car ban, Nasa space bill targeting China, as Beijing condemns move",
+      "url": "https://www.scmp.com/news/us/economy-trade-business/article/3380000/trump-signs-two-key-bills-targeting-china-beijing-condemns-move",
+      "publisher": "SCMP",
+      "summary": "In a flurry of year-end moves this week, US President Donald Trump signed two key bills targeting China and imposed a fresh tariff on refined copper imports, as he seeks to protect America’s domestic industries.\nMarking one of the biggest shake-ups to American automotive policy in ‌decades, Trump signed a bill into law on Wednesday that bans Chinese carmakers from the United States until at least 2042.\nThe Connected Vehicle Security Act of 2026 goes into effect on January 1 and marks a win for..",
+      "category": "国际",
+      "published_at": "2026-12-31T20:39:45+00:00",
+      "why_relevant": "特朗普签对华法案并加征铜关税",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Advertisement Trump signs car ban, Nasa space bill targeting China, as Beijing condemns move New legislation bans Chinese carmakers from the US until at least 2042 and helps to support America in crucial space race with Beijing 3-MIN READ3-MIN 3 Listen Lucy Quagginin New York In ",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-01T07:32:05.434775+08:00",
+          "content_sha256": "c10d4dd2398bdc1873f08d4f4ecdd207dc5222611c204066331064f6f3635e69",
+          "excerpt": "Advertisement Trump signs car ban, Nasa space bill targeting China, as Beijing condemns move New legislation bans Chinese carmakers from the US until at least 2042 and helps to support America in crucial space race with Beijing 3-MIN READ3-MIN 3 Listen Lucy Quagginin New York In ",
+          "sentence_hash": "511020ee2d51e0878aa7f9d4230de7330c54884b549c9dcb0d56ba9dd59b678f",
+          "anchors": [
+            "us"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The Connected Vehicle Security Act of 2026 goes into effect on January 1 and marks a win for US carmakers struggling to compete with China’s car industry, which has boomed in recent years with the worldwide success of its inexpensive electric vehicles.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-01T07:32:05.434807+08:00",
+          "content_sha256": "c10d4dd2398bdc1873f08d4f4ecdd207dc5222611c204066331064f6f3635e69",
+          "excerpt": "The Connected Vehicle Security Act of 2026 goes into effect on January 1 and marks a win for US carmakers struggling to compete with China’s car industry, which has boomed in recent years with the worldwide success of its inexpensive electric vehicles.",
+          "sentence_hash": "4a35a269598c103c4a6b49436ec828a691433a37fdd8b862f42464b403a5ea90",
+          "anchors": [
+            "January 1",
+            "us"
+          ]
+        }
+      ],
+      "entities": [
+        "beijing",
+        "wednesday",
+        "china",
+        "marking",
+        "trump",
+        "advertisement\ntrump",
+        "january",
+        "us",
+        "president donald trump",
+        "the connected vehicle security act",
+        "listen\nlucy quagginin new york\nin",
+        "united states",
+        "min",
+        "chinese",
+        "nasa",
+        "american",
+        "america"
+      ],
+      "numbers": [],
+      "dates": [
+        "January 1"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 2,
+        "anchor_count": 18
+      },
+      "evidence_complete": true,
+      "source_system": "daily-news-digest",
+      "evidence_path": "/home/runner/work/daily-news-digest/daily-news-digest/digests/hermes/2027-01-01-AM.json",
+      "source_artifact_date": "2027-01-01",
+      "freshness_label": "today"
+    }
+  ]
+}

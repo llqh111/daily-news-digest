@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "source": "daily-news-digest",
-  "run_key": "2027-01-01-AM",
-  "date": "2027-01-01",
+  "run_key": "2027-01-02-AM",
+  "date": "2027-01-02",
   "session": "AM",
-  "delivered_at": "2027-01-01T07:34:44.992225+08:00",
+  "delivered_at": "2027-01-02T07:33:37.807402+08:00",
   "delivery_successful": true,
-  "exported_at": "2026-12-31T23:34:44.994400+00:00",
+  "exported_at": "2027-01-01T23:33:37.809282+00:00",
   "quality": {
     "schema_version": 2,
-    "total_items": 9,
-    "items_with_unsupported_numbers": 0,
-    "unsupported_ratio": 0.0,
+    "total_items": 12,
+    "items_with_unsupported_numbers": 3,
+    "unsupported_ratio": 0.25,
     "items_without_fulltext": 0,
     "items_with_headline_only_numbers": 0,
     "rewrite": {
@@ -23,178 +23,421 @@
       "judge_model": "deepseek-flash",
       "items": [
         {
-          "article_id": "a1_1e2d31d15e86e8dd510b1459",
+          "article_id": "a1_2de934749bc1dfbd639bb3b0",
           "status": "accepted"
         },
         {
-          "article_id": "a1_42e6ec853c2cf7751810db88",
+          "article_id": "a1_0fda218ba747370ef5f37af4",
           "status": "accepted"
         },
         {
-          "article_id": "a1_40c8781b096472c6e6e076ae",
+          "article_id": "a1_1fdc0af03a9fe64421e28e9a",
           "status": "kept_original"
         },
         {
-          "article_id": "a1_ed076857e28a4a953f80f7a8",
+          "article_id": "a1_af2da8e9bbac5511c678cb20",
           "status": "budget_exhausted"
         },
         {
-          "article_id": "a1_3a21167aaee4fe12f9527856",
+          "article_id": "a1_b8e1ed48b7753fc16d37ef5a",
           "status": "budget_exhausted"
         },
         {
-          "article_id": "a1_890e6ad326c5cbbac8159ecb",
+          "article_id": "a1_f08ab75d9e819f124c324672",
           "status": "budget_exhausted"
         },
         {
-          "article_id": "a1_371e1a5d91a510fd46010878",
+          "article_id": "a1_36ef9e0305d91420d983cb5f",
           "status": "budget_exhausted"
         },
         {
-          "article_id": "a1_fd49630a44875dde0bc37edb",
+          "article_id": "a1_b57c4f0f90845a6ff3c65a15",
+          "status": "budget_exhausted"
+        },
+        {
+          "article_id": "a1_38c8821ee464d62480b9f722",
+          "status": "budget_exhausted"
+        },
+        {
+          "article_id": "a1_6bb5e11359f1cfc0c960ea80",
+          "status": "budget_exhausted"
+        },
+        {
+          "article_id": "a1_649f63986db24e62cbcdfad4",
+          "status": "budget_exhausted"
+        },
+        {
+          "article_id": "a1_7afff2d99b6f90e11e3d2222",
           "status": "budget_exhausted"
         }
       ],
-      "unmapped_judge_issues": [
-        "【空话与无依据倾向判断（全局）】「1分钟看懂」的「地缘、关税、合规、算力成本正在同一条链上重新定价」和编辑手记「把今天的条目并排看，脉络其实很清楚」属正确的废话，未落到具体事实与因果；「情绪温度计：偏紧 6/10，谨慎偏空，观望为主」是散文式情绪打分，且「谨慎偏空、观望为主」构成无依据的仓位/投资时机倾向，建议删除或改为可核验指标（布伦特涨逾5%至89.46美元/桶、WTI 81.12美元、加拿大汽车关税由威胁50%落到35%等）。"
-      ]
+      "unmapped_judge_issues": []
     }
   },
   "items": [
     {
-      "article_id": "a1_1e2d31d15e86e8dd510b1459",
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "article_id": "a1_2de934749bc1dfbd639bb3b0",
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
       "publisher": "BBC World",
-      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
       "category": "国际",
-      "published_at": "2026-12-31T12:33:17+00:00",
-      "why_relevant": "伊朗警告待发，油价跳涨6%",
-      "relevance_score": 9.0,
+      "published_at": "2027-01-01T17:12:38+00:00",
+      "why_relevant": "美打击古巴船厂现场，地缘升级",
+      "relevance_score": 8.0,
+      "confirmed_facts": [],
+      "entities": [
+        "will grant",
+        "us",
+        "watch",
+        "cuba",
+        "president donald trump",
+        "havana",
+        "bbc"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 0,
+        "anchor_count": 7
+      },
+      "evidence_complete": false
+    },
+    {
+      "article_id": "a1_0fda218ba747370ef5f37af4",
+      "title": "Explosions reported in Iran, including Tehran, as tensions with US spike",
+      "url": "https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike",
+      "publisher": "SCMP",
+      "summary": "Iranian state media reported explosions across the nation, including the capital, Tehran, early Saturday, as tensions between the US and Iran have ratcheted up.\nThe extent of the apparent strikes or their targets were not immediately clear.\nThe US and Israeli governments did not immediately claim responsibility for the strikes, which came after US President Donald Trump suggested he was open to resuming strikes on Iran.\nThe Pentagon and US Central Command did not immediately respond to...",
+      "category": "国际",
+      "published_at": "2027-01-01T23:20:58+00:00",
+      "why_relevant": "伊朗多地爆炸，美伊紧张飙升",
+      "relevance_score": 8.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "According to the New York Times and Axios, Trump met top advisers on Wednesday to discuss whether to resume major combat operations against Iran, amid frustration over the lack of progress on talks to end the war and escalating Iranian attacks on shipping in and around the Strait",
+          "text": "“This should have been done long ago by previous Presidents, but none had the courage or will to do so!”",
           "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.429896+08:00",
-          "content_sha256": "85fd9ac9abe8c72d70204fe70f10c0f6cd60f27026c40cc108c724dacee79df2",
-          "excerpt": "According to the New York Times and Axios, Trump met top advisers on Wednesday to discuss whether to resume major combat operations against Iran, amid frustration over the lack of progress on talks to end the war and escalating Iranian attacks on shipping in and around the Strait",
-          "sentence_hash": "13c9c4dc08df5916c6ccbe3fc116b670a9df7c96d47cdb1ae3dabeda133daa84",
+          "captured_at": "2027-01-02T07:31:56.308713+08:00",
+          "content_sha256": "be61a630e4afb60946784edb40ad34d243072f806caefdc7c2d3abeb75605d2c",
+          "excerpt": "“This should have been done long ago by previous Presidents, but none had the courage or will to do so!”",
+          "sentence_hash": "efc772f02a14982bb2b85aa3d38fb398121854442fd1f79e8406b21cb15b025a",
           "anchors": [
             "us"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "\"Our powerful armed forces are locked and loaded to confront any new aggression.\" Oil prices also jumped more than 5% on the reports.",
-          "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.429931+08:00",
-          "content_sha256": "85fd9ac9abe8c72d70204fe70f10c0f6cd60f27026c40cc108c724dacee79df2",
-          "excerpt": "\"Our powerful armed forces are locked and loaded to confront any new aggression.\" Oil prices also jumped more than 5% on the reports.",
-          "sentence_hash": "ca0823ab29f0cfa79e4c8d7310a8229582fe207bce9790168f238ae33e65a1be",
-          "anchors": [
-            "5%"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "Global benchmark Brent crude rose to $89.46 a barrel on Thursday morning, while US-traded West Texas Intermediate hit $81.12 a barrel.",
-          "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.429952+08:00",
-          "content_sha256": "85fd9ac9abe8c72d70204fe70f10c0f6cd60f27026c40cc108c724dacee79df2",
-          "excerpt": "Global benchmark Brent crude rose to $89.46 a barrel on Thursday morning, while US-traded West Texas Intermediate hit $81.12 a barrel.",
-          "sentence_hash": "cc7236ab475b7b8b22c5785560bc7ff9776645a2974757922a396a2b422385b8",
-          "anchors": [
-            "mar",
-            "$89.46 ",
-            "$81.12 "
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "The price of Brent crude reached as high as about $120 a barrel after the US and Israel launched a joint attack on Iran in February, killing Supreme Leader Ayatollah Ali Khamenei.",
-          "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.429974+08:00",
-          "content_sha256": "85fd9ac9abe8c72d70204fe70f10c0f6cd60f27026c40cc108c724dacee79df2",
-          "excerpt": "The price of Brent crude reached as high as about $120 a barrel after the US and Israel launched a joint attack on Iran in February, killing Supreme Leader Ayatollah Ali Khamenei.",
-          "sentence_hash": "98c41a7bb57e7bc9c1cec4fef8b82fbad05987d795d83eb19773826fdaeb64b0",
-          "anchors": [
-            "$120 "
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "The ensuing war quickly spread across the Middle East, killing thousands of people, and disrupted oil and gas exports from the Gulf via the Strait of Hormuz.",
-          "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.429995+08:00",
-          "content_sha256": "85fd9ac9abe8c72d70204fe70f10c0f6cd60f27026c40cc108c724dacee79df2",
-          "excerpt": "The ensuing war quickly spread across the Middle East, killing thousands of people, and disrupted oil and gas exports from the Gulf via the Strait of Hormuz.",
-          "sentence_hash": "61e2c6b18bb45c7e6c81dd1e7952f383cc9e0ec77272d81610b324f71280ce31",
-          "anchors": [
-            "us",
-            "oil"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "The US and Iran reached a preliminary agreement to end the war and reopen the strait in June, but it collapsed within weeks after Iran resumed its missile and drone attacks on commercial vessels and the US reinstated its naval blockade of Iranian ports.",
-          "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.430022+08:00",
-          "content_sha256": "85fd9ac9abe8c72d70204fe70f10c0f6cd60f27026c40cc108c724dacee79df2",
-          "excerpt": "The US and Iran reached a preliminary agreement to end the war and reopen the strait in June, but it collapsed within weeks after Iran resumed its missile and drone attacks on commercial vessels and the US reinstated its naval blockade of Iranian ports.",
-          "sentence_hash": "cbdf37a4fbf945f6a0480c56e3a4384af658d5decbb551319129dcc0abea0550",
-          "anchors": [
-            "strait"
           ]
         }
       ],
       "entities": [
-        "iranians",
-        "the new york times",
-        "thursday",
-        "gulf",
-        "hormuz",
-        "published\niran",
-        "our",
+        "us",
+        "min",
         "president donald trump",
-        "foreign minister abbas araghchi",
-        "february",
-        "araghchi",
-        "iranian",
-        "middle east",
-        "june",
-        "lago",
-        "defence secretary pete hegseth",
-        "florida",
-        "israel",
-        "wednesday",
-        "axios",
+        "modern day military era",
+        "islamic republic",
+        "united states",
+        "iran\nisrael",
         "iran",
-        "according",
+        "listen",
+        "advertisement\ntrump",
+        "presidents",
+        "friday",
         "trump",
-        "strait",
-        "supreme leader ayatollah ali khamenei",
-        "prime minister gadi eisenkot",
-        "brent",
+        "israel"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 1,
+        "anchor_count": 14
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_1fdc0af03a9fe64421e28e9a",
+      "title": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "publisher": "Simon Willison",
+      "summary": "It's the last day of 2026 and two separate labs are rushing out one last model.\nSpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th) just announced Grok 5.\nTheir internal benchmarks rank it highly:\n\nOn real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models.\n\nArtificial Analysis score it equal to Gemini 4 Neon, just behind OpenAI and Anthr",
+      "category": "科技",
+      "published_at": "2026-12-31T23:33:36+00:00",
+      "why_relevant": "两家实验室同日发前沿模型",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Grok 5 and River-1-Base 31st December 2026 It’s the last day of 2026 and two separate labs are rushing out one last model.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.311039+08:00",
+          "content_sha256": "fc108cbae897e5fb802a74a2fe03da4fd6bcad090640dfd5794d6f9fe40883a3",
+          "excerpt": "Grok 5 and River-1-Base 31st December 2026 It’s the last day of 2026 and two separate labs are rushing out one last model.",
+          "sentence_hash": "39aae324e17a69e7d33fe9db048f43e228230a3e28224ac00cbe02d59aa4ecd2",
+          "anchors": [
+            "at",
+            "December 20"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "SpaceX Super Intelligence (they embraced the “SI” embarrassment by renaming from SpaceXSI earlier this year—the name switched in their Terms of Service on October 12th) just announced Grok 5.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.311072+08:00",
+          "content_sha256": "fc108cbae897e5fb802a74a2fe03da4fd6bcad090640dfd5794d6f9fe40883a3",
+          "excerpt": "SpaceX Super Intelligence (they embraced the “SI” embarrassment by renaming from SpaceXSI earlier this year—the name switched in their Terms of Service on October 12th) just announced Grok 5.",
+          "sentence_hash": "bbe25b16300abd2ea453492213d934fda856d5948be74f3c9717fd57ca5e019a",
+          "anchors": [
+            "they",
+            "October 12",
+            "their"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "Artificial Analysis score it equal to Gemini 4 Neon, just behind OpenAI and Anthropic’s best models.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.311098+08:00",
+          "content_sha256": "fc108cbae897e5fb802a74a2fe03da4fd6bcad090640dfd5794d6f9fe40883a3",
+          "excerpt": "Artificial Analysis score it equal to Gemini 4 Neon, just behind OpenAI and Anthropic’s best models.",
+          "sentence_hash": "9d4e7622a47a0a053c437938dafbfe73f145d317254ed81165a23edbbb048b40",
+          "anchors": [
+            "si"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "The SpaceXSI announcement has more details than we usually get from a closed frontier lab: Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.311127+08:00",
+          "content_sha256": "fc108cbae897e5fb802a74a2fe03da4fd6bcad090640dfd5794d6f9fe40883a3",
+          "excerpt": "The SpaceXSI announcement has more details than we usually get from a closed frontier lab: Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens.",
+          "sentence_hash": "e921027fb3037b1c1cb59c334ede05d50b0e178983f06744e1e110440f6381e6",
+          "anchors": [
+            "more",
+            "100 trillion",
+            "1.8 trillion"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "[...] Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.311141+08:00",
+          "content_sha256": "fc108cbae897e5fb802a74a2fe03da4fd6bcad090640dfd5794d6f9fe40883a3",
+          "excerpt": "[...] Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days.",
+          "sentence_hash": "560e723cf974aad07e8fd02dd8af295c1f43d070e417c025166f8d5187b6de97",
+          "anchors": [
+            "our",
+            "si"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "[...] They even talked about their power usage during training: We also substantially improved hardware utilization during training.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.311157+08:00",
+          "content_sha256": "fc108cbae897e5fb802a74a2fe03da4fd6bcad090640dfd5794d6f9fe40883a3",
+          "excerpt": "[...] They even talked about their power usage during training: We also substantially improved hardware utilization during training.",
+          "sentence_hash": "a8d8a8903d5aec318d35c16181f68e4b9fd5f5e1f8eb08a7b548dd2e2fdc0ab2",
+          "anchors": [
+            "at",
+            "their"
+          ]
+        }
+      ],
+      "entities": [
         "they",
-        "new york times",
-        "mar",
-        "global",
-        "oil",
-        "shajareh tayyebeh prim",
-        "on wednesday",
-        "west texas intermediate",
-        "gen dan caine",
-        "on thursday",
-        "israeli",
-        "us"
+        "during grok",
+        "router",
+        "their",
+        "river",
+        "neon",
+        "generate",
+        "grok",
+        "protocol",
+        "base",
+        "astra",
+        "tb",
+        "hugging face",
+        "anthropic",
+        "our",
+        "built",
+        "open",
+        "and river",
+        "lite",
+        "nvidia",
+        "terms",
+        "datasette",
+        "grok build",
+        "at",
+        "bluesky",
+        "the space",
+        "ceo",
+        "gpt",
+        "space",
+        "each",
+        "super intelligence",
+        "svg",
+        "claude",
+        "artificial analysis",
+        "service",
+        "tesla",
+        "here",
+        "more",
+        "gpu",
+        "october",
+        "igor babuschkin",
+        "sonnet",
+        "opus",
+        "si",
+        "gemini",
+        "december"
       ],
       "numbers": [
-        "$89.46 ",
-        "5%",
-        "$120 ",
-        "$81.12 "
+        "$7.5",
+        "$6",
+        "1.8 trillion",
+        "$5.45",
+        "86%",
+        "91%",
+        "100 trillion"
       ],
+      "dates": [
+        "October 12",
+        "December 20"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 55
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_af2da8e9bbac5511c678cb20",
+      "title": "China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to tighten LLM guardrails, regulate offshore providers",
+      "url": "https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers",
+      "publisher": "Tom's Hardware",
+      "summary": "The draft AI law covers 81 articles and is meant to be China's overarching legal framework on the technology.",
+      "category": "科技",
+      "published_at": "2027-01-01T18:02:37+00:00",
+      "why_relevant": "中国AI法全文草案含反制条款",
+      "relevance_score": 8.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to tighten LLM guardrails, regulate offshore providers The draft was released just days after the U.S.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.312288+08:00",
+          "content_sha256": "2f85c98d5f039d87b106085af3bf05ebab8aa55b3a59967ddead1ff59d68f525",
+          "excerpt": "China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to tighten LLM guardrails, regulate offshore providers The draft was released just days after the U.S.",
+          "sentence_hash": "6b2d73799d70de668296aabc7a4597f46a937b001387e4176111c45e75905c11",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "According to the draft law [PDF, machine translated], and specifically Article 71, the relevant government bodies can take steps against “discriminatory prohibitions, restrictions, or other similar measures against the People’s Republic of China… that endanger China’s sovereignty",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.312326+08:00",
+          "content_sha256": "2f85c98d5f039d87b106085af3bf05ebab8aa55b3a59967ddead1ff59d68f525",
+          "excerpt": "According to the draft law [PDF, machine translated], and specifically Article 71, the relevant government bodies can take steps against “discriminatory prohibitions, restrictions, or other similar measures against the People’s Republic of China… that endanger China’s sovereignty",
+          "sentence_hash": "68b839279d76222af465cd84aa14eb399bba17bc70c69973fc3a1c8d64715fed",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "President Donald Trump said he won’t sign but will allow it to lapse into law, claiming that existing laws are already enough to stem AI chip diversion and that the Export Controls Modernization Act of 2026 would only hurt American commercial interests and spur the domestic Chine",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.312360+08:00",
+          "content_sha256": "2f85c98d5f039d87b106085af3bf05ebab8aa55b3a59967ddead1ff59d68f525",
+          "excerpt": "President Donald Trump said he won’t sign but will allow it to lapse into law, claiming that existing laws are already enough to stem AI chip diversion and that the Export Controls Modernization Act of 2026 would only hurt American commercial interests and spur the domestic Chine",
+          "sentence_hash": "d1197bd56093d3c7b98a1e4cb6f5ac5568e5a17edc6ffabc165e1b04edf2c4a6",
+          "anchors": [
+            "but",
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "This is exactly what Article 71 of the draft AI law tackles, saying that State departments could take measures against any country, region, or international organization that is “in violation of international law and the basic norms of international relations” with regard to AI t",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.312390+08:00",
+          "content_sha256": "2f85c98d5f039d87b106085af3bf05ebab8aa55b3a59967ddead1ff59d68f525",
+          "excerpt": "This is exactly what Article 71 of the draft AI law tackles, saying that State departments could take measures against any country, region, or international organization that is “in violation of international law and the basic norms of international relations” with regard to AI t",
+          "sentence_hash": "af46f27aa68e259fe231f73613ce385a549d8bb9f59097ec636eff01004e043e",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "The Great Wall of AI Aside from tackling foreign restrictions and giving the government the go-signal to respond accordingly, the draft law also focuses on ensuring that Beijing retains control of the output of AI LLMs.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.312409+08:00",
+          "content_sha256": "2f85c98d5f039d87b106085af3bf05ebab8aa55b3a59967ddead1ff59d68f525",
+          "excerpt": "The Great Wall of AI Aside from tackling foreign restrictions and giving the government the go-signal to respond accordingly, the draft law also focuses on ensuring that Beijing retains control of the output of AI LLMs.",
+          "sentence_hash": "3b5a83728dcecd5fc22f9a90771a5e5a9d32f50f91acea66b0136308aea0ecdb",
+          "anchors": [
+            "ai",
+            "according"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "One of the ways that the Communist Party of China (CPC) (many governments, for that matter) retains its power is by keeping control of the flow of information, which is why it built the Great Firewall of China.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.312426+08:00",
+          "content_sha256": "2f85c98d5f039d87b106085af3bf05ebab8aa55b3a59967ddead1ff59d68f525",
+          "excerpt": "One of the ways that the Communist Party of China (CPC) (many governments, for that matter) retains its power is by keeping control of the flow of information, which is why it built the Great Firewall of China.",
+          "sentence_hash": "6e993ca1c6505583c1382e5c7843fc1bec8afd8b0a4b7cf6f0d4f5915b260850",
+          "anchors": [
+            "ai"
+          ]
+        }
+      ],
+      "entities": [
+        "congress",
+        "republic",
+        "state",
+        "beijing",
+        "washington",
+        "communist party",
+        "president donald trump",
+        "ai",
+        "llm",
+        "artificial intelligence law",
+        "according",
+        "people",
+        "the great wall",
+        "while",
+        "chinese",
+        "china",
+        "one",
+        "cpc",
+        "great firewall",
+        "export controls modernization act",
+        "american",
+        "many chinese",
+        "article",
+        "companies",
+        "pdf",
+        "but",
+        "aside"
+      ],
+      "numbers": [],
       "dates": [],
       "unknowns": [
         "缺少明确时间"
@@ -203,220 +446,352 @@
         "has_fulltext": true,
         "has_multiple_sources": true,
         "fact_count": 6,
-        "anchor_count": 43
+        "anchor_count": 27
       },
       "evidence_complete": true
     },
     {
-      "article_id": "a1_42e6ec853c2cf7751810db88",
-      "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
-      "publisher": "Tom's Hardware",
-      "summary": "In a follow-up to its December 2 joint statement, five U.S. federal agencies confirmed that discoveries by frontier AI labs put DSA, deprecated Diffie-Hellman groups, pairing-based cryptography, and prime-field elliptic curves other than P-384 and P-521 at risk, urging immediate mitigation of the most vulnerable algorithms and a rapid transition to post-quantum cryptography. P-256, which secures most web TLS certificates, SSH keys, and even digital car keys, has the broadest impact. Chrome, Fire",
-      "category": "科技",
-      "published_at": "2026-12-31T19:52:04+00:00",
-      "why_relevant": "AI攻破公钥密码，证书将弃P-256",
-      "relevance_score": 9.0,
+      "article_id": "a1_6bb5e11359f1cfc0c960ea80",
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "publisher": "CNBC",
+      "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
+      "category": "财经",
+      "published_at": "2027-01-01T17:22:10+00:00",
+      "why_relevant": "纽约RAISE法案生效监管六大AI",
+      "relevance_score": 8.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027 The U.S.",
+          "text": "One of the most stringent AI safety laws in the country to date, it places new safety incident reporting requirements on major AI model developers.",
           "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.431416+08:00",
-          "content_sha256": "045325c07d724e555b280f59533b5503a8670cef050bc3d4f4701d57c60ae596",
-          "excerpt": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027 The U.S.",
-          "sentence_hash": "b4b096b6e5119ea5af8cf83c26c6fbbb7fd46f92119f6628a9a11af1d1db8055",
+          "captured_at": "2027-01-02T07:31:56.313503+08:00",
+          "content_sha256": "615c2b8064170c822e2a9c99ee4a746bf406dd494551795a8c8d39145d0e7680",
+          "excerpt": "One of the most stringent AI safety laws in the country to date, it places new safety incident reporting requirements on major AI model developers.",
+          "sentence_hash": "f864608e9d113fa732209dded6a19750af6f33cbdc2fe6e32e144cdf48396edc",
           "anchors": [
-            "March 20"
+            "safety"
           ]
         },
         {
           "fact_id": "f2",
-          "text": "In a follow-up to a December 2 Joint Statement, five U.S.",
+          "text": "Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence (formerly known as xAI) have already registered as large frontier developers and will be subject to the new regulations, according to the Office of Digital Innovation, Governance, Integrity, and Trust (DIGIT",
           "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.431443+08:00",
-          "content_sha256": "045325c07d724e555b280f59533b5503a8670cef050bc3d4f4701d57c60ae596",
-          "excerpt": "In a follow-up to a December 2 Joint Statement, five U.S.",
-          "sentence_hash": "79d0d3dbcf8abcae971f02253dd4db6e405b6a5ce5c42d2cf359b47e3d97761d",
+          "captured_at": "2027-01-02T07:31:56.313532+08:00",
+          "content_sha256": "615c2b8064170c822e2a9c99ee4a746bf406dd494551795a8c8d39145d0e7680",
+          "excerpt": "Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence (formerly known as xAI) have already registered as large frontier developers and will be subject to the new regulations, according to the Office of Digital Innovation, Governance, Integrity, and Trust (DIGIT",
+          "sentence_hash": "d0c5942cd684e5746155a29072e82c0a8b550f854640f72bbe874cdc5f32b33f",
           "anchors": [
-            "December 2"
+            "pac"
           ]
         },
         {
           "fact_id": "f3",
-          "text": "federal agencies warned on December 30 that the private sector should accelerate its transition to post-quantum cryptography (PQC) due to undisclosed weaknesses in public-key cryptography uncovered by frontier AI.",
+          "text": "The law requires AI companies to report critical safety incidents to DIGIT within 72 hours after discovery, a much shorter timeline than California's existing 15-day deadline for safety incident reports.",
           "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.431468+08:00",
-          "content_sha256": "045325c07d724e555b280f59533b5503a8670cef050bc3d4f4701d57c60ae596",
-          "excerpt": "federal agencies warned on December 30 that the private sector should accelerate its transition to post-quantum cryptography (PQC) due to undisclosed weaknesses in public-key cryptography uncovered by frontier AI.",
-          "sentence_hash": "e357572a61a9f22b4108e2785283a6bda490ecee10bb66346c1c60565871d222",
+          "captured_at": "2027-01-02T07:31:56.313553+08:00",
+          "content_sha256": "615c2b8064170c822e2a9c99ee4a746bf406dd494551795a8c8d39145d0e7680",
+          "excerpt": "The law requires AI companies to report critical safety incidents to DIGIT within 72 hours after discovery, a much shorter timeline than California's existing 15-day deadline for safety incident reports.",
+          "sentence_hash": "8af034477d9a079cee0b0ea1b5f5ade3497a9979b5d3848f24588653eb7f6354",
           "anchors": [
-            "December 30"
+            "safety"
           ]
         },
         {
           "fact_id": "f4",
-          "text": "The agencies' warning specifically called for mitigation of DSA, deprecated Diffie-Hellman groups, elliptic curve pairing-based cryptography, and cryptography based on prime field elliptic curves (other than P-384 or P-521).",
+          "text": "New York and Illinois, like California, require 24 hours' notice to public safety authorities when a safety incident poses imminent threat of physical danger or injury.",
           "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.431491+08:00",
-          "content_sha256": "045325c07d724e555b280f59533b5503a8670cef050bc3d4f4701d57c60ae596",
-          "excerpt": "The agencies' warning specifically called for mitigation of DSA, deprecated Diffie-Hellman groups, elliptic curve pairing-based cryptography, and cryptography based on prime field elliptic curves (other than P-384 or P-521).",
-          "sentence_hash": "04991280fd0e71079c67d0971fe0e932a24e8fd03f1ca415d826bb7a7760033f",
+          "captured_at": "2027-01-02T07:31:56.313577+08:00",
+          "content_sha256": "615c2b8064170c822e2a9c99ee4a746bf406dd494551795a8c8d39145d0e7680",
+          "excerpt": "New York and Illinois, like California, require 24 hours' notice to public safety authorities when a safety incident poses imminent threat of physical danger or injury.",
+          "sentence_hash": "23552d6852505a737109b6c83d0d7a3e7fdd4e702109ae39f008788eaa64a181",
           "anchors": [
-            "ai"
+            "safety"
           ]
         },
         {
           "fact_id": "f5",
-          "text": "government maintains that the threat that AI poses to traditional encryption methods is not \"immediate and widespread.\" The joint statement, issued by the Office of the Director of National Intelligence (ODNI), Office of the National Cyber Director (ONCD), National Security Agenc",
+          "text": "Kathy Hochul said in a statement.",
           "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.431543+08:00",
-          "content_sha256": "045325c07d724e555b280f59533b5503a8670cef050bc3d4f4701d57c60ae596",
-          "excerpt": "government maintains that the threat that AI poses to traditional encryption methods is not \"immediate and widespread.\" The joint statement, issued by the Office of the Director of National Intelligence (ODNI), Office of the National Cyber Director (ONCD), National Security Agenc",
-          "sentence_hash": "e4884437c0337d812aba0db9a05eb8a7b40569ceae25a289dc8a09612ba43d2a",
+          "captured_at": "2027-01-02T07:31:56.313593+08:00",
+          "content_sha256": "615c2b8064170c822e2a9c99ee4a746bf406dd494551795a8c8d39145d0e7680",
+          "excerpt": "Kathy Hochul said in a statement.",
+          "sentence_hash": "fabc0de50ceb01f77fb4c438e2f73bc6eda6d91276b91654ac65618c3c9abc1f",
           "anchors": [
-            "ai",
-            "joint statement"
+            "ai"
           ]
         },
         {
           "fact_id": "f6",
-          "text": "Older algorithms like DSA and those that use pairing-based elliptic curve cryptography were presumed to be covered in the U.S.",
+          "text": "OpenAI and Anthropic have both pushed for federal standards on AI safety, but have been willing to support state-level measures as a stopgap.",
           "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.431561+08:00",
-          "content_sha256": "045325c07d724e555b280f59533b5503a8670cef050bc3d4f4701d57c60ae596",
-          "excerpt": "Older algorithms like DSA and those that use pairing-based elliptic curve cryptography were presumed to be covered in the U.S.",
-          "sentence_hash": "e1396440876f6c7e16c0b65cd771f572f6b84b7417693c5663130576724278b1",
+          "captured_at": "2027-01-02T07:31:56.313609+08:00",
+          "content_sha256": "615c2b8064170c822e2a9c99ee4a746bf406dd494551795a8c8d39145d0e7680",
+          "excerpt": "OpenAI and Anthropic have both pushed for federal standards on AI safety, but have been willing to support state-level measures as a stopgap.",
+          "sentence_hash": "e7c6960615e4f9b9b3fc34e5368e0bad62cf35ff3ddc83d60ae9f3df0c3dc573",
           "anchors": [
-            "us",
-            "ai"
+            "safety"
           ]
         }
       ],
       "entities": [
-        "chrome",
-        "joint statement",
-        "nsa",
-        "national institute",
-        "office",
-        "odni",
-        "mozilla",
-        "oncd",
-        "google",
-        "december",
-        "national cyber director",
-        "march",
-        "despite",
-        "edge",
-        "cloudflare privacy pass",
-        "diffie",
-        "cloud private relay",
-        "hellman",
-        "cisa",
-        "national intelligence",
-        "bluetooth",
-        "dsa",
-        "nist",
-        "several",
-        "these",
-        "technology",
-        "national security agency",
-        "older",
-        "firefox",
-        "pqc",
+        "department",
+        "pac",
+        "june",
+        "act",
+        "integrity",
+        "governance",
+        "raise",
+        "new york state",
         "leading",
-        "the december",
-        "rsa",
+        "new york",
+        "digit",
+        "new york assemblymember alex bores",
+        "financial services",
+        "chris lehane",
+        "anthropic",
+        "california",
+        "open",
+        "future",
+        "however",
+        "responsible",
+        "andreessen horowitz",
+        "trust",
         "ai",
-        "cloudflare",
-        "director",
-        "infrastructure security agency",
-        "standards",
-        "cybersecurity",
-        "us"
+        "space",
+        "whether",
+        "super intelligence",
+        "one",
+        "meta",
+        "hochul",
+        "microsoft",
+        "google",
+        "kathy hochul",
+        "jack clark",
+        "until congress",
+        "education",
+        "safety",
+        "office",
+        "friday",
+        "illinois",
+        "new york gov",
+        "december",
+        "september",
+        "digital innovation"
       ],
-      "numbers": [],
+      "numbers": [
+        "$8 million",
+        "8 million"
+      ],
       "dates": [
-        "March 20",
-        "December 30",
-        "December 2",
-        "March 15"
+        "June 20",
+        "December 20"
       ],
       "unknowns": [],
       "coverage": {
         "has_fulltext": true,
         "has_multiple_sources": true,
         "fact_count": 6,
-        "anchor_count": 44
+        "anchor_count": 47
       },
       "evidence_complete": true
     },
     {
-      "article_id": "a1_40c8781b096472c6e6e076ae",
-      "title": "Trump raises Canada auto tariffs to 35%, escalating trade tensions",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3380005/trump-raises-canada-auto-tariffs-35-escalating-trade-tensions",
+      "article_id": "a1_b8e1ed48b7753fc16d37ef5a",
+      "title": "Cuba and Nicaragua depending on China for drone systems, US intelligence says",
+      "url": "https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says",
       "publisher": "SCMP",
-      "summary": "US President Donald Trump on Thursday raised ⁠tariffs on Canadian passenger vehicles and automotive parts to 35 per cent from 25 per cent, the White House said, reigniting a simmering trade war with Canada, but stopping short of the doubling of tariffs he had previously threatened.\nCanadian core automobile parts will face a 35 per cent ad valorem tariff, and for Canadian passenger vehicles and core automobile parts that qualify for ‌preferential treatment under the US-Canada-Mexico Agreement on.",
+      "summary": "Cuba is relying heavily on China to develop military drone systems, part of an effort to defend against potential US military action, according to a declassified US intelligence assessment released on Friday as the White House sought to counter Democratic criticism of President Donald Trump’s attack on Cuba this week.\nCuba and Nicaragua are relying on other partners such as Russia for ‌specialised components, training and technical support, according to the assessment.\n“Beijing probably views...",
       "category": "国际",
-      "published_at": "2026-12-31T22:50:16+00:00",
-      "why_relevant": "加拿大汽车关税升35%，多来源报道",
-      "relevance_score": 8.0,
+      "published_at": "2027-01-01T17:57:19+00:00",
+      "why_relevant": "古巴尼加拉瓜靠中国无人机系统",
+      "relevance_score": 7.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "Trump raises Canada auto tariffs to 35%, escalating trade tensions While less than the 50% that the US president had threatened, the increase would put more pressure on the North American car industry US President Donald Trump on Thursday raised tariffs on Canadian passenger vehi",
+          "text": "Cuba and Nicaragua depending on China for drone systems, US intelligence says The declassified assessment was released as the White House seeks to counter criticism over Trump’s Cuba attack Cuba is relying heavily on China to develop military drone systems, part of an effort to d",
           "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.432195+08:00",
-          "content_sha256": "9d5b025737085039369c8aa41c6bc20479e3e575890c40da31072cc478bfe602",
-          "excerpt": "Trump raises Canada auto tariffs to 35%, escalating trade tensions While less than the 50% that the US president had threatened, the increase would put more pressure on the North American car industry US President Donald Trump on Thursday raised tariffs on Canadian passenger vehi",
-          "sentence_hash": "06269d9ba03b4d0fbb13ec9ad98d42af0866deb59dd546c2d4bee71784102cc5",
-          "anchors": [
-            "us",
-            "35%",
-            "50%"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "Canadian core automobile parts will face a 35 per cent ad valorem tariff, and for Canadian passenger vehicles and core automobile parts that qualify for ‌preferential treatment under the US-Canada-Mexico Agreement on trade, the tariff will apply only to the value of non-US conten",
-          "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.432223+08:00",
-          "content_sha256": "9d5b025737085039369c8aa41c6bc20479e3e575890c40da31072cc478bfe602",
-          "excerpt": "Canadian core automobile parts will face a 35 per cent ad valorem tariff, and for Canadian passenger vehicles and core automobile parts that qualify for ‌preferential treatment under the US-Canada-Mexico Agreement on trade, the tariff will apply only to the value of non-US conten",
-          "sentence_hash": "fb923b49f6edad2c7b097634ff0dc15800d89de3e98338be7532e52108ea48f5",
+          "captured_at": "2027-01-02T07:31:56.314091+08:00",
+          "content_sha256": "44e1585fd17e50f51707d897ec7c704762a64c8093d57534f81a3765678e103c",
+          "excerpt": "Cuba and Nicaragua depending on China for drone systems, US intelligence says The declassified assessment was released as the White House seeks to counter criticism over Trump’s Cuba attack Cuba is relying heavily on China to develop military drone systems, part of an effort to d",
+          "sentence_hash": "a1f8c227bc598bf18806661eda9781383927dc670548ae771c7db5beb9cf2811",
           "anchors": [
             "us"
           ]
         },
         {
-          "fact_id": "f3",
-          "text": "In a fact sheet, the White House said the move came in reaction to “actions taken by Canada that undermine the national security of the American automotive industry”.",
+          "fact_id": "f2",
+          "text": "Cuba and Nicaragua are relying on other partners such as Russia for ‌specialised components, training and technical support, according to the assessment.",
           "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.432242+08:00",
-          "content_sha256": "9d5b025737085039369c8aa41c6bc20479e3e575890c40da31072cc478bfe602",
-          "excerpt": "In a fact sheet, the White House said the move came in reaction to “actions taken by Canada that undermine the national security of the American automotive industry”.",
-          "sentence_hash": "189058b42a96bdb3206f77dcc28faeaf7dc63db014726e7d435daac8b76ae02e",
+          "captured_at": "2027-01-02T07:31:56.314107+08:00",
+          "content_sha256": "44e1585fd17e50f51707d897ec7c704762a64c8093d57534f81a3765678e103c",
+          "excerpt": "Cuba and Nicaragua are relying on other partners such as Russia for ‌specialised components, training and technical support, according to the assessment.",
+          "sentence_hash": "58f6414ca3d299a5e0f1acee93c6e3ca509cafb3b5de0ba75ef40268c3aa06da",
           "anchors": [
             "us"
           ]
         }
       ],
       "entities": [
-        "canadian",
-        "north american",
-        "thursday",
-        "trump",
-        "white house",
-        "mexico agreement",
-        "american",
-        "canada",
-        "while",
         "us",
-        "president donald trump"
+        "uav",
+        "beijing",
+        "president donald trump",
+        "white house",
+        "democratic",
+        "trump",
+        "friday",
+        "china",
+        "cuba",
+        "nicaragua",
+        "russia"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 2,
+        "anchor_count": 12
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_b57c4f0f90845a6ff3c65a15",
+      "title": "Four NVIDIA GPUs From 2017 Run DeepSeek V4.1 Flash At Up To 284 Tokens Per Second Without CUDA, Support 10.5 Million-Token Context",
+      "url": "https://wccftech.com/four-nvidia-gpus-from-2017-run-deepseek-v4-1-flash-at-up-to-284-tokens-per-second-without-cuda-support-10-5-million-token-context/",
+      "publisher": "Wccftech",
+      "summary": "Nearly a decade after NVIDIA introduced its Volta GPU architecture, an ambitious new project called Dyalith is breathing new life into the company's aging AI accelerators. The developer claims to have achieved inference speeds of up to 284.1 tokens per second with DeepSeek V4.1 Flash, without relying on NVIDIA's CUDA software platform. Dyalith Bypasses NVIDIA's CUDA Software Stack, Unlocking Modern AI Inference Capabilities On Aging Volta GPUs Written entirely in Rust, Dyalith is a low-level AI ",
+      "category": "科技",
+      "published_at": "2027-01-01T18:07:41+00:00",
+      "why_relevant": "老显卡无CUDA跑DeepSeek长上下文",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "Nearly a decade after NVIDIA introduced its Volta GPU architecture, an ambitious new project called Dyalith is breathing new life into the company's aging AI accelerators.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.315230+08:00",
+          "content_sha256": "0b652674e61bd73662ad439dfabfec43d11df8ac46f6e79c1fd7bec78d9a8e5c",
+          "excerpt": "Nearly a decade after NVIDIA introduced its Volta GPU architecture, an ambitious new project called Dyalith is breathing new life into the company's aging AI accelerators.",
+          "sentence_hash": "1607b304266ebe35a74527607728d273d627f79db1307aed88ceb2e536ed23bd",
+          "anchors": [
+            "pro"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The developer claims to have achieved inference speeds of up to 284.1 tokens per second with DeepSeek V4.1 Flash, without relying on NVIDIA's CUDA software platform.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.315249+08:00",
+          "content_sha256": "0b652674e61bd73662ad439dfabfec43d11df8ac46f6e79c1fd7bec78d9a8e5c",
+          "excerpt": "The developer claims to have achieved inference speeds of up to 284.1 tokens per second with DeepSeek V4.1 Flash, without relying on NVIDIA's CUDA software platform.",
+          "sentence_hash": "6ae4dad51325efe597a04b567f7b42cbc6e31a47fd3e9e2b5ac0e76e271639ce",
+          "anchors": [
+            "ai"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "The approach is particularly interesting considering that NVIDIA dropped offline compilation support for Volta with CUDA 13.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.315274+08:00",
+          "content_sha256": "0b652674e61bd73662ad439dfabfec43d11df8ac46f6e79c1fd7bec78d9a8e5c",
+          "excerpt": "The approach is particularly interesting considering that NVIDIA dropped offline compilation support for Volta with CUDA 13.",
+          "sentence_hash": "35861e727718101c47d9130cb5f8248480812257c0db4ec054921fed11c1590a",
+          "anchors": [
+            "pro"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "The developer's reference system consists of four 32 GB Volta accelerators, providing 128 GB of combined HBM2 memory, two Intel Xeon Gold 6240R processors, and 640 GB of system RAM.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.315298+08:00",
+          "content_sha256": "0b652674e61bd73662ad439dfabfec43d11df8ac46f6e79c1fd7bec78d9a8e5c",
+          "excerpt": "The developer's reference system consists of four 32 GB Volta accelerators, providing 128 GB of combined HBM2 memory, two Intel Xeon Gold 6240R processors, and 640 GB of system RAM.",
+          "sentence_hash": "cfbd18b5837ef4318d480f2c80df7103d5af863606e6d2c64c2e3e841bd0fd00",
+          "anchors": [
+            "pro"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "The developer reports the following DeepSeek-V4.1-Flash inference results: The engine also supports a maximum context capacity of approximately 10.5 million tokens through TurboQuant KV cache compression.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.315319+08:00",
+          "content_sha256": "0b652674e61bd73662ad439dfabfec43d11df8ac46f6e79c1fd7bec78d9a8e5c",
+          "excerpt": "The developer reports the following DeepSeek-V4.1-Flash inference results: The engine also supports a maximum context capacity of approximately 10.5 million tokens through TurboQuant KV cache compression.",
+          "sentence_hash": "f0cd5591cb9ddef319adf47a7d1997a819d8e94d5bff3b19b8a03b9926d87bc3",
+          "anchors": [
+            "10.5 million",
+            "pro"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The project additionally incorporates an embedded web interface, an OpenAI-compatible inference API, prompt-injection defenses, and a real-time GPU monitoring utility.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.315360+08:00",
+          "content_sha256": "0b652674e61bd73662ad439dfabfec43d11df8ac46f6e79c1fd7bec78d9a8e5c",
+          "excerpt": "The project additionally incorporates an embedded web interface, an OpenAI-compatible inference API, prompt-injection defenses, and a real-time GPU monitoring utility.",
+          "sentence_hash": "c4ce2662858008c4dcd101140a5ed2d35acb09194948c16e670903b94fc0b370",
+          "anchors": [
+            "pro"
+          ]
+        }
+      ],
+      "entities": [
+        "api",
+        "dyalith bypasses",
+        "kv",
+        "inference capabilities on aging volta",
+        "remarkably",
+        "turbo",
+        "unlike",
+        "software stack",
+        "seek",
+        "streaming assembler",
+        "at over",
+        "open",
+        "gb",
+        "rtx",
+        "however",
+        "unlocking modern",
+        "pro",
+        "force",
+        "testing",
+        "nvidia",
+        "linux",
+        "sass",
+        "us\nwritten",
+        "volta",
+        "python",
+        "last",
+        "ai",
+        "rust",
+        "nearly",
+        "flash",
+        "intel xeon gold",
+        "furthermore",
+        "deep",
+        "can also run llama",
+        "nevertheless",
+        "gpu",
+        "link",
+        "tokens per second without",
+        "blackwell",
+        "quant",
+        "ram",
+        "llama",
+        "dyalith",
+        "cuda"
       ],
       "numbers": [
-        "35%",
-        "50%"
+        "10.5 million"
       ],
       "dates": [],
       "unknowns": [
@@ -425,798 +800,734 @@
       "coverage": {
         "has_fulltext": true,
         "has_multiple_sources": true,
-        "fact_count": 3,
-        "anchor_count": 13
+        "fact_count": 6,
+        "anchor_count": 45
       },
       "evidence_complete": true
     },
     {
-      "article_id": "a1_ed076857e28a4a953f80f7a8",
-      "title": "NVIDIA GeForce GTX 1650 Goes RTX: Hidden 2,304 CUDA Cores, RT & Tensor Cores Unlocked, Cyberpunk 2077 Runs Up To 3.54X Faster",
-      "url": "https://wccftech.com/nvidia-geforce-gtx-1650-goes-rtx-hidden-2304-cuda-cores-rt-tensor-cores-unlocked-cyberpunk-2077-runs-up-to-3-54x-faster/",
+      "article_id": "a1_38c8821ee464d62480b9f722",
+      "title": "Massive 95B & 482B AI Models Can Now Run On A Single RTX 5090, But There’s A Big Difference In How They Use Your PC’s Memory",
+      "url": "https://wccftech.com/massive-95b-482b-ai-models-can-now-run-on-a-single-rtx-5090-but-theres-a-big-difference-in-how-they-use-your-pcs-memory/",
       "publisher": "Wccftech",
-      "summary": "NVIDIA GPU unlocking enthusiasts may have just pulled off their most impressive achievement yet, effectively transforming a humble GeForce GTX 1650 into an RTX-capable graphics card through software alone! Following yesterday's discovery of a GeForce GTX 1650 with 71% more CUDA Cores, another enthusiast has successfully unlocked the entire TU106 GPU powering their graphics card, restoring its previously inaccessible Ray Tracing Core and Tensor Core units in the process. NVIDIA GeForce GTX 1650 U",
+      "summary": "Two independent projects are pushing the boundaries of what's possible with local AI on consumer-grade gaming hardware, enabling users to run enormous 95-billion and 482-billion-parameter AI models on a single NVIDIA GeForce RTX 5090. However, their vastly different approaches to overcoming VRAM limitations highlight an important consideration for anyone building a local AI PC. ZeroLattice Fits Mistral's 95B AI Model Within 32 GB Of VRAM, Achieves Up To 333 Tokens Per Second In a recently publis",
       "category": "科技",
-      "published_at": "2026-12-31T14:17:22+00:00",
-      "why_relevant": "GTX 1650破解解锁RT与Tensor核心",
-      "relevance_score": 8.0,
+      "published_at": "2027-01-01T16:44:24+00:00",
+      "why_relevant": "单张5090跑千亿参数本地模型",
+      "relevance_score": 7.0,
       "confirmed_facts": [
         {
           "fact_id": "f1",
-          "text": "NVIDIA GPU unlocking enthusiasts may have just pulled off their most impressive achievement yet, effectively transforming a humble GeForce GTX 1650 into an RTX-capable graphics card through software alone!",
+          "text": "Two independent projects are pushing the boundaries of what's possible with local AI on consumer-grade gaming hardware, enabling users to run enormous 95-billion and 482-billion-parameter AI models on a single NVIDIA GeForce RTX 5090.",
           "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.433811+08:00",
-          "content_sha256": "2b2923d4b50c38e391cd61d8aa9475240decb06535b4d127a92a6e25daedb272",
-          "excerpt": "NVIDIA GPU unlocking enthusiasts may have just pulled off their most impressive achievement yet, effectively transforming a humble GeForce GTX 1650 into an RTX-capable graphics card through software alone!",
-          "sentence_hash": "f15da790114e95e483c076022b59bfacef217228d527eb6d40496d6b70538317",
+          "captured_at": "2027-01-02T07:31:56.316681+08:00",
+          "content_sha256": "4794bf9281a6d43b898e1e0fbd3d44bd074d1e9c15a4252b8221fb4656a22520",
+          "excerpt": "Two independent projects are pushing the boundaries of what's possible with local AI on consumer-grade gaming hardware, enabling users to run enormous 95-billion and 482-billion-parameter AI models on a single NVIDIA GeForce RTX 5090.",
+          "sentence_hash": "093d0eb5225591fd314e6416502d8f7745c65813636dc1436970ac9f9284146c",
+          "anchors": [
+            "ram",
+            "billion"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "ZeroLattice Fits Mistral's 95B AI Model Within 32 GB Of VRAM, Achieves Up To 333 Tokens Per Second In a recently published research paper, researchers at Encodex have unveiled ZeroLattice, a specialized C++ and CUDA-based inference engine designed to run Mistral's 95.2-billion-pa",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.316712+08:00",
+          "content_sha256": "4794bf9281a6d43b898e1e0fbd3d44bd074d1e9c15a4252b8221fb4656a22520",
+          "excerpt": "ZeroLattice Fits Mistral's 95B AI Model Within 32 GB Of VRAM, Achieves Up To 333 Tokens Per Second In a recently published research paper, researchers at Encodex have unveiled ZeroLattice, a specialized C++ and CUDA-based inference engine designed to run Mistral's 95.2-billion-pa",
+          "sentence_hash": "472cc9dfce874eaccd420d21ee5a516ce8a2490faf03cf9957c4a032bee8d8fa",
+          "anchors": [
+            "ram",
+            "its",
+            "billion"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "While the model's native 4-bit weights occupy approximately 58 GB, ZeroLattice combines mixed-precision quantization, optimized CUDA kernels, and a lightweight runtime to reduce its base model footprint to just 26.52 GiB.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.316731+08:00",
+          "content_sha256": "4794bf9281a6d43b898e1e0fbd3d44bd074d1e9c15a4252b8221fb4656a22520",
+          "excerpt": "While the model's native 4-bit weights occupy approximately 58 GB, ZeroLattice combines mixed-precision quantization, optimized CUDA kernels, and a lightweight runtime to reduce its base model footprint to just 26.52 GiB.",
+          "sentence_hash": "11ce1c7497dddceb302b3e090871a1bea49e8b9601c799e4e88a08204d24a195",
+          "anchors": [
+            "native",
+            "its"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "The researchers reported the following text generation performance on a single GeForce RTX 5090: - Native 4-bit precision with memory offloading: 3.28 tokens/s - llama.cpp with UD-IQ2_XXS quantization: 203 tokens/s - ZeroLattice: 320–333 tokens/s - ZeroLattice with a two-million-",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.316761+08:00",
+          "content_sha256": "4794bf9281a6d43b898e1e0fbd3d44bd074d1e9c15a4252b8221fb4656a22520",
+          "excerpt": "The researchers reported the following text generation performance on a single GeForce RTX 5090: - Native 4-bit precision with memory offloading: 3.28 tokens/s - llama.cpp with UD-IQ2_XXS quantization: 203 tokens/s - ZeroLattice: 320–333 tokens/s - ZeroLattice with a two-million-",
+          "sentence_hash": "2a37710cf2324b8215e6aee2e0586881d392dcd8dffd2482525b58a997d33c8f",
+          "anchors": [
+            "these",
+            "two"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "Its compressed 2-bit KV cache also enables it to accommodate a two-million-token context, twice Mistral's advertised context length, although retrieval accuracy at extremely long contexts remains inconsistent.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.316780+08:00",
+          "content_sha256": "4794bf9281a6d43b898e1e0fbd3d44bd074d1e9c15a4252b8221fb4656a22520",
+          "excerpt": "Its compressed 2-bit KV cache also enables it to accommodate a two-million-token context, twice Mistral's advertised context length, although retrieval accuracy at extremely long contexts remains inconsistent.",
+          "sentence_hash": "f08f90217f16735877e16fd043c5f70f390576614aaf6c47f8f4cc21aa5048cb",
+          "anchors": [
+            "ai",
+            "two"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The engine can still leverage system RAM and NVMe storage to cache and reload conversation contexts, but its compressed language model remains resident in VRAM.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.316796+08:00",
+          "content_sha256": "4794bf9281a6d43b898e1e0fbd3d44bd074d1e9c15a4252b8221fb4656a22520",
+          "excerpt": "The engine can still leverage system RAM and NVMe storage to cache and reload conversation contexts, but its compressed language model remains resident in VRAM.",
+          "sentence_hash": "ce51b326bd264125d014b0d3527247fb35f32f182afc1f723646cbd264913ae8",
+          "anchors": [
+            "ai",
+            "its"
+          ]
+        }
+      ],
+      "entities": [
+        "pc",
+        "cs using",
+        "whopping",
+        "kv",
+        "two",
+        "lattice",
+        "while",
+        "encodex",
+        "magi",
+        "ssd",
+        "nano",
+        "rather",
+        "model within",
+        "these",
+        "rtx",
+        "gb",
+        "however",
+        "tokens per second\nin",
+        "achieves up to",
+        "force",
+        "comfy",
+        "fps",
+        "nvidia",
+        "interestingly",
+        "sand",
+        "ud",
+        "mistral",
+        "lattice fits mistral",
+        "brings",
+        "ai",
+        "me storage\nmeanwhile",
+        "vram",
+        "even",
+        "its",
+        "gpu",
+        "zero",
+        "parameter video generation model to gaming",
+        "ram",
+        "native",
+        "cuda",
+        "billion"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": true,
+        "fact_count": 6,
+        "anchor_count": 41
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_649f63986db24e62cbcdfad4",
+      "title": "The S&P 500 Just Fell 4 Months in a Row to End the Year. That Hasn't Happened Since 1941",
+      "url": "https://www.fool.com/investing/2027/01/01/the-s-and-p-500-just-fell-4-months-in-a-row-to-end-the-year-that-hasn-t-happened-since-1941/?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "summary": "Stocks still finished 2026 with a gain, but a rare losing streak has investors wondering what 2027 will bring.",
+      "category": "财经",
+      "published_at": "2027-01-01T20:12:24+00:00",
+      "why_relevant": "标普连跌四月罕见市场信号",
+      "relevance_score": 7.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "That Hasn't Happened Since 1941 Stocks still finished 2026 with a gain, but a rare losing streak has investors wondering what 2027 will bring.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.319081+08:00",
+          "content_sha256": "97926ef764045961b6a24ce6dae82a6e87c19cb6949af32cc99aaf443ce23de9",
+          "excerpt": "That Hasn't Happened Since 1941 Stocks still finished 2026 with a gain, but a rare losing streak has investors wondering what 2027 will bring.",
+          "sentence_hash": "a2045439a480a3b5dee9c44d1928e32ef5250795a3b0c6adeda4b901a83fbe9d",
+          "anchors": [
+            "but",
+            "investors"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "By Jonathan Ponciano – Key Points - The S&P 500 declined in September, October, November and December, something it had done only three times before.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.319108+08:00",
+          "content_sha256": "97926ef764045961b6a24ce6dae82a6e87c19cb6949af32cc99aaf443ce23de9",
+          "excerpt": "By Jonathan Ponciano – Key Points - The S&P 500 declined in September, October, November and December, something it had done only three times before.",
+          "sentence_hash": "4687422bca70188283a545f1325c9a2a583e08225d02988b6ed786df1653bb0a",
+          "anchors": [
+            "three",
+            "before"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "- What followed those three years ranged from a strong recovery to one of the worst years in market history.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.319125+08:00",
+          "content_sha256": "97926ef764045961b6a24ce6dae82a6e87c19cb6949af32cc99aaf443ce23de9",
+          "excerpt": "- What followed those three years ranged from a strong recovery to one of the worst years in market history.",
+          "sentence_hash": "b96b1c28e4ae99037b5cf4717720bce4cf97f15f6bc36a787d9295ffdc1faa5a",
+          "anchors": [
+            "three",
+            "year"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "- A larger set of four-month losing streaks gives investors a better idea of what to expect.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.319138+08:00",
+          "content_sha256": "97926ef764045961b6a24ce6dae82a6e87c19cb6949af32cc99aaf443ce23de9",
+          "excerpt": "- A larger set of four-month losing streaks gives investors a better idea of what to expect.",
+          "sentence_hash": "6c86b3fb999465f0a7c6d32cdaaaad2afdfab454b73d9f406d0adab45aeedf63",
+          "anchors": [
+            "investors"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "The S&P 500 (^GSPC -0.90%) gained 6.1% in 2026, but it didn't feel like a good year by the end.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.319153+08:00",
+          "content_sha256": "97926ef764045961b6a24ce6dae82a6e87c19cb6949af32cc99aaf443ce23de9",
+          "excerpt": "The S&P 500 (^GSPC -0.90%) gained 6.1% in 2026, but it didn't feel like a good year by the end.",
+          "sentence_hash": "b6de4316b7136e0fefdbfc8dd47cb6948b97096febbd605b1d458193cb7a999b",
+          "anchors": [
+            "6.1%",
+            "0.90%",
+            "but",
+            "year",
+            "end"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The index slipped another 0.9% on Thursday to close at 7,265.61, sealing its fourth straight monthly loss.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.319167+08:00",
+          "content_sha256": "97926ef764045961b6a24ce6dae82a6e87c19cb6949af32cc99aaf443ce23de9",
+          "excerpt": "The index slipped another 0.9% on Thursday to close at 7,265.61, sealing its fourth straight monthly loss.",
+          "sentence_hash": "7e6590bbb0d4537f043b3599497a9d711810d061a27687d84acdf37f16e18849",
+          "anchors": [
+            "0.9%"
+          ]
+        }
+      ],
+      "entities": [
+        "fed",
+        "better guide",
+        "just fell",
+        "there",
+        "row",
+        "months",
+        "thursday",
+        "the federal reserve",
+        "acr",
+        "september",
+        "world war",
+        "april",
+        "based",
+        "anyone",
+        "before",
+        "ii",
+        "by jonathan ponciano",
+        "open",
+        "what happened after",
+        "image",
+        "that hasn",
+        "investors",
+        "gspc",
+        "big",
+        "happened since",
+        "last",
+        "times\nthe",
+        "even",
+        "end",
+        "why this time looks different\nthe",
+        "november",
+        "three",
+        "key points",
+        "stocks",
+        "depression",
+        "october",
+        "great depression",
+        "december",
+        "august",
+        "but",
+        "year"
+      ],
+      "numbers": [
+        "6.1%",
+        "39%",
+        "0.9%",
+        "19%",
+        "3.1%",
+        "5.5%",
+        "0.90%",
+        "25%",
+        "12%",
+        "4%",
+        "28%",
+        "18%",
+        "14%",
+        "47%"
+      ],
+      "dates": [
+        "April 19"
+      ],
+      "unknowns": [],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 56
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_f08ab75d9e819f124c324672",
+      "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+      "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+      "publisher": "The Guardian",
+      "summary": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of EbolaThe Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of Ebola.The ceasefire, described as a “humanitarian pause”, between the government and the Front for the Refoundation of the Nation (FRN), a rebel alliance, came into force late on Thursday and covers areas ",
+      "category": "国际",
+      "published_at": "2027-01-01T15:49:49+00:00",
+      "why_relevant": "刚果金停火一月应对埃博拉",
+      "relevance_score": 6.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of Ebola.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.320551+08:00",
+          "content_sha256": "2769284d1cdc02275e973e92cad46c0b6e6146d0e8984dc6bcd072b7e8430d0f",
+          "excerpt": "The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of Ebola.",
+          "sentence_hash": "daa679b03a6c374a8beb957d72d49682cfaa6735a7b168b9d30e5ac2e3db1d83",
+          "anchors": [
+            "rebel",
+            "un"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "The ceasefire, described as a “humanitarian pause”, between the government and the Front for the Refoundation of the Nation (FRN), a rebel alliance, came into force late on Thursday and covers areas of North Kivu and South Kivu provinces.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.320579+08:00",
+          "content_sha256": "2769284d1cdc02275e973e92cad46c0b6e6146d0e8984dc6bcd072b7e8430d0f",
+          "excerpt": "The ceasefire, described as a “humanitarian pause”, between the government and the Front for the Refoundation of the Nation (FRN), a rebel alliance, came into force late on Thursday and covers areas of North Kivu and South Kivu provinces.",
+          "sentence_hash": "3342ac2da4a09942d2d010c1b8af2d9d4289cf3ec0666230e51e9b995cb23984",
+          "anchors": [
+            "between",
+            "us",
+            "rebel",
+            "un"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "More than 5 million people have been displaced by the conflict.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.320596+08:00",
+          "content_sha256": "2769284d1cdc02275e973e92cad46c0b6e6146d0e8984dc6bcd072b7e8430d0f",
+          "excerpt": "More than 5 million people have been displaced by the conflict.",
+          "sentence_hash": "59a7c34d748a770a0eb780d493ab4be94e46ffa0ecd0725336752b58b456dbe6",
+          "anchors": [
+            "5 million"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "There have been 14,324 confirmed cases of the highly infectious Ebola disease and more than 7,000 deaths since an outbreak was announced in May.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.320611+08:00",
+          "content_sha256": "2769284d1cdc02275e973e92cad46c0b6e6146d0e8984dc6bcd072b7e8430d0f",
+          "excerpt": "There have been 14,324 confirmed cases of the highly infectious Ebola disease and more than 7,000 deaths since an outbreak was announced in May.",
+          "sentence_hash": "448c9a2f43aa2b7eea5c6c078a3e302adc35b1a53b1a336929cd7f25e89ea95e",
+          "anchors": [
+            "more",
+            "us",
+            "un"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "A statement announcing the ceasefire said: “The parties agree to facilitate humanitarian access and the free movement of persons and their goods in all affected areas … During the humanitarian pause, the parties and their allies will cease hostilities on all active fronts.” The U",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.320649+08:00",
+          "content_sha256": "2769284d1cdc02275e973e92cad46c0b6e6146d0e8984dc6bcd072b7e8430d0f",
+          "excerpt": "A statement announcing the ceasefire said: “The parties agree to facilitate humanitarian access and the free movement of persons and their goods in all affected areas … During the humanitarian pause, the parties and their allies will cease hostilities on all active fronts.” The U",
+          "sentence_hash": "b29370fd19712a4dda18a3e25d2a42a77541245fe657788e1c9ebc0a403b5f6d",
+          "anchors": [
+            "us",
+            "un",
+            "front"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "The formation of the FRN was announced in October with the former Congolese president Joseph Kabila at its helm, rebranding an alliance between the M23 rebel group and the Congo River Alliance (AFC), which contains almost a dozen smaller rebel outfits.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.320670+08:00",
+          "content_sha256": "2769284d1cdc02275e973e92cad46c0b6e6146d0e8984dc6bcd072b7e8430d0f",
+          "excerpt": "The formation of the FRN was announced in October with the former Congolese president Joseph Kabila at its helm, rebranding an alliance between the M23 rebel group and the Congo River Alliance (AFC), which contains almost a dozen smaller rebel outfits.",
+          "sentence_hash": "98f40fb114ec94011ad97526ec5cdeb963d4d3e2ca830c8f27b055836eca58a9",
+          "anchors": [
+            "between",
+            "rebel",
+            "un"
+          ]
+        }
+      ],
+      "entities": [
+        "afc",
+        "rwandan",
+        "washington",
+        "dr",
+        "there",
+        "the democratic republic",
+        "thursday",
+        "joseph kabila",
+        "while",
+        "congo river alliance",
+        "dc",
+        "congo",
+        "togo",
+        "nation",
+        "front",
+        "ituri",
+        "however",
+        "south kivu",
+        "rwanda",
+        "rebel",
+        "north kivu",
+        "congolese",
+        "switzerland",
+        "qatar",
+        "july",
+        "refoundation",
+        "ebola",
+        "un",
+        "us",
+        "during",
+        "more",
+        "october",
+        "african union",
+        "between",
+        "frn"
+      ],
+      "numbers": [
+        "2,700 soldiers",
+        "5.4 million",
+        "5 million"
+      ],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 38
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_36ef9e0305d91420d983cb5f",
+      "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+      "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "summary": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon.",
+      "category": "国际",
+      "published_at": "2027-01-01T20:18:34+00:00",
+      "why_relevant": "联黎部队授权到期开始撤离",
+      "relevance_score": 6.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "The United Nations Interim Force in Lebanon (UNIFIL) has begun the process of its “orderly drawdown and withdrawal” following the end of its mission.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.321741+08:00",
+          "content_sha256": "eb16cb65f206be6d97bb903ce916ac737240395e38eb504341a634c73a277ccd",
+          "excerpt": "The United Nations Interim Force in Lebanon (UNIFIL) has begun the process of its “orderly drawdown and withdrawal” following the end of its mission.",
+          "sentence_hash": "e5c8cb1585a4c48f3b1a463dead3a84bd6bddc9bf737e4cd5d69ed902fdacec6",
+          "anchors": [
+            "un"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "Now, with their mission ending, the peacekeepers have been authorised to continue operations until the end of the year to avoid an abrupt withdrawal that could lead to new security risks.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.321773+08:00",
+          "content_sha256": "eb16cb65f206be6d97bb903ce916ac737240395e38eb504341a634c73a277ccd",
+          "excerpt": "Now, with their mission ending, the peacekeepers have been authorised to continue operations until the end of the year to avoid an abrupt withdrawal that could lead to new security risks.",
+          "sentence_hash": "82fbd6e9a4335c9e99c8a0f2083e075eb48ca882463682bfe659dfcd431e44f7",
+          "anchors": [
+            "un"
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "text": "The force will continue work on four fronts: assisting the Lebanese army with mine clearance, supporting the Lebanese navy, providing information to the UN Security Council, and maintaining contacts between the Lebanese and Israeli militaries to ensure the safety of their movemen",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.321794+08:00",
+          "content_sha256": "eb16cb65f206be6d97bb903ce916ac737240395e38eb504341a634c73a277ccd",
+          "excerpt": "The force will continue work on four fronts: assisting the Lebanese army with mine clearance, supporting the Lebanese navy, providing information to the UN Security Council, and maintaining contacts between the Lebanese and Israeli militaries to ensure the safety of their movemen",
+          "sentence_hash": "08fbef1ae1ed009ee438f1742b729be3308c4715f0206a300f1e8c9b4d338124",
+          "anchors": [
+            "un"
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "text": "“Over the years, peacekeepers from around the world have served in south Lebanon, often in extraordinarily difficult and dangerous circumstances.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.321815+08:00",
+          "content_sha256": "eb16cb65f206be6d97bb903ce916ac737240395e38eb504341a634c73a277ccd",
+          "excerpt": "“Over the years, peacekeepers from around the world have served in south Lebanon, often in extraordinarily difficult and dangerous circumstances.",
+          "sentence_hash": "089ac4245a4d0674b18df39bda215f690495424d20c5786de22c299889c6d152",
+          "anchors": [
+            "un"
+          ]
+        },
+        {
+          "fact_id": "f5",
+          "text": "We recognise the trust and relationships built with local communities over the years, and the sacrifices of those who served the cause of peace,” the statement read.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.321832+08:00",
+          "content_sha256": "eb16cb65f206be6d97bb903ce916ac737240395e38eb504341a634c73a277ccd",
+          "excerpt": "We recognise the trust and relationships built with local communities over the years, and the sacrifices of those who served the cause of peace,” the statement read.",
+          "sentence_hash": "61ec14862c7281d5c16c3d7b6d8179ad8563f2d50ac43d66741f7f4a10063952",
+          "anchors": [
+            "over",
+            "un"
+          ]
+        },
+        {
+          "fact_id": "f6",
+          "text": "“While UNIFIL’s mandate has ended, the need for lasting peace and stability has not,” it said, adding that UN Resolution 1701, which bars any unlawful foreign military presence in Lebanon, remains the framework for achieving that.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.321852+08:00",
+          "content_sha256": "eb16cb65f206be6d97bb903ce916ac737240395e38eb504341a634c73a277ccd",
+          "excerpt": "“While UNIFIL’s mandate has ended, the need for lasting peace and stability has not,” it said, adding that UN Resolution 1701, which bars any unlawful foreign military presence in Lebanon, remains the framework for achieving that.",
+          "sentence_hash": "ace82a1960ae86210828a280b3dd5ab39127b5d54f3f781338ea930def454acf",
+          "anchors": [
+            "un"
+          ]
+        }
+      ],
+      "entities": [
+        "lebanese",
+        "qabrikha",
+        "resolution",
+        "according",
+        "thursday",
+        "since",
+        "the united nations interim force",
+        "now",
+        "while",
+        "tyre",
+        "blue line",
+        "unifil",
+        "mayfdoun",
+        "un",
+        "over",
+        "mansouri",
+        "united nations",
+        "khiam",
+        "lebanon",
+        "hula",
+        "marjayoun",
+        "nabatieh",
+        "friday",
+        "israeli",
+        "security council",
+        "israel"
+      ],
+      "numbers": [],
+      "dates": [],
+      "unknowns": [
+        "缺少明确时间"
+      ],
+      "coverage": {
+        "has_fulltext": true,
+        "has_multiple_sources": false,
+        "fact_count": 6,
+        "anchor_count": 26
+      },
+      "evidence_complete": true
+    },
+    {
+      "article_id": "a1_7afff2d99b6f90e11e3d2222",
+      "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+      "url": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
+      "publisher": "Decrypt",
+      "summary": "After a brutal 2026, experts say a Bitcoin recovery is possible, but it hinges on the Fed, quantum fears, and how you define a comeback.",
+      "category": "财经",
+      "published_at": "2027-01-01T14:01:03+00:00",
+      "why_relevant": "2027加密市场走向与关键变量",
+      "relevance_score": 6.0,
+      "confirmed_facts": [
+        {
+          "fact_id": "f1",
+          "text": "- Experts think the crypto market can make a recovery, with U.S.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.323254+08:00",
+          "content_sha256": "c8921c6707f3e3f26f456588cbaea1a38a0e72fb452c28b77d569f9b01416a63",
+          "excerpt": "- Experts think the crypto market can make a recovery, with U.S.",
+          "sentence_hash": "5cb484365d21040d217cda25ad5708656cbb53fc8a477681b445af58ca22675e",
+          "anchors": [
+            "crypto"
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "text": "monetary policy being the most immediate factor that could push it back up.",
+          "source_id": "source:primary",
+          "captured_at": "2027-01-02T07:31:56.323269+08:00",
+          "content_sha256": "c8921c6707f3e3f26f456588cbaea1a38a0e72fb452c28b77d569f9b01416a63",
+          "excerpt": "monetary policy being the most immediate factor that could push it back up.",
+          "sentence_hash": "0da63fe93e2f30561ee01e2f403703aa25d7412b68ec12ea2862ae9698f80e94",
           "anchors": [
             "one"
           ]
         },
         {
-          "fact_id": "f2",
-          "text": "Following yesterday's discovery of a GeForce GTX 1650 with 71% more CUDA Cores, another enthusiast has successfully unlocked the entire TU106 GPU powering their graphics card, restoring its previously inaccessible Ray Tracing Core and Tensor Core units in the process.",
-          "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.433848+08:00",
-          "content_sha256": "2b2923d4b50c38e391cd61d8aa9475240decb06535b4d127a92a6e25daedb272",
-          "excerpt": "Following yesterday's discovery of a GeForce GTX 1650 with 71% more CUDA Cores, another enthusiast has successfully unlocked the entire TU106 GPU powering their graphics card, restoring its previously inaccessible Ray Tracing Core and Tensor Core units in the process.",
-          "sentence_hash": "206c47d464903dea72db19b6ca8e6486d3f4a2b035db975361eda1d9374236d6",
-          "anchors": [
-            "full",
-            "unlocked",
-            "with",
-            "71%",
-            "more",
-            "not"
-          ]
-        },
-        {
           "fact_id": "f3",
-          "text": "NVIDIA GeForce GTX 1650 Unlocked To Match The RTX 2070's Full CUDA, RT & Tensor Core Configuration Using the experimental v2.3.0-rc7 release of the open-source NV UEFI Unlocker utility, GitHub user ZuzeTt successfully increased the number of active Streaming Multiprocessors (SMs)",
+          "text": "- Otherwise, the industry's response to threats posed by quantum computing and AI is crypto's biggest challenge in 2027.",
           "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.433884+08:00",
-          "content_sha256": "2b2923d4b50c38e391cd61d8aa9475240decb06535b4d127a92a6e25daedb272",
-          "excerpt": "NVIDIA GeForce GTX 1650 Unlocked To Match The RTX 2070's Full CUDA, RT & Tensor Core Configuration Using the experimental v2.3.0-rc7 release of the open-source NV UEFI Unlocker utility, GitHub user ZuzeTt successfully increased the number of active Streaming Multiprocessors (SMs)",
-          "sentence_hash": "00daf265fcd49be440f78d09999af5f05a5d964ccd1f325e27ddc4c78c3114fa",
+          "captured_at": "2027-01-02T07:31:56.323283+08:00",
+          "content_sha256": "c8921c6707f3e3f26f456588cbaea1a38a0e72fb452c28b77d569f9b01416a63",
+          "excerpt": "- Otherwise, the industry's response to threats posed by quantum computing and AI is crypto's biggest challenge in 2027.",
+          "sentence_hash": "6c5f8b3823fd14236fa2eb95524be441289aa53c0dd56fb6ec125972f284d3b6",
           "anchors": [
-            "full",
-            "user"
+            "quantum",
+            "crypto"
           ]
         },
         {
           "fact_id": "f4",
-          "text": "This effectively unlocks the full computational configuration of NVIDIA's GeForce RTX 2070: - CUDA Cores: 896 → 2,304 (+157%) - Ray Tracing Cores: Up to 36 - Tensor Cores: Up to 288 - Graphics Processing Clusters: 2 → 3 The restoration of the GPU's Tensor capabilities is particul",
+          "text": "Crypto markets took a serious beating in 2026.",
           "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.433923+08:00",
-          "content_sha256": "2b2923d4b50c38e391cd61d8aa9475240decb06535b4d127a92a6e25daedb272",
-          "excerpt": "This effectively unlocks the full computational configuration of NVIDIA's GeForce RTX 2070: - CUDA Cores: 896 → 2,304 (+157%) - Ray Tracing Cores: Up to 36 - Tensor Cores: Up to 288 - Graphics Processing Clusters: 2 → 3 The restoration of the GPU's Tensor capabilities is particul",
-          "sentence_hash": "f18d35d8c248d6b3d3ce215fcadb853c5c905eecbd37e7cabdaf94d00ab70804",
+          "captured_at": "2027-01-02T07:31:56.323293+08:00",
+          "content_sha256": "c8921c6707f3e3f26f456588cbaea1a38a0e72fb452c28b77d569f9b01416a63",
+          "excerpt": "Crypto markets took a serious beating in 2026.",
+          "sentence_hash": "593a7e7a8a0fb061ebfa853216111b42ce51faf8723d59324b5a2a34da26af52",
           "anchors": [
-            "157%",
-            "full",
-            "rt"
+            "markets"
           ]
         },
         {
           "fact_id": "f5",
-          "text": "Unlocked GTX 1650 Achieves Up To 85 FPS In Cyberpunk 2077 With NVIDIA DLSS Perhaps even more impressive are the Cyberpunk 2077 benchmarks, highlighted by X user @heydengai.",
+          "text": "Bitcoin stooped to its lowest level since 2024, crypto policy stalled in the United States, and quantum computers threatened the industry's encryption.",
           "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.433957+08:00",
-          "content_sha256": "2b2923d4b50c38e391cd61d8aa9475240decb06535b4d127a92a6e25daedb272",
-          "excerpt": "Unlocked GTX 1650 Achieves Up To 85 FPS In Cyberpunk 2077 With NVIDIA DLSS Perhaps even more impressive are the Cyberpunk 2077 benchmarks, highlighted by X user @heydengai.",
-          "sentence_hash": "f0e08b11755c2a15b0d1a78f6422d5daa0b1bdcd14b85d443ffebb74d0245821",
+          "captured_at": "2027-01-02T07:31:56.323308+08:00",
+          "content_sha256": "c8921c6707f3e3f26f456588cbaea1a38a0e72fb452c28b77d569f9b01416a63",
+          "excerpt": "Bitcoin stooped to its lowest level since 2024, crypto policy stalled in the United States, and quantum computers threatened the industry's encryption.",
+          "sentence_hash": "4aa75d0c70ef6d093bf4dcc90eeb78a0357fe40f87e40fdf6415e52836e5db45",
           "anchors": [
-            "more",
-            "ai",
-            "user",
-            "even"
+            "quantum",
+            "crypto"
           ]
         },
         {
           "fact_id": "f6",
-          "text": "Running the game at 1080p with predominantly Medium graphics settings under Linux via Proton, the enthusiast recorded the following average frame rates: That's right: a GTX 1650 running Cyberpunk 2077 with NVIDIA's second-generation Transformer-based DLSS Super Resolution model a",
+          "text": "Did you know?",
           "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.433991+08:00",
-          "content_sha256": "2b2923d4b50c38e391cd61d8aa9475240decb06535b4d127a92a6e25daedb272",
-          "excerpt": "Running the game at 1080p with predominantly Medium graphics settings under Linux via Proton, the enthusiast recorded the following average frame rates: That's right: a GTX 1650 running Cyberpunk 2077 with NVIDIA's second-generation Transformer-based DLSS Super Resolution model a",
-          "sentence_hash": "34dfb179c2912d8766e08e29ddccffc14e9a69b103ac8941346337b0828e1458",
+          "captured_at": "2027-01-02T07:31:56.323323+08:00",
+          "content_sha256": "c8921c6707f3e3f26f456588cbaea1a38a0e72fb452c28b77d569f9b01416a63",
+          "excerpt": "Did you know?",
+          "sentence_hash": "3e9b3541c28b5613892911e0055f50c49000dbb334aa8bdf4bc5e8b37258a833",
           "anchors": [
-            "following",
-            "with",
-            "running"
+            "you"
           ]
         }
       ],
       "entities": [
-        "cores",
-        "unlocked to match the",
-        "rtx",
-        "streaming multiprocessors",
-        "full",
-        "unlocked",
-        "dlss",
-        "blender cycles opti",
-        "not",
-        "nvidia",
-        "tflops",
-        "graphics processing clusters",
-        "fps",
-        "gb",
-        "gpu",
-        "medium",
-        "zuze",
-        "tensor",
-        "achieves up to",
-        "one",
-        "cyberpunk",
-        "geekbench",
-        "us on windows",
-        "following",
-        "hub",
-        "ray tracing cores",
-        "running",
-        "windows",
-        "gtx",
-        "with",
-        "super resolution",
-        "cuda",
-        "tensor cores",
-        "ray tracing core",
-        "furthermore",
-        "perhaps",
-        "nevertheless",
-        "even",
-        "in cyberpunk",
-        "saycon",
-        "uefi",
-        "tensor core",
-        "owners are unlocking their",
-        "tensor core configuration\nusing",
-        "interestingly",
-        "linux",
-        "there",
-        "ai",
-        "proton",
-        "user",
-        "force",
-        "transformer",
-        "nv",
-        "more",
-        "git",
-        "unlocker",
-        "rt"
-      ],
-      "numbers": [
-        "157%",
-        "14%",
-        "71%"
-      ],
-      "dates": [],
-      "unknowns": [
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": false,
-        "fact_count": 6,
-        "anchor_count": 60
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_3a21167aaee4fe12f9527856",
-      "title": "Trump signs car ban, Nasa space bill targeting China, as Beijing condemns move",
-      "url": "https://www.scmp.com/news/us/economy-trade-business/article/3380000/trump-signs-two-key-bills-targeting-china-beijing-condemns-move",
-      "publisher": "SCMP",
-      "summary": "In a flurry of year-end moves this week, US President Donald Trump signed two key bills targeting China and imposed a fresh tariff on refined copper imports, as he seeks to protect America’s domestic industries.\nMarking one of the biggest shake-ups to American automotive policy in ‌decades, Trump signed a bill into law on Wednesday that bans Chinese carmakers from the United States until at least 2042.\nThe Connected Vehicle Security Act of 2026 goes into effect on January 1 and marks a win for..",
-      "category": "国际",
-      "published_at": "2026-12-31T20:39:45+00:00",
-      "why_relevant": "特朗普签对华法案并加征铜关税",
-      "relevance_score": 7.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "Advertisement Trump signs car ban, Nasa space bill targeting China, as Beijing condemns move New legislation bans Chinese carmakers from the US until at least 2042 and helps to support America in crucial space race with Beijing 3-MIN READ3-MIN 3 Listen Lucy Quagginin New York In ",
-          "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.434775+08:00",
-          "content_sha256": "c10d4dd2398bdc1873f08d4f4ecdd207dc5222611c204066331064f6f3635e69",
-          "excerpt": "Advertisement Trump signs car ban, Nasa space bill targeting China, as Beijing condemns move New legislation bans Chinese carmakers from the US until at least 2042 and helps to support America in crucial space race with Beijing 3-MIN READ3-MIN 3 Listen Lucy Quagginin New York In ",
-          "sentence_hash": "511020ee2d51e0878aa7f9d4230de7330c54884b549c9dcb0d56ba9dd59b678f",
-          "anchors": [
-            "us"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "The Connected Vehicle Security Act of 2026 goes into effect on January 1 and marks a win for US carmakers struggling to compete with China’s car industry, which has boomed in recent years with the worldwide success of its inexpensive electric vehicles.",
-          "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.434807+08:00",
-          "content_sha256": "c10d4dd2398bdc1873f08d4f4ecdd207dc5222611c204066331064f6f3635e69",
-          "excerpt": "The Connected Vehicle Security Act of 2026 goes into effect on January 1 and marks a win for US carmakers struggling to compete with China’s car industry, which has boomed in recent years with the worldwide success of its inexpensive electric vehicles.",
-          "sentence_hash": "4a35a269598c103c4a6b49436ec828a691433a37fdd8b862f42464b403a5ea90",
-          "anchors": [
-            "January 1",
-            "us"
-          ]
-        }
-      ],
-      "entities": [
-        "beijing",
-        "wednesday",
-        "china",
-        "marking",
-        "trump",
-        "advertisement\ntrump",
-        "january",
-        "us",
-        "president donald trump",
-        "the connected vehicle security act",
-        "listen\nlucy quagginin new york\nin",
+        "receding",
+        "fed",
+        "bitcoin",
+        "otherwise",
+        "transform ventures",
+        "quantum",
         "united states",
-        "min",
-        "chinese",
-        "nasa",
-        "american",
-        "america"
-      ],
-      "numbers": [],
-      "dates": [
-        "January 1"
-      ],
-      "unknowns": [],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": true,
-        "fact_count": 2,
-        "anchor_count": 18
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_8c64d55936359947fa858dc7",
-      "title": "After US airstrikes, an uneasy calm in Havana",
-      "url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-world-4025-xml-mrss",
-      "publisher": "DW",
-      "summary": "The markets are open, cafes are busy, and Havana appears calm. But after US airstrikes, fear hangs over Cuba's capital. Will Trump strike again, or can diplomacy prevent further escalation?",
-      "category": "国际",
-      "published_at": "2026-12-31T15:46:00+00:00",
-      "why_relevant": "空袭后哈瓦那紧张局势现场",
-      "relevance_score": 7.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "After US airstrikes, an uneasy calm in Havana December 31, 2026 Two days after the US airstrike on a military compound in the Port of Havana, life in Cuba's capital is largely back to normal.",
-          "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.436051+08:00",
-          "content_sha256": "ec4ad9abdb09f42bc55d8439beda8846d948fc5c3d7c4ee3324c0f5e29293aa3",
-          "excerpt": "After US airstrikes, an uneasy calm in Havana December 31, 2026 Two days after the US airstrike on a military compound in the Port of Havana, life in Cuba's capital is largely back to normal.",
-          "sentence_hash": "2fdccc4bc9bd38499e13313751ac991f80637ccd0026b2007b1048aff705d08a",
-          "anchors": [
-            "after",
-            "December 31"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "Havana's residents have gotten over the initial shock, but the tension remains.",
-          "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.436075+08:00",
-          "content_sha256": "ec4ad9abdb09f42bc55d8439beda8846d948fc5c3d7c4ee3324c0f5e29293aa3",
-          "excerpt": "Havana's residents have gotten over the initial shock, but the tension remains.",
-          "sentence_hash": "5f0fffdaee042c3c1899c20cce90e3b316a50e475a1be8a559e042ab004263d3",
-          "anchors": [
-            "but"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "\"I'm afraid because you don't know if bombs will fall again,\" says Lubis Gonzalez from Centro Habana.",
-          "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.436090+08:00",
-          "content_sha256": "ec4ad9abdb09f42bc55d8439beda8846d948fc5c3d7c4ee3324c0f5e29293aa3",
-          "excerpt": "\"I'm afraid because you don't know if bombs will fall again,\" says Lubis Gonzalez from Centro Habana.",
-          "sentence_hash": "3e6745d4c8389ad61d1edefc5852590a5f618e55067770c14c3906100341b8a4",
-          "anchors": [
-            "us",
-            "bombs"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "\"I just walked through the market, and everyone was talking about exactly that: What if a plane flies by now and drops a bomb here and hits us?\" She says she hasn't been able to sleep peacefully since Monday.",
-          "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.436114+08:00",
-          "content_sha256": "ec4ad9abdb09f42bc55d8439beda8846d948fc5c3d7c4ee3324c0f5e29293aa3",
-          "excerpt": "\"I just walked through the market, and everyone was talking about exactly that: What if a plane flies by now and drops a bomb here and hits us?\" She says she hasn't been able to sleep peacefully since Monday.",
-          "sentence_hash": "e056226f488ae1acd95a271b6dc7b59930dd97cca32e5811ee327261df4709f1",
-          "anchors": [
-            "her",
-            "us",
-            "she"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "\"We're supposed to be enjoying the end of the year, but what if they [the Americans] take advantage of the opportunity and attack us again?\" Her son, Alejandro Fabra, is studying materials science in Mexico on a scholarship and is visiting unexpectedly over the holidays.",
-          "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.436141+08:00",
-          "content_sha256": "ec4ad9abdb09f42bc55d8439beda8846d948fc5c3d7c4ee3324c0f5e29293aa3",
-          "excerpt": "\"We're supposed to be enjoying the end of the year, but what if they [the Americans] take advantage of the opportunity and attack us again?\" Her son, Alejandro Fabra, is studying materials science in Mexico on a scholarship and is visiting unexpectedly over the holidays.",
-          "sentence_hash": "f9a2b1e0f6dda64cbbf1bc6579a3726d4fac8c54679d8704bad3201028a430d9",
-          "anchors": [
-            "but",
-            "us",
-            "port"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "\"Bombs aren't a solution that improves the situation for the people.\" Change is necessary, says the 28-year-old, but \"a change for the better, not a change that makes you wonder: Will I lose my family?",
-          "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.436165+08:00",
-          "content_sha256": "ec4ad9abdb09f42bc55d8439beda8846d948fc5c3d7c4ee3324c0f5e29293aa3",
-          "excerpt": "\"Bombs aren't a solution that improves the situation for the people.\" Change is necessary, says the 28-year-old, but \"a change for the better, not a change that makes you wonder: Will I lose my family?",
-          "sentence_hash": "a1d49e2addf6f6581667388cbaa28e6c3fe95434244ab7da5638fad6f6a0534f",
-          "anchors": [
-            "change",
-            "but",
-            "people",
-            "for"
-          ]
-        }
-      ],
-      "entities": [
-        "havana",
-        "monday",
-        "people",
-        "cuban",
-        "change",
-        "national",
-        "two",
-        "president donald trump",
-        "port",
-        "after",
-        "bombs",
-        "however",
-        "her",
-        "llano",
-        "del llano",
-        "americans",
-        "cubans",
-        "cuba",
-        "eduardo",
-        "she",
-        "independent",
-        "centro habana",
-        "for",
-        "dw",
-        "havana\ndecember",
-        "trump",
-        "some",
-        "saddam hussein",
-        "lubis gonzalez",
-        "mexico",
-        "alejandro fabra",
-        "but",
-        "us"
-      ],
-      "numbers": [],
-      "dates": [
-        "December 31"
-      ],
-      "unknowns": [],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": false,
-        "fact_count": 6,
-        "anchor_count": 34
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_890e6ad326c5cbbac8159ecb",
-      "title": "Chinese engines are powering new wave of Russian drones, experts say",
-      "url": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
-      "publisher": "The Guardian",
-      "summary": "Many of latest jet-powered drones wreaking havoc in Ukraine appear to include Chinese dual-use technologiesA new generation of jet-powered drones wreaking havoc on Ukraine are powered by engines that mostly come from China, according to experts.Russia’s latest model of attack drone can reach speeds of up to 370mph (600km/h), making it extremely difficult for Ukraine’s air defences to intercept. Continue reading...",
-      "category": "国际",
-      "published_at": "2026-12-31T05:00:43+00:00",
-      "why_relevant": "中国发动机助力俄新式无人机",
-      "relevance_score": 7.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "A new generation of jet-powered drones wreaking havoc on Ukraine are powered by engines that mostly come from China, according to experts.",
-          "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.437996+08:00",
-          "content_sha256": "64068f62bc499f98ac066a0403c6e6c203be8ceaee0e8aa7f8b2bdf452236d6a",
-          "excerpt": "A new generation of jet-powered drones wreaking havoc on Ukraine are powered by engines that mostly come from China, according to experts.",
-          "sentence_hash": "bd169adc250e939ab58a6983e48a290f922fc616420fd4badc138c29fe66d762",
-          "anchors": [
-            "jet"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "In January, Ukraine’s military intelligence agency published details of a Russian Geran-5 missile that had been recovered with a jet engine allegedly made by the Shenzhen-based company Telefly.",
-          "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.438045+08:00",
-          "content_sha256": "64068f62bc499f98ac066a0403c6e6c203be8ceaee0e8aa7f8b2bdf452236d6a",
-          "excerpt": "In January, Ukraine’s military intelligence agency published details of a Russian Geran-5 missile that had been recovered with a jet engine allegedly made by the Shenzhen-based company Telefly.",
-          "sentence_hash": "d2f6281914122374f5cfc14cb192097101e2fb729aa80a57acf98a20ffad26c2",
-          "anchors": [
-            "jet"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "The devastating impact of these new weapons was evident on the afternoon of 2 December when Russia launched 29 jet-powered attack drones towards Kyiv, according to Ukraine’s air force.",
-          "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.438073+08:00",
-          "content_sha256": "64068f62bc499f98ac066a0403c6e6c203be8ceaee0e8aa7f8b2bdf452236d6a",
-          "excerpt": "The devastating impact of these new weapons was evident on the afternoon of 2 December when Russia launched 29 jet-powered attack drones towards Kyiv, according to Ukraine’s air force.",
-          "sentence_hash": "c6809fa61eca5e3ef8157f5eeb930327129b369dcfffffa2dbd1d7c16f54a5e4",
-          "anchors": [
-            "jet"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "At least nine people died in that day’s attacks, including a musician from the orchestra of Ukraine’s national opera – Oleksandr Iosipovich Melnyk, 80, a double bass player – killed when a drone landed near its building less than 100 metres from the German embassy.",
-          "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.438103+08:00",
-          "content_sha256": "64068f62bc499f98ac066a0403c6e6c203be8ceaee0e8aa7f8b2bdf452236d6a",
-          "excerpt": "At least nine people died in that day’s attacks, including a musician from the orchestra of Ukraine’s national opera – Oleksandr Iosipovich Melnyk, 80, a double bass player – killed when a drone landed near its building less than 100 metres from the German embassy.",
-          "sentence_hash": "8013d51699c824612af727261268530c49123128ab1c612c980698892eff0cd4",
-          "anchors": [
-            "less"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "No western country has “cheap, affordable, mass-produced, readily available jet engines that you can just purchase and scale”, Buchatskiy said.",
-          "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.438150+08:00",
-          "content_sha256": "64068f62bc499f98ac066a0403c6e6c203be8ceaee0e8aa7f8b2bdf452236d6a",
-          "excerpt": "No western country has “cheap, affordable, mass-produced, readily available jet engines that you can just purchase and scale”, Buchatskiy said.",
-          "sentence_hash": "65f71fd26601a78828f4db697ea31921b47054221b46ea603dd251d37829379e",
-          "anchors": [
-            "jet"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "Several Chinese companies produce turbojet engines for drones.",
-          "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.438162+08:00",
-          "content_sha256": "64068f62bc499f98ac066a0403c6e6c203be8ceaee0e8aa7f8b2bdf452236d6a",
-          "excerpt": "Several Chinese companies produce turbojet engines for drones.",
-          "sentence_hash": "a1e57984cfc008e295e4cac589e8b2b8070f5421f77500b0ef8ac14eacd1d0ea",
-          "anchors": [
-            "jet"
-          ]
-        }
-      ],
-      "entities": [
-        "beijing",
-        "russia",
-        "catarina buchatskiy",
-        "shaheds",
-        "german",
-        "jet",
-        "china",
-        "russian",
-        "volodymyr zelenskyy",
-        "shenzhen",
-        "several",
-        "ukrainian",
-        "less",
-        "oleksandr iosipovich melnyk",
-        "baoding",
-        "banderol",
-        "ukraine",
-        "december",
-        "moscow",
-        "in may",
-        "kyiv",
-        "international security",
-        "in january",
-        "telefly",
-        "swiwin",
-        "swiwin turbine",
-        "chinese",
-        "russian geran",
-        "several chinese",
-        "buchatskiy",
-        "serpens center"
-      ],
-      "numbers": [],
-      "dates": [
-        "May 20"
-      ],
-      "unknowns": [],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": false,
-        "fact_count": 6,
-        "anchor_count": 32
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_371e1a5d91a510fd46010878",
-      "title": "New Open-Source Blender Render Engine Tambora Uses Gaming-Optimized Ray Tracing, Slashes Animation Rendering Times From Hours To Minutes",
-      "url": "https://wccftech.com/new-open-source-blender-render-engine-tambora-uses-gaming-optimized-ray-tracing-slashes-animation-rendering-times-from-hours-to-minutes/",
-      "publisher": "Wccftech",
-      "summary": "Independent developer ZDisket has released Tambora, a free and open-source rendering engine for Blender that brings modern video game ray tracing techniques and Intel's AI-powered Open Image Denoise 3.0 technology to 3D artists, dramatically accelerating animation rendering and enabling real-time ray-traced previews. Tambora Combines Game-Optimized Ray Tracing With Intel's Open Image Denoise 3 To Deliver Substantially Faster Rendering Developed using Anthropic's Claude Code, Tambora leverages th",
-      "category": "科技",
-      "published_at": "2026-12-31T18:00:00+00:00",
-      "why_relevant": "Blender开源光线追踪渲染引擎",
-      "relevance_score": 7.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "The rendering engine typically uses no more than 32 samples per pixel for final-quality still images, while its Fast Animation mode starts with just eight samples, adaptively increasing sampling where necessary.",
-          "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.439398+08:00",
-          "content_sha256": "09868edfc55cdac1f734a752337a2e31e38dd52a9e48049810e08e3a1b51fc4e",
-          "excerpt": "The rendering engine typically uses no more than 32 samples per pixel for final-quality still images, while its Fast Animation mode starts with just eight samples, adaptively increasing sampling where necessary.",
-          "sentence_hash": "e310e8706729481ab0b0875076dcdef8ab733d83c6334047432a583fdee29b21",
-          "anchors": [
-            "quality"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "There are, however, important caveats.",
-          "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.439448+08:00",
-          "content_sha256": "09868edfc55cdac1f734a752337a2e31e38dd52a9e48049810e08e3a1b51fc4e",
-          "excerpt": "There are, however, important caveats.",
-          "sentence_hash": "fb38851c12e54548f911ef4abf8a67fff3639b9728aea601ed85cb85af05aecd",
-          "anchors": [
-            "however"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "The animation comparison uses different rendering quality settings, sacrificing some fine detail for performance.",
-          "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.439464+08:00",
-          "content_sha256": "09868edfc55cdac1f734a752337a2e31e38dd52a9e48049810e08e3a1b51fc4e",
-          "excerpt": "The animation comparison uses different rendering quality settings, sacrificing some fine detail for performance.",
-          "sentence_hash": "f9450613759f9a39e3212e7a0d20dc6ff4e0eee58a44d260e789db26d69de464",
-          "anchors": [
-            "quality",
-            "ai"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "Additionally, enabling Blender's Persistent Data option reduces Tambora's maximum advantage in its Quality-mode still-image benchmarks to 3.5x, with Cycles outperforming Tambora in two of the seven tested scenes.",
-          "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.439488+08:00",
-          "content_sha256": "09868edfc55cdac1f734a752337a2e31e38dd52a9e48049810e08e3a1b51fc4e",
-          "excerpt": "Additionally, enabling Blender's Persistent Data option reduces Tambora's maximum advantage in its Quality-mode still-image benchmarks to 3.5x, with Cycles outperforming Tambora in two of the seven tested scenes.",
-          "sentence_hash": "6201ad0d625be026fdb899464581c94ed842d9191b5410aaf62bb5ee67813006",
-          "anchors": [
-            "opti"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "Despite its promising early results, Tambora remains experimental and prioritizes visual plausibility over physically accurate light sim",
-          "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.439526+08:00",
-          "content_sha256": "09868edfc55cdac1f734a752337a2e31e38dd52a9e48049810e08e3a1b51fc4e",
-          "excerpt": "Despite its promising early results, Tambora remains experimental and prioritizes visual plausibility over physically accurate light sim",
-          "sentence_hash": "8bd92729d700114d1f2b5320d326201163f50be1967d71bfeba79bd5140a4a7d",
-          "anchors": [
-            "ai"
-          ]
-        }
-      ],
-      "entities": [
-        "oidn",
-        "rtx",
-        "vulkan",
-        "minutes on",
-        "hours to just",
-        "full",
-        "tambora targets",
-        "anthropic",
-        "fast animation",
-        "us through vulkan\ntambora",
-        "disket",
-        "despite",
-        "cycles",
-        "however",
-        "additionally",
-        "optimized ray tracing with intel",
-        "opti",
-        "and intel",
-        "nvidia",
-        "persistent data",
-        "fps",
-        "intel",
-        "independent",
-        "unlike blender",
-        "blender",
-        "cuda",
-        "rx",
-        "quality",
-        "according",
-        "tambora",
-        "radeon",
-        "claude code",
-        "barbershop",
-        "there",
-        "to deliver substantially faster rendering\ndeveloped",
-        "tambora cuts estimated animation rendering time from",
+        "capital",
+        "the federal reserve",
+        "adding",
+        "polymarket",
+        "you",
+        "michael terpin",
+        "january",
+        "btc",
+        "decrypt money account",
+        "fed decision",
+        "markets",
+        "bitcoin supercycle",
+        "was",
+        "decrypt",
+        "crypto",
+        "neil steinhardt",
+        "as bitcoin",
+        "head",
+        "nexo",
         "ai",
-        "api",
-        "amd",
-        "hd",
-        "force",
-        "intel arc",
-        "open image denoise",
-        "tambora combines game"
-      ],
-      "numbers": [],
-      "dates": [],
-      "unknowns": [
-        "缺少明确时间"
-      ],
-      "coverage": {
-        "has_fulltext": true,
-        "has_multiple_sources": false,
-        "fact_count": 5,
-        "anchor_count": 44
-      },
-      "evidence_complete": true
-    },
-    {
-      "article_id": "a1_fd49630a44875dde0bc37edb",
-      "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
-      "publisher": "Tom's Hardware",
-      "summary": "Two Claude subscribers filed a proposed class action against Anthropic on December 30 in the Northern District of California, alleging that the company used Claude Desktop updates to secretly install Umber Finch, a hidden component that inspected users' computers without consent. The 56-page complaint pleads 11 causes of action under California, Texas, and Michigan law. Anthropic, which says the \"fraud prevention test\" reached fewer than 10% of accounts using the app, has removed the code and is",
-      "category": "科技",
-      "published_at": "2026-12-31T17:32:23+00:00",
-      "why_relevant": "Claude被诉装隐蔽扫描软件",
-      "relevance_score": 7.0,
-      "confirmed_facts": [
-        {
-          "fact_id": "f1",
-          "text": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27 The proposed class action comes as Anthropic faces mounting criticism over undisclosed ",
-          "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.440853+08:00",
-          "content_sha256": "85546a864fe558df88f65fbeccb5b861f39beebd82d325f8922dcefb856e2c46",
-          "excerpt": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27 The proposed class action comes as Anthropic faces mounting criticism over undisclosed ",
-          "sentence_hash": "742cfc745df107feb9ab2792fc51bfe37d91a0dfeead9dc1d2a2715f20981c7b",
-          "anchors": [
-            "December 15",
-            "pro"
-          ]
-        },
-        {
-          "fact_id": "f2",
-          "text": "Ryan Boswell of Texas and James Downey of Michigan, represented by Hall Attorneys and Cutter Law, filed a proposed class action lawsuit against Anthropic on December 30.",
-          "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.440878+08:00",
-          "content_sha256": "85546a864fe558df88f65fbeccb5b861f39beebd82d325f8922dcefb856e2c46",
-          "excerpt": "Ryan Boswell of Texas and James Downey of Michigan, represented by Hall Attorneys and Cutter Law, filed a proposed class action lawsuit against Anthropic on December 30.",
-          "sentence_hash": "21a78140e9dd9da9ee314525823ef52190876fae3b463a8c1ea091caa73f9ab1",
-          "anchors": [
-            "ai",
-            "December 30",
-            "filed",
-            "pro"
-          ]
-        },
-        {
-          "fact_id": "f3",
-          "text": "The lawsuit aims to provide restitution for Claude Desktop users and customers who were affected by Umber Finch.",
-          "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.440895+08:00",
-          "content_sha256": "85546a864fe558df88f65fbeccb5b861f39beebd82d325f8922dcefb856e2c46",
-          "excerpt": "The lawsuit aims to provide restitution for Claude Desktop users and customers who were affected by Umber Finch.",
-          "sentence_hash": "63f5420ee5657f471ab70ac1d9d17f71c2be46588dfba6fa26e2630ac1cf5388",
-          "anchors": [
-            "ai",
-            "pro"
-          ]
-        },
-        {
-          "fact_id": "f4",
-          "text": "This hidden telemetry tool could log hardware identifiers, network details, and session activity, including mouse movements and keypresses.",
-          "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.440912+08:00",
-          "content_sha256": "85546a864fe558df88f65fbeccb5b861f39beebd82d325f8922dcefb856e2c46",
-          "excerpt": "This hidden telemetry tool could log hardware identifiers, network details, and session activity, including mouse movements and keypresses.",
-          "sentence_hash": "2e1d4d617a057ef31c0edbe55dd3b68d81cb888b93d2146f5160bead03895ee0",
-          "anchors": [
-            "ai"
-          ]
-        },
-        {
-          "fact_id": "f5",
-          "text": "Anthropic maintains that Umber Finch was a \"fraud prevention test\" that ran across \"fewer than 10%\" of all Claude accounts from December 15 to 27.",
-          "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.440930+08:00",
-          "content_sha256": "85546a864fe558df88f65fbeccb5b861f39beebd82d325f8922dcefb856e2c46",
-          "excerpt": "Anthropic maintains that Umber Finch was a \"fraud prevention test\" that ran across \"fewer than 10%\" of all Claude accounts from December 15 to 27.",
-          "sentence_hash": "8f5c452c741410a781d31d5fd5676f4d1277efc057ee175436ab13e6c07fd69f",
-          "anchors": [
-            "ai",
-            "December 15",
-            "10%"
-          ]
-        },
-        {
-          "fact_id": "f6",
-          "text": "Filed in the Northern District of California, the 56-page complaint pleads 11 causes of action under California, Michigan, and Texas law.",
-          "source_id": "source:primary",
-          "captured_at": "2027-01-01T07:32:05.440962+08:00",
-          "content_sha256": "85546a864fe558df88f65fbeccb5b861f39beebd82d325f8922dcefb856e2c46",
-          "excerpt": "Filed in the Northern District of California, the 56-page complaint pleads 11 causes of action under California, Michigan, and Texas law.",
-          "sentence_hash": "b6a0ef9e84b3acd997096b1e23e7535de5dc4bcbea6c9f84a240a877f59f4363",
-          "anchors": [
-            "ai"
-          ]
-        }
-      ],
-      "entities": [
-        "max",
-        "filed",
-        "umber finch",
-        "pro",
-        "enterprise",
-        "member",
-        "claude",
-        "michigan",
-        "later",
-        "anthropic",
-        "claude desktop",
-        "free",
-        "sift",
+        "ceo",
+        "but mark levin",
+        "xyo",
+        "each",
+        "one",
+        "did",
+        "odds",
+        "jupiter",
+        "experts",
         "december",
-        "however",
-        "fraud act",
-        "cname",
-        "government",
-        "ultra",
-        "northern district",
-        "loader",
-        "technical staff",
-        "texas",
-        "team",
-        "comprehensive computer data access",
-        "cutter law",
-        "addy osmani",
-        "most",
-        "california",
-        "hall attorneys",
-        "ryan boswell",
-        "lite",
-        "ai",
-        "perplexity",
-        "amazon",
-        "james downey"
+        "steinhardt"
       ],
       "numbers": [
-        "10%"
+        "4%",
+        "40%",
+        "4.25%"
       ],
       "dates": [
-        "December 30",
-        "December 15"
+        "December 9"
       ],
       "unknowns": [],
       "coverage": {
         "has_fulltext": true,
         "has_multiple_sources": false,
         "fact_count": 6,
-        "anchor_count": 39
+        "anchor_count": 42
       },
       "evidence_complete": true
     }

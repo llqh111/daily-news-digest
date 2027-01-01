@@ -1,6 +1,73 @@
 # 活跃事件总览
 
-> 最近 30 天仍有新进展的新闻主线。更新于 2027-01-01 07:34。
+> 最近 30 天仍有新进展的新闻主线。更新于 2027-01-02 07:33。
+
+## Inside Havana shipyard targeted by US strikes
+- 状态：更新中；首见 2027-01-02；最近更新 2027-01-02
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20270102_f7b93f90cb29`
+
+## Explosions reported in Iran, including Tehran, as tensions with US spike
+- 状态：更新中；首见 2027-01-02；最近更新 2027-01-02
+- 最新事实：“This should have been done long ago by previous Presidents, but none had the courage or will to do so!”
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20270102_21ee2940c07a`
+
+## Grok 5 and River-1-Base
+- 状态：更新中；首见 2027-01-02；最近更新 2027-01-02
+- 最新事实：Grok 5 and River-1-Base 31st December 2026 It’s the last day of 2026 and two separate labs are rushing out one last model.
+- 事件 ID：`evt_20270102_948ac292e6e3`
+
+## China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to tighten LLM guardrails, regulate offshore providers
+- 状态：更新中；首见 2027-01-02；最近更新 2027-01-02
+- 最新事实：China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to tighten LLM guardrails, regulate offshore providers The draft was released just days after the U.S.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20270102_77a926503f06`
+
+## OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1
+- 状态：更新中；首见 2027-01-02；最近更新 2027-01-02
+- 最新事实：One of the most stringent AI safety laws in the country to date, it places new safety incident reporting requirements on major AI model developers.
+- 事件 ID：`evt_20270102_43a5bcca3318`
+
+## Cuba and Nicaragua depending on China for drone systems, US intelligence says
+- 状态：更新中；首见 2027-01-02；最近更新 2027-01-02
+- 最新事实：Cuba and Nicaragua depending on China for drone systems, US intelligence says The declassified assessment was released as the White House seeks to counter criticism over Trump’s Cuba attack Cuba is relying heavily on China to develop military drone systems, part of an effort to d
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20270102_a00de7dfc69e`
+
+## Four NVIDIA GPUs From 2017 Run DeepSeek V4.1 Flash At Up To 284 Tokens Per Second Without CUDA, Support 10.5 Million-Token Context
+- 状态：更新中；首见 2027-01-02；最近更新 2027-01-02
+- 最新事实：Nearly a decade after NVIDIA introduced its Volta GPU architecture, an ambitious new project called Dyalith is breathing new life into the company's aging AI accelerators.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20270102_634758f9c310`
+
+## Massive 95B & 482B AI Models Can Now Run On A Single RTX 5090, But There’s A Big Difference In How They Use Your PC’s Memory
+- 状态：更新中；首见 2027-01-02；最近更新 2027-01-02
+- 最新事实：Two independent projects are pushing the boundaries of what's possible with local AI on consumer-grade gaming hardware, enabling users to run enormous 95-billion and 482-billion-parameter AI models on a single NVIDIA GeForce RTX 5090.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20270102_129608bdc97c`
+
+## The S&P 500 Just Fell 4 Months in a Row to End the Year. That Hasn't Happened Since 1941
+- 状态：更新中；首见 2027-01-02；最近更新 2027-01-02
+- 最新事实：That Hasn't Happened Since 1941 Stocks still finished 2026 with a gain, but a rare losing streak has investors wondering what 2027 will bring.
+- 事件 ID：`evt_20270102_0577bf644d15`
+
+## DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups
+- 状态：更新中；首见 2027-01-02；最近更新 2027-01-02
+- 最新事实：The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of Ebola.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20270102_8f4017fa5e30`
+
+## UN peacekeepers begin withdrawal from Lebanon after mandate ends
+- 状态：更新中；首见 2027-01-02；最近更新 2027-01-02
+- 最新事实：The United Nations Interim Force in Lebanon (UNIFIL) has begun the process of its “orderly drawdown and withdrawal” following the end of its mission.
+- 仍待观察：缺少明确时间
+- 事件 ID：`evt_20270102_fc95a148b407`
+
+## Crypto Crystal Ball 2027: Can Crypto Make a Comeback?
+- 状态：更新中；首见 2027-01-02；最近更新 2027-01-02
+- 最新事实：- Experts think the crypto market can make a recovery, with U.S.
+- 事件 ID：`evt_20270102_6bfabe38ef3d`
 
 ## Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes
 - 状态：更新中；首见 2027-01-01；最近更新 2027-01-01
@@ -2004,79 +2071,4 @@
 - 最新事实：Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%
 - 仍待观察：正文未抓到；缺少明确时间
 - 事件 ID：`evt_20261203_830e36941dd4`
-
-## February's Steam Next Fest is canceled as Valve is swamped by AI slop
-- 状态：更新中；首见 2026-12-01；最近更新 2026-12-02
-- 最新事实：Steam Next Fest, Valve's quarterly weeklong Steam event to encourage and promote demos on the digital store, will be cancelled for February as the company struggles to deal with a glut of submissions, many of which have been rapidly produced using generative AI.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261201_d8f2bd9febd4`
-
-## Warren Buffett, legendary US businessman, passes away at age 96
-- 状态：更新中；首见 2026-12-02；最近更新 2026-12-02
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261202_13769c43bae1`
-
-## Anthropic’s bombshell cryptography breakthrough is kind of fine, actually
-- 状态：更新中；首见 2026-12-02；最近更新 2026-12-02
-- 最新事实：Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261202_d462795dbf1a`
-
-## Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy
-- 状态：更新中；首见 2026-12-02；最近更新 2026-12-02
-- 最新事实：Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy - Published Nvidia chief executive Jensen Huang has said he does not believe he gave information about his company to a suspected Chinese spy with whom he had an affair.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261202_a6666fb3ea45`
-
-## Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'
-- 状态：更新中；首见 2026-12-02；最近更新 2026-12-02
-- 最新事实：Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts' - Published Israeli extremists have set fire to two Palestinian churches in the occupied West Bank, heavily damaging one of them, witnesses said.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261202_2d631d0ffc7d`
-
-## Canada warns some public websites may go offline after detecting AI enabled cyber attack
-- 状态：更新中；首见 2026-12-02；最近更新 2026-12-02
-- 最新事实：The Canadian government has said it has detected unauthorised activity in its digital networks, apparently involving AI tools, and warned that some public websites and services may temporarily go offline.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261202_7b57d2da80a7`
-
-## NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI
-- 状态：更新中；首见 2026-12-02；最近更新 2026-12-02
-- 最新事实：Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261202_07ccdf4d7d0a`
-
-## Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses
-- 状态：更新中；首见 2026-12-02；最近更新 2026-12-02
-- 最新事实：Across 30 days of coding-agent traffic (October 24 to November 22, 2026), 23.1% of the total Claude bill across Claude Code, OpenCode, Codex, Pi, and Kilo went to rebuilding prompt caches that had expired while the developer was away.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261202_3cebbb8f4f01`
-
-## OpenAI’s frontier models take ‘major step’ in cyber capability, UK watchdog says
-- 状态：更新中；首见 2026-12-02；最近更新 2026-12-02
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261202_7d0cfe37b1c8`
-
-## UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict
-- 状态：更新中；首见 2026-12-02；最近更新 2026-12-02
-- 最新事实：UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict - Published UN investigators have said there are reasonable grounds to believe that Israel has committed war crimes in the conflict with the Iran-backed armed group Hezbollah in Lebanon since March, an
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261202_fb6f5d4a5095`
-
-## For Beijing, Taiwan’s election results are both half empty and half full
-- 状态：更新中；首见 2026-12-02；最近更新 2026-12-02
-- 最新事实：Advertisement As I see it For Beijing, Taiwan’s election results are both half empty and half full The ambiguous local election outcome offers plenty for critics to argue either in favour of the opposition KMT or the ruling DPP ahead of the 2028 leadership race 3-MIN READ3-MIN Li
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261202_838f6b2dd248`
-
-## Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes
-- 状态：更新中；首见 2026-12-02；最近更新 2026-12-02
-- 仍待观察：正文未抓到；缺少明确时间
-- 事件 ID：`evt_20261202_7f87368a03e9`
-
-## Amazon releases open-weight AI model as potential China crackdown looms
-- 状态：更新中；首见 2026-12-02；最近更新 2026-12-02
-- 最新事实：Amazon will release a new open-weight artificial intelligence model that software developers can run anywhere, as businesses face a possible U.S.
-- 仍待观察：缺少明确时间
-- 事件 ID：`evt_20261202_b372e26f9999`
 
